@@ -1,0 +1,72 @@
+---
+const links = [
+  { href: '/personajes/', label: 'Personajes' },
+  { href: '/versiones/', label: 'Global · JP' },
+  { href: '/anime/', label: 'Anime' },
+  { href: '/manga/', label: 'Manga' },
+  { href: '/party-dash/', label: 'Party Dash' },
+  { href: '/fuentes/', label: 'Fuentes' }
+];
+---
+
+<header class="border-b border-brand-line bg-uma-blue">
+  <div class="h-1 bg-gradient-to-r from-uma-pink via-pink-300 to-uma-gold"></div>
+  <div class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 px-4 py-3 sm:px-6 lg:px-8">
+    <div class="flex items-center gap-3">
+      <a
+        href="/"
+        aria-label="Volver al inicio"
+        class="inline-flex rounded-xl border border-brand-line bg-brand-white p-2 transition hover:-translate-y-0.5 hover:shadow-md focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-uma-pink-deep"
+      >
+        <img src="/logo.png" alt="Uma Musume: Pretty Derby" width="328" height="58" class="h-10 w-auto sm:h-12" />
+      </a>
+      <div class="hidden leading-tight sm:block">
+        <p class="font-bold tracking-tight text-brand-ink">Uma Musume · Database</p>
+        <p class="text-xs text-brand-muted">Global × 日本 · datos trazables</p>
+      </div>
+    </div>
+
+    <div class="ml-auto flex items-center gap-2">
+      <nav aria-label="Navegación principal" class="hidden items-center gap-1 md:flex">
+        {links.map((link) => (
+          <a
+            href={link.href}
+            class="rounded-full px-3 py-2 text-sm font-semibold text-brand-ink transition hover:bg-brand-white/80 hover:text-uma-pink-deep focus-visible:outline-2 focus-visible:outline-uma-pink-deep"
+          >
+            {link.label}
+          </a>
+        ))}
+      </nav>
+      <button
+        type="button"
+        data-theme-toggle
+        aria-label="Cambiar a modo oscuro"
+        aria-pressed="false"
+        class="hidden min-h-10 items-center gap-2 rounded-full border border-brand-line bg-brand-white px-3 text-sm font-semibold text-brand-ink shadow-sm transition hover:border-uma-pink-deep md:inline-flex"
+      >
+        <span aria-hidden="true">◐</span><span data-theme-label>Oscuro</span>
+      </button>
+      <button
+        type="button"
+        data-theme-toggle
+        aria-label="Cambiar a modo oscuro"
+        aria-pressed="false"
+        class="inline-flex min-h-10 items-center justify-center gap-2 rounded-full border border-brand-line bg-brand-white px-3 text-sm font-semibold text-brand-ink shadow-sm md:hidden"
+      >
+        <span aria-hidden="true">◐</span><span data-theme-label>Oscuro</span>
+      </button>
+      <details class="group relative md:hidden">
+        <summary class="cursor-pointer list-none rounded-full border border-brand-line bg-brand-white px-4 py-2 text-sm font-semibold text-brand-ink shadow-sm">
+          Menú <span aria-hidden="true" class="ml-1 group-open:inline">−</span><span aria-hidden="true" class="ml-1 group-open:hidden">+</span>
+        </summary>
+        <nav aria-label="Navegación móvil" class="absolute right-0 z-30 mt-2 grid min-w-48 gap-1 rounded-2xl border border-brand-line bg-brand-white p-2 shadow-xl">
+          {links.map((link) => (
+            <a href={link.href} class="rounded-xl px-3 py-2 text-sm font-semibold text-brand-ink hover:bg-uma-pink-soft">
+              {link.label}
+            </a>
+          ))}
+        </nav>
+      </details>
+    </div>
+  </div>
+</header>

@@ -1,0 +1,2453 @@
+{
+  "generatedAt": "2026-12-01T15:17:54.134Z",
+  "source": {
+    "id": "wikipedia-media",
+    "title": "List of Umamusume: Pretty Derby episodes",
+    "url": "https://en.wikipedia.org/wiki/List%20of%20Umamusume%3A%20Pretty%20Derby%20episodes",
+    "oldidUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955",
+    "revision": "1388678955",
+    "license": "CC BY-SA 4.0",
+    "additionalPages": [
+      {
+        "title": "Umamusume: Pretty Derby (TV series)",
+        "revision": "1388636748"
+      },
+      {
+        "title": "Umamusume: Cinderella Gray",
+        "revision": "1383957995"
+      }
+    ]
+  },
+  "productions": [
+    {
+      "id": "tv",
+      "name": "Serie de televisión",
+      "kind": "tv-series",
+      "sourceRevision": "1388636748"
+    },
+    {
+      "id": "ova",
+      "name": "OVA y especiales",
+      "kind": "ova",
+      "sourceRevision": "1388678955"
+    },
+    {
+      "id": "film",
+      "name": "Películas",
+      "kind": "film",
+      "sourceRevision": "1383957995"
+    },
+    {
+      "id": "web",
+      "name": "Anime web",
+      "kind": "web-anime",
+      "sourceRevision": "1388678955"
+    }
+  ],
+  "characterProfiles": [
+    {
+      "characterId": "special-week",
+      "name": "Special Week",
+      "nameJa": "スペシャルウィーク",
+      "appearances": "",
+      "synopsis": "The protagonist of ''Starting Gate!'', the main anime's first season and the final chapter of Part 1 of the video game's main story, who is a young Umamusume raised in Hokkaido; she never met another Umamusume until she enrolled in Tracen. Her birth mother died shortly after she was born, and she was raised by her human mother to be the best Umamusume in Japan. She admires Silence Suzuka and strives to be like her. She has great stamina and speed, and she has an instinct on the track as to when to hold back and when to open up. Special Week also has a gluttonous appetite that extends to assuming that others love food as much as she does.",
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385890173",
+      "sourceTitle": "List of Umamusume: Pretty Derby characters",
+      "sourceRevision": "1385890173",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "characterId": "silence-suzuka",
+      "name": "Silence Suzuka",
+      "nameJa": "サイレンススズカ",
+      "appearances": "",
+      "synopsis": "The co-protagonist of the main anime's first season and the protagonist of Chapter 5 of Part 1 of the video game's main story. Silence Suzuka is an accomplished Umamusume and Special Week's roommate and teammate. Her racing, performance, and friendship inspire Special Week. Her goal is to run, as fast and as far as possible, ahead of any peers or challengers, and she believes that is what it means to be the best Umamusume. Later on in the anime, she goes to the United States.",
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385890173",
+      "sourceTitle": "List of Umamusume: Pretty Derby characters",
+      "sourceRevision": "1385890173",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "characterId": "tokai-teio",
+      "name": "Tokai Teio",
+      "nameJa": "トウカイテイオー",
+      "appearances": "",
+      "synopsis": "The protagonist of the anime's second season. Tokai Teio is a talented Umamusume on Team Spica who has a strong admiration for the Student Council President, Symboli Rudolf, and wishes to one day be as good as her. She becomes Mejiro McQueen's rival but suffers from repeated injuries.",
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385890173",
+      "sourceTitle": "List of Umamusume: Pretty Derby characters",
+      "sourceRevision": "1385890173",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "characterId": "daiwa-scarlet",
+      "name": "Daiwa Scarlet",
+      "nameJa": "ダイワスカーレット",
+      "appearances": "",
+      "synopsis": "A junior of Special Week who is Vodka's close friend and main rival. She first appeared in the anime in the first season, as a member of Team Spica.",
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385890173",
+      "sourceTitle": "List of Umamusume: Pretty Derby characters",
+      "sourceRevision": "1385890173",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "characterId": "mejiro-mcqueen",
+      "name": "Mejiro McQueen",
+      "nameJa": "メジロマックイーン",
+      "appearances": "",
+      "synopsis": "The co-protagonist of the anime's second season and the protagonist for Chapter 1 of Part 1 of the video game's main story. She is a member of the prestigious Mejiro family. In the anime, she reluctantly joins Team Spica but later forms a close friendship with Tokai Teio. She may initially seem cold and blunt, but she actually cares for others and is willing to help them when needed.",
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385890173",
+      "sourceTitle": "List of Umamusume: Pretty Derby characters",
+      "sourceRevision": "1385890173",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "characterId": "kitasan-black",
+      "name": "Kitasan Black",
+      "nameJa": "キタサンブラック",
+      "appearances": "",
+      "synopsis": "The protagonist of the anime's third season. First appearing in the anime's second season, she is an Umamusume who is a fan of Tokai Teio and enrolls in Tracen to follow her footsteps. She shares a room with her childhood friend and rival Satono Diamond. In the third season, she joins Team Spica.",
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385890173",
+      "sourceTitle": "List of Umamusume: Pretty Derby characters",
+      "sourceRevision": "1385890173",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "characterId": "symboli-rudolf",
+      "name": "Symboli Rudolf",
+      "nameJa": "シンボリルドルフ",
+      "appearances": "",
+      "synopsis": "The student council president of Tracen, who is a recipient of the prestigious [[Triple Crown of Thoroughbred Racing#Japan|Triple Crown]]. She first appeared in the anime's first season, as a member of Team Rigil.",
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385890173",
+      "sourceTitle": "List of Umamusume: Pretty Derby characters",
+      "sourceRevision": "1385890173",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "characterId": "air-groove",
+      "name": "Air Groove",
+      "nameJa": "エアグルーヴ",
+      "appearances": "",
+      "synopsis": "The student council vice president of Tracen alongside Narita Brian. She is a close friend and rival of Silence Suzuka. She also takes good care of her childhood friend Duramente. She first appeared in the anime's first season, as a member of Team Rigil.",
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385890173",
+      "sourceTitle": "List of Umamusume: Pretty Derby characters",
+      "sourceRevision": "1385890173",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "characterId": "hishi-amazon",
+      "name": "Hishi Amazon",
+      "nameJa": null,
+      "appearances": "",
+      "synopsis": "The leader of the Miho dormitory. She is particular about face-off. She first appeared in the anime's first season, as a member of Team Rigil.",
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385890173",
+      "sourceTitle": "List of Umamusume: Pretty Derby characters",
+      "sourceRevision": "1385890173",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "characterId": "grass-wonder",
+      "name": "Grass Wonder",
+      "nameJa": "グラスワンダー",
+      "appearances": "",
+      "synopsis": "An Umamusume hailing from the United States who is one of Special Week's friends. Initially unable to race following an injury, she recovers and proves herself as a formidable and skill racer. She first appeared in the anime's first season, as a member of Team Rigil.",
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385890173",
+      "sourceTitle": "List of Umamusume: Pretty Derby characters",
+      "sourceRevision": "1385890173",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "characterId": "maruzensky",
+      "name": "Maruzensky",
+      "nameJa": "マルゼンスキー",
+      "appearances": "",
+      "synopsis": "One of Symboli Rudolf's friends who is a caring senior to younger Umamusume, while also viewed as an esteemed racer. She first appeared in the anime in the first season, as a member of Team Rigil. A running gag in the franchise centers around her age and affinity for 1990s culture due to being based on one of the oldest horses added, as well as being out of touch with contemporary trends.",
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385890173",
+      "sourceTitle": "List of Umamusume: Pretty Derby characters",
+      "sourceRevision": "1385890173",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "characterId": "taiki-shuttle",
+      "name": "Taiki Shuttle",
+      "nameJa": "タイキシャトル",
+      "appearances": "",
+      "synopsis": "An Umamusume hailing from the United States who excels in mile races. She first appeared in the anime in the first season, as a member of Team Rigil.",
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385890173",
+      "sourceTitle": "List of Umamusume: Pretty Derby characters",
+      "sourceRevision": "1385890173",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "characterId": "seiun-sky",
+      "name": "Seiun Sky",
+      "nameJa": "セイウンスカイ",
+      "appearances": "",
+      "synopsis": "One of Special Week's friends who has a loose and relaxed personality, though is much more skilled than she appears. She first appeared in the anime's first season, where she exhibits her strength as a rival to Special Week.",
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385890173",
+      "sourceTitle": "List of Umamusume: Pretty Derby characters",
+      "sourceRevision": "1385890173",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "characterId": "king-halo",
+      "name": "King Halo",
+      "nameJa": "キングヘイロー",
+      "appearances": "",
+      "synopsis": "One of Special Week's friends, who races with pride even with middling results. She first appeared in the anime's first season, where she exhibits her strength as a rival to Special Week. In Part 2 of the game's main story, she is a main character and a member of Team Ascella.",
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385890173",
+      "sourceTitle": "List of Umamusume: Pretty Derby characters",
+      "sourceRevision": "1385890173",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "characterId": "matikanefukukitaru",
+      "name": "Matikanefukukitaru",
+      "nameJa": "マチカネフクキタル",
+      "appearances": "",
+      "synopsis": "A friend and rival of Silence Suzuka who also has a knack for fortune telling, which she uses to forecast the futures of several Umamusume who seek her knowledge. She has low self-esteem and credits her victories to luck or divine influence, mainly from a god she refers to as the great Shiraoki.",
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385890173",
+      "sourceTitle": "List of Umamusume: Pretty Derby characters",
+      "sourceRevision": "1385890173",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "characterId": "mejiro-ryan",
+      "name": "Mejiro Ryan",
+      "nameJa": "メジロライアン",
+      "appearances": "",
+      "synopsis": "A member of the prestigious Mejiro family, who deeply cares for fellow members and juniors Mejiro Dober and Mejiro Bright. A tomboy in appearance and demeanor who loves weight training, she secretly loves romance manga and wants to try looking more feminine, but is too shy to admit it.",
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385890173",
+      "sourceTitle": "List of Umamusume: Pretty Derby characters",
+      "sourceRevision": "1385890173",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "characterId": "mejiro-palmer",
+      "name": "Mejiro Palmer",
+      "nameJa": "メジロパーマー",
+      "appearances": "",
+      "synopsis": "An Umamusume of the prestigious Mejiro family whose friendliness and tact attitude makes her popular with others, but she suffers from an inferiority complex towards the rest of her family. She is best friends with Daitaku Helios, whose usage of slang confuses her but picks up on and uses herself regardless.",
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385890173",
+      "sourceTitle": "List of Umamusume: Pretty Derby characters",
+      "sourceRevision": "1385890173",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "characterId": "mejiro-dober",
+      "name": "Mejiro Dober",
+      "nameJa": "メジロドーベル",
+      "appearances": "",
+      "synopsis": "A member of the prestigious Mejiro family who is Mejiro Bright's sister and respects her senior Mejiro Ryan, she is a socially anxious, closeted ''shōjo'' manga artist beneath her cool exterior. Uniquely, she is the only trainee in the game whose interactions with the player trainer differ depending on their chosen gender, displaying enthusiasm and friendliness towards female trainers while exhibiting extreme shyness and some androphobia towards male trainers.",
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385890173",
+      "sourceTitle": "List of Umamusume: Pretty Derby characters",
+      "sourceRevision": "1385890173",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "characterId": "biwa-hayahide",
+      "name": "Biwa Hayahide",
+      "nameJa": null,
+      "appearances": "",
+      "synopsis": "The older sister of Narita Brian and a member of Team BNW, consisting of her friends Narita Taishin and Winning Ticket. Though she gives off the appearance of a cool and intelligent student, she loves bananas and is unusually self-conscious about the size of her head.",
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385890173",
+      "sourceTitle": "List of Umamusume: Pretty Derby characters",
+      "sourceRevision": "1385890173",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "characterId": "narita-taishin",
+      "name": "Narita Taishin",
+      "nameJa": null,
+      "appearances": "",
+      "synopsis": "A member of Team BNW, consisting of her friends Biwa Hayahide and Winning Ticket. Self-conscious of her height and the prior subject of teasing, she begins racing to win and prove those who doubt her.",
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385890173",
+      "sourceTitle": "List of Umamusume: Pretty Derby characters",
+      "sourceRevision": "1385890173",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "characterId": "winning-ticket",
+      "name": "Winning Ticket",
+      "nameJa": "ウイニングチケット",
+      "appearances": "",
+      "synopsis": "The protagonist for Chapter 3 of Part 1 of the video game's main story, who is a member of Team BNW, consisting of her friends Biwa Hayahide and Narita Taishin. She has a straightforward personality and holds a deep admiration and desire to race in the Japanese Derby, though she is emotionally sensitive and prone to crying frequently.",
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385890173",
+      "sourceTitle": "List of Umamusume: Pretty Derby characters",
+      "sourceRevision": "1385890173",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "characterId": "rice-shower",
+      "name": "Rice Shower",
+      "nameJa": "ライスシャワー",
+      "appearances": "",
+      "synopsis": "The protagonist for Chapter 2 of Part 1 of the video game's main story. She has a gloomy personality and frequently belittles herself. She is a skilled racer who aspires to win, though her victories come at the cost of denying her peers to achieve major milestones.",
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385890173",
+      "sourceTitle": "List of Umamusume: Pretty Derby characters",
+      "sourceRevision": "1385890173",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "characterId": "mihono-bourbon",
+      "name": "Mihono Bourbon",
+      "nameJa": "ミホノブルボン",
+      "appearances": "",
+      "synopsis": "A friend and rival of Rice Shower whose robotic behavior earned her the nickname \"Cyborg\". Ironically, electronic devices she comes in contact with have a tendency to break down, resulting in her being banned from using the vending machines on campus and forcing her family to live an analog lifestyle.",
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385890173",
+      "sourceTitle": "List of Umamusume: Pretty Derby characters",
+      "sourceRevision": "1385890173",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "characterId": "nice-nature",
+      "name": "Nice Nature",
+      "nameJa": "ナイスネイチャ",
+      "appearances": "",
+      "synopsis": "A friend and rival of Tokai Teio, who strives to win even after several third-place finishes. She is a member of Team Canopus in the second season. As a result of her racing records, she is cynical and pessimistic and shies away from high expectations. Despite this, she serves as a close friend and mentor to Kitasan Black in the third season.",
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385890173",
+      "sourceTitle": "List of Umamusume: Pretty Derby characters",
+      "sourceRevision": "1385890173",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "characterId": "matikanetannhauser",
+      "name": "Matikanetannhauser",
+      "nameJa": "マチカネタンホイザ",
+      "appearances": "",
+      "synopsis": "A rival of Rice Shower who is unlucky and often suffers injuries and nosebleeds, though she endears herself to her teammates. She is a member of Team Canopus in the second season.",
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385890173",
+      "sourceTitle": "List of Umamusume: Pretty Derby characters",
+      "sourceRevision": "1385890173",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "characterId": "satono-diamond",
+      "name": "Satono Diamond",
+      "nameJa": "サトノダイヤモンド",
+      "appearances": "",
+      "synopsis": "The co-protagonist for the anime's third season. First appearing in the anime's second season, she is an Umamusume who is a fan of Mejiro McQueen and enrolls in Tracen to follow her footsteps. She is childhood friends with Kitasan Black, who she engages in a friendly rivalry. She is also a member of the prestigious Satono family, and aspires to break her family's curse of never winning a Grade 1 race by becoming an acclaimed racer herself.",
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385890173",
+      "sourceTitle": "List of Umamusume: Pretty Derby characters",
+      "sourceRevision": "1385890173",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "characterId": "satono-crown",
+      "name": "Satono Crown",
+      "nameJa": "サトノクラウン",
+      "appearances": "",
+      "synopsis": "A friend and rival of Kitasan Black, who is a relative of Satono Diamond and a member of the Satono family.",
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385890173",
+      "sourceTitle": "List of Umamusume: Pretty Derby characters",
+      "sourceRevision": "1385890173",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "characterId": "duramente",
+      "name": "Duramente",
+      "nameJa": "ドゥラメンテ",
+      "appearances": "",
+      "synopsis": "A rival of Kitasan Black, who won the Satsuki Shō and Japanese Derby. Initially not acknowledging Kitasan Black's skill as a racer, she eventually comes to respect it and befriend her.",
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385890173",
+      "sourceTitle": "List of Umamusume: Pretty Derby characters",
+      "sourceRevision": "1385890173",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "characterId": "cheval-grand",
+      "name": "Cheval Grand",
+      "nameJa": "シュヴァルグラン",
+      "appearances": "",
+      "synopsis": "The middle child of the three V Sisters who is suffers from insecurity and lack of self-esteem when compared to her sisters Verxina and Vivlos and their achievements, as well as one of Kitasan Black's friends and rivals. She is highly withdrawn and struggles when speaking to others, but harbors talents not seen in either of her sisters.",
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385890173",
+      "sourceTitle": "List of Umamusume: Pretty Derby characters",
+      "sourceRevision": "1385890173",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "characterId": "verxina",
+      "name": "Verxina",
+      "nameJa": "ヴィルシーナ",
+      "appearances": "",
+      "synopsis": "The eldest of the three V Sisters who seeks the \"queen's throne\", but feels overshadowed by others, particularly her arch-rival Gentildonna. While she gets annoyed or angered at the mere mention of the word \"second\", she is nonetheless determined to overcome her rival.",
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385890173",
+      "sourceTitle": "List of Umamusume: Pretty Derby characters",
+      "sourceRevision": "1385890173",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "characterId": "vivlos",
+      "name": "Vivlos",
+      "nameJa": "ヴィブロス",
+      "appearances": "",
+      "synopsis": "The youngest of the three V Sisters who lived her life spoiled and pampered by her family's wealth. She is a highly impish and flirtatious Umamusume whose goal is to live in and race in Dubai.",
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385890173",
+      "sourceTitle": "List of Umamusume: Pretty Derby characters",
+      "sourceRevision": "1385890173",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "characterId": "narita-top-road",
+      "name": "Narita Top Road",
+      "nameJa": "ナリタトップロード",
+      "appearances": "",
+      "synopsis": "The protagonist of ''Road to the Top''. She is a class president, and a friend and rival of Admire Vega and T. M. Opera O. She aspires to win at the Triple Crown races with the help of her trainer Okita.",
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385890173",
+      "sourceTitle": "List of Umamusume: Pretty Derby characters",
+      "sourceRevision": "1385890173",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "characterId": "tm-opera-o",
+      "name": "T. M. Opera O",
+      "nameJa": "テイエムオペラオー",
+      "appearances": "",
+      "synopsis": "A friend and rival of Narita Top Road, Admire Vega, and Meisho Doto. She is theatrical and flamboyant, but she backs up her attitude with an overwhelming dominance in races, causing her to be referred as the \"Conqueror of the Century's End\". She would later return in ''Beginning of a New Era'' as the overarching antagonist and goal Jungle Pocket aims to surpass.",
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385890173",
+      "sourceTitle": "List of Umamusume: Pretty Derby characters",
+      "sourceRevision": "1385890173",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "characterId": "admire-vega",
+      "name": "Admire Vega",
+      "nameJa": "アドマイヤベガ",
+      "appearances": "",
+      "synopsis": "A friend and rival of Narita Top Road and T. M. Opera O generation, who is trying to uphold the wishes of her stillborn twin sister by winning races.",
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385890173",
+      "sourceTitle": "List of Umamusume: Pretty Derby characters",
+      "sourceRevision": "1385890173",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "characterId": "meisho-doto",
+      "name": "Meisho Doto",
+      "nameJa": "メイショウドトウ",
+      "appearances": "",
+      "synopsis": "A close friend and rival of T. M. Opera O. She is clumsy and has low self-esteem, which are offset by her persistence to keep trying and change for the better.",
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385890173",
+      "sourceTitle": "List of Umamusume: Pretty Derby characters",
+      "sourceRevision": "1385890173",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "characterId": "curren-chan",
+      "name": "Curren Chan",
+      "nameJa": "カレンチャン",
+      "appearances": "",
+      "synopsis": "The roommate and close friend of Admire Vega, who is a social media influencer pursuing \"cuteness\".",
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385890173",
+      "sourceTitle": "List of Umamusume: Pretty Derby characters",
+      "sourceRevision": "1385890173",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "characterId": "jungle-pocket",
+      "name": "Jungle Pocket",
+      "nameJa": "ジャングルポケット",
+      "appearances": "",
+      "synopsis": "The protagonist of ''Beginning of a New Era''. She is a friend and rival of Agnes Tachyon, Manhattan Cafe, and Dantsu Flame who enrolled in Tracen after seeing Fuji Kiseki race. She aspires to be the best Umamusume by besting the strongest of her generation, especially Agnes Tachyon and T. M. Opera O.",
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385890173",
+      "sourceTitle": "List of Umamusume: Pretty Derby characters",
+      "sourceRevision": "1385890173",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "characterId": "agnes-tachyon",
+      "name": "Agnes Tachyon",
+      "nameJa": "アグネスタキオン",
+      "appearances": "",
+      "synopsis": "The co-protagonist of ''Beginning of a New Era''. A friend and rival of Manhattan Cafe, Jungle Pocket, and Dantsu Flame who is an eccentric scientist focusing on Umamusume research. She displays unbridled skill during races as she bests her generation's racers, only to go on an early hiatus following an injury.",
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385890173",
+      "sourceTitle": "List of Umamusume: Pretty Derby characters",
+      "sourceRevision": "1385890173",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "characterId": "manhattan-cafe",
+      "name": "Manhattan Cafe",
+      "nameJa": "マンハッタンカフェ",
+      "appearances": "",
+      "synopsis": "A friend and rival of Agnes Tachyon, Jungle Pocket, and Dantsu Flame who has an unseen ghost \"friend\" that she aims to surpass. Although mostly annoyed by Agnes Tachyon's antics, she reluctantly assists her in her endeavors.",
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385890173",
+      "sourceTitle": "List of Umamusume: Pretty Derby characters",
+      "sourceRevision": "1385890173",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "characterId": "dantsu-flame",
+      "name": "Dantsu Flame",
+      "nameJa": "ダンツフレーム",
+      "appearances": "",
+      "synopsis": "A friend and rival of Agnes Tachyon, Jungle Pocket, and Manhattan Cafe who aims to reach the dominating level of skill of her peers and perseveres despite the overwhelming odds.",
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385890173",
+      "sourceTitle": "List of Umamusume: Pretty Derby characters",
+      "sourceRevision": "1385890173",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "characterId": "fuji-kiseki",
+      "name": "Fuji Kiseki",
+      "nameJa": null,
+      "appearances": "",
+      "synopsis": "The leader of Rittō dormitory who is Jungle Pocket's friend and teammate under the trainer Tanabe. She is also a skilled racer who dominated her races, though she retired following an injury. She first appeared in the anime in the first season, as a member of Team Rigil.",
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385890173",
+      "sourceTitle": "List of Umamusume: Pretty Derby characters",
+      "sourceRevision": "1385890173",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "characterId": "oguri-cap",
+      "name": "Oguri Cap",
+      "nameJa": "オグリキャップ",
+      "appearances": "",
+      "synopsis": "The protagonist of ''Cinderella Gray''. She is an Umamusume who transfers from the regional racing scene in Kasamatsu to the national Twinkle Series and faces against the strongest of her generation, such as Tamamo Cross, Super Creek, and Inari One. Born with weak legs but nonetheless persevered, she gained the nickname \"Gray Monster\" for her powerful running abilities, but outside the racetrack she is socially awkward, literal-minded, and has an unusually voracious appetite, being frequently responsible for emptying cafeterias of their food. In the main story of the video game, she was a former member of Team Sirius and left the team when she retired.",
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385890173",
+      "sourceTitle": "List of Umamusume: Pretty Derby characters",
+      "sourceRevision": "1385890173",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "characterId": "tamamo-cross",
+      "name": "Tamamo Cross",
+      "nameJa": "タマモクロス",
+      "appearances": "",
+      "synopsis": "A close friend of Oguri Cap who becomes her first major rival upon transferring to the Twinkle Series. She displays dominance within her generation of racers and is referred as the \"White Lightning\", becoming Oguri Cap's goal to surpass. Due to her impoverished background, she is highly frugal and takes every opportunity she can to save money, as well as having a lighter food intake than her peers. As part of a running gag, Super Creek treats her like a child and often pampers her due to her small stature and despite her protests.",
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385890173",
+      "sourceTitle": "List of Umamusume: Pretty Derby characters",
+      "sourceRevision": "1385890173",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "characterId": "sakura-chiyono-o",
+      "name": "Sakura Chiyono O",
+      "nameJa": "サクラチヨノオー",
+      "appearances": "",
+      "synopsis": "A friend and rival of Mejiro Ardan and Yaeno Muteki and the protégé of Maruzensky who manages to win the Japanese Derby, only to be debilitated by an injury following the race. In ''Star Blossom'', she is Sakura Laurel's teammate in Team Alkes and childhood friend alongside Sakura Bakushin O.",
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385890173",
+      "sourceTitle": "List of Umamusume: Pretty Derby characters",
+      "sourceRevision": "1385890173",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "characterId": "mejiro-ardan",
+      "name": "Mejiro Ardan",
+      "nameJa": "メジロアルダン",
+      "appearances": "",
+      "synopsis": "A friend and rival of Sakura Chiyono O and Yaeno Muteki who is a member of the prestigious Mejiro family, being the younger sister of Mejiro Ramonu. While she has a weak constitution and spends most of her time being hospitalized, she is highly skilled and aspires to be a legendary racer in spite of her illness.",
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385890173",
+      "sourceTitle": "List of Umamusume: Pretty Derby characters",
+      "sourceRevision": "1385890173",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "characterId": "yaeno-muteki",
+      "name": "Yaeno Muteki",
+      "nameJa": null,
+      "appearances": "",
+      "synopsis": "A friend and rival of Sakura Chiyono O and Mejiro Ardan, who faces off against much of Oguri Cap's generation.",
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385890173",
+      "sourceTitle": "List of Umamusume: Pretty Derby characters",
+      "sourceRevision": "1385890173",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "characterId": "super-creek",
+      "name": "Super Creek",
+      "nameJa": "スーパークリーク",
+      "appearances": "",
+      "synopsis": "An Umamusume who is grouped with her friends and rivals Oguri Cap and Inari One as \"The Three Strongest Eternals\". Super Creek comes from a family of daycare workers and developed a maternal nature as a result. She enjoys coddling smaller Umamusume, particularly her roommate Narita Taishin and Tamamo Cross as well as her trainer Fumino Nase, but she often does so at her own expense to the point of exhaustion.",
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385890173",
+      "sourceTitle": "List of Umamusume: Pretty Derby characters",
+      "sourceRevision": "1385890173",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "characterId": "sirius-symboli",
+      "name": "Sirius Symboli",
+      "nameJa": "シリウスシンボリ",
+      "appearances": "",
+      "synopsis": "A former childhood friend of Symboli Rudolf, who returns to Japan to race in the Twinkle Series after a tour in Europe. She first appeared in the anime in the third season, she was listed in the documents as one of the contenders for the Prix de l'Arc de Triomphe.",
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385890173",
+      "sourceTitle": "List of Umamusume: Pretty Derby characters",
+      "sourceRevision": "1385890173",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "characterId": "inari-one",
+      "name": "Inari One",
+      "nameJa": "イナリワン",
+      "appearances": "",
+      "synopsis": "An Umamusume who is grouped with her friends and rivals Oguri Cap and Super Creek as \"The Three Strongest Eternals\". Similar to Oguri Cap, she transfers to the Twinkle Series after racing regionally.",
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385890173",
+      "sourceTitle": "List of Umamusume: Pretty Derby characters",
+      "sourceRevision": "1385890173",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "characterId": "bamboo-memory",
+      "name": "Bamboo Memory",
+      "nameJa": "バンブーメモリー",
+      "appearances": "",
+      "synopsis": "A friend and rival of Oguri Cap who is part of Tracen's disciplinary committee and wishes to challenge Oguri Cap in races.",
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385890173",
+      "sourceTitle": "List of Umamusume: Pretty Derby characters",
+      "sourceRevision": "1385890173",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "characterId": "mejiro-ramonu",
+      "name": "Mejiro Ramonu",
+      "nameJa": "メジロラモーヌ",
+      "appearances": "",
+      "synopsis": "The older sister of Mejiro Ardan and the first recipient of the Triple Tiara.",
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385890173",
+      "sourceTitle": "List of Umamusume: Pretty Derby characters",
+      "sourceRevision": "1385890173",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "characterId": "sakura-laurel",
+      "name": "Sakura Laurel",
+      "nameJa": "サクラローレル",
+      "appearances": "",
+      "synopsis": "The protagonist of ''Star Blossom''. She aspires to best Narita Brian in spite of her physical weakness and fragility. She is childhood friends and teammates with Sakura Bakushin O and Sakura Chiyono O in Team Alkes.",
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385890173",
+      "sourceTitle": "List of Umamusume: Pretty Derby characters",
+      "sourceRevision": "1385890173",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "characterId": "narita-brian",
+      "name": "Narita Brian",
+      "nameJa": "ナリタブライアン",
+      "appearances": "",
+      "synopsis": "The protagonist for Chapter 4 of Part 1 of the video game's main story. She is the vice president of Tracen's student council alongside Air Groove and a recipient of the Triple Crown, who dominates her generation of racers. She is also Biwa Hayahide's younger sister and aspires to race against her, but also has a solitary nature and often rejects help from her peers. She first appeared in the anime in the first season, as a member of Team Rigil.",
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385890173",
+      "sourceTitle": "List of Umamusume: Pretty Derby characters",
+      "sourceRevision": "1385890173",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "characterId": "mayano-top-gun",
+      "name": "Mayano Top Gun",
+      "nameJa": "マヤノトップガン",
+      "appearances": "",
+      "synopsis": "A friend and rival of Sakura Laurel and Narita Brian, who is a rambunctious and energetic student who also wants to face off against Narita Brian.",
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385890173",
+      "sourceTitle": "List of Umamusume: Pretty Derby characters",
+      "sourceRevision": "1385890173",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "characterId": "marvelous-sunday",
+      "name": "Marvelous Sunday",
+      "nameJa": "マーベラスサンデー",
+      "appearances": "",
+      "synopsis": "A friend and rival of Sakura Laurel and Narita Brian, who views everyday as being marvelous. She has fantastical yet unexplained powers, among them telepathy and bringing others into a pocket dimension she calls the \"Marvelous Dimension\".",
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385890173",
+      "sourceTitle": "List of Umamusume: Pretty Derby characters",
+      "sourceRevision": "1385890173",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "characterId": "sakura-bakushin-o",
+      "name": "Sakura Bakushin O",
+      "nameJa": "サクラバクシンオー",
+      "appearances": "",
+      "synopsis": "The headstrong class representative, childhood friend and teammate of Sakura Laurel and Sakura Chiyono O in Team Alkes who proves herself as one of the best sprinters in racing. She aspires to master all race lengths, but her overwhelming preference for speed and low stamina prevents her from running in anything longer than mile races.",
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385890173",
+      "sourceTitle": "List of Umamusume: Pretty Derby characters",
+      "sourceRevision": "1385890173",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "characterId": "daitaku-helios",
+      "name": "Daitaku Helios",
+      "nameJa": "ダイタクヘリオス",
+      "appearances": "",
+      "synopsis": "She serves as the protagonist for stage play ''Sprinters' Story''. She is of Mejiro McQueen's generation and is a close friend of Mejiro Palmer, who is of the same generation. She is also good at escaping. She has a crush on Daiichi Ruby and calls her \"Lady\", though all of her advances are repeatedly rejected. She is also a gyaru, and regularly speaks with gyaru slang (in the English release, she speaks with zoomer slang). She first appeared in the anime in the second season, she meets and becomes friends with Mejiro Palmer.",
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385890173",
+      "sourceTitle": "List of Umamusume: Pretty Derby characters",
+      "sourceRevision": "1385890173",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "characterId": "yamanin-zephyr",
+      "name": "Yamanin Zephyr",
+      "nameJa": "ヤマニンゼファー",
+      "appearances": "",
+      "synopsis": "She is one of the sprint Umamusume of Tokai Teio's generation, and a rival of Nishino Flower. She first appeared in the anime in ''Beginning of a New Era'' as one of the previous Umamusume.",
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385890173",
+      "sourceTitle": "List of Umamusume: Pretty Derby characters",
+      "sourceRevision": "1385890173",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "characterId": "daiichi-ruby",
+      "name": "Daiichi Ruby",
+      "nameJa": "ダイイチルビー",
+      "appearances": "",
+      "synopsis": "She is one of the sprint Umamusume of the Mejiro McQueen's generation. She comes from a brilliant family. She first appeared in the anime in the third season, she was watching Daitaku Helios and Mejiro Palmer's live performance at the school festival. Daitaku Helios has a one-sided crush on her, though she never reciprocates her feelings and repeatedly rejects her advances.",
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385890173",
+      "sourceTitle": "List of Umamusume: Pretty Derby characters",
+      "sourceRevision": "1385890173",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "characterId": "hishi-akebono",
+      "name": "Hishi Akebono",
+      "nameJa": "ヒシアケボノ",
+      "appearances": "",
+      "synopsis": "A foreign exchange student chef who towers over her peers at 180 cm tall, making her the largest playable Umamusume in the game. She once aspired to be a sumo wrestler, but ultimately decided to compete in races in addition to pursuing a career as a chef. Like Oguri Cap and Special Week, she has a salient appetite, though her portions are considered large for smaller Umamusume such as her roommate Biko Pegasus.",
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385890173",
+      "sourceTitle": "List of Umamusume: Pretty Derby characters",
+      "sourceRevision": "1385890173",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "characterId": "agnes-digital",
+      "name": "Agnes Digital",
+      "nameJa": "アグネスデジタル",
+      "appearances": "",
+      "synopsis": "A highly eccentric and perverted Umamusume otaku and the roommate of Agnes Tachyon, she is nonetheless a formidable opponent in racing due to her equal proficiency on both turf and dirt tracks in order to get closer to the Umamusume she admires. She believes herself to be a fan of other racers who is unworthy of speaking and interacting with others, but is an accomplished racer herself yet struggles with the idea of having her own fans.",
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385890173",
+      "sourceTitle": "List of Umamusume: Pretty Derby characters",
+      "sourceRevision": "1385890173",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "characterId": "mejiro-bright",
+      "name": "Mejiro Bright",
+      "nameJa": "メジロブライト",
+      "appearances": "",
+      "synopsis": "She is an Umamusume of the Silence Suzuka generation, and is on good terms with Mejiro Dober, who is the same generation as her in the Mejiro family. Compared to other Umamusume, she is very gentle. She first appeared in the anime in ''Beginning of a New Era'' as one of the previous Umamusume. In the video game ''Party Dash'', she is a member of Team Freesia.",
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385890173",
+      "sourceTitle": "List of Umamusume: Pretty Derby characters",
+      "sourceRevision": "1385890173",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "characterId": "aston-machan",
+      "name": "Aston Machan",
+      "nameJa": "アストンマーチャン",
+      "appearances": "",
+      "synopsis": "An Umamusume who carries a Ma-chan doll and likes to approach anyone holding a camera. In the anime, she randomly appears in scenes and looks toward the camera, while in the game, she tells the player to always remember her.",
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385890173",
+      "sourceTitle": "List of Umamusume: Pretty Derby characters",
+      "sourceRevision": "1385890173",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "characterId": "tsurumaru-tsuyoshi",
+      "name": "Tsurumaru Tsuyoshi",
+      "nameJa": "ツルマルツヨシ",
+      "appearances": "",
+      "synopsis": "An optimistic but sickly Umamusume and the sixth and final member of the Golden Generation to be added to the game. She strives to run the Triple Crown despite her weak constitution and legs that often leave her hospitalized as well as being prone to violent coughing fits. She is highly conscious about her health, often making smoothies to address her various illnesses.",
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385890173",
+      "sourceTitle": "List of Umamusume: Pretty Derby characters",
+      "sourceRevision": "1385890173",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "characterId": "tanino-gimlet",
+      "name": "Tanino Gimlet",
+      "nameJa": "タニノギムレット",
+      "appearances": "",
+      "synopsis": "An Umamusume who wears an eyepatch and has formidable speed and strength, as well as a rebellious personality that makes Vodka idolize her. Tanino Gimlet also has a habit of destroying fences.",
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385890173",
+      "sourceTitle": "List of Umamusume: Pretty Derby characters",
+      "sourceRevision": "1385890173",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "characterId": "symboli-kris-s",
+      "name": "Symboli Kris S",
+      "nameJa": "シンボリクリスエス",
+      "appearances": "",
+      "synopsis": "She is a taciturn and big Umamusume of the same generation as Tanino Gimlet. She is an Umamusume who came to study abroad from the USA and wants to give back to the Symboli family. She first appeared in the anime in Umayuru, she is one of the main characters and is often forced to face off against Tanino Gimlet.",
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385890173",
+      "sourceTitle": "List of Umamusume: Pretty Derby characters",
+      "sourceRevision": "1385890173",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "characterId": "rhein-kraft",
+      "name": "Rhein Kraft",
+      "nameJa": "ラインクラフト",
+      "appearances": "",
+      "synopsis": "She serves as the protagonist for Chapter 1 and final chapter of Part 2 of the video game's main story. She is one generation younger Sweep Tosho and one generation older Kawakami Princess. She was impressed with King Halo and her new trainer, and became a part of Team Ascella alongside Cesario.",
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385890173",
+      "sourceTitle": "List of Umamusume: Pretty Derby characters",
+      "sourceRevision": "1385890173",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "characterId": "gentildonna",
+      "name": "Gentildonna",
+      "nameJa": "ジェンティルドンナ",
+      "appearances": "",
+      "synopsis": "An aristocratic Umamusume daughter of a wealthy family part of the same generation as Gold Ship and Verxina, she lives on meritocratic ideals and invites challengers she deems worthy. She is also disproportionately physically strong compared to other Umamusume, being capable of feats such as effortlessly compressing a 12 cm steel ball into a 2 cm one.",
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385890173",
+      "sourceTitle": "List of Umamusume: Pretty Derby characters",
+      "sourceRevision": "1385890173",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "characterId": "calstone-light-o",
+      "name": "Calstone Light O",
+      "nameJa": "カルストンライトオ",
+      "appearances": "",
+      "synopsis": "An Umamusume whose straight-faced expressions conceal a bizarre obsession with speed and straight lines, which also extends into single-minded behavior and doing tasks as quickly as possible. As part of her obsession with straight lines, she is unable to comprehend \"quadratic functions\" such as curves and corners.",
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1385890173",
+      "sourceTitle": "List of Umamusume: Pretty Derby characters",
+      "sourceRevision": "1385890173",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "entries": [
+    {
+      "id": "episodes-1-1",
+      "production": "Season 1 (2018)",
+      "episode": "1",
+      "title": "Gate of Dreams!",
+      "titleJa": "夢のゲートっ！",
+      "date": "2018-04-02",
+      "summary": "Special Week arrives in Tokyo, dreaming to become the best Umamusume in Japan. On her first day, she repeatedly declines a man who is impressed by her physique and watches a race to see Silence Suzuka win, before enrolling at Tracen Academy. Special Week befriends various students and participates at a practice run to scout potential talent for Tracen's teams. Special Week is suddenly kidnapped by a group of students, who bring her to the man. The man introduces himself as the Trainer of Team Spica, consisting of Vodka, Daiwa Scarlet, and Gold Ship. They also introduce Silence Suzuka as a recent transferee from the elite Team Rigil. The Trainer promises he will bring out Special Week's potential and realize her dreams, motivating Special Week to join the team and hone her talent alongside her idol Silence Suzuka.",
+      "characterIds": [
+        "special-week",
+        "silence-suzuka",
+        "daiwa-scarlet",
+        "gold-ship"
+      ],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-2-2",
+      "production": "Season 1 (2018)",
+      "episode": "2",
+      "title": "The Debut Race Out of Nowhere",
+      "titleJa": "いきなりのデビュー戦",
+      "date": "2018-04-02",
+      "summary": "Special Week trains with Team Spica for her upcoming Twinkle Series debut race. During that time, Special Week becomes roommates with Silence Suzuka, meets Tracen's student council president Symboli Rudolf and is given a campus tour by Symboli Rudolf's protégé Tokai Teio. Special Week becomes nervous for her debut race despite asking her peers for advice but calms herself in time with Silence Suzuka's support, allowing Special Week to open up on her dream being a way of honoring her adoptive mother and late biological mother's wishes. Special Week faces stiff competition and foul play from one of the racers during the debut race, but she overtakes the pack, claiming victory. After the race, the Trainer encounters Team Rigil's trainer Hana Toujou, who reminds him to keep an eye on Silence Suzuka.",
+      "characterIds": [
+        "symboli-rudolf",
+        "tokai-teio"
+      ],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-3-3",
+      "production": "Season 1 (2018)",
+      "episode": "3",
+      "title": "First Big Win",
+      "titleJa": "初めての大一番",
+      "date": "2018-04-09",
+      "summary": "The members of Team Spica win their races, while the Trainer instructs them to improve their Winning Live Concert performances with the help of Tokai Teio. Afterwards, the Trainer enters Special Week to the Yayoi Sho to qualify for the Triple Crown and wins, narrowly beating her classmates Seiun Sky and King Halo. Special Week celebrates her victory with Team Spica, during which Tokai Teio joins the team. At the Satsuki Shō, Special Week is given her signature racewear. Special Week follows the same strategy as the Yayoi Sho, only to lose when Seiun Sky predicts her tactic and starts her spurt earlier to win. Special Week becomes frustrated at her first major loss but is consoled by the Trainer, who acknowledges his failure to train her better and encourages Special Week to prepare for the Japanese Derby.",
+      "characterIds": [
+        "seiun-sky",
+        "king-halo"
+      ],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-4-4",
+      "production": "Season 1 (2018)",
+      "episode": "4",
+      "title": "Special Training!",
+      "titleJa": "特訓ですっ！",
+      "date": "2018-04-16",
+      "summary": "Despite the Trainer's encouragement, Special Week enters a slump as she continues reeling from her loss in the Satsuki Shō. Special Week goes on special training sessions with Team Spica to regain her performance. After planning Silence Suzuka's upcoming races, the Trainer also works with Hana to organize a mock race between Special Week and Team Rigil's Taiki Shuttle. Special Week learns valuable tactics from Taiki Shuttle during the mock race, such as slip-streaming and short-stride running. Although she narrowly loses the mock race, Special Week regains her confidence, and she earnestly responds to the challenge of Team Rigil member and classmate El Condor Pasa to race in the Japanese Derby against Seiun Sky.",
+      "characterIds": [
+        "taiki-shuttle"
+      ],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-5-5",
+      "production": "Season 1 (2018)",
+      "episode": "5",
+      "title": "The Derby With Rivals",
+      "titleJa": "ライバルとのダービー",
+      "date": "2018-04-23",
+      "summary": "Special Week, El Condor Pasa and Seiun Sky train and prepare for the Japanese Derby. As part of her training, Special Week improves on her short-stride running with the Trainer and Silence Suzuka. Gold Ship and Tokai Teio also persuade a hesitant Mejiro McQueen to join Team Spica, and they gift a four-leaf clover to Special Week for good luck. The Japanese Derby begins, and Special Week, El Condor Pasa and Seiun Sky fight for first place. Seiun Sky pulls ahead on the final stretch, only to lose momentum and be surpassed by Special Week thanks to her training. Special Week fends off an approaching El Condor Pasa, where they win the Japanese Derby together on a dead heat thanks to Team Spica's cheers.",
+      "characterIds": [
+        "mejiro-mcqueen"
+      ],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-6-6",
+      "production": "Season 1 (2018)",
+      "episode": "6",
+      "title": "Autumn Skies and Horse Girls",
+      "titleJa": "天高く、ウマ娘燃ゆる秋",
+      "date": "2018-04-30",
+      "summary": "Special Week writes a letter to her adoptive mother on Team Spica's popularity following the Japanese Derby. Team Spica then celebrates the Fall Twinkle Series Fan Festival at Tracen and visits its various attractions. Special Week later listens into discussions on the Mainichi Okan, a race that Silence Suzuka and Team Rigil member and classmate Grass Wonder will be competing in. When Silence Suzuka reveals that she will be racing overseas upon finishing her domestic races, El Condor Pasa decides to enter as well. Silence Suzuka admits to Special Week that she is able to enjoy racing again since joining Team Spica. At the Mainichi Okan, Silence Suzuka, El Condor Pasa and Grass Wonder race against each other. El Condor Pasa and Grass Wonder try to pass Silence Suzuka to no avail, as Silence Suzuka maintains the lead and wins the Mainichi Okan.",
+      "characterIds": [
+        "grass-wonder"
+      ],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-7-7",
+      "production": "Season 1 (2018)",
+      "episode": "7",
+      "title": "Promise",
+      "titleJa": "約束",
+      "date": "2018-05-07",
+      "summary": "Silence Suzuka consoles Special Week after losing the Kikuka-shō to Seiun Sky, as she expounds on her wish to race with her in the Japan Cup before leaving for America. Special Week asks the Trainer to grant Silence Suzuka's wish, which the Trainer approves on the condition that Silence Suzuka wins the upcoming Fall Tenno Sho. At the race, various racers and members of Team Rigil duel against Silence Suzuka, who sprints ahead and widens the distance. As the pack approaches the final stretch, Silence Suzuka suffers a serious leg fracture, prompting a distraught Special Week and the Trainer to rush her to hospital to prevent her injury from worsening. Special Week and Team Spica comfort Silence Suzuka and pray for her swift recovery so that she can fulfill her wish with Special Week.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-8-8",
+      "production": "Season 1 (2018)",
+      "episode": "8",
+      "title": "For You",
+      "titleJa": "あなたの為に",
+      "date": "2018-05-14",
+      "summary": "Special Week races in the Japan Cup without Silence Suzuka though she loses to El Condor Pasa, while Silence Suzuka undergoes rehabilitation to run again. The two attend Team Spica's New Year's party, and they aspire to race in the Dream Trophy after watching it. Silence Suzuka eventually returns to training, with Team Spica and members of Team Rigil cheering her on. However, Special Week sacrifices her own training to aid Silence Suzuka, causing her to perform poorly in the Takarazuka Kinen against Grass Wonder. Grass Wonder questions Special Week on whether she gave it her all during the race, as the Trainer later pointedly tells Special Week she was distracted about Silence Suzuka. The Trainer then reminds Special Week of her original goal and directs her to win every race in the fall.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-9-9",
+      "production": "Season 1 (2018)",
+      "episode": "9",
+      "title": "Dreams of Spica",
+      "titleJa": "スピカの夢",
+      "date": "2018-05-21",
+      "summary": "Team Spica and the Trainer head to summer training camp to get back to shape. He also splits them into two teams, separating a dour Special Week and Silence Suzuka from each other. During training, Special Week and Silence Suzuka fail to train efficiently due to them being clouded by doubts, worrying their teammates. The Trainer organizes a triathlon to push both teams to their best, but Special Week and Silence Suzuka fall behind. Observing this, the Trainer urges Special Week and Silence Suzuka to motivate each other as rivals, allowing both girls to run at their full potential. After the triathlon, Team Spica joins Team Rigil to watch El Condor Pasa race in the Prix de l'Arc de Triomphe against French Umamusume Broye. El Condor Pasa maintains the lead and almost wins, only for Broye to pass her at the homestretch and narrowly claim victory. After hearing El Condor Pasa cry from her defeat, Special Week is determined to continue training with Silence Suzuka.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-10-10",
+      "production": "Season 1 (2018)",
+      "episode": "10",
+      "title": "No Matter How Many Times I Lose",
+      "titleJa": "何度負けても",
+      "date": "2018-05-28",
+      "summary": "Team Spica works towards their goal of the Dream Trophy, but when Special Week loses the Kyoto Daishoten after overtraining herself, the Trainer orders Team Spica to rest. He requests Special Week to head home to Hokkaido, where she reunites with her adoptive mother and is advised to not run during her break. Although initially dismayed, Special Week learns her adoptive mother has been commemorating Special Week's letters and achievements in her late biological mother's altar and gifts her a horseshoe containing an inscription of her dream, revitalizing Special Week. Returning to Tokyo, she rejoins an improved Team Spica and efficiently trains with her teammates. Special Week races at the Fall Tenno Sho against Seiun Sky and King Halo and wins thanks to her training and rest.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-11-11",
+      "production": "Season 1 (2018)",
+      "episode": "11",
+      "title": "Welcome Back!",
+      "titleJa": "おかえりなさい！",
+      "date": "2018-06-04",
+      "summary": "Silence Suzuka prepares for her comeback race at the Open Special. At the same time, Broye arrives in Tokyo with the intent to race in the Japan Cup against Special Week. These events prompt Special Week and Silence Suzuka to train hard for their respective races with support from their friends. While Special Week continues to train for the Japan Cup, the Open Special commences with Broye observing the race. Amid concerns of a repeat of her Fall Tenno Sho injury, Silence Suzuka trails behind the pack and struggles to gain positions. As they approach the homestretch, Silence Suzuka begins her spurt to pass the entire pack and win the Open Special, leaving everyone relieved and grateful for Silence Suzuka's return to racing.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-12-12",
+      "production": "Season 1 (2018)",
+      "episode": "12",
+      "title": "Stage of Dreams",
+      "titleJa": "夢の舞台",
+      "date": "2018-06-11",
+      "summary": "Silence Suzuka's victory fires up Broye for the upcoming Japan Cup. The next day, Special Week's adoptive mother comes to Tokyo to watch her race. Special Week meets her friends who give her the motivation to win the Japan Cup. Special Week and Broye bid each other good luck before entering the racetrack. The Japan Cup begins, and Special Week paces to the back of the pack, with Broye trailing her. Arriving at the final stretch, Special Week starts her spurt and gains positions, and Broye follows suit. Broye and Special Week duel, where Special Week maintains her lead against Broye and wins the Japan Cup, fulfilling her dream of becoming the best Umamusume in Japan. Special Week later proclaims on her desire to carry and realize the audience's dreams before performing her Winning Live Concert.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-13-extra",
+      "production": "Season 1 (2018)",
+      "episode": "13",
+      "title": "Echo, Fanfare!",
+      "titleJa": "響け、ファンファーレ！",
+      "date": "2018-06-18",
+      "summary": "Sometime after Special Week's victory in the Japan Cup, Special Week writes to her adoptive mother on the recent successes of Team Spica. She then picks up Silence Suzuka from the airport, who has come back from America for the Dream Trophy and aspires to fulfill her wish. Special Week and Silence Suzuka later join Team Spica, Team Rigil, and other select Umamusume for the ceremony and barrier draw of the Dream Trophy, during which the Trainer recounts to Hana how he formed Team Spica from the brink of disbandment. A few days after the barrier draw, the entrants race in the Dream Trophy and perform together in the Winning Live Concert after all simultaneously cross the finish line.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-extra-extra-ova1-",
+      "production": "Season 1 (2018)",
+      "episode": "Extra",
+      "title": "BNW's Oath ①",
+      "titleJa": "BNWの誓い①",
+      "date": "2018-12-19",
+      "summary": "Team Spica supervises school festival preparations at Tracen when they hear about Team BNW, a group consisting of Biwa Hayahide, Narita Taishin, and Winning Ticket. The student council tasks Team Spica to invite Team BNW to sponsor a relay race. Biwa Hayahide agrees to join, but Narita Taishin and Winning Ticket refuse. Biwa Hayahide later explains to Team Spica that Team BNW has not been on speaking terms since losing a recent race. Team Spica consults with Silence Suzuka, who posits that Team BNW might be believing they are holding each other back. Hearing this, Team Spica convinces Winning Ticket to join to prove her worth to Biwa Hayahide, which she agrees.",
+      "characterIds": [
+        "biwa-hayahide",
+        "narita-taishin",
+        "winning-ticket"
+      ],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-extra-extra-ova2-",
+      "production": "Season 1 (2018)",
+      "episode": "Extra",
+      "title": "BNW's Oath ②",
+      "titleJa": "BNWの誓い②",
+      "date": "2018-12-19",
+      "summary": "Tracen begins promoting the relay race, as Daiwa Scarlet, who is unable to join after an injury, inspects Biwa Hayahide and Winning Ticket's teams. Daiwa Scarlet checks on Narita Taishin's team, only to find out that Narita Taishin herself is not present. Daiwa Scarlet tries convincing Narita Taishin to join to no avail, and Narita Taishin expresses wanting to retire. Daiwa Scarlet shares her concerns to Biwa Hayahide and Winning Ticket, worrying them. Hearing this, Biwa Hayahide's sister Narita Brian meets with Narita Taishin and recounts her perseverance to win after multiple losses, hoping it can help Narita Taishin reconsider. At the relay race, Narita Taishin watches it unfold and sees Biwa Hayahide and Winning Ticket wishing her to join in, motivating her to run to the event.",
+      "characterIds": [
+        "narita-brian"
+      ],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-extra-extra-ova3-",
+      "production": "Season 1 (2018)",
+      "episode": "Extra",
+      "title": "BNW's Oath ③",
+      "titleJa": "BNWの誓い③",
+      "date": "2018-12-19",
+      "summary": "The teams of Biwa Hayahide, Narita Taishin, and Winning Ticket race fiercely, as Narita Taishin reunites with her teammates in time. However, Biwa Hayahide becomes debilitated by a fever and is forced to back out. Narita Brian rushes to be Biwa Hayahide's substitute, and she races against Narita Taishin and Winning Ticket, much to the crowd's excitement. All the team leaders finish the race, though none of them win due to disqualifications from Team Spica's antics. Despite the anticlimactic outcome, Tracen encourages the audience to watch Team BNW perform in the future, as Team BNW reconciles. At a future race, Team BNW proudly races against each other again.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-14-1",
+      "production": "Season 2 (2021)",
+      "episode": "14",
+      "title": "Tokai Teio",
+      "titleJa": "トウカイテイオー",
+      "date": "2021-01-05",
+      "summary": "In a flashback, a young Tokai Teio sees the undefeated Symboli Rudolf win the Japanese Derby and extend her streak. Tokai Teio asks her during a press conference on how she can emulate her. Symboli Rudolf and Maruzensky suggest she enroll at Tracen to develop her talents through effort and luck. In the present, Tokai Teio maintains an undefeated winning streak and trains for the Japanese Derby as part of achieving the Triple Crown like Symboli Rudolf. After helping out young Umamusume at Tracen's open campus day with Team Spica, Tokai Teio races in the Japanese Derby. Tokai Teio begins her spurt towards the final stretch, pulling away from the pack to win. Tokai Teio performs her Winning Live Concert, but Symboli Rudolf and the Trainer worryingly notice her leg shaking during the performance.",
+      "characterIds": [
+        "maruzensky"
+      ],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-15-2",
+      "production": "Season 2 (2021)",
+      "episode": "15",
+      "title": "Never Gonna Give It Up!",
+      "titleJa": "譲れないから！",
+      "date": "2021-01-12",
+      "summary": "Tokai Teio and the Trainer learn from a doctor that she suffered a leg fracture and will not race until the next spring. Despite being advised on making a full recovery, Tokai Teio is determined to race in the Kikuka-shō, prompting the Trainer to develop a regimen to support her endeavors. Tokai Teio trains for the Kikuka-shō with Team Spica and gradually runs again, but realizes she will not recover in time. She reluctantly pulls out of the Kikuka-shō, voiding her chance to achieve the Triple Crown. Tokai Teio and the Trainer visit the race, where she wistfully imagines how she would have won the Kikuka-shō and sees the racers striving to become better. Tokai Teio reorients her goal to remain undefeated, which the Trainer aims to fulfill.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-16-3",
+      "production": "Season 2 (2021)",
+      "episode": "16",
+      "title": "Meetings",
+      "titleJa": "出会い",
+      "date": "2021-01-19",
+      "summary": "Team Spica celebrates New Year's and prays for good luck, with Tokai Teio reiterating her revised goal and Mejiro McQueen setting her sights to win the Spring Tenno Sho for the second time. Tokai Teio and Mejiro McQueen are selected for accolades, and the Trainer advises them on facing stronger opponents. Tokai Teio also decides to race in the Spring Tenno Sho, as she and Mejiro McQueen reminisce on their first meetings before Team Spica. Mejiro McQueen races at the Hanshin Daishoten during heavy rain to qualify for the Spring Tenno Sho. Despite being crowded around by the pack, Mejiro McQueen pulls away at the homestretch and wins. Seeing this, Tokai Teio becomes motivated to win her qualifying race at the Osaka Hai.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-17-4",
+      "production": "Season 2 (2021)",
+      "episode": "17",
+      "title": "TM Showdown!",
+      "titleJa": "TM対決！",
+      "date": "2021-01-26",
+      "summary": "Tokai Teio makes her comeback at the Osaka Hai and wins, building up excitement for her upcoming duel with Mejiro McQueen at the Spring Tenno Sho. The Trainer also develops separate training sessions for Tokai Teio and Mejiro McQueen upon acknowledging the circumstances, with Team Spica assisting both racers. While training, Team Spica watches the Satsuki Shō, where they find undefeated Umamusume Mihono Bourbon win the race. Tokai Teio and Mejiro McQueen become determined to train harder. In the lead-up to their duel, Tokai Teio admits to Symboli Rudolf on her slim chances at winning the long-distance Spring Tenno Sho, but expresses eagerness to the challenge. Meanwhile, Mejiro McQueen privately expresses frustration at the press and audience favoring Tokai Teio over her, giving her the drive to not lose against Tokai Teio.",
+      "characterIds": [
+        "mihono-bourbon"
+      ],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-18-5",
+      "production": "Season 2 (2021)",
+      "episode": "18",
+      "title": "Unbeaten Champion",
+      "titleJa": "無敗と連覇",
+      "date": "2021-02-02",
+      "summary": "Discussions are being made whether Tokai Teio or Mejiro McQueen will win the Spring Tenno Sho, as both racers reach their full potential thanks to the Trainer's guidance. The Trainer then wonders how the race will play out for Tokai Teio and Mejiro McQueen, noting that Mejiro McQueen has the advantage over its long distance. On the day of the race, Tokai Teio and Mejiro McQueen bid each other good luck before entering the racetrack. The Spring Tenno Sho begins after a short delay, and Tokai Teio and Mejiro McQueen duel for first place. Despite training hard, Tokai Teio fails to overtake Mejiro McQueen and falls behind at the homestretch, allowing Mejiro McQueen to win. Tokai Teio congratulates Mejiro McQueen, gracefully accepting that she lost.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-19-6",
+      "production": "Season 2 (2021)",
+      "episode": "19",
+      "title": "Searching for a Reason",
+      "titleJa": "なんのために",
+      "date": "2021-02-09",
+      "summary": "After suffering a second leg fracture following the race, Tokai Teio becomes aimless upon failing to achieve the Triple Crown and remain undefeated. Tokai Teio also learns that Mejiro McQueen is undergoing rehabilitation from injuries sustained in the race. As Tokai Teio continues resting, she sees numerous Umamusume distinguish themselves, like Mejiro Palmer winning at the Takarazuka Kinen and Arima Kinen, and Rice Shower defeating Mihono Bourbon at the Kikuka-shō. After Tokai Teio struggles to win her races by the following year, the Trainer sends her to a sanatorium owned by the Mejiro family as a way to find her purpose, where she reunites with Mejiro McQueen. Upon asking her reason to keep going despite winning the Spring Tenno Sho, Mejiro McQueen reveals she wants to race against Tokai Teio as her rival once more, renewing Tokai Teio's purpose to race.",
+      "characterIds": [
+        "mejiro-palmer",
+        "rice-shower"
+      ],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-20-7",
+      "production": "Season 2 (2021)",
+      "episode": "20",
+      "title": "A Blessed Name",
+      "titleJa": "祝福の名前",
+      "date": "2021-02-16",
+      "summary": "Mejiro McQueen returns to racing and prepares to secure a third consecutive win at the Spring Tenno Sho, though she is advised to watch out for Rice Shower. However, Rice Shower hesitates on running in the race against Mejiro McQueen. Tokai Teio and Team Spica ask Rice Shower on her reasons, learning that she fears of souring public opinion again after denying Mihono Bourbon the Triple Crown at the Kikuka-shō. Tokai Teio enlists Mihono Bourbon's help, and they try to convince Rice Shower to run in the race, but Rice Shower vehemently refuses. After hearing Mihono Bourbon and various racers compliment her skills and address her as a worthy opponent, Rice Shower decides to run in the Spring Tenno Sho.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-21-8",
+      "production": "Season 2 (2021)",
+      "episode": "21",
+      "title": "A Small Wish",
+      "titleJa": "ささやかな祈り",
+      "date": "2021-02-23",
+      "summary": "Mejiro McQueen takes Rice Shower's offer in stride, and they both train for the Spring Tenno Sho. Rice Shower then begins training alone to mentally strengthen herself. On the day of the Spring Tenno Sho, the audience highly anticipates Mejiro McQueen's victory, as Mejiro McQueen nervously finds a determined Rice Shower before entering the racetrack. The race begins, and the Trainer suspects Mejiro McQueen is wary about Rice Shower. Upon approaching the final stretch, Mejiro McQueen gains first place from Mejiro Palmer, only for Rice Shower to overtake her and win. Rice Shower's victory is met with dismay, though Mejiro McQueen and Mihono Bourbon applaud her, leaving her in tears. Tokai Teio overhears Mejiro McQueen admitting she was less focused on victory than Rice Shower and promises to win at the Takarazuka Kinen, moving Tokai Teio.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-22-9",
+      "production": "Season 2 (2021)",
+      "episode": "22",
+      "title": "Stopwatch",
+      "titleJa": "ストップウオッチ",
+      "date": "2021-03-02",
+      "summary": "Tokai Teio also decides to run in the Takarazuka Kinen as her full return to racing and trains hard with Mejiro McQueen. Tokai Teio later opens up to Symboli Rudolf on her renewed passion to race thanks to Mejiro McQueen's support. During training, however, Tokai Teio suffers a serious leg fracture; her doctor remarks that as it is her third injury, it may irrevocably alter her running potential when she recovers. Tokai Teio tries to keep her head up high after Mejiro McQueen wins the Takarazuka Kinen in her absence, but she begins fearing that she will be left behind. Team Spica and the Trainer do all they can to cheer up Tokai Teio. Despite their efforts, Tokai Teio tearfully accepts she will no longer be able to run at her full potential again upon seeing Mejiro McQueen's run.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-23-10",
+      "production": "Season 2 (2021)",
+      "episode": "23",
+      "title": "One Day, Without a Doubt",
+      "titleJa": "必ず、きっと",
+      "date": "2021-03-09",
+      "summary": "Tokai Teio, seeing no more reason to keep racing, tells the Trainer and Symboli Rudolf of her plans to quit from Team Spica. The Trainer hesitantly accepts her wishes and suggests she hold a farewell concert at an upcoming fan festival in Tracen. Team Spica and Symboli Rudolf help in setting up the concert, while Tokai Teio practices with her healed leg. At the concert, Tokai Teio instead finds the Trainer, Team Spica, and a large group of her fans passionately wishing for her return, as Team Canopus, a team who regards Tokai Teio as a role model and rival, broadcasts a race won by Twin Turbo for her. Moved by the amount of support, Tokai Teio promises to try again and make a full recovery.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-24-11",
+      "production": "Season 2 (2021)",
+      "episode": "24",
+      "title": "What I Feel",
+      "titleJa": "この気持ちって",
+      "date": "2021-03-16",
+      "summary": "Tokai Teio trains to regain her performance, much to the Trainer's relief. Tokai Teio also observes their rivals, who have improved during her hiatus and include Mejiro Palmer, Rice Shower, Team BNW's Biwa Hayahide and Winning Ticket, and Team Canopus' Nice Nature and Matikanetannhauser. After receiving advice from Nice Nature, Tokai Teio thanks the Trainer and Team Spica for helping her, though Tokai Teio unusually struggles expressing gratitude towards Mejiro McQueen. Realizing that she treats Mejiro McQueen as a close friend whom she deeply cares about, Tokai Teio invites her to a date. Tokai Teio confesses that she regards Mejiro McQueen as someone special, thanking her for being her role model. Mejiro McQueen reveals she regards Tokai Teio the same way, deepening the bond between both girls.",
+      "characterIds": [
+        "nice-nature",
+        "matikanetannhauser"
+      ],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-25-12",
+      "production": "Season 2 (2021)",
+      "episode": "25",
+      "title": "Together",
+      "titleJa": "ふたり",
+      "date": "2021-03-23",
+      "summary": "Mejiro McQueen undertakes solo training sessions, as Tokai Teio continues to rest and sees Biwa Hayahide dominate at the Kikuka-shō. Worried about her condition, Mejiro McQueen gets herself checked. Sometime later, Tokai Teio learns to her shock that Mejiro McQueen has gone missing after learning she developed a leg disease. Mejiro McQueen pushes herself to train despite her affliction out of a desire to fulfill her promise to Tokai Teio before collapsing in pain. Tokai Teio finds Mejiro McQueen tearfully remarking she failed. Tokai Teio adds how they are kept apart from achieving their promise together, and tells Mejiro McQueen to watch her win at the Arima Kinen to prove they can run in the face of insurmountable hardship.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-26-13",
+      "production": "Season 2 (2021)",
+      "episode": "26",
+      "title": "Galloping After Our Dreams",
+      "titleJa": "夢をかける",
+      "date": "2021-03-30",
+      "summary": "Despite not racing for a year and facing stiff competition, Tokai Teio insists on running in the Arima Kinen to fulfill her promise to Mejiro McQueen. The Trainer and Team Spica, moved by her determination, train Tokai Teio. Symboli Rudolf visits Tokai Teio and gives her motivation to race towards what she believes in. Mejiro McQueen travels to the racetrack just as the Arima Kinen begins, and Tokai Teio feels her rivals' determination to win. Against all odds, Tokai Teio surges past Biwa Hayahide at the homestretch and wins an unprecedented victory to the joy of everyone, especially Mejiro McQueen. Tokai Teio triumphantly performs her Winning Live Concert. Sometime after the Arima Kinen, a retired Tokai Teio and Mejiro McQueen fulfill their promise of racing together during training, as two Umamusume who idolized and supported them since the open campus day, Kitasan Black and Satono Diamond, follow their footsteps and enroll at Tracen.",
+      "characterIds": [
+        "kitasan-black",
+        "satono-diamond"
+      ],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes---ona",
+      "production": "Season 2 (2021)",
+      "episode": "-",
+      "title": "1st Anniversary Special Animation",
+      "titleJa": null,
+      "date": "2022-02-22",
+      "summary": "A seven-minute short that chronicles Kitasan Black and Satono Diamond's first day in Tracen and Kitasan Black's decision to join Team Spica.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-27-1",
+      "production": "Season 3 (2023)",
+      "episode": "27",
+      "title": "The Stage Long Dreamed Of",
+      "titleJa": "憧れた景色",
+      "date": "2023-10-05",
+      "summary": "After losing the Satsuki Shō to Duramente, Kitasan Black trains for the Japanese Derby to replicate Tokai Teio's successes. She helps out various residents within her neighborhood and reunites with Satono Diamond at Tracen, who reveals that Kitasan Black joined Team Spica. Both girls go to their training sessions, and the Trainer helps refine Kitasan Black's running for the Japanese Derby. Kitasan Black later asks Satono Diamond for advice in the upcoming race, leading the latter to remark on having self-confidence in winning. At the Japanese Derby, Kitasan Black maintains a second-place position, but she falls behind the pack by the final stretch as Duramente wins again, frustrating her.",
+      "characterIds": [
+        "duramente"
+      ],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-28-2",
+      "production": "Season 3 (2023)",
+      "episode": "28",
+      "title": "The Start Line",
+      "titleJa": "スタートライン",
+      "date": "2023-10-12",
+      "summary": "Having failed to emulate and reach Tokai Teio's successes, Kitasan Black becomes saddened. Kitasan Black is further disheartened when she learns that Duramente has pulled out of the Kikuka-shō after being hospitalized. Nice Nature finds her and listens to her dilemma of following Tokai Teio's footsteps, and Nice Nature reassures Kitasan Black that she should be true to herself when racing. Kitasan Black becomes motivated by her advice and continues training for the Kikuka-shō as a way to also prove herself. The determined Kitasan Black is able to win the Kikuka-shō and experiences the audience cheer for her, much to her joy.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-29-3",
+      "production": "Season 3 (2023)",
+      "episode": "29",
+      "title": "The Dream Never Ends",
+      "titleJa": "夢は終わらない",
+      "date": "2023-10-19",
+      "summary": "Satono Diamond wins her debut race and Kitasan Black celebrates it with Satono Crown and Cheval Grand, as fan voting for the Arima Kinen begins. Kitasan Black is eyed as a contender for the race, which she has set as her next goal, and she meets Team Canopus' Sounds of Earth, who is another contender. She suddenly learns that Gold Ship will be retiring from the Twinkle Series, and Gold Ship further explains that she is no longer in her prime. At the Arima Kinen, Kitasan Black, Sounds of Earth and Gold Ship race to win. Gold Ship enters her spurt to claim first place, but it is insufficient as Sounds of Earth steals Kitasan Black's chance to land second place. Despite the outcome, Gold Ship remains determined to keep racing in the Dream Trophy. Gold Ship later comments that she would like to see Kitasan Black surpass her, surprising the latter.",
+      "characterIds": [
+        "satono-crown",
+        "cheval-grand"
+      ],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-30-4",
+      "production": "Season 3 (2023)",
+      "episode": "30",
+      "title": "My Own Shine",
+      "titleJa": "あたしだけの輝き",
+      "date": "2023-10-26",
+      "summary": "A new school year starts at Tracen, but Kitasan Black struggles with winning races. Upon learning of her durability, Nice Nature suggests she take up hard training. Kitasan Black and Satono Diamond bid each other good luck, and the former begins her hard training with the help of the Trainer, Mihono Bourbon, and Rice Shower. Kitasan Black is initially overwhelmed with the new regimen, and while she slowly improves, the regimen takes a toll on her motivation to win the Spring Tenno Sho. Mihono Bourbon reveals that the regimen tests one's mental strength, hoping that Kitasan Black can overcome it. After seeing Satono Diamond remain determined to improve despite losing the Satsuki Shō, Kitasan Black becomes motivated to continue training and later wins the Spring Tenno Sho.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-31-5",
+      "production": "Season 3 (2023)",
+      "episode": "31",
+      "title": "Proving Oneself",
+      "titleJa": "自分の証明",
+      "date": "2023-11-02",
+      "summary": "Satono Diamond struggles in securing a victory for the Satono family following her failure to win the Japanese Derby, though she does not waver. Meanwhile, Kitasan Black remains optimistic and continues to improve, but hears Duramente has recovered and will return to race at the Takarazuka Kinen. Kitasan Black grows nervous with her return, further amplified when she talks with Duramente for the first time. Duramente reveals she aims to be the best of her generation of racers, prompting Kitasan Black to agree on defeating her. Kitasan Black faces off Duramente at the Takarazuka Kinen, only for neither of them to win first place. Duramente is left impressed with Kitasan Black's tenacity, and they promise to face each other again.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-32-6",
+      "production": "Season 3 (2023)",
+      "episode": "32",
+      "title": "Diamond",
+      "titleJa": "ダイヤモンド",
+      "date": "2023-11-09",
+      "summary": "Satono Diamond becomes pressured to prove she can break the superstition of the \"Satono jinx\" by winning the Kikuka-shō, causing her to train further. Satono Diamond also plans to take any bad luck head-on to strengthen herself, worrying Kitasan Black. Satono Diamond recounts how she has to shoulder the frustrations of the previous Satono racers to win their first Grade 1 race, as Mejiro McQueen checks up on her and believes she can win by her own strengths. Satono Diamond is filled with determination at the Kikuka-shō, allowing her to win the race and earn the Satono family their first Grade 1 victory. Realizing this, Satono Diamond is brought to tears, and Mejiro McQueen looks on with pride.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-33-7",
+      "production": "Season 3 (2023)",
+      "episode": "33",
+      "title": "Our Arima Kinen",
+      "titleJa": "あたしたちの有マ記念",
+      "date": "2023-11-16",
+      "summary": "Kitasan Black enjoys more success, as she sets her sights in winning the Arima Kinen again. Kitasan Black and Tokai Teio hang out, and the former reveals she and Satono Diamond promised to run at the Arima Kinen after seeing Tokai Teio's miracle race. Meanwhile, Satono Diamond vows to defeat Kitasan Black at the race to show her improvement. The Arima Kinen begins, and Kitasan Black is surprised to feel Satono Diamond's focused determination as they duel for first place. Satono Diamond slightly overtakes Kitasan Black at the homestretch to win the Arima Kinen; both racers congratulate each other, though Kitasan Black is dismayed at being surpassed by Satono Diamond again.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-34-8",
+      "production": "Season 3 (2023)",
+      "episode": "34",
+      "title": "What's Always Been There",
+      "titleJa": "ずっとあったもの",
+      "date": "2023-11-23",
+      "summary": "Kitasan Black tries to come to terms with Satono Diamond's recent victory as another school year passes, and Satono Diamond follows Satono Crown's footsteps to race overseas and win glory for Japan. Kitasan Black notices how similar Satono Diamond and Duramente are in pursuing greater goals. She later talks to Duramente, who is recovering from an injury sustained during the Takarazuka Kinen, as the latter asks her reason for running, leaving Kitasan Black unable to respond. Kitasan Black seeks Tokai Teio for advice, and Tokai Teio opens up how she was able to persevere in spite of failing her initial goals thanks to the people who supported her. Kitasan Black realizes she does have people who support her in the form of the neighborhood she repeatedly lends a helping hand to. Warmed by their gratitude, Kitasan Black finds a renewed reason to race.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-35-9",
+      "production": "Season 3 (2023)",
+      "episode": "35",
+      "title": "Pushed by the Approaching Heat",
+      "titleJa": "迫る熱に押されて",
+      "date": "2023-11-30",
+      "summary": "Kitasan Black and Satono Diamond win several races, and both are poised to race in the next Spring Tenno Sho. Meanwhile, Kitasan Black invites Satono Diamond on a trip to Izumo and enjoy each other's company during the journey. After traveling to a view deck overlooking the sea, Kitasan Black promises she will defeat Satono Diamond at the Spring Tenno Sho to make the people who support her proud, and Satono Diamond eagerly accepts the rematch. Both girls then duel at the Spring Tenno Sho, with Satono Diamond trailing behind Kitasan Black. Kitasan Black gains the lead at the final stretch, while Satono Diamond and Cheval Grand catch up to her. Despite their efforts, they fail to close the distance as Kitasan Black wins. Satono Diamond congratulates her, as Kitasan Black aims to work with her to bring excitement to people.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-36-10",
+      "production": "Season 3 (2023)",
+      "episode": "36",
+      "title": "Festival",
+      "titleJa": "お祭り",
+      "date": "2023-12-07",
+      "summary": "Kitasan Black is requested by Tracen's student council to lead the committee for the school's upcoming festival with her neighborhood, which she enthusiastically accepts. Kitasan Black also takes the time to check up on her friends. After reminiscing on her race record, Kitasan Black plans to win the Takarazuka Kinen and follow Satono Diamond and Duramente's footsteps to race overseas in the Prix de l'Arc de Triomphe. She begins training to her full potential for the race which worries the Trainer. At the Takarazuka Kinen, Kitasan Black races against Cheval Grand and Satono Crown for first place. Kitasan Black fails to enter her spurt and reach a podium position as Satono Crown surges ahead and wins. Team Spica and some audience members then notice the energetic Kitasan Black being unusually out of breath.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-37-11",
+      "production": "Season 3 (2023)",
+      "episode": "37",
+      "title": "Decision",
+      "titleJa": "決意",
+      "date": "2023-12-14",
+      "summary": "As Satono Diamond flies to France for the Prix de l'Arc de Triomphe, Kitasan Black wonders on her sudden loss. She tries throwing herself back into training to no avail. Gold Ship catches on to Kitasan Black's dilemma, remarking she is now past her prime as a racer. Kitasan Black asks the Trainer if she can be able to race again, though the Trainer is uncertain. After seeing her neighborhood still wanting to support her beyond the Prix de l'Arc de Triomphe, Kitasan Black decides to race domestically with the remaining time she has left. She trains enough to participate in the Fall Tenno Sho during heavy rain. Kitasan Black races doggedly and wins, narrowly beating Satono Crown before collapsing from exhaustion.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-38-12",
+      "production": "Season 3 (2023)",
+      "episode": "38",
+      "title": "Kitasan Black",
+      "titleJa": "キタサンブラック",
+      "date": "2023-12-21",
+      "summary": "Kitasan Black announces her plans to retire from the Twinkle Series after the Japan Cup and Arima Kinen, shocking everyone. She then continues training for her remaining races, as her friends and rivals look back at Kitasan Black's charisma. Cheval Grand, following advice from Vivlos and Verxina, vows to defeat Kitasan Black before she retires to gain her first Grade 1 victory. Kitasan Black and Cheval Grand face off in the Japan Cup, and Cheval Grand recounts her jealousy and admiration towards her. Cheval Grand overtakes Kitasan Black and wins the Japan Cup, with Kitasan Black congratulating her. Later, Kitasan Black tells Satono Diamond, who lost the Prix de l'Arc de Triomphe, the bittersweet feeling for her final race.",
+      "characterIds": [
+        "vivlos",
+        "verxina"
+      ],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-39-13",
+      "production": "Season 3 (2023)",
+      "episode": "39",
+      "title": "And Yours...",
+      "titleJa": "そしてあなたの......",
+      "date": "2023-12-28",
+      "summary": "Kitasan Black intensely trains for the Arima Kinen to leave a lasting mark on her legacy. With anticipation building up for her final race, the Trainer and Team Spica provide Kitasan Black an ornate racing outfit as a send-off. At the Arima Kinen, Kitasan Black faces off against seasoned Umamusume like Sounds of Earth, Cheval Grand, and Satono Crown, as she desperately maintains lead position throughout the race. As the pack closes in on her, Kitasan Black sees the audience cheering for her while approaching the final stretch, energizing her enough to win the Arima Kinen. Seeing this, Satono Diamond becomes inspired to continue racing to follow Kitasan Black's success, as Kitasan Black enthusiastically performs her Winning Live Concert. Sometime later, an open campus day is held at Tracen, and a retired Kitasan Black works to promote Team Spica and serve as an inspiration for future racers.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-1-",
+      "production": "''Umamusume: Cinderella Gray'' (2025)",
+      "episode": "1",
+      "title": "Finally, a Star",
+      "titleJa": "ここにいる",
+      "date": "2025-04-06",
+      "summary": "Umamusume trainer Jo Kitahara is searching for a star that the people can put their hopes in, but has little luck in finding such a racer in the rural town of Kasamatsu. At Kasamatsu Tracen Academy, aloof Umamusume Oguri Cap enrolls as a student and befriends fellow classmate Belno Light. A clique consisting of Norn Ace, Rudy Lemono, and Mini the Lady attempt to bully Oguri Cap, though the latter remains oblivious to their efforts. During the students' practice runs, Kitahara observes Fujimasa March being favored by his fellow trainers after scoring an impressive time. Despite a late start caused by Mini the Lady and Rudy Lemono, Oguri Cap easily outruns them and scores a time close to Fujimasa March's record. Kitahara witnesses Oguri Cap's run and becomes certain she is the racer he is looking for, prompting him to ask her to join his team.",
+      "characterIds": [
+        "oguri-cap"
+      ],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-2-",
+      "production": "''Umamusume: Cinderella Gray'' (2025)",
+      "episode": "2",
+      "title": "Let Me Race",
+      "titleJa": "私をレースに出して",
+      "date": "2025-04-13",
+      "summary": "Kitahara tells Oguri Cap that he intends to have her win the Tokai Derby. Both Oguri Cap and Belno Light join Kitahara's team, and he immediately has them prepare for Oguri Cap's debut race. Belno Light asks Oguri Cap why she runs, and the latter explains that she was born with weak knees but was able to walk thanks to her mother's care, adding her ability to run is a miracle. Oguri Cap is also gifted a hair ornament her mother used to wear in her racing days. Kitahara is shocked to see Fujimasa March also participating in the debut race, but he gives Oguri Cap a tip to leverage her superior strength. The race begins and Fujimasa March enjoys an early lead, only to see Oguri Cap rapidly catching up on the homestretch.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-3-",
+      "production": "''Umamusume: Cinderella Gray'' (2025)",
+      "episode": "3",
+      "title": "View from the Top",
+      "titleJa": "頂の景色",
+      "date": "2025-04-20",
+      "summary": "Oguri Cap narrowly loses to Fujimasa March after her shoes fall apart from overuse. Despite winning, Fujimasa March becomes shaken by Oguri Cap's drive. Belno Light helps Oguri Cap buy a pair of sturdier shoes to account for her greater strength, which Oguri Cap appreciates. At Oguri Cap's next race, Norn Ace contemplates on purposely sabotaging her run, but she fails to execute it upon witnessing Oguri Cap's power. Norn Ace eventually comes to respect Oguri Cap and befriends her. During training, Oguri Cap runs into Fujimasa March, who tells her of her dream to win the Tokai Derby. Oguri Cap contemplates Fujimasa March's determination and wonders what her own goals should be. Oguri Cap and Fujimasa March then prepare to face off again at the Junior Crown, while Twinkle Series racer Tamamo Cross decides to observe the race on a whim.",
+      "characterIds": [
+        "tamamo-cross"
+      ],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-4-",
+      "production": "''Umamusume: Cinderella Gray'' (2025)",
+      "episode": "4",
+      "title": "The Junior Crown",
+      "titleJa": "ジュニアクラウン",
+      "date": "2025-04-27",
+      "summary": "At the Junior Crown, Kitahara's team encounters his uncle and national trainer Ginjirou Musaka, and they observe the race. Fujimasa March secures a commanding lead, with Oguri Cap trailing behind even after both enter their final spurt. Fujimasa March believes her victory is inevitable until Oguri Cap achieves an unprecedented second spurt to gain the lead and win. Oguri Cap then approaches a defeated Fujimasa March and promises a rematch in the Tokai Derby, to which she agrees. Tamamo Cross watches from a distance and regards Oguri Cap as a potential rival before leaving. Kitahara sets Oguri Cap's next race at the Chukyo Hai, but Musaka cryptically warns him to avoid that race if he aims for the Tokai Derby. In Tokyo, Tracen Academy student council president Symboli Rudolf scouts for new talent across Japan with Maruzensky to revitalize the Twinkle Series, and they decide on Chukyo as their next destination to continue their search.",
+      "characterIds": [
+        "symboli-rudolf",
+        "maruzensky"
+      ],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-5-",
+      "production": "''Umamusume: Cinderella Gray'' (2025)",
+      "episode": "5",
+      "title": "What's Best for Her",
+      "titleJa": "一番の選択",
+      "date": "2025-05-04",
+      "summary": "Kitahara's team heads to Chukyo, where they meet Musaka again and learn that Symboli Rudolf and Maruzensky are observing the race. As Oguri Cap wins the Chukyo Hai, Kitahara is summoned by Symboli Rudolf, who tells him her desire to scout Oguri Cap for the Twinkle Series after witnessing her strength. Kitahara is however conflicted, as moving to the Twinkle Series would allow Oguri Cap to race to her full potential at the cost of forfeiting his dream of winning the Tokai Derby, while also being unable to join her in Tokyo without a national trainer's license. Oguri Cap remains committed to run the Tokai Derby to fulfill her promise to both Kitahara and Fujimasa March. Unable to make a decision, Kitahara instead issues an ultimatum: win the upcoming Gold Junior race and move to the Twinkle Series, or lose and continue on to the Tokai Derby.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-6-",
+      "production": "''Umamusume: Cinderella Gray'' (2025)",
+      "episode": "6",
+      "title": "The Beast",
+      "titleJa": "怪物",
+      "date": "2025-05-11",
+      "summary": "Symboli Rudolf criticizes Kitahara's ultimatum as self-centered and inconsiderate of Oguri Cap's feelings. On the day of the Gold Junior race, rumors of Oguri Cap's potential transfer spread, angering Fujimasa March upon believing Oguri Cap is disregarding their rivalry and breaking her promise. Oguri Cap remains conflicted with the ultimatum, resulting in her not putting her full effort during the race. Realizing his mistake in selfishly trying to avoid making a decision himself, Kitahara yells at Oguri Cap to follow her heart and run, motivating her to win against Fujimasa March. Oguri Cap's Kasamatsu fans are reluctant to see her leave for the Twinkle Series, but Kitahara gives a heartfelt speech asking the fans to keep supporting her. Oguri Cap then bids farewell to her friends while Kitahara decides to obtain his national trainer's license so he can reunite with her.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-7-",
+      "production": "''Umamusume: Cinderella Gray'' (2025)",
+      "episode": "7",
+      "title": "Tracen Academy",
+      "titleJa": "トレセン学園",
+      "date": "2025-05-18",
+      "summary": "Oguri Cap and Belno Light transfer to Tokyo Tracen Academy under the temporary care of Musaka and are welcomed by Symboli Rudolf. Oguri Cap aspires to race in the Japanese Derby to provide Kitahara a win in place of the Tokai Derby, but finds to her dismay that she cannot participate in the Classics upon missing its deadline. After unsuccessfully asking for Symboli Rudolf's help, Oguri Cap is determined to win her future races to prove she belongs in the Japanese Derby. Musaka enters Oguri Cap into the Pegasus Stakes so she can get her first Twinkle Series win, while warning of her more experienced competition. Musaka also gives Oguri Cap special training on how to counter the other racers blocking her from gaining an advantageous position. On the day of the Pegasus Stakes, Oguri Cap gets excited at the thought of running in her first Twinkle Series race.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-8-",
+      "production": "''Umamusume: Cinderella Gray'' (2025)",
+      "episode": "8",
+      "title": "The Right Stuff",
+      "titleJa": "正しき資質",
+      "date": "2025-05-25",
+      "summary": "Despite being blocked by the other racers, Oguri Cap uses Musaka's advice to bypass the pack and win the Pegasus Stakes, removing any remaining doubt on her capabilities. Oguri Cap and fellow classmate Yaeno Muteki later race in the Mainichi Hai, where Yaeno Muteki positions herself to force Oguri Cap to expend more energy. However, Yaeno Muteki underestimates Oguri Cap's superior stamina, allowing the latter to surge ahead and beat her. Yaeno Muteki is disappointed that she has been locked out of the Classics, but a last-minute change allows her to advance to the Satsuki Shō and win. The outcome causes the public to rally for Oguri Cap's participation in the Japanese Derby, which is further sensationalized by journalist Sensuke Fujii. Symboli Rudolf summons Fujii, who proposes she use her position to grant the public's wishes directly to the URA Council.",
+      "characterIds": [
+        "yaeno-muteki"
+      ],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-9-",
+      "production": "''Umamusume: Cinderella Gray'' (2025)",
+      "episode": "9",
+      "title": "The Japanese Derby",
+      "titleJa": "日本ダービー",
+      "date": "2025-06-01",
+      "summary": "Symboli Rudolf petitions to the URA Council on allowing Oguri Cap to race in the Japanese Derby following Fujii's request and after Maruzensky recounts her inability to participate in the race as well. Despite her efforts, the Council refuses to grant her petition, citing its violation to their code of fairness. However, the Council promises to reform the rules to ensure individuals like Oguri Cap will not be left behind. Symboli Rudolf is left to imagine how Oguri Cap would have won the Japanese Derby, as she observes Oguri Cap's classmate and Maruzensky's protégé Sakura Chiyono O win against Yaeno Muteki. Elsewhere, Oguri Cap wins the New Zealand Trophy, and is determined to keep racing to prove herself.",
+      "characterIds": [
+        "sakura-chiyono-o"
+      ],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-10-",
+      "production": "''Umamusume: Cinderella Gray'' (2025)",
+      "episode": "10",
+      "title": "The Top",
+      "titleJa": "最強",
+      "date": "2025-06-08",
+      "summary": "Seeing that Oguri Cap lacks a goal following her failure to race in the Japanese Derby, Musaka takes her to the Takarazuka Kinen. Oguri Cap sees Tamamo Cross win and continue her dominance over the Twinkle Series, motivating Oguri Cap to set a new goal by surpassing her. Oguri Cap has a phone call with Fujimasa March, who is losing her drive to race following her defeat at the Tokai Derby. Oguri Cap tells Fujimasa March of her promise to keep racing longer than herself, as Oguri Cap later wins the Takamatsunomiya Hai. Tamamo Cross hears about Oguri Cap's winning streak and asks her trainer Masami Komiyama to get her into the same race as Oguri Cap. Musaka instructs Oguri Cap and Belno Light to take a day off and travel around Tokyo, where they encounter Fujii, who leaks information about their competition in the upcoming Mainichi Okan.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-11-",
+      "production": "''Umamusume: Cinderella Gray'' (2025)",
+      "episode": "11",
+      "title": "The Star of Kasamatsu",
+      "titleJa": "カサマツの星",
+      "date": "2025-06-15",
+      "summary": "As Oguri Cap prepares for the Mainichi Okan and meets her competition, Musaka warns her that due to her fame, the other racers are likely to team up to deny her any favorable position. Musaka's concerns are proven true as during the race, the other racers actively block Oguri Cap's attempts to move ahead. Oguri Cap resorts to bypassing the pack as she had done in the Pegasus Stakes and gain victory, qualifying her to compete in the Fall Tenno Sho. During practice, Kitahara pays a visit to check up on Oguri Cap as well as deliver gifts from her friends in Kasamatsu. In the lead-up to the Fall Tenno Sho, Oguri Cap is gifted her signature racewear by Musaka since it will be her first Grade 1 race. At a press conference for the Fall Tenno Sho, an excited Oguri Cap and Tamamo Cross meet in person for the first time.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-12-",
+      "production": "''Umamusume: Cinderella Gray'' (2025)",
+      "episode": "12",
+      "title": "The Fall Tenno Sho",
+      "titleJa": "天皇賞（秋）",
+      "date": "2025-06-22",
+      "summary": "In a flashback, a young Tamamo Cross and her mother search for a place to live in Kasamatsu but are unable to find any vacant housing, as Oguri Cap's mother looks on. In the present, Musaka coaches Oguri Cap, warning that Tamamo Cross hangs near the end of the pack following an incident on her debut race, though Tamamo Cross plans for an alternative. The Fall Tenno Sho commences, and Tamamo Cross surprises Komiyama, Musaka, the audience, and the other racers by maintaining her position in the middle of the pack instead. She overtakes the lead racer upon approaching the final stretch, just as Oguri Cap begins her spurt to catch up to Tamamo Cross.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-13-",
+      "production": "''Umamusume: Cinderella Gray'' (2025)",
+      "episode": "13",
+      "title": "Japan's Best",
+      "titleJa": "日本ー",
+      "date": "2025-06-29",
+      "summary": "Oguri Cap and Tamamo Cross duel at the homestretch, and Tamamo Cross gradually runs out of stamina. After recalling her promise to her ailing elderly trainer of becoming the fastest racer, Tamamo Cross pushes past her limits and enters \"the Zone\", a temporary state where an exceptional Umamusume gains a massive surge of power. Tamamo Cross maintains the lead and wins the Fall Tenno Sho, leaving a stunned Oguri Cap in second. Tamamo Cross regards Oguri Cap as her rival and equal, motivating Oguri Cap to try to beat Tamamo Cross again and they both agree to face off in the future. Meanwhile, at Santa Anita Park, an American trainer suggests to his racer that she participate in the upcoming Japan Cup.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-14-",
+      "production": "''Umamusume: Cinderella Gray'' (2025)",
+      "episode": "14",
+      "title": "Another Peak to Climb",
+      "titleJa": "新たな山",
+      "date": "2025-10-05",
+      "summary": "In a flashback following her phone call with Oguri Cap, Fujimasa March decides to run in the Gifu Okan Sho, which occurs simultaneously with Oguri Cap's race in the Takamatsunomiya Hai. Fujimasa March is then confronted by Tokai Derby winner Yamano Thousand, who believes her obsession with Oguri Cap has made her weak. Fujimasa March and Yamano Thousand duel at the Gifu Okan Sho, but recalling Oguri Cap's promise, Fujimasa March runs ahead of Yamano Thousand to win. Fujimasa March then prays for Oguri Cap's continued success in the Twinkle Series. In the present, Musaka decides to improve Oguri Cap's stamina upon reviewing her performance in the Fall Tenno Sho, as Oguri Cap aims for the Japan Cup and Arima Kinen to best Tamamo Cross. Oguri Cap's classmates intensify their training as well while a new trainer arrives at Tracen.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-15-",
+      "production": "''Umamusume: Cinderella Gray'' (2025)",
+      "episode": "15",
+      "title": "Our Story",
+      "titleJa": "僕達の物語",
+      "date": "2025-10-12",
+      "summary": "Prodigal trainer Fumino Nase introduces the media to her star racer Super Creek, who she believes has the stamina to beat Oguri Cap. Nase also plans to run Super Creek in the Kikuka-shō despite the latter's unimpressive racing record. At the race, Super Creek faces off against Yaeno Muteki, while Oguri Cap watches. Musaka points out to Oguri Cap that a long-distance race like the Kikuka-shō is both physically and mentally fatiguing, requiring great endurance on both fronts. Super Creek runs at her full potential thanks to Nase's training and exploits an opening at the final stretch, defeating Yaeno Muteki with a massive lead. Oguri Cap learns that she needs more than just raw speed to win her future races, as foreign Umamusume Toni Bianca and Obey Your Master arrive in Tokyo for the Japan Cup.",
+      "characterIds": [
+        "super-creek"
+      ],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-16-",
+      "production": "''Umamusume: Cinderella Gray'' (2025)",
+      "episode": "16",
+      "title": "The World's Best",
+      "titleJa": "世界レベル",
+      "date": "2025-10-19",
+      "summary": "Fujii interviews Moonlight Lunacy, Michelle My Baby, Ellerslie Pride, and Toni Bianca upon their arrival in Tokyo and offers to share his information with Musaka, only to be bluntly rejected. Musaka instead assigns Belno Light to spy on the foreign Umamusume at an international training ground. While investigating, Belno Light notes Obey Your Master's record bearing no Grade 1 wins prior to entering the Japan Cup. Belno Light interviews Obey Your Master, but she sees through her disguise and tells her to send a challenge to Oguri Cap, whom she has been following since Kasamatsu. Meanwhile, Tamamo Cross continues her rigorous training to prove she is the best in both Japan and the world, while Oguri Cap engages in partner training with fellow contender Gold City at Musaka's behest. At her hotel room, Obey Your Master reviews her research on the other racers.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-17-",
+      "production": "''Umamusume: Cinderella Gray'' (2025)",
+      "episode": "17",
+      "title": "The Japan Cup",
+      "titleJa": "ジャパンカップ",
+      "date": "2025-11-02",
+      "summary": "On the day of the Japan Cup, Oguri Cap suggests to Musaka that she start at the front to gain a better chance at beating Tamamo Cross, which Musaka reluctantly accepts. As the racers enter the track, Obey Your Master attempts to unsettle Tamamo Cross. The Japan Cup begins with Oguri Cap running in the middle of the pack, while Tamamo Cross trails from behind. Oguri Cap and Tamamo Cross are suddenly rattled by the rough play tactics of the foreign racers. Tamamo Cross becomes boxed in by Moonlight Lunacy and Ellerslie Pride, forcing her to overtake them from outside. While gaining positions, Tamamo Cross sees Oguri Cap exhausting her stamina to defend herself from Michelle My Baby. Tamamo Cross enters the Zone upon reaching the final stretch to take the lead, when she is caught off-guard by Obey Your Master's approaching aura.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-18-",
+      "production": "''Umamusume: Cinderella Gray'' (2025)",
+      "episode": "18",
+      "title": "Wild Joker",
+      "titleJa": null,
+      "date": "2025-11-09",
+      "summary": "In a flashback, Obey Your Master laments her continued losses in American dirt tracks. Sensing an opportunity in the turf track of the Japan Cup, Obey Your Master masks her original personality, trains in secret, and gathers research on her rivals. In the present, Obey Your Master unleashes her true power and enters the Zone to pursue Tamamo Cross. Seeing this, Toni Bianca hastens her pace but suffers a leg injury, causing her to fall back. Obey Your Master swerves beside Tamamo Cross to avoid a duel and gain the lead. Oguri Cap attempts to catch up with her remaining stamina but fails to her frustration, and Obey Your Master wins the Japan Cup. Observing the race, Dicta Striker notes Oguri Cap was close to entering the Zone as well. Obey Your Master and Tamamo Cross acknowledge each other as worthy rivals, as each of the foreign Umamusume go their separate ways. Oguri Cap and Tamamo Cross set their sights for the Arima Kinen.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-19-",
+      "production": "''Umamusume: Cinderella Gray'' (2025)",
+      "episode": "19",
+      "title": "A Zone Yet Unknown",
+      "titleJa": "未知の\"領域\"",
+      "date": "2025-11-23",
+      "summary": "Oguri Cap falls into a slump, while Tamamo Cross approaches Komiyama with a personal matter. Musaka briefs the team on the Arima Kinen, when Oguri Cap sullenly remarks she may not win upon witnessing Tamamo Cross and Obey Your Master's runs. Musaka surmises she is referring to the Zone, prompting him to train Oguri Cap at the Arima Kinen's racetrack with Kitahara's help. Oguri Cap confides in Kitahara on her anxieties of failing to defeat Tamamo Cross, but Kitahara uplifts her spirits by revealing he brought her friends from Kasamatsu as training partners. Kitahara also admits he failed the national trainer exam but reassures Oguri Cap he will try hard next year. Musaka discusses with Belno Light on how the Zone is the manifestation of one's love for running and hopes that having Oguri Cap train with her old friends will help rekindle it. As Oguri Cap trains with Fujimasa March and Norn Ace, Symboli Rudolf is visited by Komiyama on behalf of Tamamo Cross.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-20-",
+      "production": "''Umamusume: Cinderella Gray'' (2025)",
+      "episode": "20",
+      "title": "The Answer",
+      "titleJa": "答え",
+      "date": "2025-11-30",
+      "summary": "Symboli Rudolf agrees to help fulfill Tamamo Cross' request. Oguri Cap, Tamamo Cross, Super Creek, and Dicta Striker attend a press conference, where Tamamo Cross announces that the Arima Kinen will be her last Twinkle Series race. A distraught Oguri Cap questions their rivalry and pleads for her to reconsider, but is angrily dismissed by Tamamo Cross. Komiyama admits to Belno Light that she anticipated Tamamo Cross' retirement and has been tending to her since meeting her through her elderly trainer. Hearing this, Belno Light is inspired to create a training regimen suited for Oguri Cap and devises a plan to overcome the steep incline at the Arima Kinen. Meanwhile, Dicta Striker teaches Oguri Cap how to enter the Zone out of a desire to race her at her best. Oguri Cap almost breaks through when Dicta Striker advises she save it for the actual race. On the day of the Arima Kinen, Oguri Cap, Tamamo Cross, Super Creek, and Dicta Striker prepare to face each other.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-21-",
+      "production": "''Umamusume: Cinderella Gray'' (2025)",
+      "episode": "21",
+      "title": "The Arima Kinen",
+      "titleJa": "有マ記念{{efn|name=Arima-Kinen-name|The eponymous race is rendered as 有馬記念, but with the character for written with two legs instead of four.}}",
+      "date": "2025-12-07",
+      "summary": "Tamamo Cross reflects on her career and thanks Komiyama for supporting her before entering the track. Symboli Rudolf privately apologizes to Oguri Cap for her initial hostility, though Oguri Cap nevertheless thanks Symboli Rudolf on scouting her for the Twinkle Series and allowing her to race against the best. Oguri Cap denounces Tamamo Cross as her rival and vows to win. The Arima Kinen commences, and Oguri Cap overcomes the steep incline with Belno Light's regimen. Oguri Cap maintains her stamina with Super Creek and Tamamo Cross throughout the race, while Dicta Striker slows down due to bleeding after sustaining a severe head wound during the start. The pack holds back their spurt as they approach the final stretch, when Tamamo Cross enters the Zone to force the other racers on making a move. Tamamo Cross marks Oguri Cap from the pack and begins pursuing her.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-22-",
+      "production": "''Umamusume: Cinderella Gray'' (2025)",
+      "episode": "22",
+      "title": "Gray Phantom",
+      "titleJa": null,
+      "date": "2025-12-14",
+      "summary": "Tamamo Cross and Oguri Cap duel at the homestretch, while Dicta Striker also enters the Zone and Super Creek unintentionally swerves in front of another racer in a futile attempt to catch up. As Oguri Cap begins to falter, she recalls her mother aiding her ability to run and her past experiences, realizing that she runs because she simply can. Oguri Cap finally breaks through to the Zone and surges ahead of Tamamo Cross, during which they remember first meeting as children in Kasamatsu. Tamamo Cross reconciles with Oguri Cap and the two girls enjoy the race, with Oguri Cap narrowly winning the Arima Kinen. Oguri Cap and Tamamo Cross reaffirm their rivalry, while an inquiry deems Super Creek's swerving as being dangerous and disqualifies her. Nase apologizes to a tearful Super Creek on pressuring her to win. Oguri Cap, Tamamo Cross, and Dicta Striker perform their Winning Live Concert, and Oguri Cap thanks her friends and fans for supporting her.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-23-",
+      "production": "''Umamusume: Cinderella Gray'' (2025)",
+      "episode": "23",
+      "title": "A New Era",
+      "titleJa": "新しい時代",
+      "date": "2025-12-21",
+      "summary": "Tracen celebrates Christmas, and Dicta Striker cheers up a dour Super Creek to continue improving even after her mistake in the Arima Kinen. Belno Light congratulates Oguri Cap on becoming one of the best racers, as Musaka remarks they will be facing stronger opponents in the future. As this is happening, Inari One, a short-tempered Umamusume from Ōi, competes in the Tokyo Daishōten to transfer to the Twinkle Series. Inari One avoids multiple feints meant to force her to spurt prematurely and enters the Zone to win. She later proclaims she will make her fans proud in the Twinkle Series, and her performance catches the attention of Mr. C. B. and Maruzensky. Oguri Cap writes to her mother on her achievements since transferring to the Twinkle Series and thanks her, while Tamamo Cross flies back to Osaka and reunites with her elderly trainer.",
+      "characterIds": [
+        "inari-one",
+        "mr-c-b"
+      ],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-1-",
+      "production": "''Umayon'' (2020)",
+      "episode": "1",
+      "title": "40% And Below! Tracen Academy Special Make-up Exams",
+      "titleJa": "40点下！トレセン学園追試特別",
+      "date": "2020-07-07",
+      "summary": "Grass Wonder, El Condor Pasa, and a sleep-deprived Special Week compete in an exam race, which Special Week pitifully loses.",
+      "characterIds": [
+        "grass-wonder",
+        "special-week"
+      ],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-2-",
+      "production": "''Umayon'' (2020)",
+      "episode": "2",
+      "title": "Newly Filmed! The Tracen Academy Video Introduction",
+      "titleJa": "出来立て！トレセン学園案内VTR",
+      "date": "2020-07-14",
+      "summary": "Tokai Teio, Symboli Rudolf, and Air Groove review an advertisement for Tracen, but Symboli Rudolf and Air Groove express annoyance at Tokai Teio's constant glances towards the camera in the video.",
+      "characterIds": [
+        "tokai-teio",
+        "symboli-rudolf",
+        "air-groove"
+      ],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-3-",
+      "production": "''Umayon'' (2020)",
+      "episode": "3",
+      "title": "The World You've Dreamed of Is Right in Front of You",
+      "titleJa": "憧れの世界はホラここに",
+      "date": "2020-07-21",
+      "summary": "Mayano Top Gun and Yukino Bijin observe Gold City's photoshoot sessions, as Gold City explains how she came to enjoy it despite initial reservations.",
+      "characterIds": [
+        "mayano-top-gun",
+        "yukino-bijin"
+      ],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-4-",
+      "production": "''Umayon'' (2020)",
+      "episode": "4",
+      "title": "The Opera: \"Alas, It Is My Fate\"",
+      "titleJa": "オペラ劇場・『嗚呼それが我が宿命』",
+      "date": "2020-07-28",
+      "summary": "An opera is held where Fuji Kiseki and T. M. Opera O duel for Maruzensky and Smart Falcon's affection. Eventually, both duelists set aside their differences and reconcile.",
+      "characterIds": [
+        "fuji-kiseki",
+        "tm-opera-o",
+        "maruzensky",
+        "smart-falcon"
+      ],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-5-",
+      "production": "''Umayon'' (2020)",
+      "episode": "5",
+      "title": "A Major Clash?! The Ramen Cup (GII)",
+      "titleJa": "大激戦！？ラーメン杯（GII）",
+      "date": "2020-08-04",
+      "summary": "Special Week, Oguri Cap, and Taiki Shuttle race to finish their bowl of ramen and the gluttonous Oguri Cap finishes first, with Special Week and Taiki Shuttle following.",
+      "characterIds": [
+        "oguri-cap",
+        "taiki-shuttle"
+      ],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-6-",
+      "production": "''Umayon'' (2020)",
+      "episode": "6",
+      "title": "An Elegant Lunch for Elegant Young Ladies",
+      "titleJa": "お嬢様たちの優雅なランチ",
+      "date": "2020-08-11",
+      "summary": "Ines Fujin accompanies the affluent Mejiro McQueen, King Halo, and Fine Motion to a gyūdon restaurant, where they experience middle-class dining.",
+      "characterIds": [
+        "ines-fujin",
+        "mejiro-mcqueen",
+        "king-halo",
+        "fine-motion"
+      ],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-7-",
+      "production": "''Umayon'' (2020)",
+      "episode": "7",
+      "title": "Time to Hunt Rhinoceros Beetles! BNW",
+      "titleJa": "カブトムシとりだよ！BNW",
+      "date": "2020-08-18",
+      "summary": "During summer training, Biwa Hayahide, Narita Taishin, and Winning Ticket set off to collect beetles after Winning Ticket suggests it, only for them to disturb a hornet's nest and run off.",
+      "characterIds": [
+        "biwa-hayahide",
+        "narita-taishin",
+        "winning-ticket"
+      ],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-8-",
+      "production": "''Umayon'' (2020)",
+      "episode": "8",
+      "title": "Hero Theater: Uma Soldier V!!",
+      "titleJa": "ヒーロー劇場・ウマソルジャーV！！",
+      "date": "2020-08-25",
+      "summary": "In a parody of ''Super Sentai'' shows, Biko Pegasus, Sakura Bakushin O, Haru Urara, Silence Suzuka, and Seiun Sky thwart Agnes Tachyon and Manhattan Cafe's destruction of the city through unconventional means, much to Silence Suzuka's disbelief.",
+      "characterIds": [
+        "biko-pegasus",
+        "sakura-bakushin-o",
+        "haru-urara",
+        "silence-suzuka",
+        "seiun-sky",
+        "agnes-tachyon",
+        "manhattan-cafe"
+      ],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-9-",
+      "production": "''Umayon'' (2020)",
+      "episode": "9",
+      "title": "Make the Dream Come True! Getaway Sisters",
+      "titleJa": "夢を叶えよう！逃げ切りシスターズ☆",
+      "date": "2020-09-01",
+      "summary": "Smart Falcon invites Silence Suzuka, Mihono Bourbon, Ines Fujin, and Maruzensky to form an idol group named the Getaway Sisters, after Smart Falcon receives an ominous premonition.",
+      "characterIds": [
+        "mihono-bourbon"
+      ],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-10-",
+      "production": "''Umayon'' (2020)",
+      "episode": "10",
+      "title": "You Get Spooked, You Lose! Test of Courage Showdown!",
+      "titleJa": "ビビったら負け！肝試し対決！",
+      "date": "2020-09-08",
+      "summary": "Daiwa Scarlet and Vodka participate in a test of courage with Matikanefukukitaru to prove to the other they are brave, but fail and run away. Daiwa Scarlet and Vodka are further frightened when Matikanefukukitaru reveals she never joined them in the test.",
+      "characterIds": [
+        "daiwa-scarlet",
+        "matikanefukukitaru"
+      ],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-11-",
+      "production": "''Umayon'' (2020)",
+      "episode": "11",
+      "title": "Umayon Suspense Theater",
+      "titleJa": "うまよんサスペンス劇場",
+      "date": "2020-09-15",
+      "summary": "Nice Nature and Mejiro Ryan confront Eishin Flash on her involvement in an attack towards Air Shakur and Tracen secretary Tazuna Hayakawa, which Eishin Flash easily admits due to their incompetence before faking her death by jumping off a cliff.",
+      "characterIds": [
+        "nice-nature",
+        "mejiro-ryan",
+        "eishin-flash",
+        "air-shakur"
+      ],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-12-",
+      "production": "''Umayon'' (2020)",
+      "episode": "12",
+      "title": "Today's Main Race! The Gilded Vessel Obstacle Course (G1)",
+      "titleJa": "本日のメインレース！金船障害（GI）",
+      "date": "2020-09-22",
+      "summary": "Tamamo Cross, Super Creek, and Hishi Amazon compete in a race orchestrated by Gold Ship, where Hishi Amazon and Tamamo Cross embarrass themselves with Gold Ship's obstacles. Gold Ship joins the race and wins, prompting Hishi Amazon and Tamamo Cross to chase her in a fit of rage.",
+      "characterIds": [
+        "tamamo-cross",
+        "super-creek",
+        "hishi-amazon",
+        "gold-ship"
+      ],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-13-ova1--",
+      "production": "''Umayon'' (2020)",
+      "episode": "13 (OVA1)",
+      "title": "It's More Elegant Than Eating!",
+      "titleJa": "食い気より気品なのです！",
+      "date": "2021-10-19",
+      "summary": "Mejiro McQueen fights off her hunger out of a desire to maintain her figure, only for her stomach to growl to her embarrassment.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-14-ova2--",
+      "production": "''Umayon'' (2020)",
+      "episode": "14 (OVA2)",
+      "title": "I Want To Be An Adult Woman",
+      "titleJa": "大人のオンナになりた〜い",
+      "date": "2021-12-08",
+      "summary": "Mayano Top Gun discusses Maruzensky's beauty when she accidentally insults her, causing an eavesdropping Maruzensky to educate her.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-15-ova3--",
+      "production": "''Umayon'' (2020)",
+      "episode": "15 (OVA3)",
+      "title": "Empress Without A Gap",
+      "titleJa": "隙のない女帝",
+      "date": "2021-12-08",
+      "summary": "Special Week approaches Air Groove for her picture on behalf of Gold Ship. However, Air Groove catches on to Gold Ship's prank and avoids her camera containing burst shots with flash, before demanding her presence.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-16-ova4--",
+      "production": "''Umayon'' (2020)",
+      "episode": "16 (OVA4)",
+      "title": "Don't You Care About The Back?",
+      "titleJa": "後ろは気にならない？",
+      "date": "2021-12-08",
+      "summary": "Silence Suzuka shares that she is not worried about who is behind her as a front runner, motivating Special Week to cling on to her for the rest of the day.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-17-ova5--",
+      "production": "''Umayon'' (2020)",
+      "episode": "17 (OVA5)",
+      "title": "Let's Eat More! Tama!",
+      "titleJa": "もっと食べよう！タマ！",
+      "date": "2021-12-08",
+      "summary": "Oguri Cap tries to encourage Tamamo Cross to eat more during lunch, and Tamamo Cross shares her exasperation of getting used to rationing her food growing up.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-18-ova6--",
+      "production": "''Umayon'' (2020)",
+      "episode": "18 (OVA6)",
+      "title": "You Can't Grow Up?",
+      "titleJa": "大きくなれませんよ〜？",
+      "date": "2021-12-08",
+      "summary": "Super Creek joins Oguri Cap and Tamamo Cross. After hearing Tamamo Cross' problem, Super Creek tries feeding her, only to anger Tamamo Cross further.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-19-ova7--",
+      "production": "''Umayon'' (2020)",
+      "episode": "19 (OVA7)",
+      "title": "Aim For The First Prize Grand Strategy!",
+      "titleJa": "目指せ一等賞大作戦！",
+      "date": "2021-12-08",
+      "summary": "Haru Urara attempts to enact a plan to get first place by following a carrot popsicle being held by Silence Suzuka, though she is unable to catch up to her speed.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-20-ova8--",
+      "production": "''Umayon'' (2020)",
+      "episode": "20 (OVA8)",
+      "title": "Qualification To Challenge The Emperor",
+      "titleJa": "皇帝に挑む資格",
+      "date": "2021-12-08",
+      "summary": "Tokai Teio begs Symboli Rudolf to a race, which she begrudgingly accepts on the condition that Tokai Teio beat Oguri Cap in an eating contest. Symboli Rudolf then remarks to Air Groove that the condition is impossible to accomplish, as Tokai Teio predictably loses to Oguri Cap.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-21-ova9--",
+      "production": "''Umayon'' (2020)",
+      "episode": "21 (OVA9)",
+      "title": "Uniforms With Torn Sleeves And Bandages",
+      "titleJa": "袖を千切った制服と包帯",
+      "date": "2021-12-08",
+      "summary": "Manhattan Cafe notices Agnes Tachyon's torn sleeve and bandaged hand, which Agnes Tachyon explains she had come off an experiment gone wrong. Vodka misinterprets it as delinquent fashion and requests her to wear a chain, much to Agnes Tachyon's bewilderment.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-22-ova10--",
+      "production": "''Umayon'' (2020)",
+      "episode": "22 (OVA10)",
+      "title": "Enemies Who Upset My Plan",
+      "titleJa": "私の計画を狂わせる敵",
+      "date": "2021-12-08",
+      "summary": "Eishin Flash declines Smart Falcon's invitation to baseball and explains she dislikes it for interrupting her news, surprising Smart Falcon.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-23-ova11--",
+      "production": "''Umayon'' (2020)",
+      "episode": "23 (OVA11)",
+      "title": "Miho Dormitory Ghost Story Competition!",
+      "titleJa": "美浦寮怪談大会！",
+      "date": "2021-12-08",
+      "summary": "After some students share scary stories of encountering Manhattan Cafe in the dark corridors of the Tracen dormitory, Manhattan Cafe recounts seeing herself in the dark, discomforting the students.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-24-ova12--",
+      "production": "''Umayon'' (2020)",
+      "episode": "24 (OVA12)",
+      "title": "D On The Beach?",
+      "titleJa": "浜辺のD？",
+      "date": "2021-12-08",
+      "summary": "Gold Ship tries scaring Special Week with a sea roach believing it is a pillbug, but Special Week reacts with surprise, leaving Gold Ship incredulous.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-1-",
+      "production": "''Umayuru'' (2022–23)",
+      "episode": "1",
+      "title": "The Stormbringers",
+      "titleJa": "嵐を呼ぶウマ娘（たち）",
+      "date": "2022-10-16",
+      "summary": "During training, a tense standoff between Symboli Kris S and Tanino Gimlet causes a storm to form, forcing the students to panic and evacuate.",
+      "characterIds": [
+        "symboli-kris-s",
+        "tanino-gimlet"
+      ],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-2-",
+      "production": "''Umayuru'' (2022–23)",
+      "episode": "2",
+      "title": "Taciturn Threat",
+      "titleJa": "静かなる漆黒",
+      "date": "2022-10-16",
+      "summary": "Symboli Kris S goes around Tracen and experiences compassion from various students, unaware that her stoic appearance unnerves them.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-3-",
+      "production": "''Umayuru'' (2022–23)",
+      "episode": "3",
+      "title": "Tea on the Rocks",
+      "titleJa": "今宵、BARでカクテルを",
+      "date": "2022-10-16",
+      "summary": "Vodka asks Tanino Gimlet for advice on looking cool as she idolizes Tanino Gimlet's charisma while drinking at a bar.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-4-",
+      "production": "''Umayuru'' (2022–23)",
+      "episode": "4",
+      "title": "Tsuyoshi's Glow Up",
+      "titleJa": "ツヨシ、びるどあっぷ!",
+      "date": "2022-10-23",
+      "summary": "Tsurumaru Tsuyoshi aims to train better when Agnes Tachyon offers her a performance-enhancing drink. After drinking it, Tsurumaru Tsuyoshi is placed in a muscle suit, which is later punctured during an acupuncture session with Sasami Anshinzawa.",
+      "characterIds": [
+        "tsurumaru-tsuyoshi"
+      ],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-5-",
+      "production": "''Umayuru'' (2022–23)",
+      "episode": "5",
+      "title": "We're Over!",
+      "titleJa": "絶対絶交宣言!?",
+      "date": "2022-10-30",
+      "summary": "Daiwa Scarlet and Vodka argue and promise not to speak to each other again. Eventually though, the two get back to arguing.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-6-",
+      "production": "''Umayuru'' (2022–23)",
+      "episode": "6",
+      "title": "Solved by Breakfast",
+      "titleJa": "謎解きは朝食の前に",
+      "date": "2022-11-05",
+      "summary": "Tokai Teio, Matikanefukukitaru, Agnes Tachyon, and Mejiro McQueen try solving a sauna's cryptic message, only for them to learn it is a welcome message. The group leaves without solving Daiwa Scarlet's missing tiara, much to her chagrin.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-7-",
+      "production": "''Umayuru'' (2022–23)",
+      "episode": "7",
+      "title": "Winning Over Sirius",
+      "titleJa": "シリウスさんのお気に入り",
+      "date": "2022-11-13",
+      "summary": "Vodka engages Sirius Symboli in a battle of charisma but loses. Despite this, Sirius Symboli is left impressed by Vodka's perseverance.",
+      "characterIds": [
+        "sirius-symboli"
+      ],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-8-",
+      "production": "''Umayuru'' (2022–23)",
+      "episode": "8",
+      "title": "Otonashi's New Scoop",
+      "titleJa": "取材ですよ! 乙名史さん!",
+      "date": "2022-11-20",
+      "summary": "Magazine reporter Etsuko Otonashi interviews Daiwa Scarlet and Vodka on style, causing the two to argue who has the better style between their idols Agnes Tachyon and Tanino Gimlet respectively. Agnes Tachyon and Tanino Gimlet later read Otonashi's report, prompting them to argue who holds more admiration between Daiwa Scarlet and Vodka.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-9-",
+      "production": "''Umayuru'' (2022–23)",
+      "episode": "9",
+      "title": "Initial Derby",
+      "titleJa": "ヤマヲカケル!",
+      "date": "2022-11-27",
+      "summary": "Daiwa Scarlet, Twin Turbo, Air Shakur, and Happy Meek fiercely compete in an ''Initial D''-inspired sprint race, where they conduct maneuvers like inertia drifting much to Maruzensky's awe.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-10-",
+      "production": "''Umayuru'' (2022–23)",
+      "episode": "10",
+      "title": "Curse of the Umamusume",
+      "titleJa": "ウマ娘百物語",
+      "date": "2022-12-04",
+      "summary": "Seiun Sky frightens King Halo and Special Week after summoning ghosts when Matikanefukukitaru intervenes and exorcises the ghosts, including Seiun Sky. After Matikanefukukitaru leaves, the real Seiun Sky finds her frightened friends, much to her confusion.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-11-",
+      "production": "''Umayuru'' (2022–23)",
+      "episode": "11",
+      "title": "Chaos and Order",
+      "titleJa": "竜虎相搏",
+      "date": "2022-12-11",
+      "summary": "Symboli Kris S informs Tanino Gimlet that Tazuna is dismayed at her damage to a fence. Tanino Gimlet stubbornly refuses to acknowledge it, leaving Symboli Kris S in awe.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-12-",
+      "production": "''Umayuru'' (2022–23)",
+      "episode": "12",
+      "title": "Tracen Turf Warz",
+      "titleJa": "鎖威拒宇血夷武！波羅離螺！",
+      "date": "2022-12-18",
+      "summary": "Three cliques, Brian's Bandidos, the Sunday Syndicate, and Tony's Angels, vie for supremacy over Tracen as Tazuna breaks off the engagement, threatening them with a ban on training.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-13-",
+      "production": "''Umayuru'' (2022–23)",
+      "episode": "13",
+      "title": "Put Your Hands Up! Umayuru Rap",
+      "titleJa": "うまゆるラップでプチョヘンザ",
+      "date": "2022-12-25",
+      "summary": "A rap battle between Grass Wonder, T. M. Opera O, Winning Ticket, and Narita Taishin commences when Yukino Bijin upstages them and wins the crowd over her performance.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-14-",
+      "production": "''Umayuru'' (2022–23)",
+      "episode": "14",
+      "title": "Unlike Terms",
+      "titleJa": "同類項では括れない",
+      "date": "2023-01-15",
+      "summary": "Agnes Tachyon and Air Shakur use themselves as test subjects for their dangerous experiments, harming themselves in the process and gaining respect for one another.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-15-",
+      "production": "''Umayuru'' (2022–23)",
+      "episode": "15",
+      "title": "The Fall of Fencekind",
+      "titleJa": "さく！サク！柵！",
+      "date": "2023-01-22",
+      "summary": "Fine Motion and Symboli Kris S, with the help of Fine Motion's security detail, collect numerous fences for Tanino Gimlet to destroy as a way to satiate her obsession.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-16-",
+      "production": "''Umayuru'' (2022–23)",
+      "episode": "16",
+      "title": "The Claw of Cataclysm",
+      "titleJa": "迫りくる魔の手",
+      "date": "2023-01-29",
+      "summary": "Daiwa Scarlet finds herself at the mercy of a giant claw collecting her, before waking up and realizing it is a nightmare. Calmed by the realization, she leaves her dorm room, leaving behind an ominous Daiwa Scarlet plush.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-17-",
+      "production": "''Umayuru'' (2022–23)",
+      "episode": "17",
+      "title": "Newbie Ninjas",
+      "titleJa": "何じゃ ニンジャ ファンじゃ！",
+      "date": "2023-02-05",
+      "summary": "Fine Motion and Symboli Kris S train to become ninjas, as Agnes Digital stalks the duo and takes pictures. They later find her and express their admiration over her ninja skills.",
+      "characterIds": [
+        "agnes-digital"
+      ],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-18-",
+      "production": "''Umayuru'' (2022–23)",
+      "episode": "18",
+      "title": "Test Track! The Race for Rudolf",
+      "titleJa": "白熱！ルドルフ王選手権",
+      "date": "2023-02-12",
+      "summary": "Symboli Kris S, Sirius Symboli, Tsurumaru Tsuyoshi, and Air Groove compete in a quiz hosted by Tokai Teio that tests their knowledge about Symboli Rudolf. Tokai Teio reveals the winner to be herself, frustrating the participants.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-19-",
+      "production": "''Umayuru'' (2022–23)",
+      "episode": "19",
+      "title": "As the Golshis Will",
+      "titleJa": "G様の言うとおり",
+      "date": "2023-02-19",
+      "summary": "Gold Ship traps Special Week, Tsurumaru Tsuyoshi, Seiun Sky, King Halo, El Condor Pasa, and Grass Wonder, alongside Tazuna and Tracen chairman Yayoi Akikawa, in an escape room and enjoys their panic, only to be confronted by a furious Grass Wonder.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-20-",
+      "production": "''Umayuru'' (2022–23)",
+      "episode": "20",
+      "title": "Dealing with Danger",
+      "titleJa": "勝負師達の哭く夜",
+      "date": "2023-02-22",
+      "summary": "Vodka joins a game of mahjong with Tanino Gimlet, Sirius Symboli, and Nakayama Festa despite having no familiarity with the game. Vodka experiences the high stakes nature of the game and wins by sheer luck, impressing her opponents.",
+      "characterIds": [
+        "nakayama-festa"
+      ],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-21-",
+      "production": "''Umayuru'' (2022–23)",
+      "episode": "21",
+      "title": "Fine Dining",
+      "titleJa": "ファイン屋ちゃんねる！",
+      "date": "2023-03-05",
+      "summary": "Air Shakur assists Fine Motion in a vlog of her eating at a ramen shop she personally built for the vlog, where she gives professional advice on setting up for filming.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-22-",
+      "production": "''Umayuru'' (2022–23)",
+      "episode": "22",
+      "title": "Spe and Oguri's Pony Pantry",
+      "titleJa": "スペとオグリのうまうまキッチン",
+      "date": "2023-03-12",
+      "summary": "Matikanetannhauser, Special Week, and Oguri Cap cook carrot hamburger steak, though they only serve a meager amount due to them eating the prepared meal.",
+      "characterIds": [
+        "matikanetannhauser"
+      ],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-23-",
+      "production": "''Umayuru'' (2022–23)",
+      "episode": "23",
+      "title": "Shall We Derby?",
+      "titleJa": "Shall we ダービー？",
+      "date": "2023-03-19",
+      "summary": "The Symbolis fight to invite Agnes Digital to a dance using their charisma. Agnes Digital refuses, remarking she would rather see the Symbolis dance with themselves to satisfy her inner desires, before revealing that she was playing an ''otome'' game.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-24-",
+      "production": "''Umayuru'' (2022–23)",
+      "episode": "24",
+      "title": "Into the Light",
+      "titleJa": "ヒカリ差す場所へ",
+      "date": "2023-03-26",
+      "summary": "Symboli Kris S and Tanino Gimlet settle their dispute through a race and they recount their previous meetings. Both Umamusume express their respect for one another as they enter the course.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-1-",
+      "production": "''Umayuru: Pretty Gray'' (2025)",
+      "episode": "1",
+      "title": "Brutal Standoff",
+      "titleJa": "鉄板ギラギラ！仁義なき屋台戦争",
+      "date": "2025-04-30",
+      "summary": "Oguri Cap and Tamamo Cross join Gold Ship and Mejiro McQueen on serving a fusion of takoyaki and yakisoba at a school festival.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-2-",
+      "production": "''Umayuru: Pretty Gray'' (2025)",
+      "episode": "2",
+      "title": "Yatsuhashi Blight—the Seiun Case Files",
+      "titleJa": "八つ橋村〜名探偵セイちゃんの事件簿〜",
+      "date": "2025-05-02",
+      "summary": "Seiun Sky and King Halo investigate an alleged blight in Tsurumaru Tsuyoshi's village serving yatsuhashi, only for them to uncover a mundane outcome and the \"blight\" being a mispronunciation of Tsurumaru Tsuyoshi's aide Mejiro Bright.",
+      "characterIds": [
+        "mejiro-bright"
+      ],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-3-",
+      "production": "''Umayuru: Pretty Gray'' (2025)",
+      "episode": "3",
+      "title": "Destiny's Tide—the Turbulent Relay",
+      "titleJa": "波乱必至！リレーはデスティニー",
+      "date": "2025-05-04",
+      "summary": "Biwa Hayahide races with Hishi Miracle at a relay race, though their fellow teammates are exasperated to learn there is no official finish line and they are racing the [[Cherry blossom#Blooming season|sakura season]] across Japan.",
+      "characterIds": [
+        "hishi-miracle"
+      ],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-4-",
+      "production": "''Umayuru: Pretty Gray'' (2025)",
+      "episode": "4",
+      "title": "The Art of Spectating",
+      "titleJa": "レース観戦の美学",
+      "date": "2025-05-06",
+      "summary": "Chrono Genesis accompanies Curren Chan, Loves Only You, and Gran Alegria to a race and they intently observe the racers, with Chrono Genesis passionately taking notes.",
+      "characterIds": [
+        "chrono-genesis",
+        "curren-chan",
+        "loves-only-you",
+        "gran-alegria"
+      ],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-1-",
+      "production": "''Umayuru: Full Gate!'' (2026–27)",
+      "episode": "1",
+      "title": "Seven Heads Are Better than One",
+      "titleJa": "七人寄れば、金の知恵",
+      "date": "2026-09-27",
+      "summary": "Special Week, Grass Wonder, El Condor Pasa, Seiun Sky, King Halo, and Tsurumaru Tsuyoshi are unable to decide for their classroom cafe theme, prompting Phalaenopsis to combine their diverse ideas into one unifying theme.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-2-",
+      "production": "''Umayuru: Full Gate!'' (2026–27)",
+      "episode": "2",
+      "title": "Where Friendships Shine! Impressions Tournament!",
+      "titleJa": "白熱！ジェスチャーゲーム対決！",
+      "date": "2026-10-04",
+      "summary": "Biwa Hayahide, Narita Taishin, and Winning Ticket challenge Sakura Chiyono O, Yaeno Muteki, and Mejiro Ardan in an escalating game of charades.",
+      "characterIds": [
+        "sakura-chiyono-o",
+        "yaeno-muteki",
+        "mejiro-ardan"
+      ],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-3-",
+      "production": "''Umayuru: Full Gate!'' (2026–27)",
+      "episode": "3",
+      "title": "Let Your Passion Take Form!",
+      "titleJa": "誰にも負けない熱意をアートに！",
+      "date": "2026-10-11",
+      "summary": "Gold Ship challenges Fenomeno, Win Variation, Verxina, Orfevre, and Gentildonna to bring their passion to their full potential through an art class, collecting them to make a crude statue without much fanfare.",
+      "characterIds": [
+        "win-variation",
+        "verxina",
+        "orfevre",
+        "gentildonna"
+      ],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-4-",
+      "production": "''Umayuru: Full Gate!'' (2026–27)",
+      "episode": "4",
+      "title": "Halloween Preparations",
+      "titleJa": "ハロウィンのお支度！",
+      "date": "2026-10-18",
+      "summary": "As Sakura Laurel shows off her costume for the school's Halloween event, Sakura Chitose O ponders on how to celebrate the holiday and unwittingly jeopardizes Samson Big, Royce and Royce, Matikanetannhauser, Rice Shower, and Mihono Bourbon's plans for a Halloween concert.",
+      "characterIds": [
+        "sakura-laurel",
+        "rice-shower"
+      ],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-5-",
+      "production": "''Umayuru: Full Gate!'' (2026–27)",
+      "episode": "5",
+      "title": "The Show Uma-st Go On!",
+      "titleJa": "ショウ・うまスト・ゴー・オン！",
+      "date": "2026-10-25",
+      "summary": "Before T. M. Opera O, Silence Suzuka, Taiki Shuttle, and Stay Gold start rehearsing for a play arranged by Narita Top Road and Admire Vega with assistance from Meisho Doto, Stay Gold accidentally opens the curtains, forcing the cast to start the play early and go off script.",
+      "characterIds": [
+        "narita-top-road",
+        "admire-vega",
+        "meisho-doto"
+      ],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-6-",
+      "production": "''Umayuru: Full Gate!'' (2026–27)",
+      "episode": "6",
+      "title": "Oguri Goes on a Diet!",
+      "titleJa": "オグリの減量大作戦！",
+      "date": "2026-11-01",
+      "summary": "Gold City, Tamamo Cross, Inari One, Bamboo Memory, and Super Creek subject an overweight Oguri Cap to numerous weight-loss methods. When the weighing scale still registers her as overweight, they learn that Tamamo Cross' lightning powers have shorted the machine.",
+      "characterIds": [
+        "inari-one",
+        "bamboo-memory"
+      ],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-7-",
+      "production": "''Umayuru: Full Gate!'' (2026–27)",
+      "episode": "7",
+      "title": "Dearest Grandmother",
+      "titleJa": "おばあさまへ",
+      "date": "2026-11-08",
+      "summary": "For their grandmother's birthday, Mejiro McQueen, Mejiro Dober, Mejiro Ryan, and Mejiro Bright, with the help of Ines Fujin and Ikuno Dictus, read a letter while playing a family slideshow to show their gratitude to her.",
+      "characterIds": [
+        "mejiro-dober"
+      ],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-8-",
+      "production": "''Umayuru: Full Gate!'' (2026–27)",
+      "episode": "8",
+      "title": "Save Us, PR Heroes!",
+      "titleJa": "ヒーローよ、学園をPRせよ！",
+      "date": "2026-11-15",
+      "summary": "Sakura Bakushin O, North Flight, and Yukino Bijin film a video to promote Tracen, though it is interrupted by a ''Super Sentai''-inspired fight between Hishi Akebono and Biko Pegasus against Seeking the Pearl and Shinko Windy, which they subsequently record.",
+      "characterIds": [
+        "north-flight",
+        "hishi-akebono",
+        "seeking-the-pearl",
+        "shinko-windy"
+      ],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-9-",
+      "production": "''Umayuru: Full Gate!'' (2026–27)",
+      "episode": "9",
+      "title": "A Water Slide Slipup!",
+      "titleJa": "ハラハラスライダー大作戦！",
+      "date": "2026-11-22",
+      "summary": "Chrono Genesis, Gran Alegria, Marche Lorraine, Loves Only You, and Curren Bouquetd'or visit Water Umaland to take a break during the fall racing season, but when Marche loses her puppet in the octopus slide, they must take a raft in a rescue mission to save it.",
+      "characterIds": [
+        "curren-bouquetd-or"
+      ],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-10-",
+      "production": "''Umayuru: Full Gate!'' (2026–27)",
+      "episode": "10",
+      "title": "Dolls",
+      "titleJa": null,
+      "date": "2026-11-29",
+      "summary": "Manhattan Cafe and Red Desire, Jungle Pocket and Tosen Jordan, Tanino Gimlet and Vodka, and Agnes Tachyon and Daiwa Scarlet calm a cursed doll by complimenting it to leave the laboratory. Despite this, they remain locked inside with several more cursed dolls.",
+      "characterIds": [
+        "red-desire",
+        "jungle-pocket",
+        "tosen-jordan"
+      ],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-1-",
+      "production": "''Umamusume: Pretty Derby – Road to the Top'' (2023)",
+      "episode": "1",
+      "title": "A Dream's Starting Gate",
+      "titleJa": "夢のはじまり",
+      "date": "2023-04-16",
+      "summary": "Narita Top Road wins the Yayoi Sho, narrowly beating out Admire Vega and qualifying both racers to the prestigious Triple Crown races. Narita Top Road and Admire Vega promise to have a rematch in the upcoming Satsuki Shō, while the flamboyant and theatrical T. M. Opera O wins her first graded race, allowing her to qualify for the Satsuki Shō as well. All three racers train hard to prepare for the race as they meet by the entrance to the course, with each declaring that they will be the winner. Narita Top Road and Admire Vega fight for first place, only for T. M. Opera O to upstage them both for a surprise win. Narita Top Road is disappointed at failing the expectations of her trainer Okita, but both he and her fans still show their support for her, and she sets her sights for the Japanese Derby.",
+      "characterIds": [
+        "narita-top-road",
+        "admire-vega",
+        "tm-opera-o"
+      ],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-2-",
+      "production": "''Umamusume: Pretty Derby – Road to the Top'' (2023)",
+      "episode": "2",
+      "title": "A Glorious Stage",
+      "titleJa": "栄光の舞台",
+      "date": "2023-04-23",
+      "summary": "Admire Vega is frustrated at her poor performance in the Satsuki Shō and vows to redeem herself at the Japanese Derby. Narita Top Road reviews her performance, where Okita points out she was at a disadvantage due to the tight corners. Okita trains Narita Top Road to play by her strengths in speed with the upcoming course's longer straightaways in mind, while T. M. Opera O basks in the new media attention following her win. Admire Vega camps out and recounts how she wants to honor her late twin sister, who was sacrificed for her to live, by winning the Japanese Derby. At the race, Narita Top Road overtakes T. M. Opera O, but they are both caught off-guard by a last-minute spurt from Admire Vega, who wins the Japanese Derby. Admire Vega feels a sense of closure with her victory, and T. M. Opera O, though dismayed at her loss, applauds her. Narita Top Road, however, breaks down in tears believing she has let down Okita and her fans.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-3-",
+      "production": "''Umamusume: Pretty Derby – Road to the Top'' (2023)",
+      "episode": "3",
+      "title": "Reason to Run",
+      "titleJa": "走る理由",
+      "date": "2023-04-30",
+      "summary": "Admire Vega experiences nightmares of forgetting her sister following her victory. She later joins Narita Top Road and T. M. Opera O to a summer training camp. Admire Vega pushes herself to train with her leg injury out of a need to race for her sister's sake. Narita Top Road also trains despite offers to cool down, prompting Okita to confront her. Narita Top Road confesses that she fears of her fans abandoning her after repeated losses. Okita counters that they follow her for her perseverance, revealing they also set up a festival to cheer her up. Admire Vega later has a premonition of breaking her leg at the Kikuka-shō, which she accepts as punishment to atone for her sister. At the next preliminary race, Narita Top Road loses to Admire Vega, though Narita Top Road strives to improve. She later sees Admire Vega being only interested in winning the Kikuka-shō.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-4-",
+      "production": "''Umamusume: Pretty Derby – Road to the Top'' (2023)",
+      "episode": "4",
+      "title": "One Dream",
+      "titleJa": "想いはひとつ",
+      "date": "2023-05-07",
+      "summary": "While training with Okita, Narita Top Road encounters T. M. Opera O, who gives her words of encouragement. Inspired by T. M. Opera O's outlook, Narita Top Road approaches Admire Vega and proclaims her desire to be her rival, but Admire Vega remains wracked by her guilt. At the Kikuka-shō, Narita Top Road controls the pace around the course, as T. M. Opera O and Admire Vega trail behind her. Admire Vega, still tormented by the premonition, starts her spurt, forcing T. M. Opera O to follow suit. Seeing this, Narita Top Road begins her spurt and gains a massive lead. Admire Vega falls behind, as the spirit of her sister insists that she move past her trauma so she can enjoy racing as herself. Despite T. M. Opera O closing in, Narita Top Road wins the Kikuka-shō. Narita Top Road takes pride in her hard-won victory, while Admire Vega experiences peace in accepting her sister's wishes. Narita Top Road then performs the Winning Live Concert alongside T. M. Opera O and Admire Vega.",
+      "characterIds": [],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    },
+    {
+      "id": "episodes-133-",
+      "production": "''Umamusume: Pretty Derby – Beginning of a New Era'' (2024)",
+      "episode": null,
+      "title": "Umamusume: Pretty Derby – Beginning of a New Era",
+      "titleJa": "ウマ娘プリティーダービー新時代の扉",
+      "date": "2024-05-24",
+      "summary": "After witnessing Fuji Kiseki win a race, Jungle Pocket enrolls in Tracen Academy to become a Twinkle Series racer and joins Fuji Kiseki's team led by the trainer Tanabe. Jungle Pocket engages in a rivalry with Agnes Tachyon when the latter defeats her in the Hopeful Stakes, and she aspires to also beat T. M. Opera O. Fuji Kiseki then confides in Jungle Pocket on winning the Japanese Derby in her stead to fulfill her promise of making Tanabe a \"Derby Trainer\". However, Jungle Pocket becomes frustrated when Agnes Tachyon defeats her again at the Satsuki Shō and announces her indefinite hiatus. Jungle Pocket races in the Japanese Derby and wins against Dantsu Flame to fulfill Fuji Kiseki and Tanabe's promise, while Agnes Tachyon, who was aiming to have Jungle Pocket race in her stead, realizes she will be left behind by her rivals and becomes reclusive. Despite her victory, Jungle Pocket remains haunted by the inability to prove herself against Agnes Tachyon, resulting in her losing the Kikuka-shō to Manhattan Cafe. Seeing this, Fuji Kiseki reminds her of the reason she started racing. Jungle Pocket later visits a lonely Agnes Tachyon, reiterating her desire to defeat her in spite of her self-doubt, before leaving to race at the Japan Cup against T. M. Opera O. Jungle Pocket overcomes her self-doubt and wins, as Agnes Tachyon witnesses Jungle Pocket's drive and is inspired to end her hiatus. At a future race, Jungle Pocket and Agnes Tachyon have an opportunity for a rematch with Dantsu Flame and Manhattan Cafe, and the four later perform their Winning Live Concert.",
+      "characterIds": [
+        "fuji-kiseki",
+        "jungle-pocket",
+        "agnes-tachyon",
+        "tm-opera-o",
+        "dantsu-flame",
+        "manhattan-cafe"
+      ],
+      "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955"
+    }
+  ],
+  "notes": [
+    "Los resúmenes y relaciones de personajes se extraen de los wikilinks del resumen de episodio.",
+    "Un personaje no listado en un resumen no se interpreta como ausente de la producción.",
+    "La fuente es comunitaria (Wikipedia, CC BY-SA 4.0), no un feed oficial de Cygames."
+  ]
+}

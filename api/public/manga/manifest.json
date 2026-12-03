@@ -1,0 +1,49 @@
+{
+  "generatedAt": "2026-12-01T22:48:36.829Z",
+  "herramienta": "api/tools/sync-manga-covers.mjs",
+  "politica": "Solo portadas de fichas oficiales. Si una obra no tiene portada verificada, la interfaz cae al mosaico de color por protagonistas.",
+  "portadas": {
+    "cinderella-gray": {
+      "archivo": "/manga/cinderella-gray.jpg",
+      "formato": "image/jpeg",
+      "bytes": 52879,
+      "sha256": "ce31befc42218dd3f7b93fd728a445b01c2fa2afb156905fb500a9da61c8cf99",
+      "fuente": "Weekly Young Jump (sitio oficial)",
+      "urlOrigen": "https://youngjump.jp/site/img/k09kxsozzvjt.jpg",
+      "paginaPortada": "https://youngjump.jp/manga/umamusume/",
+      "descargadoEn": "2026-12-01T22:48:33.545Z",
+      "licencia": "Copyright Cygames, Inc. / Shueisha",
+      "nota": "Portada servida por la ficha oficial declarada en data/media/manga.json; no se usa ningún agregador no autorizado."
+    },
+    "star-blossom": {
+      "archivo": "/manga/star-blossom.jpg",
+      "formato": "image/jpeg",
+      "bytes": 517094,
+      "sha256": "315215db78164e7a90e9d847f14706bb1aa419abe849cd0bf93d9f98ffa390f0",
+      "fuente": "Tonari no Young Jump (sitio oficial)",
+      "urlOrigen": "https://cdn-img.tonarinoyj.jp/public/series-thumbnail/4856001361011365588-b67f995f15ace291544c1cad501b7f9e?1777598082",
+      "paginaPortada": "https://tonarinoyj.jp/episode/4856001361011376396",
+      "descargadoEn": "2026-12-01T22:48:36.828Z",
+      "licencia": "Copyright Cygames, Inc. / Shueisha",
+      "nota": "Portada servida por la ficha oficial declarada en data/media/manga.json; no se usa ningún agregador no autorizado."
+    }
+  },
+  "sinPortada": [
+    {
+      "id": "starting-gate",
+      "motivo": "sin ficha de portada declarada"
+    },
+    {
+      "id": "umamusumeshi",
+      "motivo": "sin ficha de portada declarada"
+    },
+    {
+      "id": "haru-urara-ganbaru",
+      "motivo": "sin ficha de portada declarada"
+    },
+    {
+      "id": "pispisi-gorushi",
+      "motivo": "sin ficha de portada declarada"
+    }
+  ]
+}

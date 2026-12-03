@@ -1,0 +1,183 @@
+{
+  "generatedAt": "2026-12-01T00:00:00Z",
+  "nota": "Fichas construidas a partir de las paginas de las editoriales y del indice de comics del portal. Cada obra conserva la URL de la ficha consultada; no se inventan titulos, fechas ni sinopsis.",
+  "reparto": {
+    "criterio": "Solo se marca como protagonista al personaje que la propia obra presenta como eje narrativo. El resto del reparto va en «secundarios**, sin tratarlo como protagonista",
+    "verificacion": "Cada id existe en data/dist/characters.json y tiene color representativo en data/manual/character_colors.json. La verificacion falla si un protagonista no existe y avisa si falta su color."
+  },
+  "source": {
+    "id": "manga-publisher-pages",
+    "title": "Paginas de comic de las editoriales e indice del portal",
+    "portalIndex": {
+      "url": "https://umamusume.jp/contents/comics/",
+      "title": "Comics · portal oficial de Umamusume",
+      "note": "Indice de comics del portal. Desde este entorno el dominio no es alcanzable; se usa como referencia de listado, no como fuente descargada."
+    },
+    "publisherPages": [
+      { "title": "Weekly Young Jump · Uma Musume Cinderella Gray", "url": "https://youngjump.jp/manga/umamusume" },
+      { "title": "Tonari no Young Jump · Umamusume Pretty Derby Star Blossom", "url": "https://tonarinoyj.jp/episode/4856001361011376396" },
+      { "title": "Cycomi · STARTING GATE! Umamusume Pretty Derby", "url": "https://cycomi.com/title/51" },
+      { "title": "Cycomi · Umamusume Pretty Derby Umamusumeshi", "url": "https://cycomi.com/title/191" },
+      { "title": "CoroCoro Online · Umamusume PisuPisu SupiSupi Golshi-chan", "url": "https://corocoro.jp/news/375948" }
+    ],
+    "licenseNote": "Los titulos y las sinopsis pertenecen a sus respectivos autores y editoriales. «Umamusume: Pretty Derby» es propiedad de Cygames, Inc."
+  },
+  "entries": [
+    {
+      "id": "cinderella-gray",
+      "title": "ウマ娘 シンデレラグレイ",
+      "titleEs": "Umamusume: Cinderella Gray",
+      "role": "principal",
+      "kind": "manga",
+      "protagonistas": ["oguri-cap"],
+      "secundarios": ["silence-suzuka"],
+      "coverPage": {
+        "titulo": "Weekly Young Jump (sitio oficial)",
+        "url": "https://youngjump.jp/manga/umamusume/",
+        "dominio": "youngjump.jp"
+      },
+      "authors": [
+        "Manga: Taiyo Kusumi",
+        "Guion: Rishi Sugiura & Pita",
+        "Composicion: Junnosuke Ito",
+        "Obra original: Cygames"
+      ],
+      "serialization": "週刊ヤングジャンプ (集英社)",
+      "serializationEs": "Weekly Young Jump (Shueisha)",
+      "start": "2020",
+      "startDetail": "Serializacion: 2020, numero 28",
+      "synopsis": "開発中のゲームやアニメ、漫画にと各方面で大好評！『ウマ娘 プリティーダービー』の最新シリーズがYJ本誌に大登場！主人公は、アニメでも大人気だったあの最強のウマ娘!?地方から中央の伝説へ。青春”駆ける”シンデレラストーリー、遂に出走！！それは、灰髪の少女が”怪物”と呼ばれるまでの物語――。",
+      "synopsisEs": "Serie centrada en una umamusume de cabello cenizo que llega desde las carreras regionales y busca abrirse paso hasta la escena central. La historia sigue su ascenso competitivo y el camino que la lleva a ser conocida como el «monstruo», con el trasfondo de las carreras y sus rivales.",
+      "sourceUrl": "https://youngjump.jp/manga/umamusume",
+      "sourceTitle": "Weekly Young Jump (sitio oficial) · Uma Musume Cinderella Gray",
+      "license": "Copyright Cygames, Inc. / Shueisha"
+    },
+    {
+      "id": "star-blossom",
+      "title": "ウマ娘 プリティーダービー スターブロッサム",
+      "titleEs": "Umamusume Pretty Derby: Star Blossom",
+      "role": "serie derivada",
+      "kind": "manga",
+      "protagonistas": ["fuji-kiseki"],
+      "secundarios": ["cesario", "king-halo"],
+      "coverPage": {
+        "titulo": "Tonari no Young Jump (sitio oficial)",
+        "url": "https://tonarinoyj.jp/episode/4856001361011376396",
+        "dominio": "tonarinoyj.jp"
+      },
+      "authors": [
+        "Manga: Shin Hoya",
+        "Saki Monju",
+        "Obra original: Cygames"
+      ],
+      "serialization": "となりのヤングジャンプ / ヤンジャン＋ (集英社)",
+      "serializationEs": "Tonari no Young Jump / YanJan+ (Shueisha)",
+      "synopsis": "数々の競走馬の名前と魂を受け継いだ「ウマ娘」が活躍する大人気クロスメディアコンテンツを、新コミカライズとして展開する連載作品。",
+      "synopsisEs": "Nueva comicacion del proyecto Umamusume: Pretty Derby, centrada en las umamusume que heredan el nombre y el espiritu de caballos de carrera reales, publicada en las plataformas de Young Jump.",
+      "sourceUrl": "https://tonarinoyj.jp/episode/4856001361011376396",
+      "sourceTitle": "Tonari no Young Jump · Umamusume Pretty Derby Star Blossom",
+      "license": "Copyright Cygames, Inc. / Shueisha"
+    },
+    {
+      "id": "starting-gate",
+      "title": "ＳＴＡＲＴＩＮＧ ＧＡＴＥ！ －ウマ娘プリティーダービー－",
+      "titleEs": "STARTING GATE!: Umamusume Pretty Derby",
+      "role": "serie derivada",
+      "kind": "manga",
+      "protagonistas": ["special-week"],
+      "secundarios": ["silence-suzuka", "tokai-teio"],
+      "coverPage": {
+        "titulo": "Cycomi (plataforma oficial de Cygames)",
+        "url": "https://cycomi.com/title/51",
+        "dominio": "assets-web-prd.akamaized.net"
+      },
+      "authors": [
+        "Obra original: Cygames",
+        "Manga: S.Konosugi"
+      ],
+      "serialization": "サイコミ (Cygames)",
+      "serializationEs": "Cycomi (Cygames)",
+      "synopsis": "コミックス好評発売中！TVアニメ「ウマ娘 プリティーダービー」とは違った物語が紡がれる、スペシャルウィークたちの青春学園ストーリー！",
+      "synopsisEs": "Historia escolar juvenil de Special Week y sus companeras con un desarrollo distinto al del anime: se centra en la vida academica y en los vinculos entre las umamusume de la academia Tracen.",
+      "sourceUrl": "https://cycomi.com/title/51",
+      "sourceTitle": "Cycomi · STARTING GATE! Umamusume Pretty Derby",
+      "license": "Copyright Cygames, Inc."
+    },
+    {
+      "id": "umamusumeshi",
+      "title": "ウマ娘 プリティーダービー うまむすめし",
+      "titleEs": "Umamusume Pretty Derby: Umamusumeshi",
+      "role": "spin-off",
+      "kind": "manga",
+      "protagonistas": ["haru-urara"],
+      "secundarios": ["narita-top-road", "admire-vega", "special-week"],
+      "coverPage": {
+        "titulo": "Cycomi (plataforma oficial de Cygames)",
+        "url": "https://cycomi.com/title/191",
+        "dominio": "assets-web-prd.akamaized.net"
+      },
+      "authors": [
+        "Manga: Tsukumo Asakusa",
+        "Obra original: Cygames"
+      ],
+      "serialization": "サイコミ (Cygames) / 裏少年サンデーコミックス",
+      "serializationEs": "Cycomi (Cygames) / Ura Sunday Comics",
+      "synopsis": "ウマ娘たちが、日常やちょっと特別な時に食べる“おいしいひとしな“をめしあがれ♪",
+      "synopsisEs": "Spin-off centrado en la comida: acompana a las umamusume en su dia a dia y en momentos algo especiales, siempre alrededor de un plato.",
+      "sourceUrl": "https://cycomi.com/title/191",
+      "sourceTitle": "Cycomi · Umamusume Pretty Derby Umamusumeshi",
+      "license": "Copyright Cygames, Inc."
+    },
+    {
+      "id": "haru-urara-ganbaru",
+      "title": "ハルウララがんばる！",
+      "titleEs": "Haru Urara lo da todo",
+      "role": "comic",
+      "kind": "manga",
+      "protagonistas": ["haru-urara"],
+      "secundarios": [],
+      "coverPage": {
+        "titulo": "Indice de comics del portal",
+        "url": "https://umamusume.jp/comic",
+        "dominio": "umamusume.jp"
+      },
+      "authors": [
+        "Obra original: Cygames"
+      ],
+      "serialization": "サイコミ (Cygames)",
+      "serializationEs": "Cycomi (Cygames)",
+      "synopsis": "ハルウララがんばる！",
+      "synopsisEs": "Comic protagonizado por Haru Urara, la umamusume que nunca se rinde pese a encadenar derrotas. La obra figura en el indice de comics del portal.",
+      "sourceUrl": "https://cycomi.com/title.php?title_id=6",
+      "sourceTitle": "Indice de comics del portal / Cycomi · Haru Urara ganbaru!",
+      "license": "Copyright Cygames, Inc."
+    },
+    {
+      "id": "pispisi-gorushi",
+      "title": "ウマ娘 ピスピス☆スピスピ ゴルシちゃん",
+      "titleEs": "Umamusume: PisuPisu SupiSupi Golshi-chan",
+      "role": "comedia derivada",
+      "kind": "manga",
+      "protagonistas": ["gold-ship"],
+      "secundarios": ["mejiro-mcqueen"],
+      "coverPage": {
+        "titulo": "CoroCoro Online (sitio oficial)",
+        "url": "https://corocoro.jp/news/375948",
+        "dominio": "corocoro.jp"
+      },
+      "authors": [
+        "Manga: Naoki Shibata",
+        "Obra original: Cygames"
+      ],
+      "serialization": "週刊コロコロコミック (小学館)",
+      "serializationEs": "Weekly CoroCoro Comic (Shogakukan)",
+      "start": "2023",
+      "startDetail": "Serializacion: finales de noviembre de 2023",
+      "synopsis": "破天荒なウマ娘「ゴールドシップ」が主人公のギャグ漫画です。幼稚園児になったゴールドシップがどんな嵐を巻き起こすのか。",
+      "synopsisEs": "Comedia gamberra protagonizada por Gold Ship, convertida en nina de preescolar: su energia imprevisible provoca todo tipo de situaciones comicas.",
+      "sourceUrl": "https://corocoro.jp/news/375948",
+      "sourceTitle": "CoroCoro Online · Umamusume PisuPisu SupiSupi Golshi-chan",
+      "license": "Copyright Cygames, Inc. / Shogakukan"
+    }
+  ]
+}

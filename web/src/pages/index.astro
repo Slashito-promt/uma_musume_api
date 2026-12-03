@@ -1,0 +1,109 @@
+---
+import Base from '../layouts/Base.astro';
+import UmaCard from '../components/UmaCard.astro';
+import { getAnimeCatalog, getCharacters, getDataGeneratedAt, getPartyDash } from '../lib/data';
+
+const [characters, anime, partyDash, generatedAt] = await Promise.all([
+  getCharacters(),
+  getAnimeCatalog(),
+  getPartyDash(),
+  getDataGeneratedAt()
+]);
+const globalCount = characters.filter((character) => character.servers.global).length;
+const jpOnlyCount = characters.length - globalCount;
+const featuredNames = ['Special Week', 'Tokai Teio', 'Oguri Cap', 'Silence Suzuka', 'Haru Urara', 'Gold Ship'];
+const featured = featuredNames
+  .map((name) => characters.find((character) => character.name === name))
+  .filter((character) => character)
+  .slice(0, 6);
+const updated = generatedAt ? new Date(generatedAt).toISOString().slice(0, 10) : 'sin fecha';
+---
+
+<Base
+  title="Uma Musume · Global × Japón"
+  description="Explora el roster de Uma Musume: Pretty Derby por personaje, servidor, anime y Party Dash, con fuentes rastreables."
+>
+  <section class="relative isolate overflow-hidden rounded-[2rem] bg-uma-blue px-6 py-10 sm:px-10 sm:py-14 lg:px-14">
+    <div aria-hidden="true" class="absolute -right-16 -top-20 -z-10 size-72 rounded-full bg-brand-white/55 blur-3xl"></div>
+    <div aria-hidden="true" class="absolute -bottom-28 left-1/3 -z-10 size-72 rounded-full bg-uma-pink/15 blur-3xl"></div>
+    <p class="mb-3 text-xs font-black uppercase tracking-[0.2em] text-uma-pink-deep">Character archive · JP × Global</p>
+    <h1 class="max-w-3xl text-4xl font-black leading-[1.05] tracking-tight text-brand-ink sm:text-6xl">
+      Cada historia empieza <span class="text-uma-pink-deep">en la pista.</span>
+    </h1>
+    <p class="mt-5 max-w-2xl text-base leading-relaxed text-brand-muted sm:text-lg">
+      Un archivo navegable de personajes, variantes y apariciones. Separamos claramente los datos del juego,
+      el anime y los registros comunitarios para que sepas qué estás consultando.
+    </p>
+    <div class="mt-7 flex flex-wrap gap-3">
+      <a href="/personajes/" class="inline-flex min-h-12 items-center rounded-full bg-brand-cta px-6 font-bold text-white transition hover:bg-uma-pink-deep">
+        Explorar personajes <span aria-hidden="true" class="ml-2">→</span>
+      </a>
+      <a href="/versiones/" class="inline-flex min-h-12 items-center rounded-full border border-brand-ink/15 bg-brand-white/80 px-6 font-bold text-brand-ink transition hover:bg-brand-white">
+        Comparar servidores
+      </a>
+    </div>
+  </section>
+
+  <section aria-label="Resumen del archivo" class="mt-7 grid grid-cols-2 gap-3 sm:grid-cols-4">
+    <div class="rounded-2xl border border-brand-line bg-brand-white p-4 sm:p-5">
+      <p class="text-3xl font-black tabular-nums">{characters.length}</p>
+      <p class="mt-1 text-xs font-semibold text-brand-muted sm:text-sm">personajes catalogados</p>
+    </div>
+    <div class="rounded-2xl border border-brand-line bg-brand-white p-4 sm:p-5">
+      <p class="text-3xl font-black tabular-nums">{globalCount}</p>
+      <p class="mt-1 text-xs font-semibold text-brand-muted sm:text-sm">disponibles en Global</p>
+    </div>
+    <div class="rounded-2xl border border-brand-line bg-brand-white p-4 sm:p-5">
+      <p class="text-3xl font-black tabular-nums">{jpOnlyCount}</p>
+      <p class="mt-1 text-xs font-semibold text-brand-muted sm:text-sm">exclusivas JP por ahora</p>
+    </div>
+    <div class="rounded-2xl border border-brand-line bg-brand-white p-4 sm:p-5">
+      <p class="text-3xl font-black tabular-nums">{anime.entries.length}</p>
+      <p class="mt-1 text-xs font-semibold text-brand-muted sm:text-sm">episodios indexados</p>
+    </div>
+  </section>
+
+  <section class="mt-14">
+    <div class="mb-5 flex flex-wrap items-end justify-between gap-3">
+      <div>
+        <p class="text-xs font-black uppercase tracking-[0.16em] text-uma-pink-deep">Meet the racers</p>
+        <h2 class="mt-1 text-2xl font-black tracking-tight sm:text-3xl">Personajes destacados</h2>
+      </div>
+      <a href="/personajes/" class="text-sm font-bold text-uma-pink-deep underline-offset-4 hover:underline">
+        Ver roster completo →
+      </a>
+    </div>
+    <div class="grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-6">
+      {featured.map((character) => <UmaCard character={character!} />)}
+    </div>
+  </section>
+
+  <section class="mt-14 grid gap-4 md:grid-cols-3">
+    <a href="/versiones/" class="group rounded-3xl border border-brand-line bg-brand-white p-6 transition hover:-translate-y-1 hover:shadow-lg">
+      <span class="text-2xl" aria-hidden="true">🌏</span>
+      <h2 class="mt-3 text-lg font-black">Dos servidores, una ficha</h2>
+      <p class="mt-2 text-sm leading-relaxed text-brand-muted">Compara lanzamientos JP y Global, y descubre qué variantes todavía no llegan a cada servidor.</p>
+      <span class="mt-4 inline-block text-sm font-bold text-uma-pink-deep">Explorar versiones →</span>
+    </a>
+    <a href="/anime/" class="group rounded-3xl border border-brand-line bg-brand-white p-6 transition hover:-translate-y-1 hover:shadow-lg">
+      <span class="text-2xl" aria-hidden="true">🎬</span>
+      <h2 class="mt-3 text-lg font-black">El universo audiovisual</h2>
+      <p class="mt-2 text-sm leading-relaxed text-brand-muted">Episodios y producciones relacionados con personajes del roster, separados de los datos del juego.</p>
+      <span class="mt-4 inline-block text-sm font-bold text-uma-pink-deep">Ir al archivo anime →</span>
+    </a>
+    <a href="/manga/" class="group rounded-3xl border border-brand-line bg-brand-white p-6 transition hover:-translate-y-1 hover:shadow-lg">
+      <span class="text-2xl" aria-hidden="true">📖</span>
+      <h2 class="mt-3 text-lg font-black">Mangas y cómics</h2>
+      <p class="mt-2 text-sm leading-relaxed text-brand-muted">Publicaciones del proyecto con su ficha editorial y la sinopsis de la obra principal.</p>
+      <span class="mt-4 inline-block text-sm font-bold text-uma-pink-deep">Ver los mangas →</span>
+    </a>
+    <a href="/party-dash/" class="group rounded-3xl border border-brand-line bg-brand-white p-6 transition hover:-translate-y-1 hover:shadow-lg">
+      <span class="text-2xl" aria-hidden="true">🎉</span>
+      <h2 class="mt-3 text-lg font-black">Party Dash</h2>
+      <p class="mt-2 text-sm leading-relaxed text-brand-muted">{partyDash.totalPersonajes} apariciones registradas: confirmadas y posibles, claramente distinguidas.</p>
+      <span class="mt-4 inline-block text-sm font-bold text-uma-pink-deep">Ver Party Dash →</span>
+    </a>
+  </section>
+
+  <p class="mt-10 text-right text-xs text-brand-muted">Datos del juego generados: {updated} · Con procedencia en cada ficha.</p>
+</Base>

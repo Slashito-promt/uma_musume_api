@@ -1,0 +1,27 @@
+---
+import Base from '../../layouts/Base.astro';
+import CharacterCatalog from '../../components/CharacterCatalog.astro';
+import { getCharacters } from '../../lib/data';
+
+const characters = await getCharacters();
+const globalCount = characters.filter((character) => character.servers.global).length;
+---
+
+<Base
+  title="Personajes · Uma Musume"
+  description="Busca y filtra el roster unificado de Uma Musume: Pretty Derby para los servidores Global y japonés."
+>
+  <div class="mb-8 max-w-3xl">
+    <p class="text-xs font-black uppercase tracking-[0.18em] text-uma-pink-deep">Roster · JP × Global</p>
+    <h1 class="mt-2 text-4xl font-black tracking-tight sm:text-5xl">Todas las umamusume</h1>
+    <p class="mt-4 leading-relaxed text-brand-muted">
+      {characters.length} fichas en un catálogo común. {globalCount} personajes tienen al menos una variante disponible en Global;
+      el resto aparece marcado como JP-only según la fuente comunitaria registrada.
+    </p>
+  </div>
+  <CharacterCatalog
+    characters={characters}
+    title="Explorar roster"
+    description="Filtra por nombre (inglés o japonés) o por disponibilidad del servidor. Abre una ficha para ver variantes, datos y apariciones relacionadas."
+  />
+</Base>

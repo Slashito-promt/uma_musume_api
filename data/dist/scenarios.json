@@ -1,0 +1,350 @@
+{
+  "entity": "scenarios",
+  "count": 4,
+  "generatedAt": "2026-11-23T21:18:17.806Z",
+  "sources": [
+    {
+      "sourceId": "steve1316",
+      "file": "scenarios.json",
+      "url": "https://raw.githubusercontent.com/steve1316/uma-android-automation/683c927f55c7d4100eb43c1b7a050f60a1efcd32/src/data/scenarios.json",
+      "pinnedSha": "683c927f55c7d4100eb43c1b7a050f60a1efcd32",
+      "retrievedAt": "2026-11-17T18:01:23.179Z",
+      "language": "en",
+      "confidence": "high"
+    }
+  ],
+  "data": [
+    {
+      "id": "ura-finale",
+      "name": "URA Finale",
+      "eventCount": 3,
+      "events": [
+        {
+          "title": "Exhilarating! What a Scoop!",
+          "options": [
+            "Stamina +10\nEtsuko Otonashi bond +5",
+            "Guts +10\nEtsuko Otonashi bond +5"
+          ]
+        },
+        {
+          "title": "A Trainer's Knowledge",
+          "options": [
+            "Power +10\nEtsuko Otonashi bond +5",
+            "Speed +10\nEtsuko Otonashi bond +5"
+          ]
+        },
+        {
+          "title": "Best Foot Forward!",
+          "options": [
+            "Randomly either\n----------\nEnergy -10\nPower +20\nGuts +20\nBeeline Burst hint +1\n----------\n\n----------\nMood -1",
+            "Randomly either\n----------\nEnergy +30\nStamina +20\nBreath of Fresh Air hint +1\n----------\n\n----------\nMood -1"
+          ]
+        }
+      ],
+      "_meta": {
+        "sourceId": "steve1316",
+        "file": "scenarios.json",
+        "url": "https://raw.githubusercontent.com/steve1316/uma-android-automation/683c927f55c7d4100eb43c1b7a050f60a1efcd32/src/data/scenarios.json",
+        "pinnedSha": "683c927f55c7d4100eb43c1b7a050f60a1efcd32",
+        "retrievedAt": "2026-11-17T18:01:23.179Z",
+        "language": "en",
+        "confidence": "high"
+      }
+    },
+    {
+      "id": "unity-cup",
+      "name": "Unity Cup",
+      "eventCount": 0,
+      "events": [],
+      "_meta": {
+        "sourceId": "steve1316",
+        "file": "scenarios.json",
+        "url": "https://raw.githubusercontent.com/steve1316/uma-android-automation/683c927f55c7d4100eb43c1b7a050f60a1efcd32/src/data/scenarios.json",
+        "pinnedSha": "683c927f55c7d4100eb43c1b7a050f60a1efcd32",
+        "retrievedAt": "2026-11-17T18:01:23.179Z",
+        "language": "en",
+        "confidence": "high"
+      }
+    },
+    {
+      "id": "grand-live",
+      "name": "Grand Live",
+      "eventCount": 4,
+      "events": [
+        {
+          "title": "Proposal! A New Single",
+          "options": [
+            "Passion +20\nYayoi Akikawa bond +10",
+            "Mental +20\nYayoi Akikawa bond +10"
+          ]
+        },
+        {
+          "title": "Tracen Idol",
+          "options": [
+            "Energy +15",
+            "Passion +20"
+          ]
+        },
+        {
+          "title": "Every Bit of Effort Counts",
+          "options": [
+            "Energy +10",
+            "Guts +10"
+          ]
+        },
+        {
+          "title": "Closer Together",
+          "options": [
+            "Full Tilt hint +1 (Full Speed! if Smart Falcon is scenario-linked)",
+            "Focus hint +1 (Concentration if Mihono Bourbon is scenario-linked)",
+            "Rosy Outlook hint +1 (Trackblazer if Silence Suzuka is scenario-linked)",
+            "All I've Got hint +1 (Come What May if Agnes Tachyon is scenario-linked)",
+            "Lane Legerdemain hint +1"
+          ]
+        }
+      ],
+      "_meta": {
+        "sourceId": "steve1316",
+        "file": "scenarios.json",
+        "url": "https://raw.githubusercontent.com/steve1316/uma-android-automation/683c927f55c7d4100eb43c1b7a050f60a1efcd32/src/data/scenarios.json",
+        "pinnedSha": "683c927f55c7d4100eb43c1b7a050f60a1efcd32",
+        "retrievedAt": "2026-11-17T18:01:23.179Z",
+        "language": "en",
+        "confidence": "high"
+      }
+    },
+    {
+      "id": "trackblazer",
+      "name": "Trackblazer",
+      "eventCount": 31,
+      "events": [
+        {
+          "title": "Ordinary? Or Full Throttle?!",
+          "options": [
+            "Stamina +6\nGuts +6",
+            "Fighter hint +1"
+          ]
+        },
+        {
+          "title": "All on the Line",
+          "options": [
+            "Stamina +6\nWit +6",
+            "Triple 7s hint +1"
+          ]
+        },
+        {
+          "title": "Pondering over Perennials",
+          "options": [
+            "Speed +6\nPower +6",
+            "Standing By hint +1"
+          ]
+        },
+        {
+          "title": "Living Alone",
+          "options": [
+            "Power +6\nGuts +6",
+            "Ramp Up hint +1"
+          ]
+        },
+        {
+          "title": "A Grandkid Get-Together",
+          "options": [
+            "Stamina +6\nWit +6",
+            "Prepared to Pass hint +1"
+          ]
+        },
+        {
+          "title": "Agnes Digital Explodes",
+          "options": [
+            "Mood +1",
+            "Uma Stan hint +1"
+          ]
+        },
+        {
+          "title": "The Inescapable Ardan",
+          "options": [
+            "Speed +6\nGuts +6",
+            "Front Runner Straightaways ○ hint +1"
+          ]
+        },
+        {
+          "title": "Tamamo's Struggle at the Arcade",
+          "options": [
+            "Guts +6\nWit +6",
+            "Unyielding Spirit hint +1"
+          ]
+        },
+        {
+          "title": "The Strongest, Mightiest Cinderella!",
+          "options": [
+            "Mood +1",
+            "Prudent Positioning hint +1"
+          ]
+        },
+        {
+          "title": "A Trip to the Victory Club!",
+          "options": [
+            "Stamina +6\nWit +6",
+            "Sprint Straightaways ○ hint +1"
+          ]
+        },
+        {
+          "title": "Golshi Games: Who Is the Werewolf?!",
+          "options": [
+            "Power +6\nWit +6",
+            "Studious hint +1"
+          ]
+        },
+        {
+          "title": "The Exciting Fruit Fest",
+          "options": [
+            "Stamina +6\nPower +6",
+            "Front Runner Straightaways ○ hint +1"
+          ]
+        },
+        {
+          "title": "Taiki and Pearl's Language Exchange",
+          "options": [
+            "Speed +6\nWit +6",
+            "Sympathy hint +1"
+          ]
+        },
+        {
+          "title": "Brian Gets Jealous?",
+          "options": [
+            "All stats +4",
+            "Steadfast hint +1"
+          ]
+        },
+        {
+          "title": "Vega and Spica",
+          "options": [
+            "Speed +6\nWit +6",
+            "Fast-Paced hint +1"
+          ]
+        },
+        {
+          "title": "The Little Marvelous Match Girl",
+          "options": [
+            "Energy +10",
+            "Hydrate hint +1"
+          ]
+        },
+        {
+          "title": "Expressing My Feelings to Maruzen",
+          "options": [
+            "Skill points +24",
+            "Shifting Gears hint +1"
+          ]
+        },
+        {
+          "title": "Worldwide Windy",
+          "options": [
+            "Speed +6\nGuts +6",
+            "Masterful Gambit hint +1"
+          ]
+        },
+        {
+          "title": "Keeping It Cute!",
+          "options": [
+            "Stamina +6\nPower +6",
+            "Trick (Front) hint +1"
+          ]
+        },
+        {
+          "title": "Mission: Big Surprise!",
+          "options": [
+            "Mood +1",
+            "Trick (Front) hint +1"
+          ]
+        },
+        {
+          "title": "What's Wrong with Golshi?!",
+          "options": [
+            "Speed +6\nPower +6",
+            "Disorient hint +1"
+          ]
+        },
+        {
+          "title": "The Perfect Combo",
+          "options": [
+            "Power +6\nGuts +6",
+            "Sprinting Gear hint +1"
+          ]
+        },
+        {
+          "title": "Idle Committee Banter",
+          "options": [
+            "Speed +6\nPower +6",
+            "Passing Pro hint +1"
+          ]
+        },
+        {
+          "title": "A Family (?) Shopping Trip!",
+          "options": [
+            "Skill points +24",
+            "Deep Breaths hint +1"
+          ]
+        },
+        {
+          "title": "An Unusual Addition",
+          "options": [
+            "Power +6\nWit +6",
+            "Pace Strategy hint +1"
+          ]
+        },
+        {
+          "title": "Under the Same Umbrella",
+          "options": [
+            "Speed +6\nGuts +6",
+            "Rainy Days ○ hint +1"
+          ]
+        },
+        {
+          "title": "Hungry for Affection",
+          "options": [
+            "Speed +6\nWit +6",
+            "Murmur hint +1"
+          ]
+        },
+        {
+          "title": "Fear the Fearless",
+          "options": [
+            "Stamina +6\nGuts +6",
+            "Levelheaded hint +1"
+          ]
+        },
+        {
+          "title": "Leave It to the Great Detective!",
+          "options": [
+            "Speed +6\nStamina +6",
+            "Nimble Navigator hint +1"
+          ]
+        },
+        {
+          "title": "Gullible Socialites",
+          "options": [
+            "Guts +6\nWit +6",
+            "Go with the Flow hint +1"
+          ]
+        },
+        {
+          "title": "I Wanna Join the Discussion!",
+          "options": [
+            "Stamina +6\nGuts +6",
+            "Shake It Out hint +1"
+          ]
+        }
+      ],
+      "_meta": {
+        "sourceId": "steve1316",
+        "file": "scenarios.json",
+        "url": "https://raw.githubusercontent.com/steve1316/uma-android-automation/683c927f55c7d4100eb43c1b7a050f60a1efcd32/src/data/scenarios.json",
+        "pinnedSha": "683c927f55c7d4100eb43c1b7a050f60a1efcd32",
+        "retrievedAt": "2026-11-17T18:01:23.179Z",
+        "language": "en",
+        "confidence": "high"
+      }
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+---
+import Base from '../../layouts/Base.astro';
+import CharacterCatalog from '../../components/CharacterCatalog.astro';
+import { getCharacters } from '../../lib/data';
+
+const characters = await getCharacters();
+const globalCharacters = characters.filter((character) => character.servers.global);
+const jpExclusive = characters.filter((character) => !character.servers.global);
+const jpVariants = characters.reduce(
+  (sum, character) => sum + character.variants.filter((variant) => variant.servers?.jp && !variant.servers?.global).length,
+  0
+);
+---
+
+<Base
+  title="Versiones Global y Japón · Uma Musume"
+  description="Cruza la disponibilidad de personajes y variantes entre los servidores japonés y Global."
+>
+  <div class="mb-8 max-w-3xl">
+    <p class="text-xs font-black uppercase tracking-[0.18em] text-uma-pink-deep">Disponibilidad cruzada</p>
+    <h1 class="mt-2 text-4xl font-black tracking-tight sm:text-5xl">Global × Japón</h1>
+    <p class="mt-4 leading-relaxed text-brand-muted">
+      La disponibilidad se determina por fecha de lanzamiento registrada para cada variante; no se infiere que dos versiones
+      sean iguales solo por compartir personaje.
+    </p>
+  </div>
+
+  <div class="mb-9 grid gap-3 sm:grid-cols-3">
+    <a href="#global" class="rounded-2xl border border-brand-line bg-brand-white p-5 transition hover:border-uma-pink">
+      <p class="text-3xl font-black">{globalCharacters.length}</p>
+      <p class="text-sm font-semibold text-brand-muted">personajes disponibles en Global</p>
+    </a>
+    <a href="#jp-only" class="rounded-2xl border border-brand-line bg-brand-white p-5 transition hover:border-uma-pink">
+      <p class="text-3xl font-black">{jpExclusive.length}</p>
+      <p class="text-sm font-semibold text-brand-muted">personajes solo en JP</p>
+    </a>
+    <div class="rounded-2xl border border-brand-line bg-brand-white p-5">
+      <p class="text-3xl font-black">{jpVariants}</p>
+      <p class="text-sm font-semibold text-brand-muted">variantes JP no disponibles en Global</p>
+    </div>
+  </div>
+
+  <section id="global" class="mb-12 scroll-mt-6">
+    <CharacterCatalog
+      characters={globalCharacters}
+      title="Con presencia en Global"
+      description="Incluye personajes que comparten roster entre servidores; las variantes pueden tener fechas diferentes."
+      initialBatch={18}
+    />
+  </section>
+
+  <section id="jp-only" class="scroll-mt-6">
+    <CharacterCatalog
+      characters={jpExclusive}
+      title="Solo en el servidor japonés"
+      description="Estos registros proceden de umamusumedb (MIT), tienen confianza media y no se mezclan con el volcado del cliente Global."
+      initialBatch={18}
+    />
+  </section>
+</Base>

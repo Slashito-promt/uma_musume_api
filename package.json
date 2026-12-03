@@ -1,0 +1,58 @@
+{
+  "name": "uma-musume-api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "API REST documentada (OpenAPI 3.1) de Uma Musume: Pretty Derby, construida sobre datasets verificables con trazabilidad de fuente.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "api:dev": "tsx watch api/src/server.ts",
+    "start": "tsx api/src/server.ts",
+    "data:sync": "node api/tools/sync.mjs",
+    "data:build": "node api/tools/build.mjs",
+    "data:verify": "tsx api/tools/verify.ts",
+    "data:check": "tsx api/tools/check-sources.ts",
+    "data:all": "npm run data:sync && npm run data:build && npm run data:verify",
+    "openapi": "tsx api/tools/emit-openapi.ts",
+    "search": "tsx api/tools/search.ts",
+    "smoke": "tsx api/tools/smoke.ts",
+    "art:sync": "node api/tools/sync-art.mjs",
+    "party:sync": "node api/tools/sync-partydash.mjs",
+    "party:build": "node api/tools/build-partydash.mjs",
+    "party:all": "npm run party:sync && npm run party:build",
+    "manga:covers": "node api/tools/sync-manga-covers.mjs",
+    "media:sync": "node api/tools/sync-media.mjs",
+    "media:build": "node api/tools/build-media-catalog.mjs",
+    "media:all": "npm run media:sync && npm run media:build",
+    "typecheck": "tsc -p api/tsconfig.json --noEmit",
+    "test": "vitest run",
+    "web:dev": "astro dev --root web",
+    "web:build": "astro build --root web",
+    "web:preview": "astro preview --root web",
+    "web:publish": "node api/tools/publish-web.mjs"
+  },
+  "dependencies": {
+    "@fastify/swagger": "^9.5.1",
+    "@fastify/swagger-ui": "^5.2.3",
+    "@fastify/type-provider-typebox": "^5.1.1",
+    "@sinclair/typebox": "^0.34.41",
+    "fastify": "^5.6.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^22.10.2",
+    "astro": "^7.4.12",
+    "tailwindcss": "^4.3.5",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vite": "^8.4.0",
+    "vitest": "^2.1.8"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true,
+    "esbuild@0.21.5": true
+  }
+}

@@ -1,0 +1,19 @@
+# Normalización de saltos de línea: LF dentro del repositorio, checkout nativo (CRLF en Windows).
+* text=auto eol=lf
+
+# Binarios: nunca normalizar ni hacer diff.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.ico binary
+
+# El favicon es SVG (texto): se normaliza.
+*.svg text
+
+# Los JSON de datos y manifiestos sí se comparan como texto.
+*.json text eol=lf
+
+# Bloquea diffs gigantescos de `package-lock.json`: es dependencia, no entregable.
+package-lock.json -diff linguist-generated

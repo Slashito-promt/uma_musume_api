@@ -1,0 +1,567 @@
+{{Short description|American-bred Japanese Thoroughbred racehorse}}
+{{Use dmy dates|date=June 2026}}
+{{Infobox racehorse
+| horsename = Hishi Akebono <br> ヒシアケボノ
+| image = HishiAkebono-1996-11-17.jpg
+| image_size = 
+| caption = Hishi Akebono at [[Kyoto Racecourse]] in November 1996.
+| sire = [[Woodman (horse)|Woodman]]
+| grandsire = [[Mr. Prospector]]
+| dam = Mysteries
+| damsire = [[Seattle Slew]]
+| sex = [[Stallion]]
+| foaled = {{birth date|1992|2|27}}
+| death_date = {{death date and age|2008|11|19|1992|02|27}}
+| country = United States
+| colour = [[Black (horse)|Black]]
+| breeder = Swettenham Stud et al.
+| owner = Masaichiro Abe
+| trainer = Masaru Sato
+| jockey = Koichi Tsunoda<br>Hiroshi Kawachi
+| record = 30: 6-1-6
+| earnings = [[Japanese yen|¥]]324,262,000
+| race = [[Swan Stakes]] (1995)<br>[[Sprinters Stakes]] (1995)
+| awards = [[JRA Award for Best Sprinter or Miler]] (1995)
+|racing_colours=[[File:Owner Abe Masahide.svg|48px]]
+|updated = October 11 2026|breed=[[Thoroughbred]]}}
+
+'''Hishi Akebono''' ({{Langx|ja|ヒシアケボノ}}, [[Hepburn romanization|Hepburn]]: ''Hishi Akebono''; 27 February 1992 – 19 November 2008) was an American-bred, Japanese-trained [[Thoroughbred]] [[racehorse]] and [[sire]]. Best known for his exceptional power and weight-carrying ability, he won the 1995 [[Sprinters Stakes]] and [[Swan Stakes]].<ref name="netkeiba_record" />
+
+Weighing 560 kg during his Sprinters Stakes victory, Hishi Akebono set the record as the heaviest horse to ever win a [[Japan Racing Association|JRA]] Grade 1 race on turf.{{efn|The overall Japanese record for a G1 winner is held by Apollo Kentucky at 565 kg in the 2016 Tokyo Daishoten (NAR dirt).}} He was a half-brother to the champion sprinter [[Agnes World]] and an uncle to the European Group 1 winner Dubai Destination.<ref name="jbis_profile" />
+
+==Background==
+Hishi Akebono was a black stallion bred in the United States by Swettenham Stud and partners. He was sired by [[Woodman (horse)|Woodman]], a son of the legendary [[Mr. Prospector]], and out of the Seattle Slew mare Mysteries.<ref name="jbis_pedigree" /> His dam Mysteries was also the mother of [[Agnes World]], who won the [[July Cup]] (GI) in England and the [[Prix de l'Abbaye de Longchamp|Prix de l'Abbaye]] (GI) in France, making Hishi Akebono a member of one of the most accomplished international sprinting families of the era.<ref name="jbis_profile" />
+
+He was purchased by Masaichiro Abe and imported to Japan, where he was trained by Masaru Sato at the Ritto Training Center. Throughout his career, he was primarily ridden by [[Koichi Tsunoda]], who expertly managed the colt's massive frame and powerful closing kick.<ref name="netkeiba_record" />
+
+==Racing career==
+
+===1994–1995: Early career and breakthrough===
+Hishi Akebono made his debut in November 1994 at Tokyo Racecourse, finishing fourth and second in two maiden starts. After a brief stint on dirt where he struggled, he returned to the turf and broke his maiden in July 1995 at Chukyo. He then reeled off four consecutive victories, including the Swan Stakes (GII) in a Japanese record time of 1:19.8 for 1400 meters.<ref name="netkeiba_record" /><ref name="umajin" />
+
+On December 17, 1995, he entered the [[Sprinters Stakes]] (GI) at Nakayama as the favorite. Carrying a race weight of 560 kg, he delivered a dominant performance to win Japan's premier sprint championship, setting the JRA record for the heaviest G1 turf winner in history. He was subsequently named the 1995 JRA Best Sprinter or Miler.<ref name="netkeiba_record" /><ref name="umajin" />
+
+===1996–1997: Weight struggles and retirement===
+Hishi Akebono continued racing through 1996 and 1997 but struggled with extreme weight fluctuations. In the 1996 Swan Stakes, he arrived at the track weighing 580 kg (a 30 kg increase) and finished 11th. He followed with a 582 kg effort in the Mile Championship (15th). Though he dropped to 566 kg for the Sprinters Stakes, he finished fourth.<ref name="netkeiba_record" />
+
+In 1997, he carried 61 kg in the Baden-Baden Cup Open and finished fifth, but failed to place in any subsequent graded stakes. He was retired after finishing ninth in the December 1997 Sprinters Stakes.<ref name="netkeiba_record" />
+
+==Stud career and death==
+Following his retirement, Hishi Akebono stood at the JBBA Shimofusa Stallion Station in Chiba Prefecture before moving to the University of Tokyo's Faculty of Agriculture farm in Ibaraki Prefecture in August 2007. He did not produce any major stakes winners as a sire, though his daughter Crown Rose (out of Hishi Asuka) won the 2013 Fairy Stakes (GIII).<ref name="jra_death" />
+
+Hishi Akebono fell ill in October 2008 and was transferred to the JRA Equine Research Institute for examination on November 17. He died two days later on November 19, 2008, at the age of 16. The specific cause of death was not publicly disclosed.<ref name="jra_death" />
+
+==Statistics==
+''The following table details all 30 starts of Hishi Akebono's racing career based on official netkeiba and JBIS race charts.''
+
+{| class = "wikitable sortable" style="text-align:center; width:100%; font-size:90%"
+|- 
+! scope="col" | Date
+! scope="col" | Distance (Condition)
+! scope="col" | Race
+! scope="col" | Class
+! scope="col" | Course
+! scope="col" | Odds<br/>(Favourite)
+! scope="col" | Field
+! scope="col" | Finish
+! scope="col" | Time
+! scope="col" | Winning<br>(Losing)<br>Margin
+! scope="col" | Winner<br>(2nd Place)
+! scope="col" | Jockey
+! scope="col" class="unsortable"| Ref
+|-style="background-color:white"
+| colspan="13" align="left" |'''1994 &ndash; two-year-old season'''
+|-
+| {{dts|1994|Nov|5|format=md}}
+| Turf 1600 m (Good)
+| 3-Y-O Newcomer
+| Maiden
+| [[Tokyo Racecourse|Tokyo]]
+| 4.7 (2nd)
+| 12
+| 4th
+| 1:36.8
+| 0.8
+| Kokuto Julian
+| Katsuhiro Tanaka
+|<ref name="netkeiba_record" />
+|-
+| {{dts|1994|Nov|20|format=md}}
+| Turf 1600 m (Good)
+| 3-Y-O Newcomer
+| Maiden
+| Tokyo
+| 2.1 (2nd)
+| 8
+| {{color|darkblue|2nd}}
+| 1:35.5
+| 0.5
+| Taiki Crescent
+| Katsuhiro Tanaka
+|<ref name="netkeiba_record" />
+|-style="background-color:white"
+| colspan="13" align="left" |'''1995 &ndash; three-year-old season'''
+|-
+| {{dts|1995|May|20|format=md}}
+| Dirt 1200 m (Good)
+| 4-Y-O Maiden
+| Maiden
+| Tokyo
+| 2.6 (1st)
+| 16
+| {{color|darkgreen|3rd}}
+| 1:13.6
+| 0.1
+| Long Scorpio
+| Katsuhiro Tanaka
+|<ref name="netkeiba_record" />
+|-
+| {{dts|1995|Jun|3|format=md}}
+| Dirt 1200 m (Good)
+| 4-Y-O Maiden
+| Maiden
+| [[Kyoto Racecourse|Kyoto]]
+| 2.0 (1st)
+| 13
+| 4th
+| 1:13.0
+| 0.8
+| Yamanin Flight
+| Katsuhiro Tanaka
+|<ref name="netkeiba_record" />
+|-
+| {{dts|1995|Jun|18|format=md}}
+| Dirt 1700 m (Good)
+| 4-Y-O Maiden
+| Maiden
+| [[Chukyo Racecourse|Chukyo]]
+| 2.2 (1st)
+| 16
+| 5th
+| 1:49.9
+| 1.2
+| Long Haruka
+| [[Yutaka Take]]
+|<ref name="netkeiba_record" />
+|-
+| {{dts|1995|Jul|8|format=md}}
+| Turf 1200 m (Good)
+| 4-Y-O Maiden
+| Maiden
+| Chukyo
+| 2.2 (1st)
+| 15
+| {{color|darkred|1st}}
+| 1:09.5
+| –2.2
+| (Kuroi Dangan)
+| Hiroshi Kawachi
+|<ref name="netkeiba_record" />
+|-
+| {{dts|1995|Jul|22|format=md}}
+| Turf 1200 m (Good)
+| Chikushi Tokubetsu
+| Allowance (1 win)
+| [[Kokura Racecourse|Kokura]]
+| 1.8 (1st)
+| 15
+| {{color|darkred|1st}}
+| 1:08.6
+| –1.0
+| (Win Caesar)
+| Hiroshi Kawachi
+|<ref name="netkeiba_record" />
+|-
+| {{dts|1995|Aug|6|format=md}}
+| Turf 1200 m (Good)
+| Ariake Tokubetsu
+| Allowance (2 win)
+| Kokura
+| 1.7 (1st)
+| 15
+| {{color|darkred|1st}}
+| 1:09.1
+| –0.1
+| (Cosmo Glory)
+| Koichi Tsunoda
+|<ref name="netkeiba_record" />
+|-
+| {{dts|1995|Aug|20|format=md}}
+| Turf 1200 m (Good)
+| Yamanami Stakes
+| Allowance (3 win)
+| Kokura
+| 2.9 (2nd)
+| 10
+| {{color|darkred|1st}}
+| 1:09.0
+| –0.3
+| (Cheers Hope)
+| Koichi Tsunoda
+|<ref name="netkeiba_record" />
+|-
+| {{dts|1995|Sep|10|format=md}}
+| Turf 1600 m (Good)
+| [[Keisei Hai Autumn Handicap|Keio Hai Autumn Handicap]]
+| GIII
+| [[Nakayama Racecourse|Nakayama]]
+| 4.2 (2nd)
+| 12
+| {{color|darkgreen|3rd}}
+| 1:32.7
+| 0.0
+| Dojima Muteki
+| Hiroshi Kawachi
+|<ref name="netkeiba_record" />
+|-
+| {{dts|1995|Sep|27|format=md}}
+| Dirt 1200 m (Good)
+| Tokyo Hai
+| GS
+| [[Ohi Racecourse|Ohi]]
+| 2.8 (1st)
+| 10
+| 6th
+| 1:12.9
+| 0.9
+| Sakura High Speed
+| Hiroshi Kawachi
+|<ref name="netkeiba_record" />
+|-
+| {{dts|1995|Oct|28|format=md}}
+| Turf 1400 m (Good)
+| [[Swan Stakes]]
+| GII
+| Kyoto
+| 7.3 (4th)
+| 14
+| {{color|darkred|1st}}
+| R1:19.8
+| –0.7
+| (Noble Grass)
+| Koichi Tsunoda
+|<ref name="netkeiba_record" />
+|-
+| {{dts|1995|Nov|19|format=md}}
+| Turf 1600 m (Good)
+| [[Mile Championship]]
+| GI
+| Kyoto
+| 3.6 (2nd)
+| 18
+| {{color|darkgreen|3rd}}
+| 1:33.9
+| 0.2
+| [[Trot Thunder]]
+| Koichi Tsunoda
+|<ref name="netkeiba_record" />
+|-
+| {{dts|1995|Dec|17|format=md}}
+| Turf 1200 m (Good)
+| [[Sprinters Stakes]]
+| GI
+| Nakayama
+| 2.3 (1st)
+| 16
+| {{color|darkred|1st}}
+| 1:08.1
+| –0.2
+| ([[Biko Pegasus]])
+| Koichi Tsunoda
+|<ref name="netkeiba_record" />
+|-style="background-color:white"
+| colspan="13" align="left" |'''1996 &ndash; four-year-old season'''
+|-
+| {{dts|1996|Apr|28|format=md}}
+| Turf 1200 m (Good)
+| [[Silk Road Stakes]]
+| GIII
+| Kyoto
+| 3.4 (1st)
+| 13
+| {{color|darkgreen|3rd}}
+| 1:07.9
+| 0.3
+| Flower Park
+| Koichi Tsunoda
+|<ref name="netkeiba_record" />
+|-
+| {{dts|1996|May|19|format=md}}
+| Turf 1200 m (Good)
+| [[Takamatsunomiya Kinen|Takamatsunomiya Hai]]
+| GI
+| Chukyo
+| 2.3 (1st)
+| 13
+| {{color|darkgreen|3rd}}
+| 1:08.0
+| 0.6
+| Flower Park
+| Koichi Tsunoda
+|<ref name="netkeiba_record" />
+|-
+| {{dts|1996|Jun|9|format=md}}
+| Turf 1600 m (Good)
+| [[Yasuda Kinen]]
+| GI
+| Tokyo
+| 31.0 (12th)
+| 17
+| {{color|darkgreen|3rd}}
+| 1:33.2
+| 0.1
+| Trot Thunder
+| Koichi Tsunoda
+|<ref name="netkeiba_record" />
+|-
+| {{dts|1996|Oct|26|format=md}}
+| Turf 1400 m (Good)
+| Swan Stakes
+| GII
+| Kyoto
+| 5.3 (3rd)
+| 16
+| 11th
+| 1:20.1
+| 0.8
+| Sugino Hayakaze
+| Koichi Tsunoda
+|<ref name="netkeiba_record" />
+|-
+| {{dts|1996|Nov|17|format=md}}
+| Turf 1600 m (Good)
+| Mile Championship
+| GI
+| Kyoto
+| 8.0 (4th)
+| 18
+| 15th
+| 1:35.7
+| 1.9
+| [[Genuine (horse)|Genuine]]
+| Koichi Tsunoda
+|<ref name="netkeiba_record" />
+|-
+| {{dts|1996|Dec|15|format=md}}
+| Turf 1200 m (Good)
+| Sprinters Stakes
+| GI
+| Nakayama
+| 9.3 (4th)
+| 11
+| 4th
+| 1:09.7
+| 0.9
+| Flower Park
+| Koichi Tsunoda
+|<ref name="netkeiba_record" />
+|-style="background-color:white"
+| colspan="13" align="left" |'''1997 &ndash; five-year-old season'''
+|-
+| {{dts|1997|Jan|12|format=md}}
+| Turf 1600 m (Good)
+| Rakuyo Stakes
+| Open
+| Kyoto
+| 4.3 (3rd)
+| 16
+| 8th
+| 1:35.4
+| 1.1
+| Juno Pentagon
+| Koichi Tsunoda
+|<ref name="netkeiba_record" />
+|-
+| {{dts|1997|Apr|20|format=md}}
+| Turf 1200 m (Good)
+| Silk Road Stakes
+| GIII
+| Kyoto
+| 9.1 (2nd)
+| 16
+| 15th
+| 1:09.0
+| 2.1
+| Eishin Berlin
+| Hiroshi Kawachi
+|<ref name="netkeiba_record" />
+|-
+| {{dts|1997|May|18|format=md}}
+| Turf 1200 m (Good)
+| Takamatsunomiya Hai
+| GI
+| Chukyo
+| 20.1 (8th)
+| 18
+| 14th
+| 1:09.5
+| 1.5
+| Shinko King
+| Koichi Tsunoda
+|<ref name="netkeiba_record" />
+|-
+| {{dts|1997|Jun|8|format=md}}
+| Turf 1600 m (Good)
+| [[Yasuda Kinen]]
+| GI
+| Tokyo
+| 66.0 (13th)
+| 18
+| 8th
+| 1:34.6
+| 0.8
+| Taiki Blizzard
+| Koichi Tsunoda
+|<ref name="netkeiba_record" />
+|-
+| {{dts|1997|Jun|15|format=md}}
+| Turf 1200 m (Good)
+| Baden-Baden Cup
+| Open
+| [[Fukushima Racecourse|Fukushima]]
+| 4.4 (1st)
+| 15
+| 5th
+| 1:07.8
+| 0.3
+| Shadow Creek
+| Koichi Tsunoda
+|<ref name="netkeiba_record" />
+|-
+| {{dts|1997|Sep|28|format=md}}
+| Turf 1400 m (Good)
+| [[Centaur Stakes]]
+| GIII
+| [[Hanshin Racecourse|Hanshin]]
+| 4.0 (1st)
+| 14
+| 13th
+| 1:22.2
+| 1.2
+| Osumi Tycoon
+| Koichi Tsunoda
+|<ref name="netkeiba_record" />
+|-
+| {{dts|1997|Oct|25|format=md}}
+| Turf 1400 m (Good)
+| Swan Stakes
+| GII
+| Kyoto
+| 25.0 (10th)
+| 16
+| 11th
+| 1:22.2
+| 1.5
+| [[Taiki Shuttle]]
+| Koichi Tsunoda
+|<ref name="netkeiba_record" />
+|-
+| {{dts|1997|Nov|16|format=md}}
+| Turf 1600 m (Good)
+| Mile Championship
+| GI
+| Kyoto
+| 98.1 (16th)
+| 18
+| 14th
+| 1:35.9
+| 2.6
+| Taiki Shuttle
+| Koichi Tsunoda
+|<ref name="netkeiba_record" />
+|-
+| {{dts|1997|Nov|22|format=md}}
+| Turf 1200 m (Good)
+| [[CBC Sho]]
+| GII
+| Chukyo
+| 34.3 (7th)
+| 15
+| 7th
+| 1:09.5
+| 1.6
+| Sugino Hayakaze
+| Koichi Tsunoda
+|<ref name="netkeiba_record" />
+|-
+| {{dts|1997|Dec|14|format=md}}
+| Turf 1200 m (Good)
+| Sprinters Stakes
+| GI
+| Nakayama
+| 53.9 (10th)
+| 16
+| 9th
+| 1:09.4
+| 1.6
+| Taiki Shuttle
+| Eiji Nakadate
+|<ref name="netkeiba_record" />
+|}
+*''Note: "R" in the Time column indicates a course record.''
+
+==In popular culture==
+An [[Moe anthropomorphism|anthropomorphized]] version of Hishi Akebono appears as a character in the Japanese multimedia franchise ''[[Umamusume: Pretty Derby]]'', voiced by [[Rei Matsuzaki]].<ref>{{Cite web |title=ヤエノムテキ｜ウマ娘 プリティーダービー 公式ポータルサイト｜Cygames |url=https://umamusume.jp/character/hishiakebono|access-date=15 October 2026|website=ウマ娘 プリティーダービー 公式ポータルサイト|language=ja}}</ref> She is depicted as a jovial, magnanimous girl with an incredible talent for [[cooking]] as well as a strong sense of justice. She holds the distinction of being the largest playable trainee in the game at 180 centimeters tall, reflecting Hishi Akebono's real-life reputation as a powerful, heavy-framed sprinter who excelled despite carrying significant weight. Similar to her real-life counterpart, she is the roommate and rival of [[Biko Pegasus]], and is often depicted enjoying large meals in reference to her real-life counterpart's substantial physique.<ref name="umamusume"/>
+
+==Pedigree==
+{{Pedigree
+|name=Hishi Akebono (USA)
+|birth=1992
+|colour=Black horse
+|f=[[Woodman (horse)|Woodman]]<br>1983
+|m=Mysteries<br>1986
+|ff=[[Mr. Prospector]]<br>1970
+|fm=Playmate<br>1975
+|mf=[[Seattle Slew]]<br>1974
+|mm=Phydilla<br>1978
+|fff=[[Raise a Native]]
+|ffm=[[Gold Digger (horse)|Gold Digger]]
+|fmf=[[Buckpasser]]
+|fmm=Intriguing
+|mff=Bold Reasoning
+|mfm=My Charmer
+|mmf=[[Lyphard]]
+|mmm=Godzilla
+|ffff=[[Native Dancer]]
+|fffm=Raise You
+|ffmf=[[Nashua (horse)|Nashua]]
+|ffmm=Sequence
+|fmff=[[Tom Fool]]
+|fmfm=[[Busanda]]
+|fmmf=[[Swaps (horse)|Swaps]]
+|fmmm=Glamour
+|mfff=[[Boldnesian]]
+|mffm=Reason to Earn
+|mfmf=Poker
+|mfmm=Fair Charmer
+|mmff=[[Northern Dancer]]
+|mmfm=Goofed
+|mmmf=Gyr
+|mmmm=Gently
+}}
+
+==See also==
+* [[Thoroughbred racing in Japan]]
+* [[Sprinters Stakes]]
+* [[Agnes World]]
+
+==References==
+{{notelist}}
+{{reflist|refs=
+<ref name="netkeiba_record">{{cite web |title=Hishi Akebono - Full Race Record (30 Starts) |url=https://en.netkeiba.com/db/horse/result/1992110167/ |website=netkeiba |access-date=22 June 2026}}</ref>
+<ref name="jbis_profile">{{cite web |title=ヒシアケボノ(USA) - Profile & Race Record |url=https://www.jbis.or.jp/horse/0000262992/ |website=JBIS Search |publisher=Japan Bloodhorse Breeders' Association |access-date=22 June 2026 |language=ja}}</ref>
+<ref name="jbis_pedigree">{{cite web |title=ヒシアケボノ(USA) - Five-generation Pedigree Table |url=https://www.jbis.or.jp/horse/0000262992/pedigree/ |website=JBIS Search |publisher=Japan Bloodhorse Breeders' Association |access-date=22 June 2026 |language=ja}}</ref>
+<ref name="umajin">{{cite web |title=名スプリンター・ヒシアケボノが死去 |url=http://uma-jin.net/pc/news/umajin_news_detail.do?und_id=2957&page=327 |website=UMAJIN News |date=20 November 2008 |access-date=22 June 2026 |language=ja}}</ref>
+<ref name="jra_death">{{cite web |title=ヒシアケボノ号の死亡について |url=http://www.jra.go.jp/news/200811/111906.html |website=Japan Racing Association |date=19 November 2008 |access-date=22 June 2026 |archive-url=https://web.archive.org/web/20090213045147/http://www.jra.go.jp/news/200811/111906.html |archive-date=13 February 2009 |language=ja}}</ref>
+<ref name="umamusume">{{cite web |title=Hishi Akebono Character Profile |url=https://umamusume.jp/character/hishi_akebono |website=Umamusume: Pretty Derby Official Site |publisher=Cygames |access-date=22 June 2026 |language=ja}}</ref>
+}}
+
+{{Sprinters Stakes winners}}
+
+[[Category:1992 racehorse births]]
+[[Category:2008 racehorse deaths]]
+[[Category:American racehorses]]
+[[Category:Racehorses bred in the United States]]
+[[Category:Racehorses trained in Japan]]
+[[Category:Thoroughbred family 6-b]]
+[[Category:Sprinters Stakes winners]]

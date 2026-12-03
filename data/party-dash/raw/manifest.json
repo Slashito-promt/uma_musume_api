@@ -1,0 +1,26 @@
+{
+  "generatedAt": "2026-11-23T21:19:03.975Z",
+  "tool": "api/tools/sync-partydash.mjs",
+  "paginas": {
+    "wikipedia-main": {
+      "id": "wikipedia-main",
+      "lang": "en",
+      "title": "Umamusume: Pretty Derby",
+      "revid": 1386769171,
+      "fetchedAt": "2026-11-23T21:19:05.563Z",
+      "url": "https://en.wikipedia.org/wiki/Umamusume%3A%20Pretty%20Derby",
+      "oldidUrl": "https://en.wikipedia.org/w/index.php?oldid=1386769171",
+      "bytes": 154556
+    },
+    "wikipedia-characters": {
+      "id": "wikipedia-characters",
+      "lang": "en",
+      "title": "List of Umamusume: Pretty Derby characters",
+      "revid": 1385890173,
+      "fetchedAt": "2026-11-23T21:19:06.203Z",
+      "url": "https://en.wikipedia.org/wiki/List%20of%20Umamusume%3A%20Pretty%20Derby%20characters",
+      "oldidUrl": "https://en.wikipedia.org/w/index.php?oldid=1385890173",
+      "bytes": 78270
+    }
+  }
+}

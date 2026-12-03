@@ -1,0 +1,336 @@
+{{Short description|Japanese-bred Thoroughbred racehorse}}{{Expand japanese|date=December 2023}}{{Infobox racehorse
+| horsename = Kitasan Black <br> キタサンブラック
+| image_name = Kitasan-Black IMG 7729r R 20151025.JPG
+| caption = Kitasan Black during the 2015 [[Kikuka-shō|Kikuka Shō]].
+| breed = [[Thoroughbred]]
+| sire = [[:ja:ブラックタイド|Black Tide]] ({{abbreviation|JPN|Japan}})<ref name="jbis">{{cite web|url=https://www.jbis.jp/horse/0001155349/|title=Kitasan Black(JPN) |website=JBIS (Japan Bloodstock Information System) |accessdate=2024-03-12}}</ref>
+| grandsire = [[Sunday Silence]] ({{abbreviation|USA|United States}})<ref name="jbis"/>
+| dam = Sugar Heart ({{abbreviation|JPN|Japan}})<ref name="jbis"/>
+| damsire = [[Sakura Bakushin O]] ({{abbreviation|JPN|Japan}})<ref name="jbis"/>
+| sex = [[Stallion]]<ref name="jbis"/>
+| foaled = {{birth date and age|2012|3|10}}<ref name="jbis"/>
+| country = [[Japan]]<ref name="jbis"/>
+| colour = [[Bay (horse)|Bay]]<ref name="jbis"/>
+| breeder = Yanagawa Bokujo<ref name="jbis"/>
+| owner = [[Saburo Kitajima|Ōno Shōji]]<ref name="jbis"/>
+| trainer = Hisashi Shimizu<ref name="jbis"/>
+| jockey = {{ubl|Hiroshi Kitamura|[[Yutaka Take]]}}<ref name="nk"/>
+| record = 20: 12-2-4<ref name="jbis"/>
+| earnings = {{currency|1,876,843,000|jpy}}<ref name="jbis"/>
+| race = [[Spring Stakes (Japan)|Spring Stakes]] (2015)<br>[[St Lite Kinen]] (2015)<br>[[Tenno Sho (Spring)]] (2016, 2017)<br>[[Kyoto Daishoten]] (2016)<br>[[Japan Cup]] (2016)<br>[[Osaka Hai]] (2017)<br>[[Tenno Sho (Autumn)]] (2017)<br>[[Arima Kinen]] (2017)<br>'''[[Japanese Classic Races|Japanese Classic Race]] wins:'''<br>[[Kikuka Sho]] (2015)
+|awards= [[Japanese Horse of the Year]] (2016, 2017)<br>[[JRA Award for Best Older Male Horse]] (2016, 2017)
+|honours = [[Japan Racing Association Hall of Fame]] (2020)<ref>{{cite web|url=https://www.jra.go.jp/gallery/dendo/horse34.html|title=2020 JRA Hall of Fame: Kitasan Black|publisher=JRA |date= |accessdate=}}</ref>
+|updated= 
+|racing_colours=[[File:Owner Ohno Shoji.svg|48px]]}}
+
+{{Nihongo|'''Kitasan Black'''|キタサンブラック|4=foaled 10 March 2012|Kitasan Burakku|lead=t}} is a retired Japanese [[Thoroughbred]] [[Horse racing|racehorse]] and active [[Sire (horse)|sire]]. In a three-year track career he won twelve of his twenty races, including seven [[Graded stakes race|Grade 1 events]], won four [[JRA Award]]s, and set the record for prize money won in Japan. He was a stayer who has produced most of his best performances over distances of 2400 metres or further. Unraced as a juvenile in 2014 he proved himself one of the best colts of his generation in Japan in the following year with wins in the [[Spring Stakes (Japan)|Spring Stakes]], [[St Lite Kinen]] and [[Kikuka Sho]] as well as third-place finishes in the [[Satsuki Sho]] and the [[Arima Kinen]]. He continued his good form in the first half of 2016 with a win in the spring edition of the [[Tenno Sho]] and a close third in the [[Takarazuka Kinen]]. He returned to the track in autumn to win the [[Kyoto Daishoten]] and the [[Japan Cup]]. His performances in 2016 saw him being voted [[Japanese Horse of the Year]]. In the following year he added four more G1 wins and was again named Horse of the Year.
+
+==Background==
+Kitasan Black is a bay horse with a narrow white [[blaze (horse marking)|blaze]] bred in Japan by the [[Hokkaido]]-based Yanagawa Bokujo. During his track career, he has been owned by Ōno Shōji, a company owned by the popular singer [[Saburo Kitajima]]. He has been trained for all of his races by Hisashi Shimizu. Kitasan Black is a large Thoroughbred who had weighed up to 540&nbsp;kg in his racing career.
+
+Kitasan Black is from the third crop of foals sired by Black Tide, who was a full-brother to [[Deep Impact (horse)|Deep Impact]]. Black Tide was a high-class performer in his own right, winning the Spring Stakes in 2004<ref>{{cite web|url=http://www.jbis.jp/horse/0000722797/|title=Black Tide (JPN) race record|first=|publisher=Japan Bloodhorse Breeders'Association}}</ref> before his career was severely disrupted by an injury sustained in the Satsuki Sho.<ref>{{cite web|url=https://www.theaustralian.com.au/sport/turf-thoroughbreds/kitasan-black-leads-japan-cup-all-the-way-to-a-pop-star-welcome/news-story/7922f41595eb0af11c7d6bcd674b9b39|title=Kitasan Black leads Japan Cup all the way to a pop star welcome|date=28 November 2016|author=Tony Arrold|url-access=subscription|work=[[The Australian]]}}</ref> His dam Sugar Heart was an unraced daughter of the [[JRA Award for Best Sprinter or Miler|Japanese Champion Sprinter]] [[Sakura Bakushin O]]. Her dam Otome Gokoro was a half-sister to Cee's Tizzy, the sire of [[Tiznow]], who became in 2001 the only horse to win the [[Breeders' Cup Classic]] twice.<ref name="tbl">{{cite web|url=http://www.bloodlines.net/TB/Families/Family9g.htm|title=Young Melbourne Mare – Family 9-g|publisher=Thoroughbred Bloodlines|access-date=2016-11-30|archive-date=2016-07-12|archive-url=https://web.archive.org/web/20160712130600/http://www.bloodlines.net/TB/Families/Family9g.htm|url-status=dead}}</ref><ref name="bh1"/>
+
+==Racing career==
+
+===2015: three-year-old season===
+Kitasan Black began his track career in a contest for unraced three-year-olds over 1800 metres at [[Tokyo Racecourse]] on 31 January 2015 and won by a [[Horse length|length]] from Mikki Joy and fourteen others. Three weeks later he followed up with a victory in a minor race over 2000 metres at the same track beating Tosen Rasen by about three lengths. The colt was then stepped up to [[Graded stakes race|Grade II]] level for the Spring Stakes (a trial for the [[Satsuki Sho]]) over 1800 metres at [[Nakayama Racecourse]] on 22 March. He started at odds of [[Fractional odds|11.3/1]] against eleven opponents including [[Danon Platina]], who had been named [[JRA Award for Best Two-Year-Old Colt|Japanese champion two-year-old colt]] after winning the [[Asahi Hai Futurity Stakes]] and [[Real Steel (horse)|Real Steel]] who had defeated [[Duramente]] in the Grade III Tokinominoru Kinen. Ridden as in most of his races that year by Hiroshi Kitamura he won by a neck from Real Steel, with Danon Platina three quarters of a length back in third place.<ref>{{cite web|url=https://www.racingpost.com/results/514/nakayama/2015-03-22/622015|title=Spring Stakes result |date=22 March 2015|publisher=Racing Post}}</ref> In the Satsuki Sho over 2000 metres at the same track on 19 April he started the 8.7/1 fourth choice in the fifteen runner field and finished third behind Duramente and Real Steel with the favoured [[Satono Crown]] (winner of the [[Yayoi Sho]]) in sixth place. Following the race his trainer Hisashi Shimizu explained "our horse gave it everything he had and I thought he turned in a good performance. He doesn’t give in easily".<ref>{{cite web|url=http://japanracing.jp/_news2015/150529-03.html|title=Tokyo Yushun – comments from runners' connections|date=29 May 2015|publisher=Horse Racing in Japan}}</ref> On 31 May at Tokyo Racecourse the colt contested the 82nd running of the [[Tokyo Yushun]] over 2400 metres but after racing in second place he dropped away quickly in the last 300 metres and finished fourteenth of the eighteen runners behind Duramente.
+[[File:KyotoRacecourse Hall.jpg|thumb|right|250px|Kyoto Racecourse, where the Kikuka Sho is held]]
+After a break of almost four months, Kitasan Black returned on 21 September for the Grade II St Lite Kinen (a trial race for the [[Kikuka Sho]]) over 2200 metres. He started at odds of 11.5/1 in a field headed by Satono Rasen who had finished second in the Tokyo Yushun, with the other fancied contenders including the Grade III winners Bright Emblem and Beruf. In a closely contested finish, he won by three quarters of a length and a head from the outsiders Musee Alien and Jun Tsubasa.<ref>{{cite web|url=https://www.racingpost.com/results/514/nakayama/2015-09-21/635648|title=St Lite Kinen |date=21 September 2015|publisher=Racing Post}}</ref> On 25 October Kitasan Black was partnered by Kitamura when he started at odds of 12.4/1 in an eighteen-runner field for the Kikuka Sho over 3000 metres at [[Kyoto Racecourse]]. The favourite was Lia Fail, the winner of the Grade II [[Kobe Shimbun Hai]], whilst the other runners included Real Steel, Satono Rasen, Beruf, Bright Emblem, Musee Alien and Jun Tsubasa. After racing in fifth place on the inside, Kitasan Black took the lead early in the [[straight (racing)|straight]] and held off the late challenge of Real Steel by a neck with Lia Fail half a length back in third.<ref>{{cite web|url=https://www.racingpost.com/results/504/kyoto/2015-10-25/637987|title=Kikuka Sho result |date=25 October 2015|publisher=Racing Post}}</ref> After the race Shimizu, who was recording his first Grade I win as a trainer, commented "There were concerns over his aptitude for long distances but I wanted to prove that this was wrong, as his form and movements showed that he is suited to long distances. There were horses chasing us on the outside after we took command so I just hoped that he will hold on until the wire."<ref name="bh1">{{cite web|url=http://www.bloodhorse.com/horse-racing/articles/198747/kitasan-black-game-kikuka-sho-winner|title=Kitasan Black Game Kikuka Sho Winner|author=Myra Lewyn|date=25 October 2015|work=[[The Blood-Horse]]}}</ref> Owner Saburo Kitajima celebrated by serenading the crowd with a rendition of his hit song "Matsurida (It's Festival Time)".<ref>{{cite web|url=http://japanracing.jp/_news2015/151025.html|title=Fifth Favorite Kitasan Black Captures First G1 Title in This Year's Kikuka Sho|date=25 October 2015|publisher=Horse Racing in Japan}}</ref>
+
+On his final appearance of 2015, Kitasan Black was matched against older opponents for the first time when he was one of sixteen horses invited by public vote to contest the [[Arima Kinen]] over 2500 metres at Nakayama on 27 December. Ridden by [[Norihiro Yokoyama]] he finished third behind the four-year-olds [[Gold Actor]] and [[Sounds of Earth (horse)|Sounds of Earth]], beaten a length by the winner with [[Gold Ship]], [[Lovely Day (horse)|Lovely Day]], [[Marialite (horse)|Marialite]], and [[One and Only (horse)|One and Only]] (2014 Tokyo Yushun) among the beaten runners.
+
+===2016: four-year-old season===
+[[File:Saburo Kitajima IMG 7790r R 20151025.JPG|thumb|right|200px|Kitasan Black's owner Saburo Kitajima]]
+In 2016, the veteran [[Yutaka Take]] took over as Kitasan Black's regular jockey. The colt began his four-year-old campaign in a strong renewal of the Grade II [[Osaka Hai]] over 2000 metres at [[Hanshin Racecourse]] on 3 April. He led from the start and looked likely to win before being caught in the final strides and beaten a neck into second place by Ambitious (who was carrying 2&nbsp;kg less)<ref>{{cite web|url=http://japanracing.jp/_news2016/160426-02.html|title=Tenno Sho (Spring) (G1) – Preview|date=26 April 2016|publisher=Horse Racing in Japan}}</ref> with the next four places being filled by [[Shonan Pandora]], Lovely Day, [[Isla Bonita]] (2014 Satsuki Sho) and Nuovo Record ([[Yushun Himba]]).
+
+On May 1st, Kitasan Black moved back up in distance for the spring edition of the Grade I Tenno Sho over 3200 metres at Kyoto and started second favourite behind Gold Actor. The other sixteen runners included [[Cheval Grand]] ([[Hanshin Daishoten]]), Fame Game (runner-up in the 2015 race), Albert ([[Stayers Stakes]]), Sounds of Earth and [[Toho Jackal]] (2014 Kikuka Sho). Kitasan Black disputed the lead from the start and held on to win by a nose from the 98/1 outsider Curren Mirotic after a "nail-biting duel"<ref name="nbd"/> over the last 150 metres.<ref>{{cite web|url=https://www.racingpost.com/results/504/kyoto/2016-05-01/650279|title=Tenno Sho result|date=1 May 2016|publisher=Racing Post}}</ref> Take, who was winning the race for the seventh time said "I was intending to settle him in a good position after the start. He ran an ideal race, he responded beautifully. He's not the type with an enormous burst of speed, so we made an early bid. It was so close but I’m glad he never gave up and stretched the way he did".<ref name="nbd">{{cite web|url=http://japanracing.jp/_news2016/160501.html|title=Kitasan Black Captures Tenno Sho (Spring) Title in Nail-Biting Duel|date=1 May 2016|publisher=Horse Racing in Japan}}</ref> On his next start, the colt was one of seventeen horses invited to contest the Grade I [[Takarazuka Kinen]] over 2200 metres at Hanshin on 26 June. In another close finish, he took third place, beaten a neck and a nose by Marialite and the odds-on favourite Duramente after leading until the final strides.
+
+On October 10th, Kitasan Black returned from a three and a half month absence for the Grade II Kyoto Daishoten and started 4/5 favourite against eight opponents, headed by Lovely Day and Sounds of Earth. After racing in second place, he took the lead in the straight and won the race by a neck from the outsider Admire Deus with Lovely Day and Sounds of Earth in third and fourth.<ref>{{cite web|url=https://www.racingpost.com/results/504/kyoto/2016-10-10/660917|title=Kyoto Daishoten result |date=10 October 2016|publisher=Racing Post}}</ref> The 36th running of the Japan Cup over 2400 metres at Tokyo on 27 November attracted a field of seventeen runners and Kitasan Black was made the 2.8/1 favourite. Before the race Take said "I’m not cooking up any special strategies... I’m going to do my best to answer the fans’ expectations as a representative of Japan".<ref>{{cite web|url=http://japanracing.jp/_news2016/161124-03.html|title=Japan Cup (G1) – comments from five Japanese runners' connections|date=24 November 2016|publisher=Horse Racing in Japan}}</ref> The overseas contingent comprised Nightflower ([[Preis von Europa]]) and Iquitos ([[Grosser Preis von Baden]]) from Germany and Erupt ([[Grand Prix de Paris]], [[Canadian International Stakes]]) from France. The leading Japanese contenders included Real Steel (who had won the [[Dubai Turf]] in March), Gold Actor, [[Dee Majesty]] (Satsuki Sho), Sounds of Earth, Cheval Grand and the filly Rouge Buck. Kitasan Black led from the start, established a clear lead entering the straight and stayed on strongly in the closing stages to win by two and a half lengths from Sounds of Earth.<ref>{{cite web|url=https://www.racingpost.com/results/315/tokyo/2016-11-27/664571|title=Japan Cup result |date=27 November 2016|publisher=Racing Post}}</ref> Take, who was winning the race for a record fourth time described the winner as "perhaps the strongest [horse] I've ever experienced".<ref>{{cite web|url=http://www.bloodhorse.com/horse-racing/articles/218001/kitasan-black-leads-local-sweep-in-japan-cup|title=Kitasan Black Leads Local Sweep in Japan Cup|author=Bob Kieckhofer|date=27 November 2016|work=The Blood-Horse}}</ref> Shimizu indicated that the horse would end his season in the Arima Kinen before being campaigned internationally in 2017 saying "He did everything we asked him to do in the workouts so I was confident of his form. The jockey unleashed him at just the right time. You can’t help but consider [[Dubai Sheema Classic|Dubai]] and the [[Prix de l'Arc de Triomphe|Arc]] as they are natural fits for him".<ref>{{cite web|url=http://www.japantimes.co.jp/sports/2016/11/27/more-sports/horse-racing/kitasan-black-romps-victory-japan-cup/|title=Kitasan Black romps to victory in Japan Cup|date=27 November 2016|work=[[Japan Times]]}}</ref>
+
+For his final run of the year, Kitasan Black was again aimed at the Arima Kinen and in the poll to determine the final line up, he topped the voting with over 130,000 votes.<ref>{{cite web|url=http://japanracing.jp/_news2016/161220-02.html|title=Arima Kinen (The Grand Prix) (G1) – Preview|date=20 December 2016|publisher=Horse Racing in Japan}}</ref> In the race he was ridden by Yutaka Take and started the 2.7/1 second choice in the betting behind the three-year-old [[Satono Diamond]] in a field of sixteen. Breaking quickly from an inside draw, Kitasan Black settled in second place behind the outsider Maltese Apogee before moving into the lead entering the straight. He turned back a sustained challenge from Gold Actor but was caught in the final strides and beaten a neck by Satono Diamond.
+
+===2017: five-year-old season===
+[[File:Yutaka Take 2012.jpg|thumb|right|200px|Yutaka Take, who rode Kitasan Black in 2016 and 2017]]
+On April 2nd, Kitasan Black began his five-year-old campaign in the Osaka Hai, which had been elevated to Grade I level for the first time and started the 2.4/1 favourite against thirteen opponents headed by [[Makahiki (horse)|Makahiki]] and Satono Crown. After racing in third place he moved into the lead in the straight and won by three quarters of a length from Staphanos with Yamakatsu Ace half a length away in third. After the race Take said "I felt his strength had increased so I had all the confidence I needed. The race developed just the way I thought it would. Since he was responding so well, I decided to launch an early bid today, earlier than I would do in other cases."<ref>{{cite web|url=https://www.racingpost.com/news/kitasan-black-banks-place-in-irish-champion-field/280545|title=Arc hope Kitasan Black earns Irish option in Osaka|date=2 April 2017|work=[[Racing Post]]|author=David Baxter}}</ref> Four weeks later the horse attempted to repeat his 2016 victory in the Tenno Sho and started the 2.2/1 favourite against eighteen opponents headed by Satono Diamond. After racing in second place behind the outsider Yamakatsu Raiden he took the lead entering the straight, opened up a clear advantage and stayed on in the closing stages to win by one and a half lengths. Cheval Grand took second ahead of Satono Diamond and Admire Deus. The winning time of 3:12.5 broke the record for the race, which had been set by [[Deep Impact (horse)|Deep Impact]] in 2006. Take commented, "It was a really tough race, the pace never slowed down. Although the horse had little left, he showed amazing stamina and tenacity up to the end which only he can do. I never thought Deep Impact's record would ever be broken. This horse is just so much stronger than he was a year ago".<ref>{{cite web|url=http://www.bloodhorse.com/horse-racing/articles/221308/kitasan-black-dominates-tenno-shof|title=Kitasan Black Dominates Tenno Sho|author=Bob Kieckhefer|date=30 April 2017|work=[[The Blood-Horse]]}}</ref>
+
+In June Kitasan Black ran for the second time in the Takarazuka Kinen and started favourite against ten opponents. After tracking the leader Cheval Grand he was unable to quicken in the straight and finished eighth behind [[Satono Crown]].{{Contradictory inline|reason=According to the Race record table (Jun 25) he finished 9th in Takarazuka Kinen|date=November 2026}} Take was unable to explain the performance, saying "It didn't rain much so it didn't have much influence on the ground. He was in good form and there was no disadvantage either. He just didn't respond as he usually does. To be honest, I really don't know why".<ref>{{cite web|url=http://japanracing.jp/_news2017/170625.html|title=Third-Pick Satono Crown Claims His First G1 Title in Japan in Takarazuka Kinen|date=25 June 2017|website=Horse Racing in Japan}}</ref> Hisashi Shimizu later suggested that the horse might still have been feeling the effects of his run in the Tenno Sho.<ref>{{cite web|url=http://japanracing.jp/_news2017/171027-03.html|title=Tenno Sho (Autumn)(G1) – Comments from runners' connections|date=27 October 2017|website=Horse Racing in Japan}}</ref>
+
+In autumn of 2017, Kitasan Black was sent directly to the Tenno Sho on 29 October without a prep race. Before the race, it was made clear that the horse would retire at the end of the season and would have only two further races: the Japan Cup and the Arima Kinen.<ref>{{cite web|url=https://www.bloodhorse.com/horse-racing/articles/224293/kitasan-black-faces-tough-field-in-tenno-sho-autumn|title=Kitasan Black Faces Tough Field in Tenno Sho (Autumn)|date=24 October 2017|author=Bob Kieckhefer|work=The Blood-Horse}}</ref> His bid to take the prize for a record third time was opposed by seventeen rivals including Satono Crown, Real Steel, Makahiki and the three-year-old filly [[Soul Stirring]] (Yushun Himba). On top of this, the race was held in particularly terrible conditions, as a [[typhoon]] was close to Tokyo Racecourse at the time.<ref name=":0" /><ref>{{Cite web |last=Isao |first=Takaoka |date=2017-10-27 |script-title=ja:【天皇賞・秋】キタサンブラックが極悪馬場でも最強ぶり見せつける/トレセン発秘話 |url=https://news.netkeiba.com/?pid=news_view&no=128158 |access-date=2023-12-16 |website=netkeiba.com |language=ja}}</ref> Starting the 2/1 favourite, Kitasan Black made an unusually slow start but recovered and moved up to join the leaders approaching the final turn. He took the lead early in the straight and held off a sustained challenge from Satono Crown to win by a neck. Take said "He was a bit too eager today and missed his break... He responded beautifully in the stretch and before we knew it, we were at the front. He weakened a little during the long drive but held on well".<ref name=":0">{{cite web|url=http://japanracing.jp/_news2017/171029.html|title=Kitasan Black Captures Tenno Sho Double in Same Year|date=29 October 2017|website=Horse Racing in Japan}}</ref> On 26 November the horse started favourite as he attempted to repeat his 2016 success in the Japan Cup. He took the lead soon after the start and maintained his advantage into the straight but was overtaken in the closing stages and finished third behind Cheval Grand and the three-year-old [[Rey de Oro]].
+
+On his farewell appearance at Nakayama on 24 December Kitasan Black made his third attempt to win the Arima Kinen and started favourite in a sixteen-runner field, with the best fancied of his opponents being Satono Crown, Cheval Grand and the improving three-year-old [[Suave Richard]]. After taking the lead from the start he broke clear of his rivals in the straight and recorded a "comfortable" length and a half victory from the mare Queens Ring, with Cheval Grand and Suave Richard close behind in third and fourth. The first prize money took his lifetime earnings to 1,876,843,000 yen, breaking the Japanese record held since 2001 by [[T. M. Opera O]].<ref name="ret">{{cite web|url=http://japanracing.jp/_news2017/171224.html|title=Kitasan Black Retires with Seventh G1 Win in the Arima Kinen|date=24 December 2017|website=Horse Racing in Japan}}</ref> Take commented "I’m so happy. I wanted to meet the fans' expectations, so I wanted to win no matter what. It was an honor to meet such a fine horse, and I had a great time as a jockey," while Shimizu said "All the races are good memories whether he won or lost".<ref>{{cite web|url=https://www.japantimes.co.jp/sports/2017/12/24/more-sports/horse-racing/kitasan-black-ends-distinguished-career-arima-kinen-victory/|title=Kitasan Black ends distinguished career with Arima Kinen victory|date=24 December 2017|work=Japan Times Online}}</ref>
+
+==Assessment and awards==
+In the [[JRA Award]]s for 2015 Kitasan Black finished runner-up to Duramente in the voting for the [[JRA Award for Best Three-Year-Old Colt]] and fourth in the poll to determine the [[Japanese Horse of the Year]].<ref>{{cite web|url=http://japanracing.jp/_news2016/160108.html|title=2016.01.08 Winners of the 2015 JRA Awards announced|date=8 January 2016|publisher=Horse Racing in Japan}}</ref> In the [[2015 World's Best Racehorse Rankings]] he was given a rating of 117 making him the 97th best racehorse in the world and the fourth best three-year-old in the world over extended distances.<ref>{{cite web|url=http://www.horseracingintfed.com/resources/WTRRankings/2015_LWBRRa.asp |title=The 2015 World Thoroughbred Rankings |publisher=International Federation of Horse Racing Authorities |date= |accessdate=2016-01-19}}</ref>
+
+In the [[JRA Award]]s for 2016 Kitasan Black was named Japanese Horse of the Year taking 134 of the 291 votes ahead of [[Maurice (horse)|Maurice]] (90 votes) and Satono Diamond (66). He also topped the poll for [[JRA Award for Best Older Male Horse|Best Older male]] beating Maurice by 201 votes to 90.<ref>{{cite web|url=http://japanracing.jp/_news2017/170111.html|title=Winners of the 2016 JRA Awards announced|date=11 January 2017|publisher=Horse Racing in Japan}}</ref> In the [[2016 World's Best Racehorse Rankings|2016 edition]] of the World's Best Racehorse Rankings Kitasan Black was given a rating of 123, making him the 12th best racehorse in the world.<ref>{{cite web|url=http://www.horseracingintfed.com/resources/WTRRankings/2016_LWBRR_xZy.asp |title=The 2016 World Thoroughbred Rankings |publisher=International Federation of Horse Racing Authorities |date= |accessdate=2016-01-19}}</ref>
+
+The 2017 JRA Award saw Kitasan Black taking the Japanese Horse of the Year for the second time, as he won 287 of the 290 votes. He was unanimously elected Best Older Male Horse.<ref>{{cite web|url=http://japanracing.jp/_news2018/180110.html|title=Winners of the 2017 JRA Awards announced|date=10 January 2018|website=Horse Racing in Japan}}</ref> In the [[2017 World's Best Racehorse Rankings]], Kitasan Black was given a rating of 124, making him the 9th best racehorse in the world and the best racehorse in Japan.<ref>{{cite web|url=http://www.horseracingintfed.com/resources/WTRRankings/LWBRR.asp?batch=47 |title=The 2017 World Thoroughbred Rankings |publisher=International Federation of Horse Racing Authorities |date= |accessdate=2018-01-23}}</ref>
+
+On 9 June 2020, Kitasan Black was inducted in the [[Japan Racing Association Hall of Fame]].<ref>{{Cite web|url=http://jra.jp/news/202006/060901.html|script-title=ja:2020年度顕彰馬の選定について|publisher= Japan Racing Association|language=Japanese|date=2020-06-09|accessdate=2020-06-09}}</ref>
+
+==Stud career==
+At the end of his racing career, Kitasan Black was retired to become a breeding stallion at the [[Shadai Stallion Station]].<ref name="ret" /> His first year progeny included [[Equinox (horse)|Equinox]], who ranked 1st in the [[2023 World's Best Racehorse Rankings]] with a rating of 135. 
+
+===Notable progeny===
+
+''c = [[colt (horse)|colt]], f = [[filly]], g = [[gelding]]''
+
+'''''bold = G1/Jpn1 stakes'''''
+
+{| class="wikitable sortable"
+|+ Grade One winners
+|- bgcolor="#eeeeee"
+! width="35px" | Foaled
+! width="120px" | Name
+! width="35px" | Sex
+! width="510px" | Major Wins
+|-
+|2019
+|[[Ecoro Duel]]
+|c
+|[[:ja:京都ジャンプステークス|Kyoto Jump Stakes]], '''[[Nakayama Grand Jump]]''' (twice), '''[[Nakayama Daishogai]]'''
+|-
+|2019
+|[[Equinox (horse)|Equinox]]
+|c
+|[[Tokyo Sports Hai Nisai Stakes]], [[Tenno Sho|'''Tenno Sho (Autumn)''']] (twice), '''[[Arima Kinen]]''', '''[[Dubai Sheema Classic]]''', '''[[Takarazuka Kinen]]''', '''[[Japan Cup]]'''
+|-
+|2019
+|[[Wilson Tesoro]]
+|c
+|[[Kakitsubata Kinen]], [[:ja:マーキュリーカップ|Mercury Cup]], [[:ja:白山大賞典|Hakusan Daishoten]], '''[[Japan Breeding Farms' Cup Classic|JBC Classic]]''', '''[[Mile Championship Nambu Hai]]''', '''[[Kashiwa Kinen]]'''
+|-
+|2020
+|[[Sol Oriens]]
+|c
+|[[Keisei Hai]], '''[[Satsuki Shō]]'''
+|-
+|2022
+|[[Croix du Nord]]
+|c
+|Tokyo Sports Hai Nisai Stakes, [[Hopeful Stakes (Japan)|'''Hopeful Stakes''']], '''[[Tōkyō Yūshun]]''', [[Prix du Prince d'Orange]], '''[[Osaka Hai]]''', '''[[Tenno Sho (Spring)]]'''
+|}
+
+{| class="wikitable sortable mw-collapsible mw-collapsed"
+|+ Other winners
+|- bgcolor="#eeeeee"
+! width="35px" | Foaled
+! width="120px" | Name
+! width="35px" | Sex
+! width="510px" | Major Wins
+|-
+|2019
+|[[Gaia Force]]
+|c
+|[[St Lite Kinen]], [[Fuji Stakes]]
+|-
+|2019
+|Odilon
+|c
+|[[Diolite Kinen]]
+|-
+|2020
+|Coconuts Brown
+|f
+|[[Queen Stakes]]
+|-
+|2020
+|Ravel
+|f
+|[[Artemis Stakes]], [[Challenge Cup (horse race)|Challenge Cup]]
+|-
+|2020
+|Skilfing
+|c
+|[[Aoba Sho]]
+|-
+|2020
+|Uncle Black
+|c
+|[[:ja:京都ハイジャンプ|Kyoto High-jump]]
+|-
+|2021
+|Admire Matsuri
+|f
+|[[Fukushima Himba Stakes]]
+|-
+|2021
+|Christmas Parade
+|f
+|[[Shion Stakes]]
+|-
+|2021
+|Ethelfleda
+|f
+|[[Nakayama Himba Stakes]]
+|-
+|2022
+|Ecoro Dinos
+|c
+|[[Kyoto Daishoten]]
+|-
+|2022
+|Piko Chan Black
+|c
+|[[Spring Stakes (Japan)|Spring Stakes]]
+|-
+|2022
+|Satono Carnaval
+|c
+|[[Hakodate Nisai Stakes]]
+|-
+|2023
+|Basse Terre
+|c
+|[[Yayoi Sho]]
+|-
+|2023
+|Black Chalice
+|f
+|[[Fairy Stakes]]
+|-
+|2023
+|Realize Glint
+|c
+|[[:ja:雲取賞|Kumotori Sho]]
+|}
+<gallery>
+File:EcoroDuel-2023-11-11.jpg|Ecoro Duel
+File:Equinox Arima Kinen 2022(IMG3).jpg|Equinox
+File:Wilson Tesoro Hakusan Daishoten 2023(IMG1).jpg|Wilson Tesoro
+File:Sol Oriens 20230416b.jpg|Sol Oriens
+File:クロワデュノール ホープフルステークス優勝時.jpg|Croix du Nord
+</gallery>
+
+== In popular culture ==
+[[File:Comic Market 102 Day 1 Cosplayers (53329344258).jpg|thumb|150px|Cosplayer of Kitasan Black from ''[[Umamusume: Pretty Derby]]''.]]
+An [[Moe anthropomorphism|anthropomorphized]] version of Kitasan Black appears as a character in the Japanese multimedia franchise ''[[Umamusume: Pretty Derby]]'', voiced by [[Hinaki Yano]].<ref>{{Cite web |script-title=ja:キタサンブラック |url=https://umamusume.jp/character/detail/?name=kitasanblack |archive-url=https://web.archive.org/web/20220618024204/https://umamusume.jp/character/detail/?name=kitasanblack |archive-date=2022-06-18 |access-date=2023-12-16 |script-website=ja:ウマ娘 プリティーダービー 公式ポータルサイト |publisher=[[Cygames]] |language=ja}}</ref> She is depicted as an energetic and optimistic girl with an admiration for [[Tokai Teio]], leading her to enroll in Tracen Academy and follow in her footsteps. She has an enthusiasm for strength training and rigorous exercise, which is reflected in her running style being built around her immense stamina and physical durability, allowing her to outlast opponents especially at long-distance races. She also enjoys ''[[enka]]'' performances, festivals, and helping others, and is the childhood friend, roommate, and rival of [[Satono Diamond]]. The third season of the [[Umamusume: Pretty Derby (TV series)|anime]] features Kitasan Black as the main protagonist.<ref>{{Cite web |last=Mateo |first=Alex |date=2023-08-22 |title=Uma Musume Pretty Derby Season 3 Anime Reveals Promo Video, Visual, October 4 Premiere |url=https://www.animenewsnetwork.com/news/2023-08-22/uma-musume-pretty-derby-season-3-anime-reveals-promo-video-visual-october-4-premiere/.201505 |archive-url=https://web.archive.org/web/20231022054327/https://www.animenewsnetwork.com/news/2023-08-22/uma-musume-pretty-derby-season-3-anime-reveals-promo-video-visual-october-4-premiere/.201505 |archive-date=2023-10-22 |access-date=2023-12-16 |website=[[Anime News Network]] |language=en}}</ref>
+
+== Race record ==
+The following form is based on information available on netkeiba.com and JBIS-Search.<ref name="nk">{{cite web |title=Kitasan Black Race Record and Form |url=https://en.netkeiba.com/db/horse/result/2012102013/ |access-date=27 December 2025 |website=netkeiba |publisher=NET DREAMERS, Co., Ltd |language=en}}</ref><ref>{{Cite web |title=Race Records {{!}} Kitasan Black(JPN) |url=https://www.jbis.jp/horse/0001155349/record/ |access-date=2026-01-11 |website=JBIS-Search}}</ref>
+{| class="wikitable sortable" style="text-align:center; width:100%; font-size:90%"
+|- 
+! scope="col" | Date
+! scope="col" | Distance (Condition)
+! scope="col" | Race
+! scope="col" | Class
+! scope="col" | Course
+! scope="col" | Field
+! scope="col" | Odds<br>(Favourite)
+! scope="col" | Finish
+! scope="col" | Time
+! scope="col" | Winning<br/>(Losing)<br/>Margin
+! scope="col" | Jockey
+! scope="col" | Winner<br>(2nd Place)
+! scope="col" | Ref
+|-style="background-color:white"
+| colspan="13" align="left" |'''2015 &ndash; three-year-old season'''
+|-
+| Jan 31 || Turf 1800 m (Good)|| [[maiden race|Three Year Old Debut]] || || [[Tokyo Racecourse|Tokyo]] || 16 || {{0}}7.9 (3rd) || {{color|darkred|1st}}|| 1:52.3 || {{fraction|1|1|4}} [[horse length|lengths]] || Hiroki Goto || (Mikki Joy) || <ref name="Race1">{{cite web |title= 31 JAN 2015 R5 Tokyo Racing Information (JRA) |url=https://en.netkeiba.com/db/race/201505010105/ |work=netkeiba |date=31 January 2015 |access-date=24 January 2026 }}</ref>
+|-
+| Feb 22 || Turf 2000 m (Firm) ||  Three Year Old ||  1 Win || Tokyo || 14 || 48.4 (9th) || {{color|darkred|1st}}|| 2:01.4 || 3 lengths || Hiroshi Kitamura || (Satono Rasen) || <ref name="Race2">{{cite web |title= 22 FEB 2015 R7 Tokyo Racing Information (JRA) |url=https://en.netkeiba.com/db/race/201505010807/ |work=netkeiba |date=22 February 2015 |access-date=24 January 2026 }}</ref>
+|-
+| Mar 22 || Turf 1800 m (Firm) || [[Spring Stakes (Japan)|Spring Stakes]] || GII || [[Nakayama Racecourse|Nakayama]] || 12 || 12.3 (5th) || {{color|darkred|1st}}|| 1:49.1 || neck || Hiroshi Kitamura || ([[Real Steel (horse)|Real Steel]]) || <ref name="Race3">{{cite web |title= Fuji TV Sho Spring Stakes (G2) – 22 MAR 2015 R11 Nakayama Racing Information (JRA) |url=https://en.netkeiba.com/db/race/201506020811/ |work=netkeiba |date=22 March 2015 |access-date=24 January 2026 }}</ref>
+|-
+| Apr 19 || Turf 2000 m (Firm) || [[Satsuki Sho]] || GI || Nakayama || 15 || {{0}}9.7 (4th) || {{color|darkgreen|3rd}}|| 1:58.8 || (4 lengths) || Suguru Hamanaka || [[Duramente]] || <ref name="Race4">{{cite web |title= Satsuki Sho (Japanese 2000 Guineas) (G1) – 19 APR 2015 R11 Nakayama Racing Information (JRA) |url=https://en.netkeiba.com/db/race/201506030811/ |work=netkeiba |date=19 April 2015 |access-date=24 January 2026 }}</ref>
+|-
+| May 31 || Turf 2400 m (Firm) || [[Tokyo Yushun]] || GI || Tokyo || 18 || 20.7 (6th) || 14th || 2:25.5 || (14 lengths) || Hiroshi Kitamura || Duramente || <ref name="Race5">{{cite web |title= Tokyo Yushun (Japanese Derby) (G1) – 31 MAY 2015 R10 Tokyo Racing Information (JRA) |url=https://en.netkeiba.com/db/race/201505021210/ |work=netkeiba |date=31 May 2015 |access-date=24 January 2026 }}</ref>
+|-
+| Sep 21 || Turf 2200 m (Firm) || [[St Lite Kinen]] || GII || Nakayama || 15 || 12.5 (6th) || {{color|darkred|1st}}|| 2:13.8 || {{fraction|3|4}} length || Hiroshi Kitamura || (Musee Alien) || <ref name="Race6">{{cite web |title= Asahi Hai St.Lite Kinen (G2) – 21 SEP 2015 R11 Nakayama Racing Information (JRA) |url=https://en.netkeiba.com/db/race/201506040511/ |work=netkeiba |date=21 September 2015 |access-date=24 January 2026 }}</ref>
+|-
+| Oct 25 || Turf 3000 m (Firm) || [[Kikuka Sho]] || GI || [[Kyoto Racecourse|Kyoto]] || 18 || 13.4 (5th) || {{color|darkred|1st}}|| 3:03.9 || neck || Hiroshi Kitamura || (Real Steel) || <ref name="Race7">{{cite web |title= Kikuka Sho (Japanese St.Leger) (G1) – 25 OCT 2015 R11 Kyoto Racing Information (JRA) |url=https://en.netkeiba.com/db/race/201508040711/ |work=netkeiba |date=25 October 2015 |access-date=24 January 2026 }}</ref>
+|-
+| Dec 27 || Turf 2500 m (Firm) || [[Arima Kinen]] || GI || Nakayama || 16 || {{0}}8.4 (4th) ||  {{color|darkgreen|3rd}}|| 2:33.1 || (1 length) || [[Norihiro Yokoyama]] || [[Gold Actor]] || <ref name="Race8">{{cite web |title= Arima Kinen (The Grand Prix) (G1) – 27 DEC 2015 R10 Nakayama Racing Information (JRA) |url=https://en.netkeiba.com/db/race/201506050810/ |work=netkeiba |date=27 December 2015 |access-date=24 January 2026 }}</ref>
+|-style="background-color:white"
+| colspan="13" align="left" |'''2016 &ndash; four-year-old season'''
+|-
+| Apr 3 || Turf 2000 m (Firm) || [[Sankei Osaka Hai]] || GII || [[Hanshin Racecourse|Hanshin]] || 11 || {{0}}6.2 (5th) || {{color|darkblue|2nd}}|| 1:59.3 || (neck) || [[Yutaka Take]] || Ambitious || <ref name="Race9">{{cite web |title= Sankei Osaka Hai (G2) – 03 APR 2016 R11 Hanshin Racing Information (JRA) |url=https://en.netkeiba.com/db/race/201609020411/ |work=netkeiba |date=3 April 2016 |access-date=24 January 2026 }}</ref>
+|-
+| May 1 || Turf 3200 m (Firm) || [[Tenno Sho (Spring)]] || GI || Kyoto || 18 || {{0}}4.5 (2nd) || {{color|darkred|1st}}|| 3:15.3 || nose || Yutaka Take || (Curren Mirotic) || <ref name="Race10">{{cite web |title= Tenno Sho (Spring) (G1) – 01 MAY 2016 R11 Kyoto Racing Information (JRA) |url=https://en.netkeiba.com/db/race/201608030411/ |work=netkeiba |date=1 May 2016 |access-date=24 January 2026 }}</ref>
+|-
+| Jun 26 || Turf 2200 m (Good) || [[Takarazuka Kinen]] || GI || Hanshin || 17 || {{0}}5.0 (2nd) || {{color|darkgreen|3rd}}|| 2:12.8 || ({{fraction|1|4}} length) || Yutaka Take || [[Marialite (horse)|Marialite]] || <ref name="Race11">{{cite web |title= Takarazuka Kinen (G1) – 26 JUN 2016 R11 Hanshin Racing Information (JRA) |url=https://en.netkeiba.com/db/race/201609030811/ |work=netkeiba |date=26 June 2016 |access-date=24 January 2026 }}</ref>
+|-
+| Oct 10 || Turf 2400 m (Firm) || [[Kyoto Daishoten]] || GII || Kyoto || 10 || {{0}}1.8 (1st) || {{color|darkred|1st}}|| 2:25.5 || neck || Yutaka Take || (Admire Deus) || <ref name="Race12">{{cite web |title= Kyoto Daishoten (G2) – 10 OCT 2016 R11 Kyoto Racing Information (JRA) |url=https://en.netkeiba.com/db/race/201608040311/ |work=netkeiba |date=10 October 2016 |access-date=24 January 2026 }}</ref>
+|-
+| Nov 27 || Turf 2400 m (Firm) || [[Japan Cup]] || GI || Tokyo || 17 || {{0}}3.8 (1st) || {{color|darkred|1st}}|| 2:25.8 || {{fraction|2|1|2}} lengths || Yutaka Take || ([[Sounds of Earth (horse)|Sounds of Earth]]) || <ref name="Race13">{{cite web |title= Japan Cup in association with Longines (G1) – 27 NOV 2016 R11 Tokyo Racing Information (JRA) |url=https://en.netkeiba.com/db/race/201605050811/ |work=netkeiba |date=27 November 2016 |access-date=24 January 2026 }}</ref>
+|-
+| Dec 25 || Turf 2500 m (Firm) || Arima Kinen || GI || Nakayama || 16 || {{0}}2.7 (2nd) || {{color|darkblue|2nd}}|| 2:32.6 || (neck) || Yutaka Take || [[Satono Diamond]] || <ref name="Race14">{{cite web |title= Arima Kinen (The Grand Prix) (G1) – 25 DEC 2016 R10 Nakayama Racing Information (JRA) |url=https://en.netkeiba.com/db/race/201606050910/ |work=netkeiba |date=25 December 2016 |access-date=24 January 2026 }}</ref>
+|-style="background-color:white"
+| colspan="13" align="left" |'''2017 &ndash; five-year-old season'''
+|-
+| Apr 2 || Turf 2000 m (Firm) || [[Osaka Hai]] || GI || Hanshin || 14 || {{0}}2.4 (1st) || {{color|darkred|1st}}|| 1:58.9 || {{fraction|3|4}} length || Yutaka Take || ([[Staphanos]]) || <ref name="Race15">{{cite web |title= Osaka Hai (G1) – 02 APR 2017 R11 Hanshin Racing Information (JRA) |url=https://en.netkeiba.com/db/race/201709020411/|work=netkeiba |date=2 April 2017 |access-date=24 January 2026 }}</ref>
+|-
+| Apr 30 || Turf 3200 m (Firm) || Tenno Sho (Spring) || GI || Kyoto || 17 || {{0}}2.2 (1st) || {{color|darkred|1st}}|| {{color|darkred|R3:12.5}}|| {{fraction|1|1|4}} lengths || Yutaka Take || ([[Cheval Grand]]) || <ref name="Race16">{{cite web |title= Tenno Sho (Spring) (G1) – 30 APR 2017 R11 Kyoto Racing Information (JRA) |url=https://en.netkeiba.com/db/race/201708030411/|work=netkeiba |date=30 April 2017 |access-date=24 January 2026 }}</ref>
+|-
+| Jun 25 || Turf 2200 m (Good) || Takarazuka Kinen || GI || Hanshin || 11 || {{0}}1.4 (1st) || 9th || 2:12.7 || ({{fraction|8|1|4}} lengths) || Yutaka Take || [[Satono Crown]] || <ref name="Race17">{{cite web |title= Takarazuka Kinen (G1) – 25 JUN 2017 R11 Hanshin Racing Information (JRA) |url=https://en.netkeiba.com/db/race/201709030811/|work=netkeiba |date=25 June 2017 |access-date=24 January 2026 }}</ref>
+|-
+| Oct 29 || Turf 2000 m (Heavy) || [[Tenno Sho (Autumn)]] || GI || Tokyo || 18 || {{0}}3.1 (1st) || {{color|darkred|1st}}|| 2:08.3 || neck || Yutaka Take || (Satono Crown) || <ref name="Race18">{{cite web |title= Tenno Sho (Autumn) (G1) – 29 OCT 2017 R11 Tokyo Racing Information (JRA) |url=https://en.netkeiba.com/db/race/201705040911/|work=netkeiba |date=29 October 2017 |access-date=24 January 2026 }}</ref>
+|-
+| Nov 26 || Turf 2400 m (Firm) || Japan Cup || GI || Tokyo || 17 || {{0}}2.1 (1st) || {{color|darkgreen|3rd}}|| 2:23.9 || ({{fraction|1|1|2}} lengths) || Yutaka Take || Cheval Grand || <ref name="Race19">{{cite web |title= Japan Cup in association with Longines (G1) – 26 NOV 2017 R11 Tokyo Racing Information (JRA) |url=https://en.netkeiba.com/db/race/201705050811/|work=netkeiba |date=26 November 2017 |access-date=24 January 2026 }}</ref>
+|-
+| Dec 24 || Turf 2500 m (Firm) || Arima Kinen || GI || Nakayama || 16 || {{0}}1.9 (1st) || {{color|darkred|1st}}|| 2:33.6 || {{fraction|1|1|2}} lengths || Yutaka Take || (Queens Ring) || <ref name="Race20">{{cite web |title= Arima Kinen (The Grand Prix) (G1) – 24 DEC 2017 R11 Nakayama Racing Information (JRA) |url=https://en.netkeiba.com/db/race/201706050811//|work=netkeiba |date=24 December 2017 |access-date=24 January 2026 }}</ref>
+|}
+*{{color|darkred|R}} indicated that it was a record time finish
+
+==Pedigree==
+{{Pedigree
+|name = Kitasan Black (JPN), bay stallion 2012<ref name="jbis"/>
+|inf =
+|f = [[:ja:ブラックタイド|Black Tide]] (JPN)<br />2001
+|m = Sugar Heart (JPN)<br />2005 
+|ff = [[Sunday Silence]] (USA)<br />1986
+|fm = [[Wind in Her Hair]] (IRE)<br />1991
+|mf = [[Sakura Bakushin O]] (JPN)<br />1989
+|mm = Otome Gokoro (JPN)<br />1990
+|fff = [[Halo (horse)|Halo]]
+|ffm = [[Wishing Well (horse)|Wishing Well]]
+|fmf = [[Alzao]]
+|fmm = Burghclere
+|mff = Sakura Yutaka O
+|mfm = Sakura Hagoromo
+|mmf = Judge Angelucci
+|mmm = Tizly
+|ffff = [[Hail to Reason]]
+|fffm = [[Cosmah]]
+|ffmf = Understanding
+|ffmm = Mountain Flower
+|fmff = '''[[Lyphard]]'''
+|fmfm = Lady Rebecca
+|fmmf = [[Busted (horse)|Busted]]
+|fmmm = [[Highclere (horse)|Highclere]]
+|mfff = [[Tesco Boy]]
+|mffm = Angelica
+|mfmf = [[Northern Taste]]
+|mfmm = Clear Amber
+|mmff = [[Honest Pleasure]]
+|mmfm = Victorian Queen
+|mmmf = '''Lyphard'''
+|mmmm = Tizna (Family: 9-g)<ref name="tbl"/>
+}}
+
+*Kitasan Black was [[inbreeding|inbred]] 4 × 4 to Lyphard, meaning that this stallion appears twice in the fourth generation of his pedigree.
+
+==See also==
+* [[List of racehorses]]
+
+== References ==
+{{Reflist|2}}
+
+{{JRA Hall of Fame Horse}}
+{{JRA Horse of the Year}}
+{{Ōsaka Hai winners}}
+{{Spring Tennō Shō winners}}
+{{Kikuka-shō winners}}
+{{Autumn Tennō Shō Winners}}
+{{Japan Cup winners}}
+{{Arima Kinen winners}}
+
+[[Category:2012 racehorse births]]
+[[Category:Racehorses bred in Japan]]
+[[Category:Racehorses trained in Japan]]
+[[Category:Thoroughbred family 9-g]]
+[[Category:Japan Cup winners]]
+[[Category:Japanese Thoroughbred Horse of the Year]]
+[[Category:Kikuka-shō winners]]
+[[Category:Tennō Shō winners]]
+[[Category:Arima Kinen winners]]

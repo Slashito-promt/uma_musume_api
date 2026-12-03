@@ -1,0 +1,413 @@
+{{Short description|Japanese-bred Thoroughbred racehorse}}
+{{Expand Japanese|メジロライアン|date=January 2026}}
+{{Infobox racehorse
+| horsename = Mejiro Ryan<br>メジロライアン
+| image = File:メジロライアン.jpg
+| caption = Mejiro Ryan at [[Hakodate Racecourse]].
+| sire = Amber Shadai
+| grandsire = [[Northern Taste]]
+| dam = Mejiro Chaser
+| damsire = Mejiro Samman
+| sex = [[Stallion]]
+| foaled = {{Birth date|1987|4|11}}<ref name="pedigree">{{cite web |title=Free 5X Pedigrees for Thoroughbreds =Mejiro Ryan (JPN) |url=https://www.equineline.com/Free-5X-Pedigree.cfm/=Mejiro%20Ryan%20(JPN)?page_state=DISPLAY_REPORT&reference_number=1559110&registry=T&horse_name==Mejiro%20Ryan%20(JPN)&dam_name==Mejiro%20Chaser%20(JPN)&foaling_year=1987&include_sire_line=N&include_truenick=Y&sig=D5E80B5079E1E4DDD39F519CD0471C54 |website=www.equineline.com |publisher=The Jockey Club Information Systems, Inc. |access-date=31 December 2025}}</ref><ref name="pedigree2">{{cite web |title=Mejiro Ryan Pedigree {{!}} Horse Profile |url=https://en.netkeiba.com/db/horse/ped/1987105368/ |website=netkeiba |publisher=NET DREAMERS, Co., Ltd |access-date=31 December 2025 |language=en}}</ref>
+| death_date = {{Death date and age|2016|3|17|1987|4|11}}<ref name="death">{{cite web |title=メジロライアンが死ぬ 91年宝塚記念制す |url=https://www.nikkei.com/article/DGXLSSXK40321_X10C16A3000000/ |website=日本経済新聞 |publisher=Nikkei Inc. |access-date=31 December 2025 |language=ja |date=17 March 2016 |trans-title=Mejiro Ryan, winner of the 1991 Takarazuka Kinen, dies}}</ref>
+| country = Japan
+| colour = [[Bay (horse)|Bay]]
+| breeder = Mejiro Stud
+| owner = Mejiro Stud
+| trainer = Shinji Okuhira
+| jockey = [[Norihiro Yokoyama]]
+| record = 19: 7-4-3<ref name="nkrace">{{cite web |title=Mejiro Ryan Race Record and Form {{!}} Horse Profile |url=https://en.netkeiba.com/db/horse/result/1987105368/ |website=netkeiba |publisher=NET DREAMERS, Co., Ltd |access-date=31 December 2025 |language=en}}</ref>
+| earnings = [[Japanese yen|¥]]492,040,400<ref name="profile">{{cite web |title=Mejiro Ryan(JPN) {{!}} JBIS-Search |url=https://www.jbis.jp/horse/0000201489/ |website=www.jbis.jp |publisher=Japan Bloodhorse Breeders' Association |access-date=31 December 2025}}</ref>
+| race = [[Yayoi Sho]] (1990)<br>[[Kyoto Shimbun Hai]] (1990)<br>[[Takarazuka Kinen]] (1991)<br>[[Nikkei Sho]] (1992)
+| awards = 
+| honours = 
+|racing_colours=[[File:Owner Mejiro Farm.svg|48px]]|breed=[[Thoroughbred]]}}
+
+{{nihongo|'''Mejiro Ryan'''|メジロライアン|Mejiro raian|lead=yes|April 11, 1987 – March 17, 2016}} was a Japanese [[Thoroughbred]] [[racehorse]] and [[Horse breeding#Terminology|sire]]. He was a top competitor during his classic year and placed in the podium in each of his Classic Triple Crown races despite not winning any of them. This was the first time this feat had been done since {{Interlanguage link|Umeno Chikara|ja|ウメノチカラ}} in 1964. His biggest win is the 1991 [[Takarazuka Kinen]]. He also won [[Yayoi Sho]] and [[Kyoto Shimbun Hai]] in 1990 and ended his racing career by winning the [[Nikkei Sho]] in 1992.
+
+== Background ==
+Mejiro Ryan was foaled out of Mejiro Chaser, who won three races in 26 starts.<ref>{{cite web |title=Mejiro Chaser(JPN) {{!}} JBIS-Search |url=https://www.jbis.jp/horse/0000097964/ |website=www.jbis.jp |publisher=Japan Bloodhorse Breeders' Association |access-date=1 January 2026}}</ref> He was sired by {{Interlanguage link|Amber Shadai|ja|アンバーシャダイ}}, the winner of [[Arima Kinen]] in 1981 and [[Tenno Sho (Spring)]] in 1983.<ref>{{cite web |title=Amber Shadai(JPN) {{!}} JBIS-Search |url=https://www.jbis.jp/horse/0000098122/ |website=www.jbis.jp |publisher=Japan Bloodhorse Breeders' Association |access-date=1 January 2026}}</ref> Amber Shadai himself was sired by [[Northern Taste]], the [[leading sire in Japan]] for ten years between 1982 until 1992.<ref>{{cite web |last1=Hunter |first1=Avalyn |title=Northern Taste (horse) |url=https://www.americanclassicpedigrees.com/northern-taste-can.html |website=American Classic Pedigrees |access-date=1 January 2026 |language=en |date=25 January 2024}}</ref>
+
+His name was a combination of the crown name "Mejiro" from Mejiro Stud with [[Nolan Ryan]], A baseball hall of famer [[pitcher]] with the most [[strikeouts]] in [[Major League Baseball]] history.<ref>{{cite book |title=Emen |date=1998 |page=48 |language=ja}}</ref>
+
+== Racing career ==
+=== 1989: two-year-old season ===
+Mejiro Ryan made his debut on July 9. The debut happened in a 1200 metres turf race in [[Hakodate Racecourse|Hakodate]]. He struggled in this debut and could not keep running in a straight line despite finishing second.<ref>{{cite book |title=Iguchi |date=2001 |pages=51–52 |language=ja}}</ref><ref name="first race">{{cite web |title=3yo Debut Full Result {{!}} 09 JUL 1989 R3 Hakodate Racing Information (JRA) |url=https://en.netkeiba.com/db/race/198902010203/ |website=netkeiba |publisher=NET DREAMERS, Co., Ltd |access-date=1 January 2026 |language=en}}</ref> His next race also not giving a fruitful return as he finished sixth and was out for the next two months from an injury due to [[Periostitis]].<ref>{{cite book |title=Emen |date=1998 |page=50 |language=ja}}</ref><ref>{{cite web |title=3yo Maiden Full Result {{!}} 22 JUL 1989 R3 Hakodate Racing Information (JRA) |url=https://en.netkeiba.com/db/race/198902010503/ |website=netkeiba |publisher=NET DREAMERS, Co., Ltd |access-date=1 January 2026 |language=en}}</ref> He came back on October 29 in a 1400 metres maiden turf race at [[Kyoto Racecourse|Kyoto]]. Being ridden by [[Norihiro Yokoyama]] this time, his attitude of veering off course did not change which resulted in finishing third.<ref name="yoko">{{cite book |title=Yushun |date=June 2021 |pages=92–97 |language=ja}}</ref>
+
+From this point, Yokoyama became his main jockey. This worked out well for him as he won his next race by staying behind early on and surging late near the end.<ref name="convince">{{cite book |title=Emen |date=2001 |page=52 |language=ja}}</ref> The jockey was switched again in the next race and finished fifth before he went back to Yokoyama for his career's sixth race.<ref>{{cite web |title=競馬データベース {{!}} 競走馬・騎手など情報満載 |url=https://db.netkeiba.com/race/198906050209/ |website=netkeiba |publisher=NET DREAMERS, Co., Ltd |access-date=1 January 2026 |language=ja |trans-title=Chrysanthemum Award}}</ref> With the same strategy as his first win, he got his second career win by overtaking all his competitors in the final straight.<ref>{{cite web |title=競馬データベース {{!}} 競走馬・騎手など情報満載 |url=https://db.netkeiba.com/race/198906050709/ |website=netkeiba |publisher=NET DREAMERS, Co., Ltd |access-date=1 January 2026 |language=ja |trans-title=Hiiragi Award}}</ref> Two wins in six races form managed to convince the owner to register him for The [[Japanese Classic Races|Classics]].<ref name="convince"/>
+
+=== 1990: three-year-old season ===
+The first race of the season would be the [[Yayoi Sho]] on March 4. The race was held on a poor track due to rain from the previous day.<ref name="y1">{{cite book |title=Yushun |date=May 1990 |pages=130–131 |language=ja}}</ref> His biggest rival for the race would be [[Ines Fujin]], who had just won the [[Asahi Hai Sansai Stakes]] as well as the previous year’s [[JRA Award for Best Two-Year-Old Colt|best two-year-old colt]]. Ines Fujin, a well-known front runner started at his favoured position at the beginning of the race, whilst Mejiro Ryan stayed comfortable at the back. In the straight, Ines Fujin avoided the rough inside track and tried to move to the outside. Meanwhile, Mejiro Ryan made a run on the inside, broke away from the pack and passed Ines Fujin from the inside with 200 metres remaining to take the lead. He proceeded to sprint in the final straight, passing Tsurumaru Mimata O and took his first graded stakes win.<ref name="y1"/><ref>{{cite web |title=Yayoi Sho (G2) Full Result {{!}} 04 MAR 1990 R11 Nakayama Racing Information (JRA) |url=https://en.netkeiba.com/db/race/199006020411/ |website=netkeiba |publisher=NET DREAMERS, Co., Ltd |access-date=1 January 2026 |language=en}}</ref> This win qualified him for the big race, the [[Satsuki Sho]]. In this race, Mejiro Ryan waited from the inside for majority of the time, but unlike the previous race, he could not catch up to Ines Fujin who ran early, as well as the eventual winner, [[Haku Taisei]] who positioned himself well in the final phase. Mejiro Ryan ended up finishing third that day, three quarters behind those two.
+<ref>{{cite book |title=Yushun |date=June 1990 |pages=134–137 |language=ja}}</ref>
+
+Onto the next classic ([[Tokyo Yushun]]), Haku Taisei ran forward early but Ines Fujin managed to surpass him for the lead, and Mejiro Ryan stayed mostly at the back. While Ines Fujin ran at a medium pace, Mejiro Ryan moved to the outside from the third corner and began to close the gap. He accelerated more at the final straight but ended up short at the line by one and a half lengths behind the winner, Ines Fujin.<ref>{{cite book |title=Yushun |date=July 1990 |language=ja |pages=4–9, 140–143}}</ref> This derby famously racked up a total of 196,517 spectators, which was considered the most attended in the Tokyo stands.<ref>{{cite web |title=Subject: Result of The 92nd Tokyo Yushun (Japanese Derby, G1) |url=https://japanracing.jp/_news2025/pdf/250601.pdf |website=japanracing.jp |publisher=Japan Association for International Racing and Stud Book (JAIRS) |access-date=1 January 2026 |date=1 June 2025}}</ref> Mejiro Ryan then took a summer break and was scheduled to return for the [[Hakodate Kinen]], but ended up twisting his legs which extended his rest period.<ref>{{cite book |title=Yushun |date=October 1990 |page=21 |language=ja}}</ref><ref>{{cite book |title=Mejiro Ryan |page=85 |language=ja}}</ref> The next race he joined was the [[Kyoto Shimbun Hai]], a trial race for the [[Kikuka Sho]]. This race turned out well for him as he was in the middle of the pack from the start. From the outside, he showed a finishing kick, overtaking all his competitors and winning his second graded race.<ref name="sn">{{cite book |title=Yushun |date=December 1990 |pages=144–145 |language=ja}}</ref> Columnist Shunji Nagai, wrote of the horse’s performance, saying Mejiro Ryan “surpassed his competitors with an impression that he still has more power inside him". Mejiro Ryan set a record on that day as well.<ref name="sn"/>
+
+He gained an automatic berth to Kikuka Sho with this win. The subsequent injuries for both Haku Taisei and Ines Fujin made Mejiro Ryan as the favourite for the race.<ref>{{cite book |title=Iguchi |date=2001 |page=54 |language=ja}}</ref> In this race, he also competed with [[Mejiro McQueen]], his stablemate for the first time. As usual, he started from the back of the pack but advanced a bit more to the middle as the race progressed. At the second lap, he moved outside to pursue an advantage and chased down Mejiro McQueen. Unfortunately, the favourite gassed out near the end, finishing in third more than two and a half lengths behind Mejiro McQueen and White Stone.<ref>{{cite book |title=Yushun |date=December 1990 |pages=12–17 |language=ja}}</ref><ref>{{cite web |title=Kikuka Sho (G1) Full Result {{!}} 04 NOV 1990 R10 Kyoto Racing Information (JRA) |url=https://en.netkeiba.com/db/race/199008040210/ |website=netkeiba |publisher=NET DREAMERS, Co., Ltd |access-date=1 January 2026 |language=en}}</ref> Despite the loss, Mejiro Ryan became the first horse to finish within the top three for all three classic races without winning either of them since Umeno Chikara in 1964.<ref>{{cite book |title=Yushun |date=December 1990 |pages=18–19 |language=ja}}</ref> In the [[Arima Kinen]] vote, Mejiro Ryan gained 116,982 total votes and placed fourth in the standings which qualified him for that season ending race.<ref>{{cite book |title=Yushun |date=January 1991 |page=54 |language=ja}}</ref> When the race began, Osaichi George took charge early on and set a very slow pace in the early phase. In the final corner, [[Oguri Cap]] (of which this would be his final race), surged forward and overtook Osaichi George. Mejiro Ryan and White Stone chased after Oguri Cap, but neither caught up as they were three and half lengths behind.<ref>{{cite book |title=Yushun |date=February 1991 |pages=138–141 |language=ja}}</ref> White Stone and Mejiro Ryan fought for second place in which Mejiro Ryan snatched it by a neck.<ref>{{cite web |title=Arima Kinen (G1) Full Result {{!}} 23 DEC 1990 R9 Nakayama Racing Information (JRA) |url=https://en.netkeiba.com/db/race/199006050809/ |website=netkeiba |publisher=NET DREAMERS, Co., Ltd |access-date=1 January 2026 |language=en}}</ref> Yokoyama who was his main jockey reminisced, "I thought I could make a clear pass, but Oguri's stamina was superior."<ref>{{cite book |title=Mejiro Ryan |page=86 |language=ja}}</ref>
+
+=== 1991: four-year-old season ===
+Mejiro Ryan started his season in [[Nakayama Kinen]] on March 10. He started well but failed to maintain his tempo in a slow pace set up by the eventual winner, Yukino Sunrise and placed second.<ref>{{cite book |title=Yushun |date=May 1991 |pages=146–147 |language=ja}}</ref> Regardless of having a fever, he competed in the [[Tenno Sho (Spring)]] on April 28. By this time, Mejiro Ryan alongside Mejiro McQueen and White Stone were recognised as the successors to the Heisei "Three Strong", when the trio were put in the same bracket and had single digit odds for this race.<ref>{{cite book |title=Yushun |date=June 1991 |pages=56–61 |language=ja}}</ref> Mejiro Ryan managed to get a good start from the inside gate at the beginning, and positioned himself at the back as usual. Another Mejiro, [[Mejiro Palmer]], surged forward to take the lead in the early phase. At the third corner of the final lap, McQueen surpassed Palmer to take the lead and subsequently won the race, while Ryan was unable to break away from the pack and fell behind to fourth place.<ref name="tk2">{{cite book |title=Yushun |date=July 1991 |pages=42–47, 142–145 |language=ja}}</ref><ref>{{cite web |title=Tenno Sho (Spring) (G1) Full Result {{!}} 28 APR 1991 R10 Kyoto Racing Information (JRA) |url=https://en.netkeiba.com/db/race/199108040410/ |website=netkeiba |publisher=NET DREAMERS, Co., Ltd |access-date=1 January 2026 |language=en}}</ref>
+
+Mejiro Ryan’s next race was the [[Takarazuka Kinen]], which was held at the Kyoto Racecourse over [[Hanshin Racecourse|Hanshin]]’s due to the latter undergoing renovation. This time, Mejiro McQueen was the favourite ahead of Mejiro Ryan and White Stone.<ref name="tk">{{cite web |title=Takarazuka Kinen (G1) Full Result {{!}} 09 JUN 1991 R10 Kyoto Racing Information (JRA) |url=https://en.netkeiba.com/db/race/199108050810/ |website=netkeiba |publisher=NET DREAMERS, Co., Ltd |access-date=1 January 2026 |language=en}}</ref> Mejiro Ryan started fast. At the first lap, he ran in the middle of the pack, then, between the first and second corners, he made contact with other horses and showed signs of speeding up. Yokoyama noticed this and decided not to interfere. Mejiro Ryan proceeded to overtake Iide Saturn, who was leading the pack, and White Stone, who was in second place during the downhill slope at the third corner. This maneuver resulted in continuing through the final corner for the lead.<ref name="tk"/> Mejiro Ryan then avoided the rough inside of the track and managed to get outside, pulling away from the rest of the pack at the final straight. He crossed the finish line in first place beating Mejiro McQueen who was closing in from the outside by a length and a half. This win marked his first G1 victory after six attempts.<ref name="tk2"/><ref name="tk"/> The one-two finish between Ryan and McQueen is a repeat of a 1971 race when Mejiro Musashi defeated Mejiro Asama to the finish line.<ref>{{cite book |title=Yushun |date=August 1991 |pages=134–137 |language=ja}}</ref> After winning the run, Yokoyama left the arena, took off his helmet and bowed to the stands as a sign of respect and honour to his father, Yokoyama Tokio, who was Mejiro Musashi’s jockey twenty years prior.<ref name="tk2"/><ref name="yoko"/>
+
+Mejiro Ryan spent his summer resting and preparing at Hakodate, but developed mild leg discomfort and [[tendonitis]] on his front, right leg.<ref name="ns">{{cite book |title=Yushun |date=May 1992 |pages=154–155 |language=ja}}</ref> For the 1991 Arima Kinen fan poll, he placed fourth with 114,216 votes.<ref>{{cite book |title=Yushun |date=January 1992 |page=36 |language=ja}}</ref> The poll qualified him for another attempt at the event, but finished at a disappointing twelfth place.<ref>{{cite web |title=Arima Kinen (G1) Full Result {{!}} 22 DEC 1991 R9 Nakayama Racing Information (JRA) |url=https://en.netkeiba.com/db/race/199106050809/ |website=netkeiba |publisher=NET DREAMERS, Co., Ltd |access-date=1 January 2026 |language=en}}</ref>
+
+=== 1992: five-year-old season ===
+In January, he returned and competed in the [[American Jockey Club Cup]]. He performed poorly, finishing in sixth place out of eleven runners.<ref>{{cite web |title=競馬データベース {{!}} 競走馬・騎手など情報満載 |url=https://db.netkeiba.com/race/199206010811/ |website=netkeiba |publisher=NET DREAMERS, Co., Ltd |access-date=1 January 2026 |language=ja |trans-title=33rd American Jockey Cup (GII)}}</ref> Two months later, he ran in the [[Nikkei Sho]]. The ground was of low quality and heavy but he manage to start well; moved up and chased, snatching the lead at the final corner. In the straight, he chose the inside lane where track conditions are generally considered poor, but managed to pull away from the others to win the race two and a half lengths ahead of the rest.<ref name="ns"/> This marked his fourth graded stakes win and his first win in three races.<ref name="ns"/>
+
+His tendonitis injury recurred after the Nikkei Sho and was forced to rest again. The team aimed him for the [[Tenno Sho (Autumn)]] but his condition was not good enough. Due to the concern of this recurring injury, the team decided to retire him from racing. His retirement ceremony occurred on October 25.<ref>{{cite book |title=Yushun |date=December 1992 |page=102 |language=ja}}</ref>
+
+== Stud record and death ==
+{{Multiple image
+| direction         = vertical
+| image1            = Mejiro Dober 19991121R1.jpg
+| caption1          = Mejiro Dober
+| image2            = Mejiro Bright 19991226R1.jpg
+| caption2          = Mejiro Bright
+}}
+
+Since Mejiro Ryan was owned by {{Interlanguage link|Mejiro Stud|ja|メジロ牧場}}, a farm with both breeding and racing business at that time, he stayed mostly in that farm as a [[stud (horse)|stud]]. He was a successful stud, siring five-time G1 winner, [[Mejiro Dober]] and 1998 [[Tenno Sho (Spring)]] winner, [[Mejiro Bright]].<ref>{{cite web |title=Mejiro Dober(JPN) {{!}} JBIS-Search |url=https://www.jbis.jp/horse/0000286632/ |website=www.jbis.jp |publisher=Japan Bloodhorse Breeders' Association |access-date=1 January 2026}}</ref><ref>{{cite web |title=Mejiro Bright(JPN) {{!}} JBIS-Search |url=https://www.jbis.jp/horse/0000286650/ |website=www.jbis.jp |publisher=Japan Bloodhorse Breeders' Association |access-date=1 January 2026}}</ref> He retired as a stud in 2007.<ref>{{cite web |title=メジロライアンが引退して故郷に戻る {{!}} 馬産地ニュース {{!}} 競走馬のふるさと案内所 |url=https://uma-furusato.com/news/50555.html |website=uma-furusato.com |publisher=JBBA |access-date=1 January 2026 |date=5 July 2007 |trans-title=Mejiro Ryan retires and returns to his hometown}}</ref>
+
+When Mejiro Ranch closed in 2011, {{Interlanguage link|Lake Villa Farm|ja|レイクヴィラファーム}} took control of his well-being as a retired horse. Mejiro Ryan died due to [[old age]] on 17 March 2016.<ref>{{cite web |title=メジロライアンの死亡について |url=https://www.meiba.jp/news/view/2316 |website=www.meiba.jp |access-date=1 January 2026 |language=ja |date=17 March 2016 |trans-title=Regarding Mejiro Ryan's death}}</ref><ref name="death" />
+
+===Notable progeny===
+The data below is based on JBIS Stallion Reports.<ref>{{cite web |title=Record {{!}} Stallion Reports {{!}} Mejiro Ryan(JPN) {{!}} JBIS-Search |url=https://www.jbis.jp/horse/0000201489/sire/mainall/ |website=www.jbis.jp |publisher=Japan Bloodhorse Breeders' Association |access-date=1 January 2026}}</ref>
+
+''c = [[colt (horse)|colt]], f = [[filly]], g = [[gelding]]''
+
+'''''bold = grade 1 stakes'''''
+
+{| class="wikitable sortable" style="font-size:90%"
+|- bgcolor="#eeeeee"
+| width="35px" | '''Foaled'''
+| width="120px" | '''Name'''
+| width="35px" | '''Sex'''
+| width="510px" | '''Major Wins'''
+|-
+|1994
+|[[Mejiro Dober]]
+|f
+|'''[[Hanshin Sansai Himba Stakes]], [[Yushun Himba]], [[Shuka Sho]], [[Queen Elizabeth II Cup (Japan)|Queen Elizabeth II Cup]] (twice),''' [[Sankei Sho All Comers]], [[Fuchu Himba Stakes]]
+|-
+|1994
+|[[Mejiro Bright]]
+|c
+|[[Hopeful Stakes (Japan)|Radio Tampa Hai Sansai Stakes]], [[Kyodo Tsushin Hai|Kyodo News Service Hai Yonsai Stakes]], [[Stayers Stakes|Sports Nippon Sho Stayers Stakes]], [[American Jockey Club Cup]], '''[[Tenno Sho (Spring)]],''' [[Hanshin Daishoten]], [[Nikkei Shinshun Hai]]
+|-
+|1994
+|Air Guts
+|c
+|[[Radio Nikkei Sho|Radio Tampa Sho]]
+|-
+|1996
+|Mejiro Ronzan
+|c
+|Tokyo High Jump, Tokyo Autumn Jump
+|-
+|1997
+|Toho Dream
+|c
+|[[Sankei Osaka Hai]]
+|-
+|1997
+|Win Blaze
+|c
+|Kabutoyama Kinen, [[Fukushima Kinen]], [[Naruo Kinen]]
+|-
+|2001
+|Mejiro Basinger
+|f
+|Niigata Jump Stakes
+|-
+|2002
+|Skip Jack
+|g
+|[[Keio Hai Nisai Stakes]]
+|-
+|2005
+|{{nowrap|Let's Go Kirishima}}
+|c
+|[[Sekiya Kinen]]   
+|}
+
+==In popular culture==
+An [[Moe anthropomorphism|anthropomorphized]] version of Mejiro Ryan appears as a character in the Japanese multimedia franchise ''[[Umamusume: Pretty Derby]]'', voiced by Afumi Hashi.<ref>{{Cite web |title= キャラクター｜ウマ娘 プリティーダービー 公式ポータルサイト｜Cygames |url=https://umamusume.jp/character/mejiroryan |access-date=2026-01-01 |website=ウマ娘 プリティーダービー 公式ポータルサイト |language=ja}}</ref> She is depicted as a sporty, tomboyish, and dependable girl who loves strength training, [[weightlifting]], and professional sports outside of racing, but also harbors a secret love for romance manga and wishes to look more feminine. Her race outfit has motifs resembling a [[baseball uniform]] as a reference to her real-life namesake, [[Major League Baseball]] player [[Nolan Ryan]]. She gets easily flustered over things related to her secret hobbies, such as public displays of affection. She makes an appearance as a major character in the spin-off series ''[[Umamusume: Cinderella Gray]]''.
+
+== Racing form ==
+Mejiro Ryan won seven races out of 19 starts. The data available is based on JBIS and netkeiba.<ref>{{cite web |title=Race Records {{!}} Mejiro Ryan(JPN) {{!}} JBIS-Search |url=https://www.jbis.jp/horse/0000201489/record/ |website=www.jbis.jp |publisher=Japan Bloodhorse Breeders' Association |access-date=1 January 2026}}</ref><ref name="nkrace" /> All the races were on turf.
+
+{| class="wikitable" style="border-collapse: collapse; font-size: 90%; width: 100%; text-align: center;"  
+!Date
+!Age
+!Track
+!Name
+!Grade
+!Distance<br>(Condition)
+!Field
+!Finished
+!Time
+!Jockey
+!Winner (2nd Place)
+|-
+|{{dts|1989|Jul|9|format=mdy}}
+|rowspan=6|2
+|[[Hakodate Racecourse|Hakodate]]
+|[[Maiden race|2YO debut]]
+|
+|1200m (Firm)
+|6
+|{{color|darkblue|2nd}}
+|1:12.4
+|Masatsugu Kashiwazaki
+|San M.Grundy
+|-
+|{{dts|1989|Jul|22|format=mdy}}
+|Hakodate
+|2YO debut
+|
+|1200m (Firm)
+|8
+|{{color|black|6th}}
+|1:12.5
+|Masatsugu Kashiwazaki
+|Makihata Big
+|-
+|{{dts|1989|Oct|29|format=mdy}}
+|[[Kyoto Racecourse|Kyoto]]
+|2YO maiden
+|
+|1400m (Firm)
+|11
+|{{color|darkgreen|3rd}}
+|1:24.9
+|[[Norihiro Yokoyama]]
+|North Hill O
+|-
+|{{dts|1989|Nov|18|format=mdy}}
+|[[Tokyo Racecourse|Tokyo]]
+|2YO maiden
+|
+|1600m (Good)
+|8
+|{{color|darkred|1st}}
+|1:37.5
+|Norihiro Yokoyama
+|(Daiwa Houston)
+|-
+|{{dts|1989|Dec|3|format=mdy}}
+|[[Nakayama Racecourse|Nakayama]]
+|Habotan Sho
+|
+|2000m (Firm)
+|11
+|{{color|black|5th}}
+|2:03.2
+|Tomio Yasuda
+|Premier
+|-
+|{{dts|1989|Dec|23|format=mdy}}
+|Nakayama
+|Hiiragi Sho
+|
+|1600m (Firm)
+|15
+|{{color|darkred|1st}}
+|1:35.4
+|Norihiro Yokoyama
+|(Tomoe Joyner)
+|-
+|{{dts|1990|Jan|20|format=mdy}}
+|rowspan=7|3
+|Nakayama
+|Junior Cup
+|OP
+|2000m (Good)
+|9
+|{{color|darkred|1st}}
+|2:04.6
+|Norihiro Yokoyama
+|(Premier)
+|-
+|{{dts|1990|Mar|4|format=mdy}}
+|Nakayama
+|[[Yayoi Sho]]
+|2
+|2000m (Heavy)
+|14
+|{{color|darkred|1st}}
+|2:05.4
+|Norihiro Yokoyama
+|(Tsurumaru Mimata O)
+|-
+|{{dts|1990|Apr|15|format=mdy}}
+|Nakayama
+|[[Satsuki Sho]]
+|1
+|2000m (Firm)
+|18
+|{{color|darkgreen|3rd}}
+|2:02.5
+|Norihiro Yokoyama
+|[[Haku Taisei]]
+|-
+|{{dts|1990|May|27|format=mdy}}
+|Tokyo
+|[[Tokyo Yushun]]
+|1
+|2400m (Firm)
+|22
+|{{color|darkblue|2nd}}
+|2:25.5
+|Norihiro Yokoyama
+|[[Ines Fujin]]
+|-
+|{{dts|1990|Oct|14|format=mdy}}
+|Kyoto
+|[[Kyoto Shimbun Hai]]
+|2
+|2200m (Soft)
+|15
+|{{color|darkred|1st}}
+|{{color|darkred|R2:12.3}}
+|Norihiro Yokoyama
+|(Global Ace)
+|-
+|{{dts|1990|Nov|4|format=mdy}}
+|Kyoto
+|[[Kikuka Sho]]
+|1
+|3000m (Soft)
+|17
+|{{color|darkgreen|3rd}}
+|3:06.6 
+|Norihiro Yokoyama
+|[[Mejiro McQueen]]
+|-
+|{{dts|1990|Dec|23|format=mdy}}
+|Nakayama
+|[[Arima Kinen]]
+|1
+|2500m (Firm)
+|16
+|{{color|darkblue|2nd}}
+|2:34.3 
+|Norihiro Yokoyama
+|[[Oguri Cap]]
+|-
+|{{dts|1991|Mar|10|format=mdy}}
+|rowspan=4|4
+|Nakayama
+|[[Nakayama Kinen]]
+|2
+|1800m (Firm)
+|11
+|{{color|darkblue|2nd}}
+|1:47.9 
+|Norihiro Yokoyama
+|Yukino Sunrise
+|-
+|{{dts|1991|Apr|28|format=mdy}}
+|Kyoto
+|[[Tenno Sho (Spring)]]
+|1
+|3200m (Firm)
+|18
+|{{color|black|4th}}
+|3:19.3 
+|Norihiro Yokoyama
+|Mejiro McQueen
+|-
+|{{dts|1991|Jun|9|format=mdy}}
+|Kyoto
+|[[Takarazuka Kinen]]
+|1
+|2200m (Firm)
+|10
+|{{color|darkred|1st}}
+|2:13.6 
+|Norihiro Yokoyama
+|(Mejiro McQueen)
+|-
+|{{dts|1991|Dec|22|format=mdy}}
+|Nakayama
+|Arima Kinen
+|1
+|2500m (Firm)
+|15
+|{{color|black|12th}}
+|2:32.0 
+|Norihiro Yokoyama
+|[[Dai Yusaku]]
+|-
+|{{dts|1992|Jan|26|format=mdy}}
+|rowspan=2|5
+|Nakayama
+|[[American Jockey Club Cup]]
+|2
+|2200m (Firm)
+|11
+|{{color|black|6th}}
+|2:13.6 
+|Norihiro Yokoyama
+|Tosho Falco
+|-
+|{{dts|1992|Mar|22|format=mdy}}
+|Nakayama
+|[[Nikkei Sho]]
+|2
+|2500m (Soft)
+|11
+|{{color|darkred|1st}}
+|2:38.3 
+|Norihiro Yokoyama
+|(Carib Song)
+|}
+*{{color|darkred|R}} indicates a finish with a record time
+
+== Pedigree ==
+{{Pedigree
+|name = Mejiro Ryan<ref name="pedigree"/><ref name="pedigree2"/>
+|f = Amber Shadai
+|m = Mejiro Chaser
+|ff = [[Northern Taste]]
+|fm = Clear Amber
+|mf = Mejiro Samman
+|mm = Cheryl
+|fff = [[Northern Dancer]]
+|ffm = Lady Victoria
+|fmf = Ambiopoise
+|fmm = One Clear Call
+|mff = [[Charlottesville (horse)|Charlottesville]]
+|mfm = Paradisea
+|mmf = Snob
+|mmm = Chanel
+|ffff = [[Nearctic (horse)|Nearctic]]
+|fffm = [[Natalma]]
+|ffmf = [[Victoria Park (horse)|Victoria Park]]
+|ffmm = [[Lady Angela]]
+|fmff = [[Ambiorix (horse)|Ambiorix]]
+|fmfm = Bull Poise
+|fmmf = [[Gallant Man]]
+|fmmm = Europa
+|mfff = Prince Chevalier
+|mffm = Noorani
+|mfmf = [[Aureole (horse)|Aureole]]
+|mfmm = Chenille
+|mmff = Mourne
+|mmfm = Senones
+|mmmf = Pan
+|mmmm = Barley Corn (Family 8-c)<ref name="pedigree2"/>
+|}}
+* Mejiro Ryan is an [[inbred]] by 4 x 5 to [[Lady Angela]] ([[Nearctic (horse)|Nearctic]]'s dam), 5 x 5 to [[Nearco]] (Nearctic's and Noorani's sire), 5 x 5 x 5 to [[Hyperion (horse)|Hyperion]] (Lady Angela's, [[Aureole (horse)|Aureole]]'s and Barley Corn's sire) and 5 x 5 to [[Bull Lea]] (Bull Poise's and Europa's sire)
+
+== References ==
+{{reflist}}
+
+{{Takarazuka Kinen winners}}
+
+[[Category:1987 racehorse births]]
+[[Category:2016 racehorse deaths]]
+[[Category:Racehorses bred in Japan]]
+[[Category:Racehorses trained in Japan]]
+[[Category:Thoroughbred family 8-c]]
+[[Category:Takarazuka Kinen winners]]

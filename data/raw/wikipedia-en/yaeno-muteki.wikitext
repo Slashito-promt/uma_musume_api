@@ -1,0 +1,162 @@
+{{Short description|Japanese thoroughbred racehorse}}
+{{Expand Japanese|date=May 2026}}
+{{Infobox racehorse
+| name       = Yaeno Muteki<br/>ヤエノムテキ<ref name="JBIS" />
+| image      =Yaeno Muteki at Yasuda Kinen.jpg 
+| image_alt  =
+| caption    = Yaeno Muteki at the 1990 [[Yasuda Kinen]]. 
+| breed      = [[Thoroughbred]]<ref name="JBIS" />
+| sire       = Yamaninsky <ref name="JBIS" />
+| grandsire  = [[Nijinsky (horse)|Nijinsky]]<ref name="JBIS" />
+| dam        = Tsurumi Star<ref name="JBIS" />
+| damsire    = Yellow God<ref name="JBIS" />
+| sex        = [[Stallion]]<ref name="JBIS" />
+| foaled     = {{birth date|1985|04|11}}<ref name="JBIS" />
+| death_date = {{death date and age|2014|03|28|1985|04|11}}<ref name="JBIS" />
+| country    = Japan<ref name="JBIS" />
+| color      = [[Chestnut (horse color)|Chestnut]]<ref name="JBIS" />
+| breeder    = Miyamura Farm<ref name="JBIS" />
+| owner      = Fuji Ltd.<ref name="JBIS" />
+| racing_colors = [[File:Owner Fuji.svg|48px]]
+| trainer    = Mitsuo Ogino<ref name="JBIS" />
+| jockey     = Katsuichi Nishiura<br/>[[Yukio Okabe]]
+| record     = 23: 8-4-3<ref name="JBIS" />
+| earnings   = [[Japanese yen|¥]]518,300,000 ([[Japanese Racing Association|JRA]])
+| wins       = [[Kyoto Shimbun Hai]] (1988)<br/>[[Naruo Kinen]] (1988)<br/> [[Sankei Osaka Hai]] (1989)<br/>[[Tennō Shō (Autumn)]] (1990)<br>'''[[Japanese Classic Races|Japanese Classic Race]] wins:'''<br>[[Satsuki Shō]] (1988)
+| awards     = 1990 [[JRA Award]] For Best Horse by Home-bred Sire<ref name="JRA-VAN">{{cite web |title=Yaeno Muteki Memorial Horse |url=https://jra-van.jp/fun/memorial/1985104215.html |website=JRA-Van |language=ja |access-date=26 March 2026}}</ref>
+}}
+
+'''{{Nihongo|Yaeno Muteki|ヤエノムテキ|extra=11 April 1985 - 28 March 2014|lead=yes}}''' was a Japanese [[thoroughbred]] racehorse most known for winning the 1988 [[Satsuki Sho]] and the 1990 [[Tennō Shō (Autumn)|Autumn Tennō Shō]].<ref name= "JBIS">{{cite web |title=Yaeno Muteki(JPN) |url=https://www.jbis.jp/horse/0000179698/ |website=JBIS-Search |access-date=26 March 2026}}</ref>
+
+==Racing career==
+
+Yaeno Muteki debuted in February 1988, winning his maiden race by seven [[horse length|lengths]]. He would follow up this victory with another at the Jinchoka Sho, prompting his team to try to enter him into the Satsuki Sho. However, he failed to meet the qualifications initially after placing 4th in the [[Mainichi Hai]]. He managed to score an entry into that years Satsuki Sho after being drawn via a lottery. However, he was given a disadvantageous starting gate for the course, and as a result was the 9th favorite to win. Despite this, he managed to secure victory by 3/4 of a length, winning his first [[Conditions races|Grade 1]] title. He would have mixed success for the remainder of his career, winning several G2 races, such as the 1989 [[Sankei Osaka Hai]]. He would place 2nd in the 1990 [[Yasuda Kinen]] and 3rd in the [[Takarazuka Kinen]]. He would secure his second and final G1 title in the 1990 [[Tenno Sho (Autumn)]], besting the then favorite, [[Oguri Cap]]. His final race would be the 1990 [[Arima Kinen]] which he placed 7th. Prior to the race, he managed to break loose after entering the track, which was described as him holding his own retirement ceremony.<ref name="JBIS" /><ref name="JRA-VAN" />
+
+==Racing statistics==
+The following racing form is based on information available from JBIS-Search and netkeiba.com.<ref>{{cite web |title=Race Records Yaeno Muteki |url=https://jbis.jp/horse/0000179698/record/ |website=JBIS-Search |access-date=26 March 2026}}</ref><ref>{{cite web |title=Yaeno Muteki Race Record and Form |url=https://en.netkeiba.com/db/horse/1985104215 |website=netkeiba |access-date=26 March 2026}}</ref>
+{| class = "wikitable sortable" style="text-align:center; font-size:90%"
+|-
+! scope="col" | Date
+! scope="col" | Race
+! scope="col" | Class
+! scope="col" | Distance
+! scope="col" | Racecourse
+! scope="col" | Track
+! scope="col" | Finish
+! scope="col" | Entry
+! scope="col" | Time
+! scope="col" | Jockey
+! scope="col" | Winner<br>(2nd Place)
+|-style="background-color:white"
+| colspan="13" align="left" |'''1988 &ndash; three-year-old season'''
+|-
+| Feb 27 || [[Maiden race|Three Year Old Debut]] || Maiden || 1700 m || [[Hanshin Racecourse|Hanshin]] || Dirt || {{color|darkred|1st}} || 8 || 1:49.6 || Katsuichi Nishiura || (Mejiro Marsyas)
+|-
+| Mar 19 || Jinchoge Sho || Pre-OP || 1700 m || [[Chukyo Racecourse|Chukyo]] || Dirt || {{color|darkred|1st}} || 8 || 1:48.1 || Katsuichi Nishiura || (Agnes Turf)
+|-
+| Mar 27 || [[Mainichi Hai]] || G3 || 2000 m || Hanshin || [[Track surface|Turf]]|| 4th || 10 || 2:05.5 || Katsuichi Nishiura || [[Oguri Cap]]
+|-
+| Apr 17 || [[Satsuki Sho]] || G1 || 2000 m || [[Tokyo Racecourse|Tokyo]] || Turf || {{color|darkred|1st}} || 18 || 2:01.3 || Katsuichi Nishiura || (Dictar Land)
+|-
+| May 29 || [[Tokyo Yushun]] || G1 || 2400 m || Tokyo || Turf || 4th || 24 || 2:26.9 || Katsuichi Nishiura || [[Sakura Chiyono O]]
+|-
+| Jul 03 || [[Falcon Stakes|Chunichi Sports Yonsai]] || G3 || 1800 m || Chukyo || Turf || {{color|darkblue|2nd}} || 11 || 1:49.0 || Katsuichi Nishiura || Soccer Boy
+|-
+| Sep 11 || UHB Hai || Pre-OP || 1800 m || [[Hakodate Racecourse|Hakodate]] || Turf || {{color|darkred|1st}} || 12 || 1:49.4 || Katsuichi Nishiura || (Passing Power)
+|-
+| Oct 16 || [[Kyoto Shimbun Hai]] || G2 || 2200 m || [[Kyoto Racecourse|Kyoto]] || Turf || {{color|darkred|1st}} || 16 || 2:14.5 || Katsuichi Nishiura || (Koei Sport)
+|-
+| Nov 06 || [[Kikuka Sho]] || G1 || 3000 m || Kyoto || Turf || 10th || 16 || 3:08.8 || Katsuichi Nishiura || [[Super Creek]]
+|-
+| Dec 04 || [[Naruo Kinen]] || G2 || 2500 m || Hanshin || Turf || {{color|darkred|1st}} || 12 || 2:33.1 || Katsuichi Nishiura || (Hatsushiba Ace)
+|-
+|-style="background-color:white"
+| colspan="13" align="left" |'''1989 &ndash; four-year-old season'''
+|-
+| Jan 22 || [[Nikkei Shinshun Hai]] || G2 || 2200 m || Kyoto || Turf || {{color|darkblue|2nd}} || 9 || 2:14.5 || Katsuichi Nishiura || Land Hiryu
+|-
+| Apr 02 || [[Sankei Osaka Hai]] || G2 || 2000 m || Hanshin || Turf || {{color|darkred|1st}} || 13 || 2:01.4 || Katsuichi Nishiura || (Land Hiryu)
+|-
+| Jun 11 || [[Takarazuka Kinen]] || G1 || 2200 m || Hanshin || Turf || 7th || 16 || 2:15.6 || Katsuichi Nishiura || [[Inari One]]
+|-
+| Oct 29 || [[Tenno Sho (Autumn)]] || G1 || 2000 m || Tokyo || Turf || 4th || 14 || 1:59.5 || Katsuichi Nishiura || Super Creek
+|-
+| Dec 24 || [[Arima Kinen]] || G1 || 2500 m || [[Nakayama Racecourse|Nakayama]] || Turf || 6th || 16 || 2:33.0 || Katsuichi Nishiura || Inari One
+|-
+|-style="background-color:white"
+| colspan="13" align="left" |'''1990 &ndash; five-year-old season'''
+|-
+| Jan 21 || Nikkei Shinshun Hai || G2 || 2200 m || Kyoto || Turf || {{color|darkblue|2nd}} || 9 || 2:15.1 || Katsuichi Nishiura || Towa Triple
+|-
+| Feb 25 || [[Yomiuri Milers Cup]] || G2 || 1600 m || Hanshin || Turf || {{color|darkgreen|3rd}} || 12 || 1:36.8 || Katsuichi Nishiura || Mejiro Worth
+|-
+| Apr 01 || Sankei Osaka Hai || G2 || 2000 m || Hanshin || Turf || {{color|darkgreen|3rd}} || 9 || 2:03.1 || Katsuichi Nishiura || Super Creek
+|-
+| May 13 || [[Yasuda Kinen]] || G1 || 1600 m || Tokyo|| Turf || {{color|darkblue|2nd}} || 16 || 1:32.7 || [[Yukio Okabe]] || Oguri Cap
+|-
+| Jun 10 || Takarazuka Kinen || G1 || 2200 m || Hanshin || Turf || {{color|darkgreen|3rd}} || 10 || 2:14.7 || Yukio Okabe || Osaichi George
+|-
+| Oct 28 || Tenno Sho (Autumn) || G1 || 2000 m || Tokyo || Turf || {{color|darkred|1st}} || 18 || 1:58.2 || Yukio Okabe || ([[Mejiro Ardan]])
+|-
+| Nov 25 || [[Japan Cup]] || G1 || 2400 m || Tokyo || Turf || 6th || 15 || 2:23.8 || Yukio Okabe || [[Better Loosen Up]]
+|-
+| Dec 23 || Arima Kinen || G1 || 2500 m || Nakayama|| Turf || 7th || 16 || 2:34.7 || Yukio Okabe || Oguri Cap
+|}
+
+==Retirement==
+
+Yaeno Muteki retired from racing after the 1990 Arima Kinen and became a breeding stallion at the Nikkapu Agricultural Cooperative Livestock Center. He would be moved to the Hidaka Stallion Station in Urakawa in 1997. He would pass away due to [[bowel obstruction]] on March 28, 2014.<ref>{{Cite web |date=2014-03-28 |title=天皇賞馬ヤエノムテキが29歳で死去 |url=https://news.netkeiba.com/?pid=news_view&no=85590 |access-date=2026-05-04 |website=netkeiba |language=ja}}</ref><ref>{{cite web |title=追悼～ヤエノムテキ |url=https://uma-furusato.com/news/76339.html |website=Uma Furusato |access-date=26 March 2026|date=31 March 2014|trans-title=In Memory of Yaeno Muteki|language=ja}}</ref>
+
+==In popular culture==
+
+An [[Moe anthropomorphism|anthropomorphized]] version of Yaeno Muteki appears as a character in the Japanese multimedia franchise ''[[Umamusume: Pretty Derby]]'', voiced by Ayumi Hinohara.<ref>{{cite web |title=Yaeno Muteki |url=https://umamusume.jp/character/yaenomuteki |website=Uma Musume |access-date=26 March 2026}}</ref> She is depicted as unruly and wild-tempered during her childhood, but later became a serious, dignified [[Martial arts|martial artist]] of the fictional "Kongo Yaegaki" school under the tutelage of her grandparents. She appears as a major character in the spin-off series ''[[Umamusume: Cinderella Gray]]'', where she appears as a rival to [[Oguri Cap]].<ref name="cg1">{{Cite web|url=https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-891705-4|script-title=ja:ウマ娘 シンデレラグレイ 1|publisher=[[Shueisha]]|language=ja|access-date=March 26, 2026|archive-date=March 25, 2022|archive-url=https://web.archive.org/web/20220325065837/https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-891705-4|url-status=live }}</ref>
+
+==Pedigree==
+{{Pedigree
+|name = Yaeno Muteki (JPN), 1985<ref>{{cite web |title=PEDIGREE (5-GEN) |url=https://en.netkeiba.com/db/horse/ped/1985104215/ |website=netkeiba.com |language=en |access-date=2026-03-28}}</ref><ref>{{cite web |title=Five-generation Pedigree Table |url=https://www.jbis.jp/horse/0000179698/pedigree/ |website=JBIS-Search |language=en |access-date=2026-03-28}}</ref>
+|f = Yamaninsky (USA) <br> 1975
+|m = Tsurumi Star <br> 1980
+|ff = [[Nijinsky (horse)|Nijinsky]] (CAN) <br> 1967
+|fm = Unmentionable (USA) <br> 1970
+|mf = Yellow God <br> 1967
+|mm = Fujiko <br> 1964
+|fff = [[Northern Dancer]] (CAN)
+|ffm = [[Flaming Page]]
+|fmf = [[Buckpasser]]
+|fmm = Petticoat
+|mff = [[Red God]]
+|mfm = Sally Deans
+|mmf = Solonaway
+|mmm = Hama Midori
+|ffff = [[Nearctic (horse)|Nearctic]]
+|fffm = [[Natalma]]
+|ffmf = [[Bull Page]]
+|ffmm = Flaring Top
+|fmff = [[Tom Fool]]
+|fmfm = [[Busanda]]
+|fmmf = [[Palestinian (horse)|Palestinian]]
+|fmmm = Sabana
+|mfff = [[Nasrullah (horse)|Nasrullah]]
+|mffm = Spring Run
+|mfmf = Fun Fair
+|mfmm = Cora Deans
+|mmff = Solferino
+|mmfm = Anyway
+|mmmf = Tosa Midori
+|mmmm = Fuji Sakae (Family: 1-o)
+|}}
+
+==References==
+{{Reflist}}
+
+{{Satsuki Shō winners}}
+{{Ōsaka Hai winners}}
+{{Autumn Tennō Shō Winners}}
+
+[[Category:2014 racehorse deaths]]
+[[Category:1985 racehorse births]]
+[[Category:Satsuki Shō winners]]
+[[Category:Tennō Shō winners]]
+[[Category:Racehorses bred in Japan]]
+[[Category:Racehorses trained in Japan]]
+[[Category:Thoroughbred family 1-o]]

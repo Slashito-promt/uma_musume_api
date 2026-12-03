@@ -1,0 +1,489 @@
+{{Short description|Japanese Thoroughbred racehorse (2003–2023)}}
+{{Use dmy dates|date=July 2026}}
+
+{{Expand Japanese|topic=sport}}{{Infobox racehorse
+| horsename  = Kawakami Princess<br>カワカミプリンセス
+| image      = Kawakami Princess 20070624P1.jpg
+| image_size = 
+| caption    = Kawakami Princess at the 2007 Takarazuka Kinen
+| sire       = [[King Halo]]
+| grandsire  = [[Dancing Brave]]
+| dam        = Takano Secretary
+| damsire    = [[Seattle Slew]]
+| sex        = [[Mare]]
+| foaled     = {{birth date|2003|6|5|df=y}}
+| death_date = {{death date and age|2023|9|11|2003|6|5}}
+| death_place = [[Mitsuishi, Hokkaido]], Japan
+| country    = Japan
+| colour     = [[Bay (horse colour)|Bay]]
+| breeder    = Mitsuishi Kawakami Bokujo
+| owner      = Mitsuishi Kawakami Bokujo
+| trainer    = Katsuichi Nishiura
+| jockey     = Masaru Honda<br>[[Koshiro Take]]<br>[[Norihiro Yokoyama]]
+| record     = 17: 5-2-2
+| earnings   = {{currency|350,892,000|JPY}}
+| race       = '''[[Japanese Classic Races|Japanese Classic Tiara Race]] wins:'''<br>[[Yushun Himba]] (2006)<br>[[Shuka Sho]] (2006)
+| awards     = [[JRA Award for Best Three-Year-Old Filly]] (2006)<br>[[JRA Award for Best Japanese-Bred Horse]] (2006)
+| racing_colours = [[File:Owner Kawakami Bokujo.svg|48px]]
+| breed      = [[Thoroughbred]]
+}}
+
+'''Kawakami Princess''' ([[Japanese language|Japanese]]: カワカミプリンセス, [[Hepburn romanization|Hepburn]]: ''Kawakami Purinsesu''; 5 June 2003 – 11 September 2023) was a Japanese [[Thoroughbred]] [[racehorse]] and [[broodmare]]. She competed from 2006 to 2009, recording five wins in seventeen starts, including the [[Yushun Himba]] (GI) and [[Shūka Shō|Shuka Shō]] (GI) in 2006.<ref name="jbis_profile" /> She won both races undefeated, becoming the first horse to win the Yushun Himba and Shuka Shō without a prior defeat.<ref name="keibabook_shuka" /> She was named [[JRA Award for Best Three-Year-Old Filly]] and [[JRA Award for Best Japanese-Bred Horse]] in 2006.<ref name="jbis_profile" />
+
+==Background==
+Kawakami Princess was a bay mare bred in Mitsuishi, Hokkaido, by Mitsuishi Kawakami Bokujo.<ref name="jbis_profile" /> She was sired by [[King Halo]], a son of [[Dancing Brave]], and her dam was Takano Secretary, an American-bred mare by [[Seattle Slew]].<ref name="jbis_pedigree" /> Her dam's granddam was Summer Secretary, a daughter of the 1973 American Triple Crown winner [[Secretariat (horse)|Secretariat]].<ref name="jbis_pedigree" /> Her racing name combines the "Kawakami" prefix of her breeder with "Princess."<ref name="jbis_profile" /> She was owned by Mitsuishi Kawakami Bokujo and sent into training with Katsuichi Nishiura at the [[Japan Racing Association|JRA]]'s Ritto Training Center.<ref name="jbis_profile" />
+
+==Racing career==
+
+===2006: Three-year-old season===
+Kawakami Princess debuted on February 26, 2006, in a maiden race on the turf at [[Hanshin Racecourse]], ridden by Masaru Honda, winning by 1.25 lengths.<ref name="netkeiba_record" /> She won the Kunshiran Sho (Allowance) at Hanshin in March and the Sweet Pea Stakes (Open) at [[Tokyo Racecourse]] in April.<ref name="netkeiba_record" /> 
+
+On May 21, she won the [[Yushun Himba]] (GI) at Tokyo by 0.75 lengths, defeating [[Fusaichi Pandora]], becoming the first horse to win the race undefeated since Miss Onward in 1957.<ref name="netkeiba_record" /> On October 15, she won the [[Shūka Shō|Shuka Shō]] (GI) at [[Kyoto Racecourse]] by 0.5 lengths, defeating Asahi Rising, completing the Filly Triple Crown double undefeated.<ref name="netkeiba_record" /> 
+
+On November 12, she finished first past the post in the [[Queen Elizabeth II Cup]] (GI) at Kyoto but was demoted to twelfth place after being found to have interfered with Yamanin Sucre in the straight.<ref name="nikkan_eqc" /> Fusaichi Pandora was declared the winner.<ref name="nikkan_eqc" />
+
+===2007–2009: Later career===
+Kawakami Princess finished tenth in the [[Victoria Mile]] (GI) at Tokyo in May 2007 and sixth in the [[Takarazuka Kinen]] (GI) at Hanshin in June.<ref name="netkeiba_record" /> She was then sidelined for over a year after fracturing a sesamoid bone in training in July 2007.<ref name="netkeiba_fracture" /> 
+
+She returned in May 2008, finishing third in the [[Kinko Sho|Kinko Shō]] (GII) at [[Chukyo Racecourse]].<ref name="netkeiba_record" /> She finished second in the [[Fuchu Himba Stakes]] (GIII) at Tokyo in October and second in the Queen Elizabeth II Cup (GI) at Kyoto in November, beaten 1.5 lengths by Little Amapola.<ref name="netkeiba_record" /> She finished seventh in the [[Arima Kinen]] (GI) at [[Nakayama Racecourse]] in December.<ref name="netkeiba_record" /> 
+
+In 2009, she finished fourth in the [[Kyoto Kinen]] (GII), third in the [[Ōsaka Hai|Sankei Shō Osaka Hai]] (GII) at Hanshin, and failed to place in her remaining three starts.<ref name="netkeiba_record" /> She was retired from racing on November 19, 2009.<ref name="radionikkei_retire" />
+
+==Broodmare career==
+Following her retirement, Kawakami Princess returned to Mitsuishi Kawakami Bokujo as a broodmare.<ref name="radionikkei_retire" /> She produced ten foals between 2012 and 2021.<ref name="jbis_broodmare" /> She died on September 11, 2023, at the age of 20.<ref name="nikkan_death" />
+
+''c = [[Colt (horse)|colt]], f = [[filly]], g = [[gelding]]''<ref>{{Cite web |title=Family {{!}} Kawakami Princess(JPN) {{!}} JBIS-Search |url=https://www.jbis.jp/horse/0000759762/broodmare/info/ |access-date=2026-08-25 |website=www.jbis.jp}}</ref>
+{| class="wikitable" style="border-collapse: collapse; font-size: 90%; width: 100%; text-align: center;"
+!No.
+!Name
+!Foaled
+!Sex
+!Color
+!Sire
+!Races
+!Wins
+!Remarks
+|-
+|
+|''(infertility)''
+|2011
+| colspan="2" |
+|[[Deep Sky (horse)|Deep Sky]]
+| colspan="3" |
+|-
+|1st
+|Minnano Princess
+|2012
+| rowspan="3" |f
+|Dark bay
+|[[Commands (horse)|Commands]]
+|15
+|2
+| rowspan="3" |Broodmare
+|-
+|2nd
+|Muge Princess
+|2013
+| rowspan="4" |Bay
+| rowspan="2" |Empire Maker
+|15
+|1
+|-
+|3rd
+|Haruno Hidamari
+|2014
+|5
+|0
+|-
+|4th
+|Casuapiani
+|2015
+|g
+|[[Henny Hughes]]
+|75
+|8
+|Retired
+|-
+|5th
+|Queen Hearts
+|2016
+|f
+|[[King Kamehameha (horse)|King Kamehemeha]]
+|3
+|0
+|Broodmare
+|-
+|6th
+|Grand Prix Arzan
+|2017
+|c
+|Chestnut
+|Henny Hughes
+|9
+|1
+| rowspan="3" |Retired
+|-
+|7th
+|George Burrows
+|2018
+|g
+|Dark bay
+|[[Daiwa Major]]
+|24
+|2
+|-
+|8th
+|Tigre
+|2019
+|c
+|Bay
+|[[Duramente]]
+|35
+|1
+|-
+|9th
+|Kawakami Elegance
+|2020
+| rowspan="2" |f
+|Chesnut
+|[[Declaration of War (horse)|Declaration of War]]
+|20
+|1
+|Broodmare
+|-
+|10th
+|Love and Lucky
+|2021
+|Bay
+|[[California Chrome]]
+|22
+|7
+|Active
+|}
+
+==In popular culture==
+An [[Moe anthropomorphism|anthropomorphized]] version of Kawakami Princess appears as a character in the Japanese multimedia franchise ''[[Umamusume: Pretty Derby]]'', voiced by [[Karin Takahashi (voice actress)|Karin Takahashi]].<ref name="umamusu" /> She is portrayed as a rowdy yet elegant tomboy with exceptional physical strength who looks up to [[King Halo]], her real-life sire, and seeks to be a first-rate racer just like her. She is also devoted to searching for her ideal "prince" that she can pick up and have stand by her side as an equal, a quality inspired by her favorite [[magical girl]] [[anime]], "Princess Fighter." A running gag in the franchise centers around her tendency to damage or destroy her surroundings and her inability to control her own strength.
+
+== Statistics ==
+''The following table details all 17 starts of Kawakami Princess's racing career based on official netkeiba and JBIS records.''
+
+{| class="wikitable" style="border-collapse: collapse; font-size: 90%; width: 100%; text-align: center;"
+|-
+! scope="col" | Date
+! scope="col" | Distance (Condition)
+! scope="col" | Race
+! scope="col" | Class
+! scope="col" | Course
+! scope="col" | Odds<br/>(Favourite)
+! scope="col" | Field
+! scope="col" | Finish
+! scope="col" | Time
+! scope="col" | Jockey
+! scope="col" | Winning<br>(Losing)<br>Margin
+! scope="col" | Winner<br>(2nd Place)
+! scope="col" class="unsortable"| Ref
+|-style="background-color:white"
+| colspan="13" align="left" |'''2006 &ndash; three-year-old season'''
+|-
+| {{dts|2006|Feb|26|format=md}}
+| Turf 1400 m (Heavy)
+| 3-Y-O Newcomer
+| Maiden
+| [[Hanshin Racecourse|Hanshin]]
+| 33.0 (9th)
+| 15
+| {{color|darkred|1st}}
+| 1:25.4
+| Masaru Honda
+| –0.2
+| (Meisho Topper)
+|<ref name="netkeiba_record" />
+|-
+| {{dts|2006|Mar|26|format=md}}
+| Turf 1400 m (Firm)
+| Kunshiran Sho
+| Allowance
+| Hanshin
+| 11.3 (6th)
+| 18
+| {{color|darkred|1st}}
+| 1:23.0
+| Masaru Honda
+| –0.2
+| (South Tida)
+|<ref name="netkeiba_record" />
+|-
+| {{dts|2006|Apr|30|format=md}}
+| Turf 1800 m (Firm)
+| Sweet Pea Stakes
+| Open
+| [[Tokyo Racecourse|Tokyo]]
+| 2.2 (1st)
+| 18
+| {{color|darkred|1st}}
+| 1:48.4
+| Masaru Honda
+| –0.1
+| (Yamanin Fabuleux)
+|<ref name="netkeiba_record" />
+|-
+| {{dts|2006|May|21|format=md}}
+| Turf 2400 m (Firm)
+| [[Yushun Himba]]
+| GI
+| Tokyo
+| 6.7 (3rd)
+| 18
+| {{color|darkred|1st}}
+| 2:26.2
+| Masaru Honda
+| –0.1
+| ([[Fusaichi Pandora]])
+|<ref name="netkeiba_record" />
+|-
+| {{dts|2006|Oct|15|format=md}}
+| Turf 2000 m (Firm)
+| [[Shūka Shō]]
+| GI
+| [[Kyoto Racecourse|Kyoto]]
+| 3.6 (2nd)
+| 18
+| {{color|darkred|1st}}
+| 1:58.2
+| Masaru Honda
+| –0.1
+| ([[Asahi Rising]])
+|<ref name="netkeiba_record" />
+|-
+| {{dts|2006|Nov|12|format=md}}
+| Turf 2200 m (Firm)
+| [[Queen Elizabeth II Cup (Japan)|Queen Elizabeth II Cup]]
+| GI
+| Kyoto
+| 2.7 (1st)
+| 15
+| 12th (demoted)
+| 2:11.4
+| Masaru Honda
+| –
+| Fusaichi Pandora
+|<ref name="netkeiba_record" />
+|-style="background-color:white"
+| colspan="13" align="left" |'''2007 &ndash; four-year-old season'''
+|-
+| {{dts|2007|May|13|format=md}}
+| Turf 1600 m (Firm)
+| [[Victoria Mile]]
+| GI
+| Tokyo
+| 2.1 (1st)
+| 18
+| 10th
+| 1:33.4
+| [[Koshiro Take]]
+| 0.9
+| [[Koiuta]]
+|<ref name="netkeiba_record" />
+|-
+| {{dts|2007|Jun|24|format=md}}
+| Turf 2200 m (Good)
+| [[Takarazuka Kinen]]
+| GI
+| Hanshin
+| 10.2 (6th)
+| 18
+| 6th
+| 2:13.2
+| Koshiro Take
+| 0.8
+| [[Admire Moon]]
+|<ref name="netkeiba_record" />
+|-style="background-color:white"
+| colspan="13" align="left" |'''2008 &ndash; five-year-old season'''
+|-
+| {{dts|2008|May|31|format=md}}
+| Turf 2000 m (Good)
+| [[Kinko Sho]]
+| GII
+| [[Chukyo Racecourse|Chukyo]]
+| 10.0 (5th)
+| 17
+| {{color|darkgreen|3rd}}
+| 1:59.3
+| Koshiro Take
+| 0.2
+| [[Eishin Deputy]]
+|<ref name="netkeiba_record" />
+|-
+| {{dts|2008|Oct|19|format=md}}
+| Turf 1800 m (Firm)
+| [[Fuchu Himba Stakes]]
+| GIII
+| Tokyo
+| 2.3 (1st)
+| 18
+| {{color|darkblue|2nd}}
+| 1:45.6
+| [[Norihiro Yokoyama]]
+| 0.1
+| [[Blumenblatt]]
+|<ref name="netkeiba_record" />
+|-
+| {{dts|2008|Nov|16|format=md}}
+| Turf 2200 m (Firm)
+| Queen Elizabeth II Cup
+| GI
+| Kyoto
+| 1.8 (1st)
+| 18
+| {{color|darkblue|2nd}}
+| 2:12.3
+| Norihiro Yokoyama
+| 0.2
+| [[Little Amapola]]
+|<ref name="netkeiba_record" />
+|-
+| {{dts|2008|Dec|28|format=md}}
+| Turf 2500 m (Firm)
+| [[Arima Kinen]]
+| GI
+| [[Nakayama Racecourse|Nakayama]]
+| 19.0 (6th)
+| 14
+| 7th
+| 2:32.5
+| Norihiro Yokoyama
+| 1.0
+| [[Daiwa Scarlet]]
+|<ref name="netkeiba_record" />
+|-style="background-color:white"
+| colspan="13" align="left" |'''2009 &ndash; six-year-old season'''
+|-
+| {{dts|2009|Feb|21|format=md}}
+| Turf 2200 m (Firm)
+| [[Kyōto Kinen]]
+| GII
+| Kyoto
+| 3.3 (2nd)
+| 12
+| 4th
+| 2:14.9
+| Norihiro Yokoyama
+| 0.3
+| [[Asakusa Kings]]
+|<ref name="netkeiba_record" />
+|-
+| {{dts|2009|Apr|5|format=md}}
+| Turf 2000 m (Firm)
+| [[Ōsaka Hai|Sankei Shō Ōsaka Hai]]
+| GII
+| Hanshin
+| 11.5 (4th)
+| 12
+| {{color|darkgreen|3rd}}
+| 2:00.0
+| Norihiro Yokoyama
+| 0.3
+| [[Dream Journey]]
+|<ref name="netkeiba_record" />
+|-
+| {{dts|2009|May|17|format=md}}
+| Turf 1600 m (Firm)
+| Victoria Mile
+| GI
+| Tokyo
+| 7.1 (2nd)
+| 18
+| 8th
+| 1:33.9
+| Norihiro Yokoyama
+| 1.5
+| [[Vodka (horse)|Vodka]]
+|<ref name="netkeiba_record" />
+|-
+| {{dts|2009|Oct|18|format=md}}
+| Turf 1800 m (Firm)
+| Fuchu Himba Stakes
+| GIII
+| Tokyo
+| 4.4 (1st)
+| 18
+| 6th
+| 1:45.5
+| Norihiro Yokoyama
+| 0.9
+| Mood Indigo
+|<ref name="netkeiba_record" />
+|-
+| {{dts|2009|Nov|15|format=md}}
+| Turf 2200 m (Firm)
+| Queen Elizabeth II Cup
+| GI
+| Kyoto
+| 15.1 (5th)
+| 18
+| 9th
+| 2:15.2
+| Norihiro Yokoyama
+| 1.6
+| [[Queen Spumante]]
+|<ref name="netkeiba_record" />
+|}
+
+==Pedigree==
+{{Pedigree
+|name=Kawakami Princess (JPN), bay filly, 2003<ref>{{cite web|url= https://www.pedigreequery.com/kawakami+princess |title= Kawakami Princess Horse Pedigree |publisher= pedigreequery.com |access-date= 10 August 2026 |archive-url= https://web.archive.org/web/20250123014135/https://www.pedigreequery.com/kawakami+princess |archive-date= 23 January 2025 |url-status= live}}</ref>
+|f=[[King Halo]] (JPN)<br>1995
+|m=Takano Secretary (USA)<br>1996
+|ff=[[Dancing Brave]] (USA)<br>1983
+|fm=[[Goodbye Halo]] (USA)<br>1985
+|mf=[[Seattle Slew]] (USA)<br>1974
+|mm=Summer Secretary (USA)<br>1985
+|fff=[[Lyphard]]
+|ffm=Navajo Princess
+|fmf=[[Halo (horse)|Halo]]
+|fmm=Pound Foolish
+|mff=[[Bold Reasoning]]
+|mfm=[[My Charmer]]
+|mmf=[[Secretariat (horse)|Secretariat]]
+|mmm=Golden Summer
+|ffff=[[Northern Dancer]]
+|fffm=Goofed
+|ffmf=Drone
+|ffmm=Olmec
+|fmff=[[Hail to Reason]]
+|fmfm=[[Cosmah]]
+|fmmf=[[Sir Ivor]]
+|fmmm=Squander
+|mfff=[[Boldnesian]]
+|mffm=Reason to Earn
+|mfmf=Poker
+|mfmm=Fair Charmer
+|mmff=[[Bold Ruler]]
+|mmfm=[[Somethingroyal]]
+|mmmf=[[Key to the Mint]]
+|mmmm=Summer Guest
+}}
+*Kawakami Princess is inbred 4 × 5 to [[Hail to Reason]], 4 × 5 to [[Bold Ruler]], and 5 × 5 to Sir Gaylord.<ref name="jbis_pedigree" />
+*Her dam's granddam Golden Summer was a daughter of [[Key to the Mint]] and Summer Guest, the 1972 Coaching Club American Oaks winner.<ref name="jbis_pedigree" />
+
+==See also==
+* [[Thoroughbred racing in Japan]]
+* [[Yushun Himba]]
+* [[Shūka Shō]]
+
+==References==
+{{reflist|refs=<ref name="jbis_profile">{{cite web |title=カワカミプリンセス (Kawakami Princess) - Profile & Race Record |url=https://www.jbis.or.jp/horse/0000759762/ |website=JBIS Search |publisher=Japan Bloodhorse Breeders' Association |access-date=27 July 2026 |language=ja}}</ref><ref name="jbis_pedigree">{{cite web |title=カワカミプリンセス - 5代血統表 |url=https://www.jbis.or.jp/horse/0000759762/pedigree/ |website=JBIS Search |publisher=Japan Bloodhorse Breeders' Association |access-date=27 July 2026 |language=ja}}</ref><ref name="netkeiba_record">{{cite web |title=カワカミプリンセス 競走成績 |url=https://db.netkeiba.com/horse/result/2003107045/ |website=netkeiba |access-date=27 July 2026 |language=ja}}</ref><ref name="jbis_broodmare">{{cite web |title=カワカミプリンセス 繁殖牝馬情報 |url=https://www.jbis.or.jp/horse/0000759762/broodmare/info/ |website=JBIS Search |publisher=Japan Bloodhorse Breeders' Association |access-date=27 July 2026 |language=ja}}</ref><ref name="nikkan_eqc">{{cite web |title=カワカミプリンセス 進路妨害で無念の降着、女王の座はフサイチパンドラに |url=https://www.radionikkei.jp/keiba_article/news/entry-138478.html |website=Radio Nikkei |date=12 November 2006 |access-date=27 July 2026 |language=ja}}</ref><ref name="keibabook_shuka">{{cite web |title=秋華賞アラカルト |url=https://p.keibabook.co.jp/news/detail/40050 |website=Keiba Book |date=15 October 2006 |access-date=27 July 2026 |language=ja}}</ref><ref name="netkeiba_fracture">{{cite web |title=カワカミプリンセスが骨折、休養期間は1年 |url=https://news.netkeiba.com/?pid=news_view&no=21915 |website=netkeiba |access-date=27 July 2026 |language=ja}}</ref><ref name="radionikkei_retire">{{cite web |title=カワカミプリンセス引退、繁殖生活へ |url=https://www.radionikkei.jp/keiba_article/news/entry-176059.html |website=Radio Nikkei |access-date=27 July 2026 |language=ja}}</ref><ref name="nikkan_death">{{cite news |title=カワカミプリンセス死亡 06年オークス＆秋華賞制覇し最優秀3歳牝馬受賞 |url=https://www.nikkansports.com/keiba/news/202309120000553.html |website=Nikkan Sports |date=12 September 2023 |access-date=27 July 2026 |language=ja}}</ref><ref name="umamusu">{{cite web |title=Kawakami Princess |url=https://umamusu.wiki/Kawakami_Princess |website=Umamusume Wiki |access-date=27 July 2026}}</ref>
+}}
+
+{{Yushun Himba winners}}
+{{Shūka Sho winners}}
+
+[[Category:2003 racehorse births]]
+[[Category:2023 racehorse deaths]]
+[[Category:Thoroughbred racehorses]]
+[[Category:Racehorses bred in Japan]]
+[[Category:Racehorses trained in Japan]]
+[[Category:Thoroughbred family 4-m]]
+[[Category:Yushun Himba winners]]
+[[Category:Shūka Sho winners]]

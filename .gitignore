@@ -1,0 +1,19 @@
+node_modules/
+/dist/
+*.log
+npm-debug.log*
+.env
+.DS_Store
+Thumbs.db
+
+# Salida del build de Astro (se regenera; nunca se versiona)
+web/dist/
+web/.astro/
+api/public/site/
+
+# Repositorios anidados accidentales: no son submódulos y romperían el clon.
+/API Uma musume/
+/Uma Musume API/
+
+# Carpeta de datos: crudo y normalizado se reconstruyen con `npm run data:*`
+# No se ignora a propósito: `data/sources.json` fija el commit anclado.

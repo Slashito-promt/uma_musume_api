@@ -1,0 +1,163 @@
+{
+  "$comment": "Registro de fuentes de datos. Cada entrada queda ANCLADA a un commit SHA para que los datos sean reproducibles y auditables. Para actualizar: `npm run data:check` y luego subir el `pinnedSha` de forma explícita.",
+  "sources": [
+    {
+      "id": "steve1316",
+      "kind": "raw-json",
+      "title": "uma-android-automation (src/data)",
+      "maintainer": "steve1316",
+      "origin": "Derivado del master.mdb del juego (datos oficiales del cliente).",
+      "repo": "https://github.com/steve1316/uma-android-automation",
+      "pinnedSha": "683c927f55c7d4100eb43c1b7a050f60a1efcd32",
+      "pinnedAt": "2026-11-14T06:19:18Z",
+      "language": "en",
+      "confidence": "high",
+      "files": [
+        { "file": "skills.json", "provides": ["skill"], "note": "Habilidades: id, nombre, descripción, coste, icono, condición, tier de comunidad." },
+        { "file": "supportCards.json", "provides": ["supportCard"], "note": "Cartas de apoyo: id, nombre, título, tipo y rareza." },
+        { "file": "supports.json", "provides": ["supportCardEvent"], "note": "Eventos de cadena de apoyo por carta." },
+        { "file": "characters.json", "provides": ["characterRaceOutcome"], "note": "Recompensas por resultado de carrera, por personaje." },
+        { "file": "traineeCards.json", "provides": ["character"], "note": "Cartas de umamusume (personajes jugables)." },
+        { "file": "races.json", "provides": ["race"], "note": "Calendario de carreras: pista, distancia, terreno, grado, fans." },
+        { "file": "scenarios.json", "provides": ["scenarioEvent"], "note": "Eventos de escenario (URA, etc.)." },
+        { "file": "character_objectives.json", "provides": ["characterObjective"], "note": "Objetivos de carrera por personaje." },
+        { "file": "characterPresets.json", "provides": ["characterPreset"], "note": "Presets de entrenamiento por personaje." },
+        { "file": "epithets.json", "provides": ["epithet"], "note": "Epítetos / títulos." },
+        { "file": "data_version.json", "provides": ["meta"], "note": "Versión de datos declarada por la fuente." }
+      ]
+    },
+    {
+      "id": "umamusumedb",
+      "kind": "raw-json",
+      "title": "umamusumedb — personajes de los servidores JP y Global",
+      "maintainer": "shiyuzi-ship-it",
+      "origin": "Base de datos de fans (MIT) que cubre los dos servidores del juego: personajes con sus variantes, rareza, aptitudes y fechas de lanzamiento en JP y Global. Sus datos se importan desde los ficheros públicos de GameTora.",
+      "repo": "https://github.com/shiyuzi-ship-it/umamusumedb",
+      "pinnedSha": "a156a44e814dce2f6cfe4ae7e7563d1de35fa656",
+      "pinnedAt": "2026-11-17T00:00:00Z",
+      "language": "en+jp",
+      "confidence": "medium",
+      "license": "MIT",
+      "files_base": "public/data",
+      "files": [
+        { "file": "characters.json", "provides": ["characterJp"], "note": "Personajes y variantes con `server` (jp|global), `release_date_jp` y `release_date_global`. Cubre también los personajes aún no disponibles en Global." }
+      ]
+    },
+    {
+      "id": "cygames-party-dash",
+      "kind": "official-web",
+      "title": "Cygames — Umamusume: Pretty Derby — Party Dash",
+      "maintainer": "Cygames, Inc.",
+      "origin": "Sitio oficial del juego derivado, plataforma, género y fecha de lanzamiento.",
+      "url": "https://hachamecha-umamusume.jp/en",
+      "announcementUrl": "https://cygames.co.jp/en/news/id-24051",
+      "language": "en",
+      "confidence": "high",
+      "license": "Copyright Cygames, Inc.",
+      "note": "La ficha de Party Dash tiene fuente oficial. Las apariciones de personajes se etiquetan por separado con su procedencia comunitaria."
+    },
+    {
+      "id": "wikipedia-party-dash",
+      "kind": "wikipedia",
+      "title": "Wikipedia en inglés — artículo y lista de personajes (Party Dash)",
+      "maintainer": "Wikimedia Foundation",
+      "origin": "Del artículo principal sale la ficha de *Party Dash* (plataformas y fecha); de la lista de personajes, las apariciones confirmadas con evidencia por personaje.",
+      "language": "en",
+      "confidence": "medium",
+      "license": "CC BY-SA 4.0",
+      "pinnedPages": [
+        { "file": "wikipedia-main.json", "title": "Umamusume: Pretty Derby", "revid": "1386769171" },
+        { "file": "wikipedia-characters.json", "title": "List of Umamusume: Pretty Derby characters", "revid": "1385890173" }
+      ],
+      "note": "Descarga: `npm run party:sync` → data/party-dash/raw/. Derivación: `npm run party:build` → data/party-dash/party-dash.json."
+    },
+    {
+      "id": "cygames-anime",
+      "kind": "official-web",
+      "title": "Cygames — portales oficiales del anime",
+      "maintainer": "Cygames, Inc.",
+      "origin": "Sitios oficiales de la serie de televisión y sus temporadas.",
+      "url": "https://anime-umamusume.jp/",
+      "language": "ja",
+      "confidence": "high",
+      "license": "Copyright Cygames, Inc.",
+      "additionalLinks": [
+        { "title": "Temporada 1 · introducción oficial", "url": "https://anime-umamusume.jp/archive/1st/introduction/" },
+        { "title": "Temporada 2 · portal oficial", "url": "https://anime-umamusume.jp/archive/2nd/" }
+      ],
+      "note": "La relación episodio-personaje del catálogo es derivada del índice de Wikipedia; estos portales se ofrecen como referencia oficial de las producciones."
+    },
+    {
+      "id": "manga-publisher-pages",
+      "kind": "official-web",
+      "title": "Páginas de cómic de las editoriales e índice del portal",
+      "maintainer": "Shueisha · Shogakukan · Cygames",
+      "origin": "Fichas de cada manga/cómic: título, autoría, publicación y sinopsis publicada por la editorial o plataforma.",
+      "url": "https://umamusume.jp/contents/comics/",
+      "language": "ja",
+      "confidence": "medium",
+      "license": "Copyright de sus respectivos autores y editoriales",
+      "additionalLinks": [
+        { "title": "Weekly Young Jump · Uma Musume Cinderella Gray", "url": "https://youngjump.jp/manga/umamusume" },
+        { "title": "Tonari no Young Jump · Umamusume Pretty Derby Star Blossom", "url": "https://tonarinoyj.jp/episode/4856001361011376396" },
+        { "title": "Cycomi · STARTING GATE! Umamusume Pretty Derby", "url": "https://cycomi.com/title/51" },
+        { "title": "Cycomi · Umamusume Pretty Derby Umamusumeshi", "url": "https://cycomi.com/title/191" },
+        { "title": "CoroCoro Online · Umamusume PisuPisu SupiSupi Golshi-chan", "url": "https://corocoro.jp/news/375948" }
+      ],
+      "note": "El dominio del portal no es alcanzable desde este entorno; el listado y las sinopsis se tomaron de las fichas públicas de las editoriales y plataformas, conservando su URL."
+    },
+    {
+      "id": "wikipedia-media",
+      "kind": "wikipedia",
+      "title": "Wikipedia en inglés y japonés — guía de episodios y producciones audiovisuales",
+      "maintainer": "Wikimedia Foundation",
+      "origin": "Índice de episodios, artículos de series, personajes y producciones audiovisuales; usado como fuente comunitaria para cruces por wikilinks.",
+      "language": "en+ja",
+      "confidence": "medium",
+      "license": "CC BY-SA 4.0",
+      "pinnedPages": [
+        { "file": "episodes.json", "title": "List of Umamusume: Pretty Derby episodes", "revid": "1388678955" },
+        { "file": "tvseries.json", "title": "Umamusume: Pretty Derby (TV series)", "revid": "1388636748" },
+        { "file": "characters.json", "title": "List of Umamusume: Pretty Derby characters", "revid": "1385890173" },
+        { "file": "cinderella.json", "title": "Umamusume: Cinderella Gray", "revid": "1383957995" },
+        { "file": "tvseries-ja.json", "title": "ウマ娘 プリティーダービー (テレビアニメ)", "revid": "111979271" }
+      ],
+      "note": "Descarga: `npm run media:sync` → data/raw/wikipedia-media/. Derivación: `npm run media:build` → data/media/anime.json. No es una fuente oficial de Cygames."
+    },
+    {
+      "id": "wikipedia-en",
+      "kind": "wikipedia",
+      "title": "Wikipedia en inglés — ficha del caballo real (Template:Infobox racehorse)",
+      "maintainer": "Wikimedia Foundation",
+      "origin": "Artículo enciclopédico del caballo real en el que se basa cada personaje. Se descarga el wikitexto de la ficha, anclado a un `revid` concreto.",
+      "language": "en",
+      "confidence": "medium",
+      "license": "CC BY-SA 4.0",
+      "note": "Cada caballo queda fijado a una revisión (`revid`) guardada en su manifest: `npm run data:check` detecta si el artículo cambió."
+    },
+    {
+      "id": "wikipedia-ja",
+      "kind": "wikipedia",
+      "title": "Wikipedia en japonés — ficha del caballo real (Template:競走馬)",
+      "maintainer": "Wikimedia Foundation",
+      "origin": "Misma ficha en japonés, con los nombres nativos (父・母・生産牧場・馬主・調教師). Se resuelve desde el artículo en inglés mediante `langlinks`.",
+      "language": "ja",
+      "confidence": "medium",
+      "license": "CC BY-SA 4.0",
+      "note": "Complementa la ficha en inglés; cuando un campo existe en ambas, manda la revisión anclada en japonés para los valores nativos."
+    },
+    {
+      "id": "manual-curated",
+      "kind": "manual",
+      "title": "Curaduría manual (relleno controlado)",
+      "origin": "Datos que ninguna fuente automática expone todavía; se editan en data/manual/*.json.",
+      "language": "es+en+jp",
+      "confidence": "medium",
+      "enabled": true,
+      "files": [
+        { "file": "character_aliases.json", "provides": ["alias"], "note": "Alias ES/JP/EN y apodos para búsqueda exacta por nombre." },
+        { "file": "character_colors.json", "provides": ["color"], "note": "Colores representativos por umamusume (curaduría visual). No proceden de una fuente oficial: se usan para el mosaico de color del apartado manga." }
+      ]
+    }
+  ]
+}

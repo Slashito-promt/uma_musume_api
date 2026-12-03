@@ -1,0 +1,601 @@
+{{Short description|Japanese thoroughbred racehorse}}
+{{Use mdy dates|date=August 2026}}
+{{Infobox Racehorse
+|name=Matikanetannhauser<br>マチカネタンホイザ<ref name="jbis"/>
+|image=マチカネタンホイザ.jpg
+|image_alt= Chestnut-brown horse with light brown mane, white stripe on face and white sock on back-right leg, standing in soil on a farm, facing the camera.
+|caption=Matikanetannhauser post-retirement (2012)
+|sex=[[Stallion]]<ref name="jbis"/>
+|color=[[Chestnut (horse color)|Chestnut]]<ref name="jbis"/>
+|breed=[[Thoroughbred]]<ref name="jbis"/>
+|sire=[[Northern Taste]]<ref name="jbis"/>
+|grandsire=[[Northern Dancer]]<ref name="jbis" />
+|dam=Crippsii<ref name="jbis"/>
+|damsire=Arrow Express<ref name="jbis"/>
+|breeder=Inahara Bokujo<ref name="jbis"/>
+|country=Japan<ref name="jbis"/>
+|owner=Masuo Hosokawa<ref name="jbis"/>
+|trainer=Yuji Ito<ref name="jbis"/>
+|jockey={{ubl|[[Yukio Okabe]]|[[Yoshitomi Shibata]]}}
+|foaled={{birth date|1989|5|7}}<ref name="jbis"/>
+|death_date={{death date and age|2013|12|7|1989|5|7}}<ref name="net82324"/>
+|earnings={{currency|517,527,400|JPY}}<ref name="jbis"/>
+|wins=[[Meguro Kinen]] (1993)<br>[[Diamond Stakes (Japan)|Diamond Stakes]] (1993)<br>[[American Jockey Club Cup]] (1994)<br>[[Takamatsunomiya Kinen|Takamatsunomiya Hai]] (1995)|race=|foaled_place=[[Biratori, Hokkaido]]<ref name="jbis"/>
+|record=32: 8-2-2
+|racing_colors=[[File:Owner Hosokawa Masuo.svg|48px]]}}
+
+{{Nihongo|'''Matikanetannhauser'''|マチカネタンホイザ|Machikanetanhoiza|May 7, 1989 – December 7, 2013|lead=yes}}<ref name="jbis">{{Cite web|url= https://www.jbis.jp/horse/0000220776/ |title= Matikanetannhauser(JPN) |work=JBIS-Search |lang=en |accessdate=December 14, 2025}}</ref> was a Japanese [[Thoroughbred]] [[Horse racing|racehorse]] and [[Sire (horse)|sire]] whose major wins include the 1993 [[Meguro Kinen]] and [[Diamond Stakes (Japan)|Diamond Stakes]], as well as the 1995 [[American Jockey Club Cup]] and the 1995 [[Takamatsunomiya Hai]].
+
+== Name ==
+The horse was named after the [[Richard Wagner]] opera [[Tannhäuser (opera)|''Tannhäuser'']] with the Machikane eponym (''kanmei'', {{Lang|ja|冠名}}, a name added to horses of a specific owner) added. In Japan, the registering of racehorse names is under the jurisdiction of the ''Nihon Keishuba Toroku Kyokai'' ({{Lang|ja|[[:ja:日本軽種馬登録協会]]}}) ({{Interlanguage link|Japan Association for International Racing and Stud Book|ja|ジャパン・スタッドブック・インターナショナル}} since 2010), and their rules state that no horse shall have names with only one character or more than 10 characters.<ref>{{Cite web |date=February 6, 2018 |title=【ズームアップ】競走馬名の文字数制限を掘り下げる！(2/5ページ) |url=http://race.sanspo.com/keiba/news/20180206/etc18020605040001-n2.html |url-status=dead |archive-url=https://web.archive.org/web/20180407141724/http://race.sanspo.com/keiba/news/20180206/etc18020605040001-n2.html |archive-date=April 7, 2018 |access-date=December 14, 2025 |website=サンスポZBAT! |language=ja}}</ref> As a result, the horse's Japanese name dropped the"[[ー]]"from "{{Lang|ja|マチカネタンホイザー}}" and was registered as "{{Lang|ja|マチカネタンホイザ}}".<ref name="bamei">{{Cite web |year= |title=公益財団法人ジャパン・スタッドブック・インターナショナル馬名登録実施基準 |url=https://www.jairs.jp/contents/pdf/bameitouroku.pdf |accessdate=December 14, 2025 |work= |publisher=Japan Association for International Racing and Stud Book |format=PDF}}</ref>
+
+When registering a horse name, the name is also registered in the Latin [[alphabet]]. However, the rules set in the International Agreement on Breeding, Racing and Wagering forbids a name longer than 18 letters including spaces, and also that a horse whose name is derived from anything abroad should be spelled the same way it is spelled in its home country.<ref name="bamei" /><ref>{{Cite web |date=February 5, 2018 |title=【ズームアップ】競走馬名の文字数制限を掘り下げる！(5/5ページ) |url=http://race.sanspo.com/keiba/news/20180206/etc18020605040001-n5.html |archive-url=https://web.archive.org/web/20180615091737/https://race.sanspo.com/keiba/news/20180206/etc18020605040001-n5.html |archive-date=June 15, 2018 |accessdate=December 14, 2025 |work=サンスポZBAT！ |language=ja}}</ref> As the name "Machikane" (9 letters) and "Tannhäuser" (10 letters) put together will total 19 letters, the eponym was shortened to "Matikane", which is in line with how it would be written in [[Kunrei-shiki]], the space omitted, and merged with "Tannhauser", ultimately earning the name "'''Matikanetannhauser'''".<ref name="jbis" />
+
+== Racing career ==
+*JBIS-Search is the source of this section unless otherwise stated<ref name="jbisrcd">{{Cite web |title=Lifetime Starts |url=https://www.jbis.jp/horse/0000220776/record/ |accessdate=December 14, 2025 |work=JBIS-Search}}</ref>
+
+Matikanetannhauser debuted at a [[maiden race]] held on [[Chukyo Racecourse]] on September 15, 1991, winning the race at a record time of 1 minute and 43.1 second.<ref name="shiki93aki">[[#関西競馬四季報93年秋]] p. 976</ref> After coming in fourth place in the [[Saudi Arabia Royal Cup|Icho Stakes]], the horse won his second race at the [[Tokyo Sports Hai Nisai Stakes|Fuchu Sansai Stakes]].<ref name="shiki93aki" /> The horse was then sent to the [[Asahi Hai Futurity Stakes|Asahi Hai Sansai Stakes]] but finished fourth behind [[Mihono Bourbon]].<ref name="shiki93aki" /> After becoming three years old, he started the season off with the [[Kyodo Tsushin Hai|Kyodo Tsushin Hai Yonsai Stakes]] where he finished fourth. He was then entered in to the Triple Crown races, where he finished seventh in the [[Satsuki Shō]] and fourth in [[Tōkyō Yūshun]], both times losing to Mihono Bourbon once again.<ref name="shiki93aki" /> In the autumn season, the horse finished second behind Victory Hauler in the Cassiopea Stakes, but then at the [[Kikuka-shō]], finished third behind [[Rice Shower]], who snubbed the runner-up Mihono Bourbon from achieving the [[Triple Crown of Thoroughbred Racing|Triple Crown]] in that race.<ref name="shiki93aki" />
+
+After becoming an older horse, the horse started the 1993 season off with the [[Nakayama Kimpai|Nikkan Sports Sho Kinpai]] where he finished 8th, before heading to the [[Diamond Stakes (Japan)|Diamond Stakes]], where he won his first graded race by setting a record time of 3 minutes and 16.8 seconds.<ref name="shiki93aki" /> Two weeks later, the horse ran the [[Meguro Kinen]], where he won his second graded race, with a 2 and a half [[Horse length|length]] lead against the runner up Rice Shower.<ref name="shiki93aki" /> The horse finished fourth in the [[Tennō Shō|Spring Tenno Sho]] but then handily won the next race, the May Stakes held at [[Tokyo Racecourse]].<ref name="shiki93aki" /> After coming in fourth at the [[Takamatsunomiya Kinen|Takamatsunomiya Hai]], the horse was sent to rest in preparation for the Autumn season. In the Autumn season, the horse started the season off by winning the [[Fuji Stakes]] but finished at 15th place at the [[Japan Cup]]. In that season's [[Arima Kinen]], the horse raced from the back of the pack and finished fourth behind [[Tokai Teio]].<ref name="shiki94haru">[[#関西競馬四季報94年春]] p. 1033</ref> 
+
+On his first race as a 5 year old, the [[American Jockey Club Cup]], the horse once again raced from the back of the pack, before passing {{Interlanguage link|Fujiyama Kenzan|ja|フジヤマケンザン}} on the home stretch and winning his third graded race and a first win at a clockwise racecourse.<ref name="shiki94haru" /> After this, the horse came in third behind {{Interlanguage link|Stage Champ|ja|ステージチャンプ}} at the [[Nikkei Sho]] and fifth at the Spring Tenno Sho. He then finished fifth at the [[Keihan Hai]] and ninth at the [[Takarazuka Kinen]]. His losing streak continued in to the Autumn season, finishing fifth at the [[Mainichi Ōkan]] and fourth at the Autumn Tenno Sho. He was then [[Glossary of North American horse racing#S|scratched]] from the Japan Cup after the horse suffered a [[nosebleed]]<ref>{{Cite news|first=Michael|last=Robson|title=Crown on Top in Japan Cup|newspaper=[[Belfast News Letter]]|page=22|date=December 28, 1994}}</ref> and was then scratched again in the Arima Kinen after suffering from [[hives]] on his face.<ref>{{Cite web |last=Wakahara |first=Takahiro |date=January 14, 2022 |title=「食ってないよ」...マチカネタンホイザ有馬記念取消事件の真相に迫る【獣医師記者コラム・競馬は科学だ】 |url=https://www.chunichi.co.jp/article/399912 |access-date=December 14, 2025 |website=中日スポーツ・東京中日スポーツ |language=ja}}</ref>
+
+Matikanetannhauser was then planned to contest the American Jockey Club Cup as his first race as a 6 year old but the plan was scrapped after contracting [[phlegmon]], before being sent out to pasture to recuperate.<ref>{{Cite book |title=優駿たちの蹄跡 3巻 (kindle版） |publisher=ビーグリー |year=2017 |page=19 |language=ja}}</ref><ref>{{Cite web |date=January 14, 2022 |title=【ウマ娘が1.8倍楽しくなるお話 18】私の愛するマチカネタンホイザのお話をしたい、します！ |url=https://dengekionline.com/articles/113704 |access-date=December 14, 2025 |website=電撃オンライン |language=ja}}</ref> He subsequently took the entire Spring season off, starting the year off with the Takamatsunomiya Hai in July; which became his fourth graded race win. However, his next four races saw no success, ultimately retiring from racing after finishing seventh behind Stage Champ at the [[Stayers Stakes]].
+
+== Retirement ==
+After retiring from racing, Matikanetannhauser stood stud at the {{Interlanguage link|Breeders Stallion Station|ja|ブリーダーズ・スタリオン・ステーション}}, where he sired 45 horses over 8 seasons, 41 of which became a racehorse and 27 winning at least one race.<ref>{{Cite web |title=Matikanetannhauser(JPN) |url=https://www.jbis.or.jp/horse/0000220776/sire/generation/thorough_s/ |accessdate=December 14, 2025 |work=JBIS-Search}}</ref> His most successful progenies were Miyabi Gold, who came in third in the Edelweiss Sho,<ref>{{Cite web |title=Miyabi Gold(JPN) |url=https://www.jbis.or.jp/horse/0000329207/ |accessdate=December 14, 2025 |work=JBIS-Search}}</ref> as well as Kura Egao, who came in third at the Madmoiselle Cup.<ref>{{Cite web |title=マドモアゼルカップ 歴代優勝馬 |url=https://www.keiba.go.jp/KeibaWeb/DataRoom/JyusyoRaceRekidaiWinhorse?k_raceNo=128&k_babaCode=36 |access-date=December 14, 2025 |website=www.keiba.go.jp |publisher=[[National Association of Racing]] |language=ja}}</ref><ref>{{Cite web |title=クラエガオ |url=https://www.jbis.jp/horse/0000614147/ |accessdate=December 14, 2025 |work=JBIS-Search}}</ref>
+
+After retiring from breeding duty, he was pensioned at the Machikane Farm from 2006 before being moved to the Kosuda Farm in Kiyosato Kogen, [[Hokuto, Yamanashi]] in 2010.<ref name=":0">{{Cite web |date=June 10, 2011 |title=マチカネフクキタルを訪ねて～小須田牧場 |url=https://uma-furusato.com/column/59485.html |access-date=December 14, 2025 |website=競走馬のふるさと案内所 |language=ja}}</ref> When he was pensioned at the Kosuda Bokujo, the horse was so relaxed that he was not bothered by [[Matikanefukukitaru]] trying to prank him except when he was trying to eat. However, the horse was unsuccessful in gaining weight no matter how much he ate due to having a weak [[Gastrointestinal tract|intestine]].<ref name=":0" /><ref name="net82324">{{Cite web |last=Sasaki |first=Sachie |date=December 10, 2013 |title=マチカネタンホイザが死亡 |url=https://news.netkeiba.com/?pid=news_view&no=82324 |access-date=December 14, 2025 |website=netkeiba |language=ja}}</ref> On December 7, 2013, the horse died due to [[colic]].<ref name="net82324" />
+
+== In popular culture ==
+An [[Moe anthropomorphism|anthropomorphized]] version of Matikanetannhauser, appears as a character in the Japanese multimedia franchise ''[[Umamusume: Pretty Derby]]'', voiced by [[Hikaru Tono]].<ref>{{Cite web |title=Matikanetannhauser |url=https://umamusume.com/ |access-date=December 14, 2025 |website=Umamusume: Pretty Derby Official Website |publisher=[[Cygames]] |language=en}}</ref> She is depicted as a cheerful, hardworking girl whose clumsiness frequently gets her into accidents, many of which end in nosebleeds, alluding to her real-life counterpart’s medical health setbacks and his withdrawal from the 1994 Japan Cup due to a nosebleed. She also frequently uses the catchphrase, “Ei, ei, mun!”, a modified version of the Japanese catchphrase “Ei, ei, oh!” She is recognizable for her penchant of wearing hats, which she modifies by cutting a hole in the crown that she could hook her ear onto, and which is something she does even with hats specifically designed for Umamusume that have dedicated ear holes.
+
+== Racing form ==
+The following form is based on data available on JBIS-Search and netkeiba.com.<ref name="jbisrcd" /><ref name="netrcd">{{Cite web |title=RECENT FORM |url=https://en.netkeiba.com/db/horse/result/1989103489/ |accessdate=June 21, 2021 |work=netkeiba |publisher=Net Dreamers Co., Ltd.}}</ref>
+{| class="wikitable" style="border-collapse: collapse; font-size: 90%; width: 100%; text-align: center;" 
+!Date
+!Age
+!Track
+!Race
+!Grade
+!Distance
+(condition)
+!Entry
+!HN
+!Odds
+(Favored)
+!Finish
+!Time
+!Margins
+!Jockey
+!Winner
+(Runner-up)
+|-
+|Sep 15, 1991
+| rowspan="4" |2
+|[[Chukyo Racecourse|Chukyo]]
+|[[Maiden race]]
+|
+|1700&nbsp;m (Good)
+|13
+|1
+|4.0 (2)
+|{{Color|darkred|1st}}
+|1:43.1
+|–1.0
+|[[Yutaka Take]]
+|(Tokio Legend)
+|-
+|Oct 27, 1991
+|[[Tokyo Racecourse|Tokyo]]
+|[[Saudi Arabia Royal Cup|Icho Stakes]]
+|OP
+|1600&nbsp;m (Heavy)
+|14
+|13
+|1.8 (1)
+|4th
+|1:39.1
+|0.4
+|Yutaka Take
+|Sanei Thank You
+|-
+|Nov 17, 1991
+|Tokyo
+|[[Tokyo Sports Hai Nisai Stakes|Fuchu Sansai Stakes]]
+|OP
+|1800&nbsp;m (Firm)
+|9
+|6
+|1.4 (1)
+|{{Color|darkred|1st}}
+|1:49.5
+| -0.5
+|[[Yukio Okabe]]
+|(Tiger Ace)
+|-
+|Dec 8, 1991
+|[[Nakayama Racecourse|Nakayama]]
+|[[Asahi Hai Futurity Stakes|Asahi Hai Sansai Stakes]]
+|1
+|1600&nbsp;m (Firm)
+|8
+|2
+|4.9 (3)
+|4th
+|1:35.0
+|0.5
+|Yukio Okabe
+|[[Mihono Bourbon]]
+|-
+|Feb 16, 1992
+| rowspan="7" |3
+|Tokyo
+|[[Kyodo Tsushin Hai|Kyodo Tsushin Hai Yonsai Stakes]]
+|3
+|1800&nbsp;m (Firm)
+|11
+|7
+|3.7 (2)
+|4th
+|1:49.3
+|0.2
+|Yukio Okabe
+|Air Jordan
+|-
+|Mar 29, 1992
+|Nakayama
+|[[Spring Stakes (Japan)|Fuji TV Spring Stakes]]
+|2
+|1800&nbsp;m (Soft)
+|14
+|7
+|9.2 (4)
+|5th
+|1:51.8
+|1.7
+|Yukio Okabe
+|Mihono Bourbon
+|-
+|Apr 19, 1992
+|Nakayama
+|[[Satsuki Shō]]
+|1
+|2000&nbsp;m (Firm)
+|17
+|15
+|24.5 (7)
+|7th
+|2:02.4
+|1.0
+|Yukio Okabe
+|Mihono Bourbon
+|-
+|May 10, 1992
+|Tokyo
+|NHK Hai
+|2
+|2000&nbsp;m (Soft)
+|16
+|14
+|8.2 (3)
+|{{Color|darkblue|2nd}}
+|2:03.0
+|0.2
+|Yukio Okabe
+|Narita Taisei
+|-
+|May 31, 1992
+|Tokyo
+|[[Tōkyō Yūshun]]
+|1
+|2400&nbsp;m (Good)
+|18
+|7
+|22.5 (8)
+|4th
+|2:29.2
+|1.4
+|Yukio Okabe
+|Mihono Bourbon
+|-
+|Oct 24, 1992
+|[[Kyoto Racecourse|Kyoto]]
+|Cassiopea Stakes
+|OP
+|1800&nbsp;m (Firm)
+|12
+|5
+|4.8 (3)
+|{{Color|darkblue|2nd}}
+|1:46.5
+|0.1
+|Yukio Okabe
+|Victory Hauler
+|-
+|Nov 8, 1992
+|Kyoto
+|[[Kikuka-shō]]
+|1
+|3000&nbsp;m (Firm)
+|20
+|3
+|37.0 (11)
+|{{Color|darkgreen|3rd}}
+|3:05.2
+|0.2
+|Yukio Okabe
+|[[Rice Shower]]
+|-
+|Jan 5, 1993
+| rowspan="9" |4
+|Nakayama
+|[[Nakayama Kimpai|Nikkan Sports Sho Kinpai]]
+|3
+|2000&nbsp;m (Firm)
+|13
+|13
+|3.1 (8)
+|8th
+|2:01.3
+|0.8
+|Masato Shibata
+|Sekitei Ryu O
+|-
+|Jan 30, 1993
+|Tokyo
+|[[Diamond Stakes (Japan)|Diamond Stakes]]
+|3
+|3200&nbsp;m (Good)
+|14
+|6
+|1.9 (1)
+|{{Color|darkred|1st}}
+|3:16.8
+| -0.6
+|Yukio Okabe
+|(Asuka Crown)
+|-
+|Feb 21, 1993
+|Tokyo
+|[[Meguro Kinen]]
+|2
+|2500&nbsp;m (Firm)
+|12
+|3
+|2.6 (1)
+|{{Color|darkred|1st}}
+|2:32.4
+| -0.4
+|Yukio Okabe
+|(Rice Shower)
+|-
+|Apr 25, 1993
+|Kyoto
+|[[Tennō Shō|Tenno Sho (Spring)]]
+|1
+|3200&nbsp;m (Firm)
+|15
+|5
+|8.6 (3)
+|4th
+|3:18.6
+|1.5
+|Yukio Okabe
+|Rice Shower
+|-
+|May 29, 1993
+|Tokyo
+|May Stakes
+|OP
+|2400&nbsp;m (Firm)
+|8
+|3
+|1.2 (1)
+|{{Color|darkred|1st}}
+|2:26.7
+| -0.1
+|Yukio Okabe
+|(Eishin Tennessee)
+|-
+|July 11, 1993
+|Kyoto
+|[[Takamatsunomiya Kinen|Takamatsunomiya Hai]]
+|2
+|2000&nbsp;m (Firm)
+|14
+|8
+|3.8 (2)
+|4th
+|1:59.8
+|0.8
+|Yukio Okabe
+|Longchamp Boy
+|-
+|Nov 14, 1993
+|Tokyo
+|[[Fuji Stakes]]
+|OP
+|1800&nbsp;m (Soft)
+|12
+|9
+|2.9 (1)
+|{{Color|darkred|1st}}
+|1:48.2
+| -0.1
+|Katsuharu Tanaka
+|(Stabilizer)
+|-
+|Nov 28, 1993
+|Tokyo
+|[[Japan Cup]]
+|1
+|2400&nbsp;m (Firm)
+|16
+|13
+|21.3 (13)
+|15th
+|2:26.1
+|1.7
+|Yukio Okabe
+|[[Legacy World]]
+|-
+|Dec 26, 1993
+|Nakayama
+|[[Arima Kinen]]
+|1
+|2500&nbsp;m (Firm)
+|14
+|8
+|43.3 (13)
+|4th
+|2:31.6
+|0.7
+|[[Yoshitomi Shibata]]
+|[[Tokai Teio]]
+|-
+|Jan 23, 1994
+| rowspan="9" |5
+|Nakayama
+|[[American Jockey Club Cup]]
+|2
+|2200&nbsp;m (Firm)
+|14
+|9
+|8.0 (4)
+|{{Color|darkred|1st}}
+|2:14.1
+| -0.1
+|Yoshitomi Shibata
+|(Fujiyama Kenzan)
+|-
+|Mar 20, 1994
+|Nakayama
+|[[Nikkei Sho]]
+|2
+|2500&nbsp;m (Firm)
+|9
+|4
+|1.8 (1)
+|{{Color|darkgreen|3rd}}
+|2:32.9
+|0.1
+|Yoshitomi Shibata
+|Stage Champ
+|-
+|Apr 24, 1994
+|[[Hanshin Racecourse|Hanshin]]
+|Tenno Sho (Spring)
+|1
+|3200&nbsp;m (Good)
+|11
+|7
+|19.6 (5)
+|5th
+|3:23.3
+|0.7
+|Yoshitomi Shibata
+|[[Biwa Hayahide]]
+|-
+|May 14, 1994
+|Hanshin
+|[[Keihan Hai]]
+|3
+|2000&nbsp;m (Firm)
+|14
+|2
+|3.0 (2)
+|5th
+|1:59.8
+|0.9
+|Yutaka Take
+|Nehai Caesar
+|-
+|Jun 12, 1994
+|Hanshin
+|[[Takarazuka Kinen]]
+|1
+|2200&nbsp;m (Firm)
+|14
+|10
+|38.2 (9)
+|9th
+|2:12.8
+|1.6
+|Yoshitomi Shibata
+|Biwa Hayahide
+|-
+|Oct 9, 1994
+|Tokyo
+|[[Mainichi Ōkan]]
+|2
+|1800&nbsp;m (Firm)
+|14
+|10
+|11.5 (6)
+|5th
+|1:45.9
+|0.4
+|Yoshitomi Shibata
+|Nehai Caesar
+|-
+|Oct 30, 1994
+|Tokyo
+|Tenno Sho (Autumn)
+|1
+|2000&nbsp;m (Firm)
+|13
+|7
+|31.3 (7)
+|4th
+|1:49.0
+|0.4
+|Yoshitomi Shibata
+|Nehai Caesar
+|-
+|Nov 27, 1994
+|Tokyo
+|Japan Cup
+|1
+|2400&nbsp;m (Firm)
+|14
+|8
+| colspan="4" |[[Did not start|DNS]]
+|Yoshitomi Shibata
+|[[Marvelous Crown]]
+|-
+|Dec 25, 1994
+|Nakayama
+|Arima Kinen
+|1
+|2500&nbsp;m (Firm)
+|13
+|3
+| colspan="4" |[[Glossary of North American horse racing#scratch|Scratched]]
+|Yoshitomi Shibata
+|[[Narita Brian]]
+|-
+|Jul 9, 1995
+| rowspan="5" |6
+|Chukyo
+|Takamatsunomiya Hai
+|2
+|2000&nbsp;m (Firm)
+|12
+|2
+|8.3 (3)
+|{{Color|darkred|1st}}
+|2:02.6
+| -0.2
+|Yoshitomi Shibata
+|(Dancing Surpass)
+|-
+|Aug 20, 1995
+|[[Hakodate Racecourse|Hakodate]]
+|[[Hakodate Kinen]]
+|3
+|2000&nbsp;m (Soft)
+|16
+|7
+|2.5 (1)
+|8th
+|2:03.4
+|1.0
+|Yoshitomi Shibata
+|Inter My Way
+|-
+|Oct 29, 1995
+|Tokyo
+|Tenno Sho (Autumn)
+|1
+|2000&nbsp;m (Firm)
+|17
+|14
+|10.8 (5)
+|6th
+|1:59.3
+|0.5
+|Yoshitomi Shibata
+|[[Sakura Chitose O]]
+|-
+|Nov 26, 1995
+|Tokyo
+|Japan Cup
+|1
+|2400&nbsp;m (Firm)
+|14
+|1
+|20.8 (11)
+|12th
+|2:26.1
+|1.5
+|Yoshitomi Shibata
+|[[Lando (horse)|Lando]]
+|-
+|Dec 9, 1995
+|Nakayama
+|[[Stayers Stakes]]
+|3
+|3600&nbsp;m (Firm)
+|9
+|3
+|5.5 (3)
+|7th
+|3:49.9
+|2.8
+|Yoshitomi Shibata
+|Stage Champ
+|}
+
+== Pedigree ==
+{{Pedigree
+|name = Matikanetannhauser<ref name="jbispe">{{Cite web|url= https://www.jbis.jp/horse/0000220776/pedigree/ |title= Five-generation Pedigree Table|work=JBIS-Search |lang=en|accessdate=December 14, 2025}}</ref><ref name="netpe">{{Cite web|url= https://en.netkeiba.com/db/horse/ped/1989103489/ |title= PEDIGREE (5-GEN)|work=netkeiba|publisher=Net Dreamers Co., Ltd.|lang=en|accessdate=December 14, 2025}}</ref> 
+|f = [[Northern Taste]]<br />1971 <br />ch. Canada
+|m = Crippsii<br />1975<br />ch. Japan
+|ff = [[Northern Dancer]]<br /> 1961 <br />b. Canada
+|fm = Lady Victoria<br /> 1962 <br />dk.b. Canada
+|mf = Arrow Express<br />1967 <br />b. Japan
+|mm = Montaroch<br />1963 <br />ch. Japan
+|fff = [[Nearctic]]
+|ffm = [[Natalma]]
+|fmf = [[Victoria Park (horse)|Victoria Park]]
+|fmm = '''[[Lady Angela]]'''
+|mff = Spanish Express
+|mfm = Soda Stream
+|mmf = [[Montaval]]
+|mmm = Star Roch
+|ffff = [[Nearco]]
+|fffm = '''Lady Angela'''
+|ffmf = [[Native Dancer]]
+|ffmm = [[Almahmoud]]
+|fmff = Chop Chop
+|fmfm = Victoriana
+|fmmf = [[Hyperion (horse)|Hyperion]]
+|fmmm = Sister Sarah
+|mfff = Sovereign Path
+|mffm = Sage Femme
+|mfmf = Airborne
+|mfmm = Pangani
+|mmff = Norseman
+|mmfm = Ballynash
+|mmmf = Harroway
+|mmmm = Corona
+}}
+*Matikanetannhauser is [[Inbreeding|inbred]] 4 x 3 to Lady Angela, meaning that this mare appears in both the fourth and third generations of his pedigree.
+*Matikanetannhauser's half sister, Shibasky (sire: [[Maruzensky]]) is the ancester of {{Interlanguage link|Wako Chikako|ja|ワコーチカコ}}, {{Interlanguage link|Dantsu Judge|ja|ダンツジャッジ}}, and {{Interlanguage link|Meiner Starry|ja|マイネルスターリー}}. Another half sister, Coniston (sire: Pluralisme), is the granddam of {{Interlanguage link|Leo Meister|ja|レオマイスター}} and {{Interlanguage link|Meisho Ramses|ja|メイショウラムセス}}.
+*Matikanetannhauser's great granddam, {{Interlanguage link|Star Roch|ja|スターロツチ}}, is the mareline ancestor of a number of successful horses, namely {{Interlanguage link|Sakura Yutaka O|ja|サクラユタカオー}}, [[Sakura Star O]],  {{Interlanguage link|Hard Berge|ja|ハードバージ}}, and [[Winning Ticket]].
+
+== References ==
+{{reflist}}
+==Further reading==
+*{{Cite journal |author= |title=関西競馬四季報 1993秋季号 |date= |publisher=ケイバブック |journal=競馬ブック |volume=14 |issue=3 |pages= |ref=関西競馬四季報93年秋}}
+*{{Cite journal |author= |title=関西競馬四季報 1994春季号 |date= |publisher=ケイバブック |journal=競馬ブック |volume=15 |issue=1 |pages= |ref=関西競馬四季報94年春}}
+*{{Cite journal |author= |title=関西競馬四季報 1994秋季号 |date= |publisher=ケイバブック |journal=競馬ブック |volume=15 |issue=3 |pages= |ref=関西競馬四季報94年秋}}
+
+{{Takamatsunomiya Kinen winners}}
+
+[[Category:1989 racehorse births]]
+[[Category:2013 racehorse deaths]]
+[[Category:Racehorses bred in Japan]]
+[[Category:Racehorses trained in Japan]]
+[[Category:Thoroughbred family 11-c]]

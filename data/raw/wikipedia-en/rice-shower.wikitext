@@ -1,0 +1,559 @@
+{{short description|Japanese thoroughbred racehorse (1989–1995)}}
+{{Expand Japanese|date=February 2024}}{{Infobox racehorse
+| name       = Rice Shower <br> ライスシャワー
+| image      =File:Riceshower.JPG
+| image_alt  =
+| caption    =Rice Shower at the 1995 [[Takarazuka Kinen]] 
+| breed      = [[Thoroughbred]]
+| sire       = [[Real Shadai]]
+| grandsire  = [[Roberto (horse)|Roberto]]
+| dam        = Lilac Point
+| damsire    = [[Maruzensky]]
+| sex        = [[Stallion]]
+| foaled     = March 5, 1989
+| death_date ={{death date and age |1995|6|4|1989|3|5}} 
+| country    = Japan
+| color     = [[Bay (color)|Dark Bay]]
+| breeder    = Utopia Bokujo<ref name="EQ">{{cite web|title=Rice Shower|url=http://www.equibase.com/profiles/Results.cfm?type=Horse&refno=1592850&registry=T&rbt=TB|website=Equibase|accessdate=31 March 2019|language=en}}</ref> 
+| owner      = Hideo Kuribayashi
+| racing_colors =[[File:Owner Kuribayashi Hideo.svg|48px]] 
+| trainer    = Koji Iizuka
+| jockey     =Hitoshi Matoba 
+| record     = 25: 6–5–2<ref name="JB">{{cite web|title=Rice Shower|url=https://www.jbis.jp/horse/0000224986/|website=JBIS|accessdate=31 March 2019|language=en}}</ref>
+| earnings   = ¥729,497,200
+| wins       = [[Nikkei Sho]] (1993)<br>[[Tenno Sho (Spring)]] (1993, 1995)<br>'''[[Japanese Classic Races|Japanese Classic Race]] wins:'''<br>[[Kikuka-shō]] (1992)
+| awards     = [[JRA Special Award]] (1995)
+| honors    = 
+}}
+
+'''Rice Shower''' ([[Japanese language|Japanese]]: ライスシャワー, [[Hepburn romanization|Hepburn]]: ''Raisu Shawā''; March 5, 1989 − June 4, 1995) was a Japanese [[Thoroughbred]] [[Horse racing|racehorse]] and [[stallion]] who won multiple graded stake races including the 1992 [[Kikuka-shō]] and the 1993 and 1995 [[Tennō Shō (Spring)]]. 
+
+Rice Shower is known for preventing [[Mihono Bourbon]] from completing the Triple Crown in the Kikuka-shō and preventing [[Mejiro McQueen]] from achieving a third consecutive victory in the Tenno Sho (Spring), while finishing both races in record time, earning him the nicknames “The Assassin from Kanto,” “The Black Assassin,” and “The Record Breaker.”<ref name=":3">{{Cite web |last=日刊現代 |date=2019-05-02 |title=平成を駆けた名馬たち～前編～ - Moment日刊ゲンダイ |url=https://moment.nikkan-gendai.com/keiba/13912 |access-date=2026-06-27 |website=Moment日刊ゲンダイ - |language=ja}}</ref> 
+
+Although he subsequently entered a slump, Rice Shower made a comeback by winning the Tenno Sho (Spring) a second time in 1995. However, he suffered a fracture during that year’s [[Takarazuka Kinen]], was diagnosed with a poor prognosis, and was euthanized. That same year, he posthumously received the [[JRA Special Award]].<ref name=":10">{{Cite web |title=ライスシャワー {{!}} 淀に散った名優 |trans-title=Rice shower {{!}} A great actor who perished in Yodo |url=https://jra-van.jp/fun/memorial/1989107699.html |access-date=2026-06-27 |website=JRA-VAN |language=ja}}</ref>
+
+== Background ==
+Rice Shower was foaled on March 5, 1989, at Utopia Bokujo in [[Noboribetsu, Hokkaido]], which was owned by Hideo Kuribayashi, chairman of Kuribayashi Transport. His sire [[Real Shadai]] was the winner of the 1982 [[Grand Prix de Deauville]] while his dam Lilac Point was a daughter of [[Maruzensky]], who was undefeated in eight starts.<ref>{{Cite web |title=Real Shadai(USA) {{!}} JBIS-Search|url=https://www.jbis.jp/horse/0000333707/|access-date=2026-06-28|website=www.jbis.jp}}</ref><ref>{{Cite web |title=Lilac Point(JPN) {{!}} JBIS-Search|url=https://www.jbis.jp/horse/0000115227/|access-date=2026-06-28|website=www.jbis.jp}}</ref>
+
+Although small in stature, he was healthy, and visitors from neighboring ranches highly praised the balance of his physique, even making offers to purchase him.<ref>{{Cite book |last=Shibata|first=Tetsutaka|title=Densetsu no meiba raisushawa monogatari : Hito no tameni ikihito no tameni shisu.|publisher=祥伝社|year=1994|isbn=4-396-31094-3|pages=33|language=ja|script-title=ja:伝説の名馬 ライスシャワー物語―人のために生き、人のために死す|oclc=675966944}}</ref> At the end of October 1990, he was moved to Daito Ranch, a branch facility in [[Chiba Prefecture]], for training and development.<ref>{{Cite book |last=Shibata|first=Tetsutaka|title=Densetsu no meiba raisushawa monogatari : Hito no tameni ikihito no tameni shisu.|publisher=祥伝社|year=1994|isbn=4-396-31094-3|pages=48|language=ja|script-title=ja:伝説の名馬 ライスシャワー物語―人のために生き、人のために死す|oclc=675966944}}</ref> Although his appearance gave the impression of a “stiff-bodied horse,” those in charge reported that when ridden, he was so supple that it felt “like riding on a cloud.”<ref name=":1">{{Cite book |last=Shibata|first=Tetsutaka|title=Densetsu no meiba raisushawa monogatari : Hito no tameni ikihito no tameni shisu.|publisher=祥伝社|year=1994|isbn=4-396-31094-3|pages=50-51|language=ja|script-title=ja:伝説の名馬 ライスシャワー物語―人のために生き、人のために死す|oclc=675966944}}</ref> Furthermore, he was a horse that required virtually no effort to break in, and his training progress consistently outpaced that of other horses.<ref name=":1" />
+
+After completing his training, he was stabled with Yoshitsugu Iizuka at the Miho Training Center in [[Ibaraki Prefecture]] on March 23, 1991.<ref>{{Cite book |last=Shibata|first=Tetsutaka|title=Densetsu no meiba raisushawa monogatari : Hito no tameni ikihito no tameni shisu.|publisher=祥伝社|year=1994|isbn=4-396-31094-3|pages=53|language=ja|script-title=ja:伝説の名馬 ライスシャワー物語―人のために生き、人のために死す|oclc=675966944}}</ref>  On April 4, he was officially registered under the name “Rice Shower.” This name was chosen in reference to the tradition of throwing rice during a wedding and it was supposed to evoke happiness that would come to everyone who came into contact with him. Alternatively, the name was chosen to express celebratory sentiments, as it coincided with the wedding of Prince [[Fumihito, Crown Prince of Japan|Fumihito]] and Princess [[Kiko, Crown Princess of Japan|Kiko]].<ref>『ライスシャワー 55分55秒5』(ビデオ) ["''Rice Shower 55 Minutes, 55 Seconds, 5''" (video)], 学習研究社 {{ISBN|978-4-05-400597-6}}</ref> Fumio Kawashima, who became his assigned stablehand, said that the horse’s small size stood out, and his anxiety outweighed his expectations.<ref name=":2">{{Cite book |title=名馬列伝ライスシャワー|date=|publisher=光栄出版部|year=1995|isbn=978-4877193188|pages=18|language=Japanese|trans-title="Biographies of Famous Horses: Rice Shower"}}</ref><ref>{{Cite book |title=渡辺|year=1999|pages=174|language=Japanese|trans-title="Watanabe"}}</ref>
+
+==Racing career==
+===1991: two-year-old season===
+
+Rice Shower was supposed to make his debut at [[Sapporo Racecourse]] in July, when his two-year-old racing season began. However, he developed a fever in early July, forcing the cancellation of his first race in Sapporo,<ref>柴田 ["''Shibata''"] (1998) pp. 59-60</ref> and his debut was postponed by one month to [[Niigata Racecourse]] on August 10. On race day, he was ridden by Takahiro Mizuno, a young jockey from the Iizuka stable, and was the second favorite. Racing from the front, he edged out Daiichi Riyumon by a neck in the final straight to claim his maiden victory.
+
+In his second race, the [[Niigata Nisai Stakes|Niigata Sansai Stakes]], Yasuo Sugawara stepped in as a last-minute replacement after Mizuno received a one-day suspension the day before.<ref name=":12">{{Cite book |title=名馬列伝ライスシャワー|date=|publisher=光栄出版部|year=1995|isbn=978-4877193188|pages=20-21|language=Japanese|trans-title="Biographies of Famous Horses: Rice Shower"}}</ref> Although the horse was the third favorite on race day, he got off to a slow start and was forced to race from the back of the pack; trapped on the inside of the field, he finished in 11th place.<ref name=":12" /> In his third race, the Fuyō Stakes, Mizuno returned to the saddle. Rice Shower took the lead at the entrance to the final straight and prevailed in a duel with the favorite, Ararat San, to claim his second victory.<ref>柴田 ["''Shibata''"] (1998) pp. 74</ref> However, after this race, a fracture in his right front leg was discovered. He was diagnosed with a three-month recovery period and was placed under rehabilitation at the training center.<ref>柴田 ["''Shibata''"] (1998) pp. 76</ref>
+
+=== 1992: three-year-old season ===
+[[File:Hitoshi-Matoba20101127.jpg|thumb|Rice Shower's primary jockey Hitoshi Matoba in 2010.]]
+On March 29, 1992, Rice Shower, started his three-year-old season in the [[Spring Stakes (Japan)|Spring Stakes]], a trial race for the Satsuki Sho. It was decided that the task was too much for the young jockey Mizuno, so veteran jockey Masato Shibata was chosen to ride him.<ref>{{Cite book |title=名馬列伝ライスシャワー|date=|publisher=光栄出版部|year=1995|isbn=978-4877193188|pages=24-25|language=Japanese|trans-title="Biographies of Famous Horses: Rice Shower"}}</ref> Hitoshi Matoba had also been approached, but he declined, citing prior commitments.<ref name=":0">{{Cite book |title=名馬列伝ライスシャワー|date=|publisher=光栄出版部|year=1995|isbn=978-4877193188|pages=26-27|language=Japanese|trans-title="Biographies of Famous Horses: Rice Shower"}}</ref> In this race, Rice Shower faced [[Mihono Bourbon]] for the first time, finishing fourth behind him, who had won by a margin of seven lengths.
+
+Hitoshi Matoba took over as jockey for the next race, the [[Satsuki Shō|Satsuki Sho]], which marked his debut in the Classics. In that race, Rice Shower lost speed just before the final turn and finished 8th, well behind the winner Mihono Bourbon;<ref name=":0" /> he also finished 8th in the NHK Hai, a trial race for the [[Tōkyō Yūshun|Tokyo Yushun]]. In the Tokyo Yushun on May 31, he was rated as the 16th favorite in a field of 18. However, having sensed that Rice Shower was in better form during the final workout, Matoba decided to ride him in second place behind the pacesetting Mihono Bourbon.<ref>{{Cite book |title=名馬列伝ライスシャワー|date=|publisher=光栄出版部|year=1995|isbn=978-4877193188|pages=30-31|language=Japanese|trans-title="Biographies of Famous Horses: Rice Shower"}}</ref> In the final stretch, he was unable to close the gap on Mihono Bourbon and was briefly overtaken by Mayano Petrus, who was closing in from behind. However, Rice Shower managed to overtake Mayano Petrus who faltered at the end and crossed the finish line in second place. He became the key player in an upset, with the exact payout for Mihono Bourbon and Mayano Petrus totaling 20,958 yen. 
+
+Rice Shower spent the summer at Daito Farm to rest and returned to the stable in late July.<ref>柴田 ["Shibata"] (1998) pp.93-97</ref> He made his comeback on September 24 in the [[St. Lite Kinen]]. On that day, Matoba was at [[Hakodate Racecourse]] to ride Inter My Way in the [[Hakodate Sprint Stakes]].<ref>{{Cite book |title=名馬列伝ライスシャワー|date=|publisher=光栄出版部|year=1995|isbn=978-4877193188|pages=34-35|language=Japanese|trans-title="Biographies of Famous Horses: Rice Shower"}}</ref> As a result, Katsuharu Tanaka took his place in the saddle for the race. In the race, [[Legacy World]] took the lead, and Rice Shower moved to challenge him from the third turn, but finished second by a head.<ref>{{Cite book |title=名馬列伝ライスシャワー|date=|publisher=光栄出版部|year=1995|isbn=978-4877193188|pages=32-33|language=Japanese|trans-title="Biographies of Famous Horses: Rice Shower"}}</ref> Iizuka expressed his displeasure that Matoba had gone to Hakodate without riding Rice Shower, and after the race, there was talk of a jockey change. However, the situation was resolved when Matoba, upon learning of this, apologized to Iizuka, and Matoba remained Rice Shower’s regular jockey.<ref>的場 ["''The Field''"] (2001) p.121</ref>
+
+In the [[Kyoto Shimbun Hai]], Matoba returned as Rice Shower's jockey and was backed as the second favorite behind Mihono Bourbon in their fourth matchup. The result was a second-place finish, one and a half lengths behind Mihono Bourbon, marking his fourth consecutive loss; however, since the [[Kikuka-shō|Kikuka-sho]] was set to be run over a 3,000-meter distance, a long-distance race that suited Rice Shower but not Mihono Bourbon, both Matoba and Iizuka reportedly grew more confident that they could turn the tables in the main event.<ref name=":0" /> After the race, Matoba told Ikuko Kuribayashi, the wife of owner Hideo Kuribayashi, “If only the front-runner Kyoei Bowgun had run, Rice Shower would have had a chance to beat Mihono Bourbon.”<ref>『Sports Graphic Number』378号、p.75</ref> Since Matoba rarely exchanged casual words with horse owners and never initiated friendly conversation on his own, Ikuko was reportedly surprised by his words and attitude when she heard this.<ref>『Sports Graphic Number』378号、pp.75-76</ref>
+
+==== Preventing Mihono Bourbon from Winning the Triple Crown ====
+{{External media|title=External Video Link|video1=[https://www.youtube.com/watch?v=-K7aJZFBd14 1992 Kikuka-sho (GI) <br />Race video from the JRA official YouTube channel]|width=300px|float=right}}
+On November 8, the day of the Kikuka-sho, Mihono Bourbon, who was set to become the fifth horse in history, and the second undefeated horse ever, to achieve the Triple Crown was the favorite at 1.5-to-1 odds, while Rice Shower was a distant second favorite at 7.3-to-1. During the race, Kyoei Bowgun took the lead ahead of the front-runner Mihono Bourbon, while Rice Shower settled into fifth place. On the final turn of the second lap, Mihono Bourbon passed Kyoei Bowgun, who had begun to fade, to take the lead, but midway down the home stretch, Rice Shower overtook him and won by a margin of one and a quarter length, achieving his first graded stakes victory in a Classic race.<ref name="JB" /> 
+
+Rice Shower's winning time of 3 minutes 5.0 seconds was the Japanese record for a 3,000-meter turf race at the time. This victory also prevented Mihono Bourbon from completing the Triple Crown. In a post-race interview, Matoba stated, “Both the horse and I were determined to do whatever it took to beat Mihono Bourbon, and I’m truly happy that our efforts paid off.”<ref>『優駿』 ["''Yushun''"], January 1993 issue, p. 141</ref> However, given the high expectations for Mihono Bourbon to complete the Triple Crown, the atmosphere in the stadium after the race was described as “no applause, more like booing” and “an unprecedented, somewhat strange atmosphere,” according to both Ikuko Kuribayashi and Sadahiro Kojima respectively.<ref>松永 ["''Matsunaga''"] (2000) pp.109-110</ref> After the Kikuka Sho, Rice Shower competed in the [[Arima Kinen]], where he was the second favorite behind [[Tokai Teio]], who had won the previous race, the Japan Cup. However, Matoba failed to notice that Tokai Teio, who was positioned at the back of the pack, was struggling, causing him to delay his final surge, and he finished in 8th place.
+
+=== 1993: four-year-old season ===
+{{External media|title=External Video Link|video1=[https://www.youtube.com/watch?v=SbTZZi9dSZ 1993 Nikkei Sho (GI) <br />Race video from the JRA official YouTube channel]|width=300px|float=right}}
+In 1993, Rice Shower began his campaign with the [[Meguro Kinen]]. Although his weight was 59 kg, the heaviest of his career, Matoba believed that to win the [[Tennō Shō (Spring)|Tenno Sho (Spring)]], Rice Shower needed the “class” to compete on his own merits. He therefore targeted [[Matikanetannhauser]], the third-place finisher in the 1992 Kikuka-sho, and attempted a race strategy where [[Mejiro McQueen]] would keep pace with his opponent under his own power and overtake him at the end.<ref name=":4">{{Cite book |title=名馬列伝ライスシャワー|date=|publisher=光栄出版部|year=1995|isbn=978-4877193188|pages=40-41|language=Japanese|trans-title="Biographies of Famous Horses: Rice Shower"}}</ref> Although he finished second, two and a half lengths behind, the team was satisfied with the performance, given that the horse was still in the midst of his preparation.<ref name=":4" /> In the subsequent [[Nikkei Sho]], he was backed as the favorite for the first time and delivered a victory to live up to that support.
+
+==== Preventing Mejiro McQueen from Winning a Third Consecutive Tenno Sho (Spring) ====
+{{External media|title=External Video Link|video1=[https://www.youtube.com/watch?v=y0tWHuTcTXU 1993 Tenno Sho (Spring) (GI) <br />Race video from the JRA official YouTube channel]|width=300px|float=right}}His next race was the Tenno Sho (Spring), which had long been his target. With Mejiro McQueen winning the race two years in a row consecutively in mind, he underwent rigorous training designed to push him to his limits. However, the training was so grueling that it drew criticism—some worrying if the horse was being overworked—and was even mocked as being so harsh that “the horse will break down before it can beat Mejiro McQueen.”<ref>柴田 ["''Shibata''"] (1998) p.142</ref> Nevertheless, this training paid off, and on the day of the Tenno Sho, he lined up with a body weight of 430 kg—12 kg lighter than his previous race and his lightest since the Tokyo Yushun.
+[[File:Matoba hitoshi on rice shower.jpg|thumb|Hitoshi Matoba and Rice Shower during the 1993 [[Tennō Shō (Spring)]].]]
+On race day, Rice Shower was the second favorite behind Mejiro McQueen. In the race, [[Mejiro Palmer]] took the lead, with Mejiro McQueen positioned in a group watching him, and Rice Shower right behind them. By the final turn of the second lap, these three horses had pulled completely clear, but halfway down the home stretch, Rice Shower caught up to Mejiro McQueen and went on to win by two and a half lengths. This victory prevented Mejiro McQueen from achieving a third consecutive Tenno Sho (Spring) title and jockey [[Yutaka Take]] from securing his fifth consecutive victory in the race. The winning time of 3 minutes 17.1 seconds was another record, following the one set in the Kikuka-sho. Immediately after the finish, commentator Kiyoshi Sugimoto announced, “Rice Shower, the assassin from the Kanto region, has defeated Mejiro McQueen, the overwhelming favorite in the Tenno Sho.”<ref name=":5">柴田 ["''Shibata''"] (1998) p.155</ref> Following this race, Rice Shower earned the nicknames “The Assassin from Kanto,” “Black Assassin” and “Record Breaker.”<ref name=":3" /><ref name=":5" />
+
+However, during the post-race interview with the winning jockey, the interviewer asked Matoba not about his “thoughts on the victory,” but rather his “thoughts on preventing McQueen’s third consecutive Tenno Sho title.”<ref>『Sports Graphic Number』378号、p.76</ref> Matoba reportedly felt uncomfortable with the perception of Rice Shower as a villain or antagonist, and in his autobiography, he stated the following:
+
+{{Quote box
+| quote = It’s true that we prevented Mihono Bourbon from winning the Triple Crown and thwarted Mejiro McQueen’s bid for a third consecutive Tenno Sho victory. Is that the impression people have—that we’re always getting in the way of these “idol horses” achieving historic feats? But racehorses and their jockeys are out there to win. There shouldn’t be any “villains” or anything of the sort.
+
+(....) It was the same with Mejiro McQueen. Being called things like “the assassin from Kanto” or “the marker” is by no means a pleasant experience. I find myself thinking, “They don’t even know how I feel…”
+
+We are doing our absolute best to win. Our efforts are intertwined with a variety of thoughts and strategies—so tightly and complexly woven that if even a single element were off, we wouldn’t be able to secure victory. That is precisely what I want people to see. I believe that is precisely what makes competition—and horse racing—so fascinating.
+
+While viewing the horses as “idols” or “villains”—anthropomorphizing them and watching the drama unfold—may be one way to enjoy horse racing, there is surely a much deeper, more fascinating world unfolding there that can never be grasped through such a lens.
+| source = Hitoshi Matoba<ref>的場 ["The Field"] (2001) p.138</ref>
+| align = center
+| width = 100%
+| bgcolor = #FFFFF0
+| quoted = true
+| salign = center
+}}
+
+After the Tenno Sho, he was sent out to pasture and returned to the stable in early September.<ref>{{Cite book |title=名馬列伝ライスシャワー|date=|publisher=光栄出版部|year=1995|isbn=978-4877193188|pages=46-47|language=Japanese|trans-title="Biographies of Famous Horses: Rice Shower"}}</ref> In his first autumn race, the [[Sankei Sho All Comers]], Rice Shower was the favorite, but he was unable to catch [[Twin Turbo (horse)|Twin Turbo]], who had pulled far ahead of the field early on, and finished third, just under six lengths behind the winner.<ref>{{Cite web |title=日刊スポーツ競馬 極ウマ |url=https://goku-uma.nikkansports.com/?topic_id=1&id=202109220000435&year=2021&month=09&day=22 |access-date=2026-06-29 |website=日刊スポーツ競馬 極ウマ |language=ja}}</ref> In the Tenno Sho, where he aimed for a spring-and-fall double, he was once again the favorite but finished sixth. Subsequently, he suffered heavy defeats in the Japan Cup and the Arima Kinen, finishing 14th and 8th, respectively.
+
+=== 1994: five-year-old season ===
+Based on Iizuka’s belief that racetracks in the Kansai region might suit him better, Rice Shower's first race in 1994 was the [[Kyōto Kinen]] at Hanshin Racecourse.<ref>{{Cite book |title=名馬列伝ライスシャワー|date=|publisher=光栄出版部|year=1995|isbn=978-4877193188|pages=54-55|language=Japanese|trans-title="Biographies of Famous Horses: Rice Shower"}}</ref> He finished fifth behind [[Biwa Hayahide]], the previous year’s Kikuka-sho winner. After the Kyoto Kinen, his form began to improve,<ref>{{Cite book |title=名馬列伝ライスシャワー|date=|publisher=光栄出版部|year=1995|isbn=978-4877193188|pages=56-57|language=Japanese|trans-title="Biographies of Famous Horses: Rice Shower"}}</ref> and in the [[Nikkei Sho]], he took the lead in the final straight and finished second by a nose to Stage Champ, who surged past him, showing signs of a comeback. Afterward, with his sights set on defending his title in the Tenno Sho (Spring), he entered the Ritto Training Center to build up his conditioning.
+
+However, during a workout on April 16, the week before the Tenno Sho, Rice Shower suffered a recurrence of the injury to his right front pastern bone that he had fractured as a two-year-old.<ref>柴田 ["''Shibata''"], pp. 179-180</ref> This injury was much more serious than the previous one that threatened his racing career, and at this point, retirement was considered, and options for him to become a stallion were explored.<ref name=":6">柴田 ["''Shibata''"] (1998) pp.181-182</ref> However, due to his lack of achievements outside of long-distance races and the fact that his small frame made him unattractive to potential buyers, he was unable to find a home, and the decision was made to keep him in active competition.<ref name=":6" /> He was subsequently moved to Utopia Bojoku for rehabilitation. Although his return was expected the following spring, his recovery was faster than anticipated, and he returned to the stable at the end of October.<ref>柴田 ["Shibata"] pp.188-192</ref> Two months later, he made his comeback in the Arima Kinen. He finished third behind [[Narita Brian]], who had become the fifth horse in history to win the Triple Crown and [[Hishi Amazon]], who was considered the strongest filly at the time.
+
+=== 1995: six-year-old season ===
+
+{{External media|title=External Video Link|video1=[https://www.youtube.com/watch?v=C3yW8CI82Ck 1995 Tenno Sho (Spring) (GI) <br />Race video from the JRA official YouTube channel]|width=300px|float=right}}
+
+In his first two races of 1995, Rice Shower was the favorite in both, but the weight allowances of 60 kg and 59 kg, respectively, took their toll,<ref>柴田 ["''Shibata''"] pp. 199-201</ref> and he finished sixth in both races. In the Tenno Sho (Spring), Narita Brian, who had won the [[Hanshin Daishōten|Hanshin Daishoten]] by a landslide, was forced to withdraw due to injury. With Narita Brian absent from the Tenno Sho (Spring), Rice Shower was rated as the fourth favorite. With no pacesetter in the field, the race proceeded at a slow pace. When Rice Shower showed signs of wanting to move on the backstretch of the second lap, Matoba launched a long sprint 800 meters from the third turn. He broke away from the pack at the final turn to take the lead and attempted to hold on in the home stretch, but in the end, he crossed the finish line neck-and-neck with Stage Champ, who was closing in from behind. Following a photo finish, Rice Shower was declared the winner by a nose, marking his comeback victory, his first in 728 days since the same race in 1993. The margin of victory was a mere 10 cm.
+
+Although there was a precedent where Yoichi Fukunaga had ridden Nihon Pollow Moutiers to victory in the 1971 Kikuka-sho using a similar strategy,<ref>的場 ["''The Field''"] (2001) p. 148</ref> making a move from the third turn in a long-distance race at [[Kyoto Racecourse]] was considered a ride that defied conventional wisdom. It is said that until he actually made his final surge, Matoba had envisioned the scene of being overtaken by someone just before the finish line and had even prepared excuses in his mind.<ref>{{Cite book |title=名馬列伝ライスシャワー|date=|publisher=光栄出版部|year=1995|isbn=978-4877193188|pages=64-65|language=Japanese|trans-title="Biographies of Famous Horses: Rice Shower"}}</ref> Matoba later stated, “That riding strategy was one I would absolutely never have chosen if Rice Shower had been in peak form. But if I had just ridden him safely, I think we would have finished no higher than a place. With that riding style, the probability of winning was slightly higher. We gambled on that one point and went for the win.”<ref>的場 ["''The Field''"] (2001) p.151</ref>
+
+==== Death at Takarazuka Kinen ====
+Since Rice Shower had shown signs of fatigue after the Tenno Sho (Spring), sending him to pasture had been considered.<ref name=":7">柴田 ["''Shibita''"] (1998) pp. 227-228</ref> However, he was voted first in the fan poll for the [[Takarazuka Kinen]]; furthermore, due to the [[1995 Hanshin earthquake|Great Hanshin earthquake]] that occurred in January that year, the usual venue, Hanshin Racecourse, was unavailable, and the race was moved to Kyoto Racecourse. Additionally, it was decided that Narita Brian would not run in this race either following his absence from the Tenno Sho (Spring),<ref>『Sports Graphic Number』378号、p.78</ref> so it was decided that Rice Shower would run.<ref>『優駿』["''Yushun''"] October 1995 issue, pp.52-53</ref> Additionally, he was able to race at 56 kg, an unexpectedly light weight compared to his recent races and there was also the fact that when his retirement to stud was reconsidered, it was concluded that a proven track record in middle-distance races was essential.<ref name=":7" /><ref>『優駿』["''Yushun''"] July 2001 issue, p. 59</ref> On June 6, two days after the Takarazuka Kinen, a JRA official who had offered support for his retirement to stud was scheduled to come and watch Rice Shower.<ref>柴田 ["''Shibata''"] (1995) p. 230</ref>
+
+On race day, he was the third favorite and ran from the back of the pack. Matoba reportedly sensed something was wrong as they rounded the first turn and thought, “There’s no way we’re winning today; let’s just get through this carefully.”<ref name=":8">{{Cite book |title=名馬列伝ライスシャワー|date=|publisher=光栄出版部|year=1995|isbn=978-4877193188|pages=66-67|language=Japanese|trans-title="Biographies of Famous Horses: Rice Shower"}}</ref> At the third turn, Rice Shower accelerated on his own, but immediately afterward, he lurched forward; after briefly regaining his balance, he fell.<ref name=":8" /> He had suffered an open dislocation of the first phalanx of his left forefoot and a compound comminuted fracture of his left front cannon bone. The injury left him with no possibility of recovery, and since he could not even be safely transported to a veterinary clinic, he had to be euthanized on the track itself behind a curtain.<ref>『優駿』 ["''Yushun''"] July 2001 issue, p. 59</ref> Matoba, who had escaped with only bruises, was present to witness his final moments,<ref name=":9">的場 ["''The Field''"] (2001) p.154</ref> and footage captures him bowing deeply as he watched the horse transport truck carry the body away from the track. Kawashima, his assigned groom, is said to have wept while clutching the reins.<ref name=":9" />
+
+== Memorial ==
+[[File:Rice Shower monument.jpg|thumb|The Rice Shower Memorial at Kyoto Racecourse. It is inscribed with a verse composed by Ikuko Kuribayashi’s older sister: “The galloping horse becomes the soul of the blue mountains.”<ref name=":11">Matsunaga (2000) pp.115-116</ref>]]
+On July 3, one month after his death, a grave was erected at Utopia Bokujo.<ref name=":13">『優駿』 ["''Yushun''"] September 1995 issue, p. 74</ref> The words “Rice Shower rests here” are engraved on the front, while his racing record is inscribed on the back.<ref name=":13" /> He was posthumously awarded the [[JRA Special Award]] at that year’s JRA Awards.<ref name=":10" /> Furthermore, at the suggestion of staff members at Kyoto Racecourse, a memorial containing a lock of Rice Shower’s hair was erected on the racecourse grounds on September 7, 1996.<ref name=":11" /><ref>{{Cite web |title=主な施設：京都競馬場 |url=https://www.jra.go.jp/facilities/race/kyoto/rcmap/ |access-date=2025-11-17 |website=Japan Racing Association |language=ja}}</ref> Additionally, at Daito Ranch where he was raised, there is a memorial erected by Hideo Kuribayashi and his wife, Ikuko.<ref>『優駿』 ["''Yushun''"] October 1995 issue, p. 72</ref> In addition, there is a monument at the Miho Training Center in Ibaraki Prefecture created by Yoshitsugu Iizuka, who had managed Rice Shower, and a memorial tower has been erected at Kurobane Springs in [[Ōtawara]], [[Tochigi Prefecture]].
+
+While the horseshoes used by deceased horses are typically enshrined at the Horse-Headed Kannon statue at the training center, Iizuka was unable to do so specifically for Rice Shower’s horseshoes.<ref name=":14">『優駿』["''Yushun''"] December 2008 issue, p.88</ref> Iizuka kept the horseshoes Rice Shower wore in the Takarazuka Kinen, preserved with soil from Kyoto Racecourse still attached.<ref name=":14" />
+
+The name of the “Kyoto Crown Premium” race held on the day of the 2010 Kikuka-sho was changed to the “Rice Shower Memorial” following a fan vote among past Kikuka Sho winners.<ref>{{Cite web |last=株式会社スポーツニッポン新聞社マルチメディア事業本部 |title=菊花賞当日の最終は「ライスシャワーＭ」（競馬） ― スポニチ Sponichi Annex ギャンブル 菊花賞　２０１０ |url=http://www.sponichi.co.jp/gamble/special/race/2010kiku/KFullNormal20100928097.html |archive-url=https://web.archive.org/web/20140815214054/http://www.sponichi.co.jp/gamble/special/race/2010kiku/KFullNormal20100928097.html |archive-date=2014-08-15 |access-date=2026-06-29 |website=www.sponichi.co.jp |language=ja}}</ref> On the day of the race, messages for Rice Shower were collected and placed at his grave at Utopia Farm after the race.<ref>{{Cite web |title=ＪＲＡ｜京都競馬場 |url=http://www.jra.go.jp/facilities/race/kyoto/news/20101125.html |archive-url=https://web.archive.org/web/20160304222909/http://www.jra.go.jp/facilities/race/kyoto/news/20101125.html |archive-date=2016-03-04 |access-date=2026-06-29 |website=www.jra.go.jp}}</ref>
+
+In 2021, Rice Shower placed fourth in an “Idol Horse Audition” held by Kyoto Racecourse, in which fans voted to create an “idol horse” based on a racehorse that had either never been produced before or, if produced in the past, was no longer available for sale.<ref>{{Cite web |title=JRA 京都競馬場 Presents アイドルホースオーディション 2022 |url=https://kyotorc-cp.com/ |access-date=2026-06-29 |website=JRA 京都競馬場 Presents アイドルホースオーディション 2022 |language=ja}}</ref><ref>{{Cite web |title=『京都競馬場アイドルホースオーディション』結果発表 ライスシャワーやキセキ超える京都のアイドルは… {{!}} 競馬ニュース |url=https://news.netkeiba.com/?pid=news_view&no=191750 |access-date=2026-06-29 |website=netkeiba |language=ja}}</ref>
+
+== In popular culture ==
+[[File:Higashikata Skrr as Rice Shower standing, front view 20220813b.jpg|thumb|A cosplayer portraying Rice Shower from ''[[Umamusume: Pretty Derby]]''.]]
+An [[Moe anthropomorphism|anthropomorphized]] version of Rice Shower appears as a character in the Japanese multimedia franchise ''[[Umamusume: Pretty Derby]]'', voiced by [[Manaka Iwami]].<ref>{{Cite web |title=Rice Shower |url=https://umamusume.com/characters/riceshower/ |access-date=2025-11-17 |website=Umamusume: Pretty Derby Official Website |publisher=[[Cygames]] |language=en}}</ref><ref>{{Cite web |title=ライスシャワー｜ウマ娘 プリティーダービー 公式ポータルサイト｜Cygames |url=https://umamusume.jp/character/riceshower |access-date=2025-12-01 |website=ウマ娘 プリティーダービー 公式ポータルサイト |language=ja}}</ref> She is depicted as a shy, unlucky, and gloomy young woman who likes weddings and its associated motifs, as seen in her elegant racing outfit of a dark-colored bridal dress, [[bowler hat]], and blue rose motif. Like her real-life counterpart, she is ridiculed by fans for stealing wins from [[Mejiro McQueen]] and [[Mihono Bourbon]] in the second season of the [[Umamusume: Pretty Derby (TV series)|anime]], but this attitude begins to change in later episodes. She is best friends with [[Haru Urara (Umamusume: Pretty Derby)|Haru Urara]], whose real-life inspiration became internationally famous for her unbroken losing streak of more than a hundred races.<ref>{{Cite web |title=ESPN.com - Horse Racing - 'Glorious Spring' has lost 106 straight |url=https://www.espn.com/horse/news/2004/0323/1766649.html |access-date=2026-03-29 |website=www.espn.com}}</ref> Their relationship mirrors how Rice Shower was hated for winning races, but Haru Urara gained fans for losing instead.
+
+==Racing record==
+The following racing form is based on information available on JBIS search<ref>{{cite web |title=Rice Shower(JPN) {{!}} JBIS-Search |url=https://www.jbis.jp/horse/0000224986/ |website=www.jbis.jp |publisher=Japan Bloodhorse Breeders' Association |access-date=8 December 2025}}</ref> and netkeiba.com.<ref>{{cite web |title=Rice Shower Race Record and Form {{!}} Horse Profile |url=https://en.netkeiba.com/db/horse/result/1989107699/ |website=netkeiba |publisher=NET DREAMERS, Co., Ltd |access-date=8 December 2025 |language=en}}</ref>
+
+{| class="wikitable" style="border-collapse: collapse; font-size: 90%; width: 100%; text-align: center;" 
+!Date
+!Age
+!Track
+!Race
+!Grade
+!Distance<br>(Condition)
+!Entry
+!HN
+!Odds<br>(Favored)
+!Finish
+!Time
+!Margins
+!Jockey
+!Winner<br>(Runner-up)
+|-
+|Aug 10, 1991
+| rowspan="3" |2
+|[[Niigata Racecourse|Niigata]]
+|[[Maiden race|3YO debut]]
+|
+|1000m（Firm）
+|10
+|8
+|3.1（2）
+|{{Color|darkred|1st}}
+|0:58.6
+|−0.1
+|Takahiro Mizuno
+|(Daiichi Riyumon)
+|-
+|Sep 1, 1991
+|Niigata
+|[[Niigata Nisai Stakes|Niigata Sansai Stakes]]
+|3
+|1200m（Firm）
+|14
+|1
+|4.3（3）
+|{{Color|black|11th}}
+|1:11.7
+|1.0
+|Yasuo Sugawara
+|Uto Jane
+|-
+|Sep 21, 1991
+|[[Nakayama Racecourse|Nakayama]]
+|Fuyo Stakes
+|OP
+|1600m（Soft）
+|8
+|8
+|3.7（2）
+|{{Color|darkred|1st}}
+|1:36.1
+|0.0
+|Takahiro Mizuno
+|(Ararat San)
+|-
+|Mar 29, 1992
+| rowspan="8" |3
+|Nakayama
+|[[Spring Stakes (Japan)|Fuji TV Sho Spring Stakes]]
+|2
+|1800m（Soft）
+|14
+|3
+|68.9（12）
+|{{Color|black|4th}}
+|1:51.7
+|1.6
+|Masato Shibata
+|[[Mihono Bourbon]]
+|-
+|Apr 19, 1992
+|Nakayama
+|[[Satsuki Sho]]
+|1
+|2000m（Firm）
+|17
+|9
+|59.0（11）
+|{{Color|black|8th}}
+|2:02.8
+|1.4
+|Hitoshi Matoba
+|Mihono Bourbon
+|-
+|May 10, 1992
+|[[Tokyo Racecourse|Tokyo]]
+|NHK Hai
+|2
+|2000m（Soft）
+|16
+|15
+|25.0（9）
+|{{Color|black|8th}}
+|2:03.4
+|0.6
+|Hitoshi Matoba
+|Narita Taisei
+|-
+|May 31, 1992
+|Tokyo
+|[[Tokyo Yushun]]
+|1
+|2400m（Good）
+|18
+|13
+|114.1（16）
+|{{Color|darkblue|2nd}}
+|2:28.5
+|0.7
+|Hitoshi Matoba
+|Mihono Bourbon
+|-
+|Sep 27, 1992
+|Nakayama
+|[[St. Lite Kinen]]
+|2
+|2200m（Firm）
+|13
+|14
+|6.5（3）
+|{{Color|darkblue|2nd}}
+|2:13.6
+|0.0
+|Katsuharu Tanaka
+|[[Legacy World]]
+|-
+|Oct 18, 1992
+|[[Kyoto Racecourse|Kyoto]]
+|[[Kyoto Shimbun Hai]]
+|2
+|2200m（Firm）
+|10
+|1
+|7.1（2）
+|{{Color|darkblue|2nd}}
+|2:12.2
+|0.2
+|Hitoshi Matoba
+|Mihono Bourbon
+|-
+|Nov 8, 1992
+|Kyoto
+|[[Kikuka Sho]]
+|1
+|3000m（Firm）
+|18
+|8
+|7.3（2）
+|{{Color|darkred|1st}}
+|{{Color|darkred|R3:05.0}}
+|–0.2
+|Hitoshi Matoba
+|(Mihono Bourbon)
+|-
+|Dec 27, 1992
+|Nakayama
+|[[Arima Kinen]]
+|1
+|2500m（Firm）
+|16
+|16
+|4.9（2）
+|{{Color|black|8th}}
+|2:34.1
+|0.6
+|Hitoshi Matoba
+|[[Mejiro Palmer]]
+|-
+|Feb 21, 1993
+| rowspan="7" |4
+|Tokyo
+|[[Meguro Kinen]]
+|2
+|2500m（Firm）
+|12
+|5
+|3.5（2）
+|{{Color|darkblue|2nd}}
+|2:32.8
+|0.4
+|Hitoshi Matoba
+|[[Matikanetannhauser]]
+|-
+|Mar 21, 1993
+|Nakayama
+|[[Nikkei Sho]]
+|2
+|2500m（Firm）
+|12
+|11
+|1.8（1）
+|{{Color|darkred|1st}}
+|2:35.8
+|–0.4
+|Hitoshi Matoba
+|(Italian Color)
+|-
+|Apr 25, 1993
+|Kyoto
+|[[Tenno Sho (Spring)]]
+|1
+|3200m（Firm）
+|15
+|3
+|3.2（2）
+|{{Color|darkred|1st}}
+|{{Color|darkred|R3:17.1}}
+|–0.4
+|Hitoshi Matoba
+|([[Mejiro McQueen]])
+|-
+|Sep 19, 1993
+|Nakayama
+|[[Sankei Sho All Comers]]
+|3
+|2200m（Firm）
+|13
+|8
+|1.8（1）
+|{{Color|darkgreen|3rd}}
+|2:13.6
+|1.0
+|Hitoshi Matoba
+|[[Twin Turbo (horse)|Twin Turbo]]
+|-
+|Oct 31, 1993
+|Tokyo
+|[[Tenno Sho (Autumn)]]
+|1
+|2000m（Firm）
+|17
+|1
+|3.0（1）
+|{{Color|black|6th}}
+|1:59.6
+|0.7
+|Hitoshi Matoba
+|[[Yamanin Zephyr]]
+|-
+|Nov 28, 1993
+|Tokyo
+|[[Japan Cup]]
+|1
+|2400m（Firm）
+|16
+|1
+|12.8（7）
+|{{Color|black|14th}}
+|2:25.9
+|1.5
+|Hitoshi Matoba
+|Legacy World
+|-
+|Dec 26, 1993
+|Nakayama
+|Arima Kinen
+|1
+|2500m（Firm）
+|14
+|6
+|10.9（5）
+|{{Color|black|8th}}
+|2:32.1
+|1.2
+|Hitoshi Matoba
+|[[Tokai Teio]]
+|-
+|Feb 13, 1994
+| rowspan="3" |5
+|[[Hanshin Racecourse|Hanshin]]
+|[[Kyoto Kinen]]
+|2
+|2200m（Good）
+|10
+|4
+|6.6（2）
+|{{Color|black|5th}}
+|2:18.3
+|1.5
+|Hitoshi Matoba
+|[[Biwa Hayahide]]
+|-
+|Mar 20, 1994
+|Nakayama
+|Nikkei Sho
+|2
+|2500m（Firm）
+|9
+|6
+|4.1（2）
+|{{Color|darkblue|2nd}}
+|2:32.8
+|0.0
+|Hitoshi Matoba
+|Stage Champ
+|-
+|Dec 25, 1994
+|Nakayama
+|Arima Kinen
+|1
+|2500m（Firm）
+|13
+|10
+|17.7（4）
+|{{Color|darkgreen|3rd}}
+|2:33.1
+|0.9
+|Hitoshi Matoba
+|[[Narita Brian]]
+|-
+|Feb 12, 1995
+| rowspan="4" |6
+|Kyoto
+|Kyoto Kinen
+|2
+|2200m（Firm）
+|8
+|8
+|2.7（1）
+|{{Color|black|6th}}
+|2:12.5
+|0.7
+|Hitoshi Matoba
+|Wako Chikako
+|-
+|Mar 19, 1995
+|Nakayama
+|Nikkei Sho
+|2
+|2500m（Heavy）
+|9
+|1
+|1.9（1）
+|{{Color|black|6th}}
+|2:42.3
+|1.3
+|Hitoshi Matoba
+|Inter Liner
+|-
+|Apr 23, 1995
+|Kyoto
+|Tenno Sho (Spring)
+|1
+|3200m（Soft）
+|18
+|3
+|5.8（4）
+|{{Color|darkred|1st}}
+|3:19.9
+|0.0
+|Hitoshi Matoba
+|(Stage Champ)
+|-
+|Jun 4, 1995
+|Kyoto
+|[[Takarazuka Kinen]]
+|1
+|2200m（Good）
+|17
+|16
+|6.0（3）
+|[[Did not finish|DNF]]
+|–
+|–
+|Hitoshi Matoba
+|Dantsu Seattle
+|}
+
+'''''Legend:'''''
+<br />
+{{Legend inline|#f8f9fa|Turf}}
+* {{Color|darkred|R}} on the time indicates that this was a record time
+
+==Pedigree==
+
+{{Pedigree
+|name = Rice Shower (JPN), 1989<ref name="Pedigree">{{cite web|url=https://www.jbis.jp/horse/0000224986/pedigree/|title=Rice Shower(JPN)|publisher=JBIS |date=2017-11-28 |accessdate=2019-03-28}}</ref> 
+|f = [[Real Shadai]] (USA) <br> 1979
+|m = Lilac Point (JPN) <br> 1979
+|ff = [[Roberto (horse)|Roberto]] (USA) <br> 1969
+|fm = Desert Vixen (USA) <br> 1970
+|mf = [[Maruzensky]] (JPN) <br> 1974
+|mm = Kuri Katsura (JPN) <br> 1962
+|fff = [[Hail to Reason]]
+|ffm = Bramalea
+|fmf = [[In Reality]]
+|fmm = Desert Trial
+|mff = [[Nijinsky (horse)|Nijinsky]]
+|mfm = Shill
+|mmf = Tiepolo
+|mmm = Kurino Hoshi
+|ffff = [[Turn-To]]
+|fffm = Nothirdchance
+|ffmf = [[Nashua (horse)|Nashua]]
+|ffmm = Rarelea
+|fmff = [[Intentionally (horse)|Intentionally]]
+|fmfm = [[My Dear Girl]]
+|fmmf = Moslem Chief
+|fmmm = Scotch Verdict
+|mfff = [[Northern Dancer]]
+|mffm = [[Flaming Page]]
+|mfmf = [[Buckpasser]]
+|mfmm = [[Quill (horse)|Quill]]
+|mmff = [[Blue Peter (British horse)|Blue Peter]]
+|mmfm = Trevisana
+|mmmf = Primero
+|mmmm = Oho Hikari
+|}}
+
+==See also==
+* [[List of racehorses]]
+
+==References==
+{{Reflist}}
+
+{{Spring Tennō Shō winners}}
+{{Kikuka-shō winners}}
+
+[[Category:1989 racehorse births]]
+[[Category:1995 racehorse deaths]]
+[[Category:Horses who died from racing injuries]]
+[[Category:Animal deaths by euthanasia]]
+[[Category:Racehorses bred in Japan]]
+[[Category:Racehorses trained in Japan]]
+[[Category:Thoroughbred family 1-c]]
+[[Category:Kikuka-shō winners]]
+[[Category:Tennō Shō winners]]

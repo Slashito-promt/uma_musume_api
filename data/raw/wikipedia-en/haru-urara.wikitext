@@ -1,0 +1,1750 @@
+{{Short description|Japanese Thoroughbred racehorse (1996–2025)}}
+{{about|the racehorse|the Umamusume: Pretty Derby character|Haru Urara (Umamusume: Pretty Derby){{!}}''Haru Urara (''Umamusume: Pretty Derby'')''|the Biffy Clyro song|The Myth of the Happily Ever After{{!}}''The Myth of the Happily Ever After''}}
+{{Expand Japanese|date=February 2026}}
+{{Use mdy dates|date=July 2025}}
+{{Infobox racehorse
+| horsename    = Haru Urara <br> ハルウララ
+| image        = Haru Urara 20210518 2 (cropped).jpg
+| caption      = Haru Urara in 2021.
+| breed        = [[Thoroughbred]]
+| sire         = Nippo Teio<ref name="HaruJBIS">{{cite web|url=https://www.jbis.jp/horse/0000307965/|title=Haru Urara(JPN)|accessdate=2022-12-02|archive-date=November 1, 2022|archive-url=https://web.archive.org/web/20221101195049/https://www.jbis.jp/horse/0000307965/|url-status=live}}</ref>
+| grandsire    = Lypheor<ref name="HaruJBIS"/>
+| dam          = Heroine<ref name="HaruJBIS"/>
+| damsire      = Lucky Sovereign<ref name="HaruJBIS"/>
+| sex          = [[Mare]]<ref name="HaruJBIS"/>
+| foaled       = {{birth date|1996|2|27}}<ref name="equineline1">{{cite web|url=https://www.equineline.com/Free-5X-Pedigree.cfm?page_state=ORDER_AND_CONFIRM&reference_number=4567592&registry=T&horse_name==Haru%20Urara%20(JPN)&dam_name==Heroine%20(JPN)&foaling_year=1996&nicking_stats_indicator=Y |title=Haru Urara pedigree |publisher=equineline.com |date=2012-05-08 |accessdate=2013-07-26}}</ref><ref name="HaruJBIS"/>
+| foaled_place = Nobuta Bokujo, Utafue, [[Mitsuishi, Hokkaido]], Japan
+| death_date   = {{death date and age|2025|9|9|1996|2|27}}
+| death_place  = Matha Farm, [[Onjuku]], Chiba, Japan<ref>{{cite web |title=さようなら、ハルウララ…〝113連敗した負け組の星〟が天国へと旅立っていた |url=https://friday.kodansha.co.jp/article/438213?page=1 |website=[[Friday (magazine)|Friday]] | date=September 9, 2025 |access-date=9 September 2025}}</ref>
+| country      = Japan
+| colour       = [[Bay (horse)|Bay]]<ref name="HaruJBIS"/>
+| breeder      = Nobuta Bokujo<ref name="HaruJBIS"/>
+| owner        = {{ubl
+  | Nobuta Bokujo
+  | Takao Yokoyama
+  | M A Office
+  | Haru Urara no Kai
+  }}
+| trainer      = [[Dai Muneishi]]
+| jockey       = [[Yutaka Take]]
+| record       = 113: 0-5-7<ref name="HaruJBIS"/>
+| earnings     = {{JPY|1,129,000}}<ref name="HaruJBIS"/>
+}}
+
+{{Nihongo|'''Haru Urara'''|ハルウララ|Haru Urara|lead=1|extra=February{{nbsp}}27, 1996{{snd}}September{{nbsp}}9, 2025}} was a Japanese [[Thoroughbred]] [[Horse racing|racehorse]] who achieved a record of zero wins and 113 losses in a career spanning from 1998 to 2004. Her unbroken [[losing streak]] was covered by Japanese media in 2003, causing her to achieve national popularity as a symbol of perseverance and tenacity.
+
+==Background==
+Haru Urara, a bay [[Mare (horse)|mare]], was [[Horse breeding#Foaling|foaled]] on February 27, 1996, on Nobuta Bokujo,<ref name="HaruJBIS" /> Utafue, [[Mitsuishi, Hokkaido]]. She was sired by {{ill|Nippo Teio|ja|ニッポーテイオー}}, a top-class racehorse whose wins included the Autumn [[Tenno Sho]] and the [[Yasuda Kinen]].<ref>{{Cite web |title=Nippo Teio(JPN) |url=https://www.jbis.jp/horse/0000157042/ |access-date=2022-12-02 |website=www.jbis.jp}}</ref> Unable to find a buyer, the farm began training her as a racehorse.
+
+==Racing career==
+At her debut on November 17, 1998, at the [[Kōchi, Kōchi|Kōchi]] Racetrack, Haru Urara lost, placing fifth {{Ndash}}and last.<ref name="cbs">{{cite web |date=2004-03-22 |title=Losing Racehorse Charms Japan |url=http://www.cbsnews.com/news/losing-racehorse-charms-japan/ |url-status=live |archive-url=https://web.archive.org/web/20200225200339/https://www.cbsnews.com/news/losing-racehorse-charms-japan/ |archive-date=2020-02-25 |access-date=2022-12-02 |work=[[CBS News]]}}</ref> Over the next four-and-a-half years, she would compete once or twice every month without winning.<ref name="RLBL">{{Cite book|title=走って、負けて、愛されて。ハルウララ物語|trans-title=Run, Lose, Be Loved. The Story of Haruurara|language=ja|author=[[Kiyoshi Shigematsu]]|year=2004|publisher=[[Heibonsha]]|isbn=4582824439}}</ref>
+
+In June 2003, after garnering her 80th consecutive loss, the story was picked up by the national Japanese media, making "Haru Urara" a household name.<ref name="RLBL" />  She quickly became very popular in Japan, and was called {{nihongo|"the shining star of losers everywhere"|負け組の星|makegumi no hoshi}}, for continuing to run, despite her losing streak.<ref>{{Cite web|url=https://wpb.shueisha.co.jp/news/sports/2022/06/04/116432/|title=日本の現役最高齢馬！ １８歳の乙女、ヒカルアヤノヒメを知ってるか？　|trans-title=Japan's oldest active horse! Have you heard of the 18-year-old maiden, Hikaru Ayanohime?|language=ja|last=Hamano|first=Kiyozou|date=June 4, 2022|website=[[Weekly Playboy]]|access-date=September 9, 2025}}</ref> This surge in popularity was dubbed "The Haru Urara Boom",<ref>{{Cite web|url=https://www.theverge.com/2016/7/29/12320816/watch-haru-urara-story-horse-pink-mask-japan|title=Watch a horse in a pink Hello Kitty mask save Japan|last=McCormick|first=Rich|date=July 29, 2016|website=[[The Verge]]|access-date=September 9, 2025|url-access=subscription}}</ref> and news about Haru Urara reached the international community.<ref name="HorseNet">{{Cite web|url=https://horsenetwork.com/2020/03/haru-urara-japans-lovable-loser/|title=Haru Urara: Japan's Lovable Loser|last=Gross|first=Richard R.|date=27 March 2020|website=Horse Network|access-date=9 September 2025}}</ref>
+
+During the boom, Haru Urara betting tickets began to be used as [[o-mamori]], particularly for protection against traffic accidents: the word {{nihongo||当たらない|ataranai}} in [[Japanese language|Japanese]] can mean both "to lose a bet" and "to avoid being struck", so it was said that a Haru Urara betting ticket could protect the owner's car from being hit.<ref name=rogers>{{cite book |last=Rogers |first=Mike |title=Schizophrenic in Japan: An American Ex-pat's Guide to Japanese And American Society/politics & Humor |year=2005 |publisher=iUniverse |isbn=978-0-595-34662-2 |page= 223}}</ref> In September 2003, the [[Kōchi Prefecture]] Horse Racing Association introduced a service wherein they would stamp the word on any betting ticket related to Haru Urara. O-mamori were also created from [[Mane (horse)|mane]] and tail hairs that were said to have fallen out during brushing, but production was soon halted, due to concerns expressed by [[animal welfare]] groups.<ref>{{Cite web|url=https://news.netkeiba.com/?pid=news_view&no=5703&category=E|title=ハルウララお守り、販売終了へ|trans-title=Haru Urara amulets to be discontinued|language=ja|date=April 22, 2004|website=Netkeiba|access-date=9 September 2025}}</ref> They were instead replaced with [[Ema (Shinto)|wooden plaques]].<ref>{{Cite web|url=http://www.kochinews.co.jp/rensai02/urara04.htm|title=ハルウララの新お守り 高知競馬場 来月２日から|trans-title=Haruurara's new charm will be on display at Kochi Racecourse from the 2nd of next month.|language=ja|date=April 30, 2004|website=Kochi News|access-date=September 9, 2025|url-status=dead|archive-url=https://web.archive.org/web/20160309172814/http://www.kochinews.co.jp/rensai02/urara04.htm#040430|archive-date=March 9, 2016}}</ref>
+
+At a race held on March 22, 2004, during the peak of her popularity, more than 13,000 spectators packed the Kochi Racetrack,<ref>{{Cite web|url=https://www.abc.net.au/news/2004-03-23/plucky-japanese-horse-preserves-losing-streak/156410|title=Plucky Japanese horse preserves losing streak|date=March 22, 2004|website=[[Australian Broadcasting Corporation]]|access-date=September 9, 2025}}</ref> 3,000 of whom had gathered outside before the gates opened, forcing the track to open 30 minutes earlier than scheduled.<ref name="BBC">{{cite news |date=2004-04-22 |title=Japanese cheer on no-hope horse |publisher=BBC News |url=https://news.bbc.co.uk/2/hi/asia-pacific/3558275.stm |url-status=live |access-date=2009-11-07 |archive-url=https://web.archive.org/web/20040402150900/http://news.bbc.co.uk/2/hi/asia-pacific/3558275.stm |archive-date=2004-04-02}}</ref>  Some people waited in line for up to five hours to buy tickets at the "Haru Urara Commemorative Ticket Booth", which was established especially for the event.<ref name="HorseNet" /> Fans bet a grand total of ¥121,751,200 on a Haru Urara victory, an impressive sum, particularly for a horse that had not won once in more than 100 attempts.<ref>{{Cite web|url=http://www.kochinews.co.jp/rensai02/keibanews3.htm|title=入場最高１万３０００人 １日売り上げ８億円|trans-title=Maximum attendance of 13,000 people, daily sales of 800 million yen|language=ja|date=March 23, 2004|website=Kochi News|access-date=September 9, 2025|url-status=dead|archive-url=https://web.archive.org/web/20071229121203/http://www.kochinews.co.jp/rensai02/keibanews3.htm#040323-2|archive-date=December 29, 2007}}</ref>  Despite being ridden by Japan's premier [[jockey]], [[Yutaka Take]], Haru Urara earned her 106th consecutive loss, placing 10th among 11 horses running.<ref>{{Cite web|url=https://www.espn.com/horse/news/2004/0323/1766649.html|title='Glorious Spring' has lost 106 straight|date=March 24, 2004|website=[[ESPN]]|access-date=9 September 2025}}</ref>
+
+Her name means "Glorious Spring" or "Gentle Spring".<ref name="cbs" /><ref>{{Cite web |date=2004-03-13 |title=Horse that never wins has become the toast of Japan |url=https://www.scotsman.com/news/world/horse-that-never-wins-has-become-the-toast-of-japan-2459872 |access-date=2025-07-03 |website=The Scotsman |language=en}}</ref> Numerous products using Haru Urara's name or image have been produced, including stuffed toys, key rings, mobile phone straps, stickers, stamps, train tickets, rice, [[shochu]], hats, T-shirts, and bras. A number of books and songs, as well as a film, were also written about Haru Urara during the boom period.<ref name="BBC" /> The [[Japanese Prime Minister]] [[Junichiro Koizumi]] said "I'd like to see Haru Urara win, even just once. The horse is a good example of not giving up in the face of defeat."<ref name="cbs"/>
+
+Haru Urara ran her last race in August 2004 and retired with a record of 0 wins and 113 losses.<ref name=":1">{{Cite news |last=Cheng |first=Ian |date=2025-09-09 |title=Retired Japanese racehorse Haru Urara, famed for losing all her races, dies aged 29 |url=https://www.straitstimes.com/asia/east-asia/retired-japanese-racehorse-haru-urara-famed-for-losing-all-her-races-dies-aged-29 |access-date=2025-09-09 |work=[[The Straits Times]] |language=en |issn=0585-3923}}</ref>
+
+== Retirement and death ==
+Originally, it was announced that Haru Urara would be returned from [[Tochigi Prefecture|Tochigi]] where she was recuperating for a retirement race scheduled in March 2005.<ref>{{Cite web |date=2005-01-05 |title=ハルウララ 引退レース予定通り 馬主ら会見 |url=http://www.kochinews.co.jp/rensai02/urara05.htm#050105 |url-status=dead |archiveurl=https://web.archive.org/web/20160304052444/http://www.kochinews.co.jp/rensai02/urara05.htm#050105 |archivedate=2016-03-04 |accessdate=2022-05-18 |location=Kochi, Japan |language=ja |newspaper=Kochi Shimbun}}</ref> However, her return was soon postponed<ref>{{Cite web |date=2005-02-11 |title=ウララ引退レース延期 馬主「体調回復を優先」 |url=http://www.kochinews.co.jp/rensai02/urara05.htm#050211 |url-status=dead |archiveurl=https://web.archive.org/web/20160304052444/http://www.kochinews.co.jp/rensai02/urara05.htm#050211 |archivedate=2016-03-04 |accessdate=2022-12-02 |location=Kochi, Japan |language=ja |newspaper=Kochi Shimbun}}</ref> before officially being classified as retired by the [[National Association of Racing|NAR]] in October 2006, never returning to Kochi.<ref>{{Cite web |date=2006-10-04 |title=ハルウララ正式引退 競走馬登録抹消へ |url=http://www.kochinews.co.jp/rensai02/urara06.htm#061004a |url-status=dead |archiveurl=https://web.archive.org/web/20160321030218/http://www.kochinews.co.jp/rensai02/urara06.htm#061004a |archivedate=2016-03-21 |accessdate=2022-12-02 |location=Kochi, Japan |language=ja |newspaper=Kochi Shimbun}}</ref><ref>{{Cite web |title=地方競馬 データ情報 ハルウララ |url=https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30058402034 |accessdate=2022-12-02 |website=keiba.go.jp |publisher=[[National Association of Racing]] |language=ja}}</ref> Post retirement, there were plans to have her breed with [[Deep Impact (horse)|Deep Impact]] as well as [[Stay Gold (horse)|Stay Gold]] but those never materialized.<ref>{{Cite news |date=2008-05-01 |title=ダメ馬ハルウララは「馬肉」にされてしまった!? |language=ja |trans-title=Bad horse Haru Urara was turned in to "horse meat"!? |pages=73 |work=[[Shukan Shincho (magazine)|Shukan Shincho]] |publisher=[[Shinchosha]] |issue=53 |url=https://ndlonline.ndl.go.jp/#!/detail/R300000002-I9464623-00 |archive-date=March 18, 2019 |access-date=December 2, 2022 |archive-url=https://web.archive.org/web/20190318012253/https://ndlonline.ndl.go.jp/#!/detail/R300000002-I9464623-00 |url-status=live }}</ref><ref>{{Cite news |date=2009-12-17 |title=113連敗ハルウララにディープインパクト種付け計画 |language=ja |trans-title=The breeding plan with Deep Impact for Haru Urara, who has a 113 losing streak |volume=54 |pages=49 |work=[[Shukan Shincho (magazine)|Shukan Shincho]] |url=https://ndlonline.ndl.go.jp/#!/detail/R300000002-I10474469-00 |archive-date=March 18, 2019 |access-date=December 2, 2022 |archive-url=https://web.archive.org/web/20190318012253/https://ndlonline.ndl.go.jp/#!/detail/R300000002-I10474469-00 |url-status=live }}</ref><ref name=":0">{{Cite web |author=Kensaku |first=Wakui |date=2018-10-29 |title=113連敗ハルウララに会いに行く。ほしよりこが描くワガママな素顔。 |url=https://number.bunshun.jp/articles/-/832342?page=2 |url-status=live |archive-url=https://web.archive.org/web/20181116005940/https://number.bunshun.jp/articles/-/832342?page=2 |archive-date=2018-11-16 |accessdate=2022-12-02 |website=Number web |publisher=[[Bungeishunju]]}}</ref> Once those plans fell through, she was transported by her owner at the time in 2013 to the Matha Farm in [[Onjuku]], [[Chiba Prefecture]], where she lived until her death.<ref>{{Cite web |date=2014-07-15 |title=新サポートホース・ハルウララ「春うららの会」 |url=http://rha.or.jp/news/2014/07/post-79.html |url-status=live |archive-url=https://web.archive.org/web/20140719195730/http://rha.or.jp/news/2014/07/post-79.html |archive-date=2014-07-19 |accessdate=2022-12-02 |publisher=The Retired Horse Association |language=ja}}</ref><ref>{{Cite web |date=2022-03-01 |title=【復刻】負け組の星 ハルウララ千葉にいた｜極ウマ・プレミアム |url=https://p.nikkansports.com/goku-uma/news/article.zpl?topic_id=1&id=202203010000180&year=2022&month=03&day=01 |url-status=live |archive-url=https://web.archive.org/web/20220301024132/https://p.nikkansports.com/goku-uma/news/article.zpl?topic_id=1&id=202203010000180&year=2022&month=03&day=01 |archive-date=2022-03-01 |access-date=2022-12-02 |website=nikkansports.com |publisher=[[Nikkan Sports]] |language=ja}}</ref> At Matha Farm, Haru Urara became a minor PR character in 2018 when she was featured in a traffic safety poster of the [[Kisarazu]] Police Station.<ref>{{Cite web |date=2018-08-22 |title=元競走馬・ハルウララ起用 「一生クルマに当たらないで」 千葉県警木更津署の交通安全ポスターが話題 |url=https://www.sankei.com/article/20180822-RPWWJE7OAVJCFL6YLXXVVS6TIQ/ |url-status=live |archive-url=https://web.archive.org/web/20210730000506/https://www.sankei.com/article/20180822-RPWWJE7OAVJCFL6YLXXVVS6TIQ/ |archive-date=2021-07-30 |access-date=2022-12-02 |website=産経ニュース |publisher=[[Sankei Shimbun]] |language=ja}}</ref><ref>{{Cite web |date=2018-08-25 |title=ハルウララに感謝状 戦績生かし交通安全貢献 ニンジン６００キロも 木更津署 |url=https://www.chibanippo.co.jp/news/local/526116 |url-status=live |archive-url=https://web.archive.org/web/20180825055250/https://www.chibanippo.co.jp/news/local/526116 |archive-date=2018-08-25 |access-date=2022-12-02 |website=www.chibanippo.co.jp |publisher=Chiba Nippo |language=ja}}</ref><ref>{{Cite web |date=2018-07-27 |title=車に「当たらないで」 １１３連敗ハルウララ 交通安全に一役 木更津署、ポスター作製 |url=https://www.chibanippo.co.jp/news/local/518629 |url-status=live |archive-url=https://web.archive.org/web/20180727143451/https://www.chibanippo.co.jp/news/local/518629 |archive-date=2018-07-27 |access-date=2022-12-02 |website=www.chibanippo.co.jp |publisher=Chiba Nippo |language=ja}}</ref><ref name=":0" />
+
+On May 18, 2019, Haru Urara ran in the first "Soft Girls' Gathering", a time trial race for older horses with a GIII distance of 16.00 seconds. During her run, she achieved a time of 16.54 seconds and was put into first place, achieving victory and marking this as her very first win.<ref>{{Cite web |last=GuNYAAんCHANNEL（by日本ソフト競馬協会） |date=8 January 2024 |title=【栄光の柔馬たち】ハルウララ、馬生初勝利の瞬間！＜第1回そふと女子会＞（2019/5/18） |url=https://www.youtube.com/watch?v=a4QpJDWL79c |via=YouTube}}</ref>
+
+On September 8, 2025, Haru Urara became unwell and a [[veterinarian]] was called in. Haru Urara's condition only worsened overnight, and she died at Matha Farm, shortly after dawn on September 9 while surrounded by staff members. The cause was reported to be [[Horse colic|colic]].<ref name=":1" /><ref>{{Cite web |last=高橋悟史 |title=武豊が騎乗しても勝てなかった負け組の星ハルウララ死す 29歳 競馬０勝113敗 - 地方 {{!}} 競馬 : 日刊スポーツ |url=https://www.nikkansports.com/keiba/news/202509090001262.html |access-date=2025-09-09 |website=nikkansports.com |language=ja}}</ref><ref>{{Cite web |title=ハルウララ死す、29歳 高知競馬で113連敗 全国にフィーバー呼ぶ（サンケイスポーツ） |url=https://news.yahoo.co.jp/articles/1111e5898c691821c53014b36d0f8ac9e3877773 |access-date=2025-09-09 |website=Yahoo!ニュース |language=ja |archive-date=September 9, 2025 |archive-url=https://web.archive.org/web/20250909112618/https://news.yahoo.co.jp/articles/1111e5898c691821c53014b36d0f8ac9e3877773 |url-status=dead }}</ref><ref>{{Cite web |date=2025-09-09 |title=【独自】さようなら、ハルウララ…〝113連敗した負け組の星〟が天国へと旅立っていた |url=https://friday.kodansha.co.jp/article/438213 |access-date=2025-09-09 |website=FRIDAYデジタル |language=Japanese}}</ref><ref>{{cite web |last1=Del Rosario |first1=Alexandr |title=Haru Urara, losing racehorse who was a phenomenon in Japan and an 'Uma Musume' game favorite, dies at 29 |url=https://www.latimes.com/entertainment-arts/story/2025-09-09/haru-urara-dead-racehorse-uma-musume-video-game |website=Los Angeles Times |date=September 9, 2025 |access-date=24 September 2025}}</ref>
+
+==In popular culture==
+{{See also|Haru Urara (Umamusume: Pretty Derby){{!}}Haru Urara {{(--}}''Umamusume: Pretty Derby'')}}
+
+An [[Moe anthropomorphism|anthropomorphized]] [[Haru Urara (Umamusume: Pretty Derby)|version]] of Haru Urara appears as a character in the Japanese multimedia franchise ''[[Umamusume: Pretty Derby]]'', voiced by [[Yukina Shuto]]<ref name=":2">{{Cite web |title=キャラクター一覧 {{!}} ウマ娘 プリティーダービー 公式ポータルサイト｜Cygames |url=https://umamusume.jp/character/detail |access-date=2022-12-02 |website=ウマ娘 プリティーダービー 公式ポータルサイト |language=ja |archive-date=November 30, 2022 |archive-url=https://web.archive.org/web/20221130105714/https://umamusume.jp/character/detail/ |url-status=dead }}</ref><ref name=":3">{{Cite web |title=TVアニメ『ウマ娘 プリティーダービー』公式サイト |url=https://anime-umamusume.jp/ |access-date=2022-12-02 |website=TVアニメ『ウマ娘 プリティーダービー』公式サイト |language=ja}}</ref>. She is depicted as a petite, cheerful rose pink-haired girl who loves the simple thrill of racing, and never gives up despite of how often she ends up losing her races. Fans subsequently came to visit the real-life Haru Urara at Matha Farm.<ref name=":0" /><ref>{{Cite web |last=Tatsunori |first=Tokushige |date=2021-06-02 |title=「ウマ娘」大ヒットで20代の競馬ファン増加中 "ハルウララ"ファーム見学は予約でいっぱいに |url=https://www.dailyshincho.jp/article/2021/06021045/ |url-status=live |archive-url=https://web.archive.org/web/20210602045912/https://www.dailyshincho.jp/article/2021/06021045/?all=1 |archive-date=2021-06-02 |access-date=2022-12-02 |website=Daily Shinchō |publisher=[[Shinchosha]] |language=ja}}</ref> 
+
+In July 2025, a [[Tweet (social media)|tweet]] telling readers about a website where they could donate [[ryegrass]] to her went viral, and resulted in the website receiving so many contributions that it temporarily went offline.<ref name="PCGamer">{{cite web |last1=Taylor |first1=Mollie |title=Anime horse girls are causing one real-life mare dubbed 'the shining star of losers everywhere' to receive so much $40 grass she broke the donation website |url=https://www.pcgamer.com/games/sim/anime-horse-girls-are-causing-one-real-life-mare-dubbed-the-shining-star-of-losers-everywhere-to-receive-so-much-usd40-grass-she-broke-the-donation-website/ |archive-url=https://archive.today/20250716220546/https://www.pcgamer.com/games/sim/anime-horse-girls-are-causing-one-real-life-mare-dubbed-the-shining-star-of-losers-everywhere-to-receive-so-much-usd40-grass-she-broke-the-donation-website/ |archive-date=2025-07-16 |access-date=17 July 2025 |website=PC Gamer |date=July 14, 2025 }}</ref><ref>{{cite web |last1=@tarutaru_mage |url=https://x.com/tarutaru_mage/status/1943259707277480273 |website=X |access-date=17 July 2025 |date=July 10, 2025 |title=To support Haru Urara, you can send a gift of fresh ryegrass through a special delivery service... |archive-url=https://archive.today/20250712012148/https://x.com/tarutaru_mage/status/1943259707277480273 |archive-date=July 12, 2025}}</ref> 
+
+[[Biffy Clyro]]'s 2021 album ''[[The Myth of the Happily Ever After]]'' features a track inspired by Haru Urara, sharing her name, written about optimism and joy in the face of failure.<ref>{{Cite web |title=Biffy Clyro on how life, death and a Japanese horse shaped their new album|url=https://www.nme.com/features/music-interviews/biffy-clyro-myth-happily-ever-after-interview-dan-martin-scott-hutchison-2021-3078721|access-date=2024-02-09|website=NME|date=26 October 2021 |language=en}}</ref> 
+
+After recording losing records in 39 consecutive tournaments, [[sumo wrestler]] Morikawa was given the [[Shikona|ring name]] {{ill|Moriurara Yūki|lt=Moriurara|ja|森麗勇樹}} by his coach, then ironically achieved his first winning record in his next tournament.<ref name="101ringnames">{{cite web|last=Gunning|first=John|author-link=John Gunning (journalist)|title=Sumo 101: Ring names|url=https://www.japantimes.co.jp/sports/2018/09/11/sumo/sumo-101-ring-names/|work=[[The Japan Times]]|date=11 September 2018|access-date=25 April 2025|archive-date=12 September 2018|archive-url=https://web.archive.org/web/20180912111835/https://www.japantimes.co.jp/sports/2018/09/11/sumo/sumo-101-ring-names/#.W5j2HJ1_pqY|url-status=live}}</ref><ref>{{cite web |title=Moriurara Yuki - Rikishi Profile |url=https://www.sumo.or.jp/EnSumoDataRikishi/profile/2605/ |website=Japan Sumo Association |access-date=7 June 2025}}</ref>
+
+{{External media|title=''The Shining Star of Losers Everywhere'' on [[Vimeo]]|video1=[https://vimeo.com/176459945 ''The Shining Star of Losers Everywhere''] by The All-Nighter Room|width=300px}}
+
+In 2016, ''The Shining Star of Losers Everywhere''<ref name=":4">{{Citation |last=Duzyj |first=Mickey |title=The Shining Star of Losers Everywhere |url=https://www.imdb.com/title/tt5424802/ |access-date=2026-01-16 |publisher=The All-Nighter Room}}</ref> an American [[Documentary film|documentary]] [[short film]] focusing on Haru Urara,<ref name=":5">{{Cite news |title=高知市で10/21,23｢負け組の星､ハルウララ｣映画上映会 |url=https://www.kochinews.co.jp/article/56378/ |archive-url=https://web.archive.org/web/20161028132556/https://www.kochinews.co.jp/article/56378/ |archive-date=2016-10-28 |access-date=2026-01-16 |work=高知新聞 |language=ja}}</ref><ref name=":6">{{Cite web |title="The Shining Star of Losers Everywhere"（負け組の星、ハルウララ）映画上映会！！ |url=https://www.keiba.or.jp/top/news/diary.cgi?no=6259 |access-date=2026-01-16 |website=www.keiba.or.jp}}</ref> was released. It was directed by Mickey Duzyj<ref name=":4" /> and has a runtime of 19 minutes.<ref name=":4" /> In Japan, it was screened in October 2016 at [[Kōchi University]] and [[Kochi Racecourse]].<ref name=":5" /><ref name=":6" /> The Japanese title given for the screening was {{nihongo|"The Star of Losers, Haru Urara"|負け組の星、ハルウララ}}.<ref name=":5" /><ref name=":6" />
+
+In 2026, a 15-minute musical based on the story of Haru Urara won the inaugural ''Making it Happen'' festival at The Theater Center in New York.<ref>{{Cite Instagram |user=mihfestival |date=2026-09-10 |title=Winners of the Making it Happen Festival |postid=DdHcteyx17U |access-date=2026-09-11 }}</ref> The show was written by Ethan Riordan and Jeff Kasanoff.
+
+== Racing record ==
+
+The following racing form is based on information available on JBIS search<ref>{{Cite web |title=Race Records {{!}} Haru Urara(JPN) {{!}} JBIS-Search |url=https://www.jbis.jp/horse/0000307965/record/ |access-date=2026-06-26 |website=www.jbis.jp}}</ref> and netkeiba.com.<ref>{{Cite web |title=Haru Urara Race Record and Form {{!}} Horse Profile |url=https://en.netkeiba.com/db/horse/result/1996106177/ |access-date=2026-06-26 |website=netkeiba |language=en}}</ref>
+
+{| class="wikitable" style="border-collapse: collapse; font-size: 75%; width: 100%; text-align: center;"
+!Date
+!Racecourse
+!Race
+!Grade
+!Distance
+!Gate
+!Odds
+!Fav.
+!Fin.
+!Time
+!Margin
+!Jockey
+!Winner (Runner-Up)
+|- style="background-color:white"
+| colspan="10" style="text-align:left" |'''1998 &#x2013; three-year-old season'''
+|-
+|1998/11/17
+|[[Kochi Racecourse|Kochi]]
+|Three-Year-Olds 3
+|
+|Dirt 1000m
+|3
+|
+|3
+|5th
+|1:09.2
+|3.4
+|F.Furukawa
+|Gallopski
+|-
+|1998/12/13
+|Kochi
+|Three-Year-Olds 4
+|
+|Dirt 1000m
+|1
+|
+|6
+|5th
+|1:07.5
+|2.3
+|F.Furukawa
+|Easy Queen
+|-
+|1998/12/31
+|Kochi
+|Three-Year-Olds 4
+|
+|Dirt 1000m
+|5
+|
+|5
+|6th
+|1:08.7
+|3.4
+|S.Tokudome
+|Easy King
+|- style="background-color:white"
+| colspan="10" style="text-align:left" |'''1999 &#x2013; four-year-old season'''
+|-
+|1999/01/10
+|Kochi
+|Four-Year-Olds 4
+|
+|Dirt 1300m
+|4
+|
+|7
+|5th
+|1:31.9
+|2.8
+|S.Tokudome
+|Sweet King
+|-
+|1999/01/30
+|Kochi
+|Four-Year-Olds 4
+|
+|Dirt 1300m
+|3
+|
+|7
+|6th
+|1:32.9
+|2.9
+|S.Tokudome
+|Harima Ichimonji
+|-
+|1999/02/13
+|Kochi
+|Four-Year-Olds 4
+|
+|Dirt 1300m
+|6
+|
+|4
+|4th
+|1:29.9
+|1.1
+|S.Tokudome
+|Multi Iruseta
+|-
+|1999/02/27
+|Kochi
+|Four-Year-Olds 4
+|
+|Dirt 1300m
+|5
+|
+|2
+|{{color|darkgreen|3rd}}
+|1:27.4
+|0.4
+|Y.Tokudome
+|Tomino Chanel
+|-
+|1999/03/21
+|Kochi
+|Four-Year-Olds 3
+|
+|Dirt 1300m
+|7
+|
+|8
+|10th
+|1:27.1
+|2.5
+|T.Yamakita
+|Evlos Fit
+|-
+|1999/04/05
+|Kochi
+|Four-Year-Olds 4
+|
+|Dirt 1300m
+|1
+|
+|5
+|4th
+|1:29.1
+|1.0
+|Y.Tokudome
+|Nissei Rinden
+|-
+|1999/04/19
+|Kochi
+|Four-Year-Olds 4
+|
+|Dirt 1300m
+|4
+|
+|6
+|4th
+|1:26.6
+|1.1
+|Y.Tokudome
+|Wild Clover
+|-
+|1999/05/04
+|Kochi
+|Four-Year-Olds 4
+|
+|Dirt 1300m
+|10
+|
+|5
+|{{color|darkgreen|3rd}}
+|1:27.2
+|0.5
+|Y.Tokudome
+|Odaken Harmony
+|-
+|1999/05/22
+|Kochi
+|Four-Year-Olds 4
+|
+|Dirt 1300m
+|6
+|
+|1
+|5th
+|1:29.8
+|0.6
+|F.Furukawa
+|Tenju Noko
+|-
+|1999/06/19
+|Kochi
+|Four-Year-Olds 4
+|
+|Dirt 1300m
+|6
+|
+|7
+|6th
+|1:25.4
+|0.2
+|Y.Tokudome
+|Silver Touch
+|-
+|1999/07/10
+|Kochi
+|Four-Year-Olds 4
+|
+|Dirt 1300m
+|1
+|
+|7
+|6th
+|1:27.7
+|1.7
+|Y.Tokudome
+|Easy King
+|-
+|1999/08/07
+|Kochi
+|Four-Year-Olds 4
+|
+|Dirt 1300m
+|3
+|
+|8
+|8th
+|1:27.1
+|2.0
+|Y.Tokudome
+|Kanetoshi True Bs
+|-
+|1999/08/28
+|Kochi
+|Four-Year-Olds 4
+|
+|Dirt 1300m
+|3
+|
+|6
+|6th
+|1:26.7
+|2.6
+|Y.Tokudome
+|Eishin Malone
+|-
+|1999/09/06
+|Kochi
+|Four-Year-Olds 5
+|
+|Dirt 1300m
+|4
+|
+|5
+|5th
+|1:26.5
+|2.0
+|F.Furukawa
+|Laurel Sniper
+|-
+|1999/09/20
+|Kochi
+|C68
+|
+|Dirt 1300m
+|1
+|
+|7
+|7th
+|1:26.8
+|3.1
+|F.Furukawa
+|Daikou Angel
+|-
+|1999/10/04
+|Kochi
+|C68
+|
+|Dirt 1300m
+|6
+|
+|2
+|{{color|darkblue|2nd}}
+|1:27.5
+|0.0
+|K.Imamura
+|Pot Man Dyna
+|-
+|1999/11/02
+|Kochi
+|C65
+|
+|Dirt 1300m
+|4
+|
+|5
+|6th
+|1:26.5
+|1.5
+|Y.Tokudome
+|Hana no Euro
+|-
+|1999/11/23
+|Kochi
+|C66
+|
+|Dirt 1000m
+|7
+|
+|6
+|7th
+|1:06.4
+|1.7
+|K.Imamura
+|Snark Sunrise
+|-
+|1999/12/19
+|Kochi
+|C67
+|
+|Dirt 1300m
+|4
+|
+|5
+|5th
+|1:28.0
+|2.0
+|K.Imamura
+|Kiyoraka Sparrow
+|-
+|1999/12/30
+|Kochi
+|C67
+|
+|Dirt 1300m
+|3
+|
+|5
+|4th
+|1:28.3
+|0.6
+|K.Imamura
+|Blue Wembley
+|- style="background-color:white"
+| colspan="10" style="text-align:left" |'''2000 &#x2013; five-year-old season'''
+|-
+|2000/01/16
+|Kochi
+|C68
+|
+|Dirt 1300m
+|3
+|
+|4
+|7th
+|1:28.5
+|2.2
+|K.Imamura
+|Safety Arrow
+|-
+|2000/02/07
+|Kochi
+|C67
+|
+|Dirt 1300m
+|4
+|
+|7
+|8th
+|1:27.7
+|3.2
+|H.Miyagawa
+|Kanetoshi Ability
+|-
+|2000/03/18
+|Kochi
+|C68
+|
+|Dirt 1300m
+|8
+|
+|6
+|4th
+|1:29.8
+|3.3
+|H.Miyagawa
+|Safety Arrow
+|-
+|2000/04/23
+|Kochi
+|C67
+|
+|Dirt 1300m
+|6
+|
+|7
+|5th
+|1:27.4
+|2.9
+|H.Miyagawa
+|Kane Mizuki
+|-
+|2000/04/29
+|Kochi
+|C62
+|
+|Dirt 1300m
+|1
+|
+|5
+|8th
+|1:28.1
+|4.1
+|H.Miyagawa
+|Judi Urban
+|-
+|2000/05/14
+|Kochi
+|C67
+|
+|Dirt 1300m
+|8
+|
+|6
+|7th
+|1:28.3
+|3.3
+|H.Miyagawa
+|Land Atlas
+|-
+|2000/06/12
+|Kochi
+|C66
+|
+|Dirt 1300m
+|1
+|
+|5
+|7th
+|1:25.6
+|3.6
+|K.Imamura
+|Bamboo Pino
+|-
+|2000/07/02
+|Kochi
+|C63
+|
+|Dirt 1300m
+|3
+|
+|5
+|6th
+|1:26.6
+|4.1
+|K.Imamura
+|Bamboo Pino
+|-
+|2000/07/16
+|Kochi
+|C63
+|
+|Dirt 1300m
+|1
+|
+|7
+|5th
+|1:27.2
+|1.8
+|K.Imamura
+|Golden Tolomeo
+|-
+|2000/08/07
+|Kochi
+|C65
+|
+|Dirt 1300m
+|5
+|
+|5
+|4th
+|1:27.6
+|1.6
+|K.Imamura
+|Golden Tolomeo
+|-
+|2000/08/28
+|Kochi
+|C64
+|
+|Dirt 1300m
+|2
+|
+|3
+|4th
+|1:28.5
+|2.9
+|H.Miyagawa
+|One For All
+|-
+|2000/09/16
+|Kochi
+|C63
+|
+|Dirt 1300m
+|9
+|
+|5
+|7th
+|1:25.8
+|3.2
+|H.Miyagawa
+|Strong Max
+|-
+|2000/09/30
+|Kochi
+|C63
+|
+|Dirt 1300m
+|1
+|
+|7
+|6th
+|1:27.9
+|2.9
+|H.Miyagawa
+|Strong Max
+|-
+|2000/10/16
+|Kochi
+|C64
+|
+|Dirt 1300m
+|1
+|
+|5
+|6th
+|1:30.0
+|2.0
+|Y.Ogata
+|Taiki Liberty
+|-
+|2000/11/04
+|Kochi
+|C63
+|
+|Dirt 1300m
+|9
+|
+|4
+|7th
+|1:29.3
+|3.6
+|Y.Ogata
+|Taiki Liberty
+|-
+|2000/11/26
+|Kochi
+|C62
+|
+|Dirt 1300m
+|6
+|
+|4
+|5th
+|1:29.4
+|3.1
+|S.Myojin
+|Inter Shark
+|-
+|2000/12/09
+|Kochi
+|C62
+|
+|Dirt 1300m
+|3
+|
+|6
+|8th
+|1:29.9
+|2.7
+|Y.Ogata
+|Inter Shark
+|-
+|2000/12/30
+|Kochi
+|C63
+|
+|Dirt 1300m
+|2
+|
+|4
+|8th
+|1:31.0
+|2.9
+|F.Furukawa
+|Golden Shake
+|- style="background-color:white"
+| colspan="10" style="text-align:left" |'''2001 &#x2013; six-year-old season'''
+|-
+|2001/01/22
+|Kochi
+|C64
+|
+|Dirt 1300m
+|9
+|
+|7
+|10th
+|1:31.1
+|5.6
+|F.Furukawa
+|Kona Sunset
+|-
+|2001/02/05
+|Kochi
+|C66
+|
+|Dirt 1300m
+|6
+|
+|5
+|6th
+|1:27.8
+|3.3
+|K.Imamura
+|Hama Okan
+|-
+|2001/02/25
+|Kochi
+|C64
+|
+|Dirt 1300m
+|7
+|
+|6
+|5th
+|1:30.8
+|2.9
+|K.Imamura
+|Eishin Caerleon
+|-
+|2001/03/11
+|Kochi
+|C64
+|
+|Dirt 1300m
+|3
+|
+|7
+|8th
+|1:30.3
+|2.6
+|F.Furukawa
+|Ibuki Cycle
+|-
+|2001/04/02
+|Kochi
+|E
+|
+|Dirt 1300m
+|2
+|
+|9
+|9th
+|1:30.7
+|3.8
+|Y.Ogata
+|Tosano Big
+|-
+|2001/04/23
+|Kochi
+|E
+|
+|Dirt 1300m
+|8
+|
+|5
+|8th
+|1:28.9
+|2.9
+|K.Imamura
+|Tribune
+|-
+|2001/05/05
+|Kochi
+|E
+|
+|Dirt 1300m
+|2
+|
+|6
+|9th
+|1:28.1
+|2.5
+|H.Miyagawa
+|Asakusa Tablet
+|-
+|2001/06/03
+|Kochi
+|E
+|
+|Dirt 1300m
+|9
+|
+|9
+|8th
+|1:29.3
+|3.5
+|K.Imamura
+|Gambarino
+|-
+|2001/07/01
+|Kochi
+|E
+|
+|Dirt 1300m
+|1
+|
+|4
+|{{color|darkgreen|3rd}}
+|1:28.7
+|1.5
+|K.Imamura
+|Advance Movie
+|-
+|2001/07/15
+|Kochi
+|E
+|
+|Dirt 1300m
+|6
+|
+|6
+|9th
+|1:28.8
+|2.3
+|K.Imamura
+|Sakura Asset
+|-
+|2001/08/05
+|Kochi
+|E
+|
+|Dirt 1300m
+|1
+|
+|4
+|9th
+|1:30.6
+|2.0
+|K.Imamura
+|Tosagin Win B
+|-
+|2001/08/27
+|Kochi
+|E
+|
+|Dirt 1300m
+|9
+|
+|4
+|4th
+|1:30.7
+|2.2
+|K.Imamura
+|Silk Sunshine
+|-
+|2001/09/09
+|Kochi
+|E
+|
+|Dirt 1300m
+|1
+|
+|4
+|{{color|darkblue|2nd}}
+|1:27.3
+|0.2
+|K.Imamura
+|Seto Brave
+|-
+|2001/10/07
+|Kochi
+|E
+|
+|Dirt 1300m
+|5
+|
+|7
+|7th
+|1:29.3
+|2.1
+|F.Furukawa
+|Very Very
+|-
+|2001/10/20
+|Kochi
+|E
+|
+|Dirt 1300m
+|7
+|
+|6
+|{{color|darkblue|2nd}}
+|1:28.8
+|0.7
+|K.Imamura
+|Kiyoraka Sparrow
+|-
+|2001/11/05
+|Kochi
+|E
+|
+|Dirt 1300m
+|3
+|
+|2
+|8th
+|1:28.5
+|2.2
+|Y.Ogata
+|Guinness Book
+|-
+|2001/11/23
+|Kochi
+|E
+|
+|Dirt 1300m
+|1
+|
+|7
+|7th
+|1:31.2
+|2.7
+|F.Furukawa
+|Kaiyou Heat
+|-
+|2001/12/15
+|Kochi
+|E
+|
+|Dirt 1300m
+|7
+|
+|7
+|9th
+|1:29.3
+|2.6
+|F.Furukawa
+|Meiner Gabe
+|-
+|2001/12/31
+|Kochi
+|E
+|
+|Dirt 1300m
+|10
+|
+|5
+|8th
+|1:31.3
+|1.9
+|H.Miyagawa
+|Feeling Raijin
+|- style="background-color:white"
+| colspan="10" style="text-align:left" |'''2002 &#x2013; seven-year-old season'''
+|-
+|2002/01/19
+|Kochi
+|E
+|
+|Dirt 1300m
+|6
+|
+|4
+|9th
+|1:30.6
+|2.8
+|K.Imamura
+|Aino Golden
+|-
+|2002/02/16
+|Kochi
+|E
+|
+|Dirt 1300m
+|1
+|
+|7
+|10th
+|1:30.8
+|3.6
+|K.Imamura
+|Ibuki Rise Up
+|-
+|2002/03/09
+|Kochi
+|E
+|
+|Dirt 1300m
+|8
+|
+|6
+|6th
+|1:29.7
+|1.4
+|K.Imamura
+|Yuubi Shop
+|-
+|2002/03/30
+|Kochi
+|E
+|
+|Dirt 1300m
+|9
+|
+|7
+|8th
+|1:29.0
+|2.3
+|Y.Ogata
+|Kijou Kodama
+|-
+|2002/04/28
+|Kochi
+|E
+|
+|Dirt 1300m
+|6
+|
+|8
+|7th
+|1:30.6
+|2.5
+|Y.Ogata
+|Lovely George
+|-
+|2002/05/05
+|Kochi
+|E
+|
+|Dirt 1300m
+|4
+|
+|8
+|{{color|darkgreen|3rd}}
+|1:26.5
+|0.8
+|Y.Ogata
+|Just Touch
+|-
+|2002/05/13
+|Kochi
+|E
+|
+|Dirt 1300m
+|3
+|
+|6
+|6th
+|1:28.3
+|2.0
+|Y.Ogata
+|Remain Guts
+|-
+|2002/05/26
+|Kochi
+|E
+|
+|Dirt 1400m
+|7
+|
+|3
+|6th
+|1:35.4
+|1.3
+|Y.Ogata
+|East Pegasus
+|-
+|2002/06/23
+|Kochi
+|E
+|
+|Dirt 1400m
+|7
+|
+|5
+|7th
+|1:36.9
+|1.7
+|F.Furukawa
+|Asahi Tension
+|-
+|2002/07/22
+|Kochi
+|E
+|
+|Dirt 1400m
+|3
+|
+|5
+|4th
+|1:36.6
+|2.2
+|F.Furukawa
+|Eishin Tempe
+|-
+|2002/08/12
+|Kochi
+|E
+|
+|Dirt 1300m
+|5
+|
+|7
+|{{color|darkblue|2nd}}
+|1:27.2
+|0.3
+|Y.Tokaji
+|Namura Hiden
+|-
+|2002/08/31
+|Kochi
+|E
+|
+|Dirt 1300m
+|5
+|
+|6
+|8th
+|1:28.0
+|2.4
+|F.Furukawa
+|With Honesty
+|-
+|2002/09/14
+|Kochi
+|E
+|
+|Dirt 1400m
+|1
+|
+|8
+|9th
+|1:38.0
+|3.2
+|Y.Tokaji
+|Tomoe Moule
+|-
+|2002/10/13
+|Kochi
+|E
+|
+|Dirt 1400m
+|10
+|
+|10
+|7th
+|1:37.2
+|1.9
+|S.Hanamoto
+|Hatshepsu
+|-
+|2002/10/29
+|Kochi
+|E
+|
+|Dirt 1300m
+|1
+|
+|4
+|8th
+|1:31.0
+|2.4
+|M.Ueda
+|San M.Papillon
+|-
+|2002/11/24
+|Kochi
+|E
+|
+|Dirt 1300m
+|5
+|
+|8
+|7th
+|1:30.5
+|1.7
+|Y.Tokaji
+|Bamboo Byblos
+|-
+|2002/12/07
+|Kochi
+|E
+|
+|Dirt 1400m
+|1
+|
+|3
+|6th
+|1:35.1
+|1.9
+|M.Ueda
+|Divine Call
+|-
+|2002/12/22
+|Kochi
+|E
+|
+|Dirt 1300m
+|4
+|
+|4
+|4th
+|1:28.5
+|0.5
+|M.Ueda
+|Hikaru Sazan Cross
+|- style="background-color:white"
+| colspan="10" style="text-align:left" |'''2003 &#x2013; eight-year-old season'''
+|-
+|2003/01/01
+|Kochi
+|E
+|
+|Dirt 1400m
+|3
+|
+|3
+|5th
+|1:37.5
+|2.6
+|M.Ueda
+|Toushin Koban
+|-
+|2003/01/18
+|Kochi
+|E
+|
+|Dirt 1300m
+|4
+|
+|4
+|8th
+|1:30.4
+|2.6
+|M.Ueda
+|Cloune
+|-
+|2003/02/10
+|Kochi
+|E
+|
+|Dirt 1300m
+|7
+|
+|7
+|6th
+|1:27.6
+|1.6
+|F.Furukawa
+|Silk Ability
+|-
+|2003/03/01
+|Kochi
+|E
+|
+|Dirt 1300m
+|9
+|
+|8
+|7th
+|1:28.8
+|2.6
+|F.Furukawa
+|Meiner Pensee
+|-
+|2003/03/10
+|Kochi
+|E 2nd Race
+|
+|Dirt 1300m
+|1
+|
+|5
+|6th
+|1:30.0
+|1.9
+|H.Miyagawa
+|Marutaka Blizzard
+|-
+|2003/03/17
+|Kochi
+|E
+|
+|Dirt 1400m
+|2
+|
+|6
+|7th
+|1:35.9
+|1.4
+|F.Furukawa
+|Kamui Fujin
+|-
+|2003/04/27
+|Kochi
+|G
+|
+|Dirt 1300m
+|9
+|
+|6
+|6th
+|1:29.2
+|1.6
+|M.Ueda
+|Heisei Kagura
+|-
+|2003/05/10
+|Kochi
+|G
+|
+|Dirt 1300m
+|7
+|
+|8
+|7th
+|1:29.9
+|3.4
+|H.Miyagawa
+|Titanic O
+|-
+|2003/05/17
+|Kochi
+|G
+|
+|Dirt 1300m
+|4
+|
+|5
+|4th
+|1:29.1
+|0.5
+|M.Miyagawa
+|Y.B.Surf
+|-
+|2003/06/07
+|Kochi
+|G3
+|
+|Dirt 1300m
+|1
+|
+|7
+|6th
+|1:29.2
+|3.4
+|F.Furukawa
+|Meiner Trust
+|-
+|2003/06/21
+|Kochi
+|G5 2nd Race
+|
+|Dirt 1300m
+|5
+|
+|5
+|8th
+|1:28.0
+|2.5
+|M.Ueda
+|Yugiri Jo
+|-
+|2003/07/05
+|Kochi
+|G2
+|
+|Dirt 1300m
+|7
+|
+|4
+|8th
+|1:28.5
+|3.5
+|H.Miyagawa
+|Jono Jimbaran
+|-
+|2003/07/27
+|Kochi
+|G2
+|
+|Dirt 1300m
+|10
+|
+|2
+|7th
+|1:30.3
+|3.5
+|K.Kawae
+|Meiner Vintage
+|-
+|2003/08/10
+|Kochi
+|G2
+|
+|Dirt 1300m
+|6
+|
+|2
+|5th
+|1:30.0
+|1.0
+|F.Furukawa
+|Yamahisa Teio
+|-
+|2003/08/24
+|Kochi
+|G2
+|
+|Dirt 1000m
+|9
+|
+|3
+|8th
+|1:07.3
+|1.7
+|F.Furukawa
+|Minonoto Sama
+|-
+|2003/09/07
+|Kochi
+|Ganbare!! Haru Urara
+|
+|Dirt 1300m
+|10
+|
+|2
+|9th
+|1:30.5
+|2.6
+|F.Furukawa
+|Corbin Swan
+|-
+|2003/09/28
+|Kochi
+|Haru Urara o Oen suru
+|
+|Dirt 1300m
+|4
+|
+|2
+|5th
+|1:30.1
+|1.3
+|F.Furukawa
+|Turf in Flight
+|-
+|2003/10/13
+|Kochi
+|F5
+|
+|Dirt 1300m
+|1
+|
+|1
+|6th
+|1:28.4
+|2.3
+|Y.Ogata
+|Corbin Swan
+|-
+|2003/10/25
+|Kochi
+|Urara Otanjobi Kinen Tokubetsu
+|
+|Dirt 1300m
+|1
+|
+|2
+|7th
+|1:32.1
+|2.8
+|M.Ueda
+|Marutaka Crafty
+|-
+|2003/11/09
+|Kochi
+|Ouchi e Kaero CLU
+|
+|Dirt 1300m
+|1
+|
+|2
+|{{color|darkgreen|3rd}}
+|1:28.8
+|2.3
+|F.Furukawa
+|News Flash
+|-
+|2003/11/30
+|Kochi
+|Urara no Hon January 2004
+|
+|Dirt 1300m
+|7
+|
+|2
+|{{color|darkgreen|3rd}}
+|1:28.3
+|2.0
+|F.Furukawa
+|Zenno Takamoku
+|-
+|2003/12/14
+|Kochi
+|Haru Urara 100 Senki
+|
+|Dirt 1300m
+|5
+|
+|1
+|9th
+|1:29.9
+|2.1
+|F.Furukawa
+|Kanekome Hikari
+|- style="background-color:white"
+| colspan="10" style="text-align:left" |'''2004 &#x2013; nine-year-old season'''
+|-
+|2004/01/02
+|Kochi
+|Ouchi e Kaero CLU
+|
+|Dirt 1300m
+|1
+|
+|1
+|7th
+|1:31.5
+|1.6
+|F.Furukawa
+|Takano Bakushin
+|-
+|2004/01/11
+|Kochi
+|Ganbaru Kochi Keiba Gekirei
+|
+|Dirt 1300m
+|10
+|
+|3
+|10th
+|1:31.9
+|3.3
+|F.Furukawa
+|Sea Riant
+|-
+|2004/02/01
+|Kochi
+|Haru Urara Kanko Korosha
+|
+|Dirt 1300m
+|7
+|
+|1
+|6th
+|1:32.0
+|0.5
+|F.Furukawa
+|Kanetoshi Freedom
+|-
+|2004/02/15
+|Kochi
+|Kochi o Marugoto Itada
+|
+|Dirt 1300m
+|3
+|
+|3
+|7th
+|1:32.0
+|1.5
+|F.Furukawa
+|Grail Mining
+|-
+|2004/02/29
+|Kochi
+|Tassuiga wa, Ikan
+|
+|Dirt 1300m
+|11
+|
+|1
+|9th
+|1:29.0
+|2.2
+|F.Furukawa
+|Grail Mining
+|-
+|2004/03/22
+|Kochi
+|YS Derby Jockey
+|
+|Dirt 1300m
+|5
+|
+|1
+|10th
+|1:28.6
+|2.2
+|[[Yutaka Take|Y.Take]]
+|Fast Bounce
+|-
+|2004/04/18
+|Kochi
+|Minna Ganbatterun
+|
+|Dirt 1300m
+|6
+|
+|2
+|5th
+|1:30.7
+|1.5
+|F.Furukawa
+|Canyon Daikan
+|-
+|2004/05/05
+|Kochi
+|Haru Urara Asunaro Tokubetsu
+|
+|Dirt 1300m
+|11
+|
+|2
+|6th
+|1:30.3
+|1.3
+|F.Furukawa
+|Suzuma Saru
+|-
+|2004/05/23
+|Kochi
+|Haru Urara Sanka: Hatsu
+|
+|Dirt 1300m
+|5
+|
+|2
+|{{color|darkblue|2nd}}
+|1:30.9
+|0.3
+|F.Furukawa
+|Green Seresa
+|-
+|2004/06/13
+|Kochi
+|Shou Umi Fukaku Chiyo no Sora e Tokubetsu (F7)
+|
+|Dirt 1300m
+|6
+|
+|1
+|{{color|darkgreen|3rd}}
+|1:30.9
+|1.8
+|F.Furukawa
+|Suzuma Saru
+|-
+|2004/06/27
+|Kochi
+|Otoko no Kunsho ☆ Ganbatte
+|
+|Dirt 1300m
+|5
+|
+|1
+|5th
+|1:28.9
+|1.2
+|F.Furukawa
+|Rainbow Shuttle
+|-
+|2004/07/11
+|Kochi
+|Urara Summer Ray
+|
+|Dirt 1300m
+|3
+|
+|2
+|4th
+|1:29.6
+|0.8
+|F.Furukawa
+|Many Memory
+|-
+|2004/08/03
+|Kochi
+|Haru Urara Challenge
+|
+|Dirt 1300m
+|3
+|
+|3
+|5th
+|1:28.9
+|3.7
+|F.Furukawa
+|Onozomi Doori
+|}
+
+==Pedigree==
+{{Pedigree
+| name = Haru Urara (JPN), bay mare 1996<ref name="equineline1"/>
+| f    = {{ill|Nippo Teio|ja|ニッポーテイオー}}
+| m    = Heroine
+| ff   = Lypheor
+| fm   = Chiyoda Masako
+| mf   = Lucky Sovereign
+| mm   = Peerless Lady
+| fff  = [[Lyphard]]
+| ffm  = Klaizia
+| fmf  = Lover John
+| fmm  = Miss O Hayabusa
+| mff  = [[Nijinsky II|Nijinsky]]
+| mfm  = Sovereign
+| mmf  = [[Tesco Boy]]
+| mmm  = East Side
+| ffff = '''[[Northern Dancer]]'''
+| fffm = Goofed
+| ffmf = Sing Sing
+| ffmm = Klainia
+| fmff = [[Damascus (horse)|Damascus]]
+| fmfm = Evening Primrose
+| fmmf = '''Partholon'''
+| fmmm = World Hayabusa
+| mfff = '''Northern Dancer'''
+| mffm = [[Flaming Page]]
+| mfmf = Pardao
+| mfmm = Urshalim
+| mmff = [[Princely Gift]]
+| mmfm = Suncourt
+| mmmf = '''Partholon'''
+| mmmm = Miss Hakuryu (Family:12)<ref name="tbl">{{cite web|url=http://www.bloodlines.net/TB/Families/Family12.htm|title=Royal Mare - Family 12|work=Thoroughbred Bloodlines|access-date=October 18, 2015|archive-date=May 10, 2013|archive-url=https://web.archive.org/web/20130510000204/http://www.bloodlines.net/TB/Families/Family12.htm|url-status=dead}}</ref>
+}}Through Northern Dancer, Haru Urara was a descendant of extremely influential sires [[Native Dancer]] and [[Nearco]].<ref>{{Cite web |title=Five-generation Pedigree Table {{!}} Pedigree {{!}} Nippo Teio(JPN) {{!}} JBIS-Search |url=https://www.jbis.jp/horse/0000157042/pedigree/ |access-date=2026-01-03 |website=www.jbis.jp}}</ref>
+
+==See also==
+* [[List of racehorses]]
+* {{Section link|Maiden race#Famous maiden horses}}
+* {{annotated link|Quixall Crossett}}
+* {{annotated link|Underdog}}
+* {{annotated link|Zippy Chippy}}
+
+==References==
+{{Reflist}}
+
+==External links==
+{{Commons category}}
+
+* [https://www.matha-farm.com/ Matha Farm]
+
+{{Portal bar|Horses|Japan}}
+
+[[Category:1996 racehorse births]]
+[[Category:2025 racehorse deaths]]
+[[Category:Internet memes introduced in Japan]]
+[[Category:Internet memes introduced in 2025]]
+[[Category:Racehorses bred in Japan]]
+[[Category:Racehorses trained in Japan]]
+[[Category:Thoroughbred family 12]]

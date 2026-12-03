@@ -1,0 +1,230 @@
+{{Short description|Japanese-bred Thoroughbred racehorse}}
+
+{{more citations needed|date=June 2018}}
+{{Expand japanese}}{{Infobox racehorse
+|name= Ines Fujin <br> アイネスフウジン
+|image= 
+|sire=Sea Hawk
+|grandsire=[[Herbager]]
+|dam=Tesco Pearl
+|damsire=[[Tesco Boy]]
+|sex=[[Stallion]]
+|foaled={{birth date|1987|4|10}}
+|death_date={{death date and age |2004|4|5|1987|4|10}}
+|country=Japan
+|colour=[[Bay (horse)|Dark Bay]]
+|breeder=[[Kozo Nakamura]]<ref name="people">{{cite web|url=https://umanity.jp/en/racedata/db/horse_top.php?code=1987100579|title=Ines Fujin - Umanity |publisher=umanity.jp |date= |accessdate=}}</ref>
+|owner=[[Masaaki Kobayashi]]
+|racing_colours=[[File:Owner Kobayashi Masaaki.svg|48px]]
+|trainer=[[Shuho Kato]]
+|jockey=Eiji Nakano
+|record=8: 4-3-0
+|earnings=[[Japanese yen|¥]]244,400,000
+|honours=<!-- or | honors = -->
+|awards=[[JRA Award for Best Two-Year-Old Colt]] (1989)<br> 
+[[JRA Award for Best Three-Year-Old Colt]] (1990)
+|race=[[Asahi Hai Futurity Stakes|Asahi Hai Sansai Stakes]] (1989)<br>[[Kyodo Tsushin Hai|Kyodo News Service Hai Yonsai Stakes]] (1990)<br>'''[[Japanese Classic Races|Japanese Classic Race]] wins:'''<br> [[Tokyo Yūshun]] (1990)|breed=[[Thoroughbred]]}}
+
+'''Ines Fujin''' ([[Japanese language|Japanese]]: アイネスフウジン, Hepburn: ''Ainesu Fuujin''; 10 April 1987 – 5 April 2004) was a Japanese [[Thoroughbred]] [[Horse racing|racehorse]] and [[Horse breeding#Terminology|sire]]. He participated in 8 races in 1989 and 1990, participating in [[Graded stakes race|G1]] races as a two-year-old colt, and climbing from G1 races as a three-year-old colt,<ref name="pedigree">{{cite web|url=http://db.netkeiba.com/horse/1987100579/|title=Ines Fujin pedigree|date=|publisher=db.netkeiba.com|accessdate=}}</ref> placing first in 4 of them.
+
+Ines Fujin died on April 5, 2004 at the Saito Farm in [[Ōsaki, Miyagi|Osaki, Miyagi]] due to [[volvulus]].<ref name=":0">{{Cite web |title=ダービー馬アイネスフウジン死亡 {{!}} 競馬ニュース |url=https://news.netkeiba.com/?pid=news_view&no=5694 |access-date=2023-04-11 |website=netkeiba.com |language=ja}}</ref>
+
+== Appearance ==
+Ines Fujin was a dark brown horse with a small white [[Horse markings|irregular star]] on his forehead. He often raced in a light colored [[Blinkers (horse tack)|blinker hood]].
+
+== Background ==
+Ines Fujin was bred in Japan by breeder Kozo Nakamura, and sired by Sea Hawk, who was a thoroughbred racehorse that raced in [[Graded stakes race|G2]] and [[Graded stakes race|G3]] races. He was owned by Masaaki Kobayashi, trained by Shuho Kato, and jockeyed by Eiji Nakano.
+
+Ines Fujin won the [[Japan Racing Association|JRA]] Awards for [[JRA Award for Best Two-Year-Old Colt|Best Two-Year-Old Colt]] in 1989 and [[JRA Award for Best Three-Year-Old Colt|Best Three-Year-Old]] Colt in 1990.
+
+== Racing career ==
+
+=== 1989: two-year-old season ===
+Ines Fujin participated in four races as two-year-old colt. The first two were 1600 meter newcomer races, where he placed second in both. The third was a [[maiden race]], also 1600 meters, where he placed first of 8. The fourth and final race of his two-year-old season was the [[Asahi Hai Futurity Stakes]] 1600 meter event, where he placed first of 15.
+
+=== 1990: three-year-old season ===
+Ines Fujin began his three-year-old colt series in the 1800 meter [[Tokinominoru Kinen|Kyodo Tsushin Hai]] event, where he placed first of 8 horses. He was promoted to Grade II and participated in the [[Yayoi Sho]] 2000 meter event, placing fourth of 14. This race promoted him to Grade I, where he participated in the G1 [[Satsuki Shō|Satsuki Sho]] and [[Tokyo Yūshun|Japan Derby]], coming second  and first of 18 and 22 respectively. In this Japan Derby, 196,517 people visited in the [[Tokyo Racecourse]]. This number of visitors is recognized as a world record, but this record has not yet been updated. Ines Fujin retired as a racehorse after suffering from [[Tendinopathy|tendonitis]] not long after the derby.
+
+== Racing statistics ==
+Ines Fujin raced in 8 races in which he won 4 races (including 2 Group 1 wins) and finished in runner up in 3 races. This data is based on JBIS Search<ref>{{cite web |title=Race Records {{!}} Ines Fujin(JPN) {{!}} JBIS-Search |url=https://www.jbis.jp/horse/0000196700/record/ |website=www.jbis.jp |publisher=Japanese Bloodhorse Breeders' Association |access-date=13 November 2025}}</ref> and netkeiba.com.<ref>{{cite web |title=Ines Fujin Race Record and Form {{!}} Horse Profile |url=https://en.netkeiba.com/db/horse/result/1987100579/ |website=netkeiba |publisher=NET DREAMERS, Co., Ltd |access-date=13 November 2025 |language=en}}</ref>
+
+{| class="wikitable" style="border-collapse: collapse; font-size: 90%; text-align: center; white-space: nowrap" 
+!Date
+! nowrap="" |Racecourse
+!Race
+!Grade
+!Distance<br>(condition)
+!Weather
+!Entry
+!HN
+!Odds<br>(Favored)
+!Finish
+!Time
+!Margins
+!Jockey
+!Winner<br>(Runner-up)
+|-style="background-color:white"
+| colspan="14" align="left" |'''1989 &ndash; two-year-old season'''
+|-
+|Sep 10
+|[[Nakayama Racecourse|Nakayama]]
+|[[Maiden race|2YO Debut]]
+|
+|1,600&nbsp;m (Firm)
+|Sunny
+|11
+|8
+|4.5 (2)
+|<span style="color:darkblue">2nd</span>
+|1:36.1
+|0.8
+|Eiji Nakano
+|Fujimi Waimea
+|-
+|Sep 27
+|Nakayama
+|2YO Debut
+|
+|1,600&nbsp;m (Soft)
+|Cloudy
+|8
+|4
+|1.3 (1)
+|<span style="color:darkblue">2nd</span>
+|1:35.5
+|0.0
+|Eiji Nakano
+|Kanesho Knight
+|-
+|Oct 22
+|[[Tokyo Racecourse|Tokyo]]
+|[[Maiden race|2YO Maiden]]
+|
+|1,600&nbsp;m (Firm)
+|Sunny
+|8
+|1
+|1.5 (1)
+|<span style="color:darkred">1st</span>
+|1:36.0
+|–0.3
+|Eiji Nakano
+|(Taifu Oza)
+|-
+|Dec 17
+|Nakayama
+|[[Asahi Hai Futurity Stakes|Asahi Hai Sansai Stakes]]
+|1
+|1,600&nbsp;m (Firm)
+|Sunny
+|15
+|8
+|11.5 (5)
+|<span style="color:darkred">1st</span>
+|1:34.4
+|–0.4
+|Eiji Nakano
+|(Sakura Saezuri)
+|-
+|-style="background-color:white"
+| colspan="14" align="left" |'''1990 &ndash; three-year-old season'''
+|-
+|Feb 11
+|Tokyo
+|[[Kyodo Tsushin Hai|Kyodo News Service Hai Yonsai Stakes]]
+|3
+|1,800&nbsp;m (Firm)
+|Rainy
+|8
+|1
+|1.7 (1)
+|<span style="color:darkred">1st</span>
+|1:49.5
+|–0.5
+|Eiji Nakano
+|(Wild Fire)
+|-
+|Mar 4
+|Nakayama
+|[[Hochi Hai Yayoi Sho]]
+|2
+|2,000&nbsp;m (Heavy)
+|Sunny
+|14
+|8
+|1.9 (1)
+|<span style="color:black">4th</span>
+|2:05.8
+|0.4
+|Eiji Nakano
+|[[Mejiro Ryan]]
+|-
+|Apr 15
+|Nakayama
+|[[Satsuki Sho]]
+|1
+|2,000&nbsp;m (Firm)
+|Cloudy
+|18
+|2
+|4.1 (1)
+|<span style="color:darkblue">2nd</span>
+|2:02.2
+|0.0
+|Eiji Nakano
+|[[Haku Taisei]]
+|-
+|May 27
+|Tokyo
+|[[Tokyo Yushun]]
+|1
+|2,400&nbsp;m (Firm)
+|Sunny
+|22
+|12
+|5.3 (3)
+|<span style="color:darkred">1st</span>
+|{{color|darkred|R2:25.3}}
+|–0.2
+|Eiji Nakano
+|(Mejiro Ryan)
+|}
+'''''Legend:'''''
+<br/>*{{color|darkred|R}} indicated that it was a record finish time.
+
+== Stud career ==
+Ines Fujin's most successful sire was {{Interlanguage link|Fast Friend|ja|ファストフレンド}}, who won the [[Teio Sho]] and [[Tokyo Daishoten]] in 2000.<ref name=":0" /><ref>{{Cite web |title=Fast Friend (JPN) |url=https://www.jbis.jp/horse/0000281505/ |access-date=2023-04-11 |website=JBIS }}</ref>
+
+''f = [[filly]]''
+
+'''''bold = grade 1 stakes (GI/JpnI)'''''
+{| class="wikitable sortable" style="font-size:90%"
+| style="width:35px;" |'''Foaled'''
+| style="width:120px;" |'''Name'''
+| style="width:35px;" |'''Sex'''
+| style="width:580px;" |'''Major Wins'''
+|-
+|1994
+|Fast Friend
+|f
+|[[Tokai Stakes]], '''[[Teio Sho]], [[Tokyo Daishoten]]'''
+|}
+
+== In popular culture ==
+An [[Moe anthropomorphism|anthropomorphized]] version of Ines Fujin appears as a character in the Japanese multimedia franchise ''[[Umamusume: Pretty Derby]]'', previously voiced by [[Tomomi Mineuchi]] until her retirement from voice acting in 2022<ref>{{cite web|url=https://www.animenewsnetwork.com/news/2017-07-04/uma-musume-pretty-derby-project-reveals-41-new-cast-members/.118407|title=Uma Musume Pretty Derby Project Reveals 41 New Cast Members|last=Pineda|first=Rafael Antonio|website=[[Anime News Network]]|date=July 4, 2017|access-date=December 1, 2025}}</ref> followed by [[Rika Nagae]].<ref>{{Cite web |title=アイネスフウジン｜ウマ娘 プリティーダービー 公式ポータルサイト｜Cygames |url=https://umamusume.jp/character/inesfujin |access-date=2025-12-01 |website=ウマ娘 プリティーダービー 公式ポータルサイト |language=ja}}</ref> She is depicted as a responsible, hardworking girl who was born to a poor family, which references how her real-life counterpart's farm went bankrupt early in his life, and is devoted to repaying her family's kindness for enrolling her in Tracen Academy by becoming an exceptional racer. She works many [[part-time job]]s to support them and her younger twin sisters, and extends this same caring disposition as a "big sister" to her classmates.
+
+== Pedigree ==
+{{Pedigree|name=Ines Fujin (JPN), 1987<ref name="pedigree"/>|f=Sea Hawk|m=Tesco Pearl|ff=[[Herbager]]|fm=Sea Nymph|mf=[[Tesco Boy]]|mm=Mutsumi Pearl|fff=Vandale|ffm=Flagette|fmf=Free Man|fmm=Sea Spray|mff=[[Princely Gift]]|mfm=Suncourt|mmf=[[Montaval]]|mmm=Masaryu|ffff=Plassy|fffm=Vanille|ffmf=Escamillo|ffmm=Fidgette|fmff=Norseman|fmfm=Fantine|fmmf=[[Ocean Swell]]|fmmm=Pontoon|mfff=[[Nasrullah (horse)|Nasrullah]]|mffm=Blue Gem|mfmf=[[Hyperion (horse)|Hyperion]]|mfmm=Inquisition|mmff=Norseman|mmfm=Ballynash|mmmf=Tosa Midori|mmmm=Yukishiki (Family: 4-d)}}
+
+== References ==
+{{Reflist}}
+
+{{Tōkyō Yūshun winners}}
+{{Asahi Hai Futurity Stakes winners}}
+
+[[Category:Racehorses bred in Japan]]
+[[Category:Racehorses trained in Japan]]
+[[Category:1987 racehorse births]]
+[[Category:2004 racehorse deaths]]
+[[Category:Tokyo Yūshun winners]]
+[[Category:Thoroughbred family 4-d]]

@@ -1,0 +1,398 @@
+{{Short description|Japanese thoroughbred racehorse and sire}}
+{{Use dmy dates|date=December 2025}}
+{{Infobox racehorse
+| name       = Matikanefukukitaru <br> マチカネフクキタル 
+| image_name = 
+Matikanefukukitaru 19990502P1.jpg
+| caption    = Matikanefukukitaru at the 1999 [[Tenno Sho (Spring)]].
+| sire       = [[Crystal Glitters]]
+<ref name= "JBIS">{{cite web |url=https://www.jbis.jp/horse/0000278769/ |title=Matikanefukukitaru |publisher=JBIS |access-date=September 18, 2025}}</ref>
+| breed      = [[Thoroughbred]]<ref name="JBIS" />
+| grandsire  = [[Blushing Groom]]<ref name="JBIS" />
+| dam        = [[Athena Tosho]]<ref name="JBIS" />
+| damsire    = [[Tosho Boy]]<ref name="JBIS" />
+| sex        = [[Stallion]]<ref name="JBIS" />
+| foaled     = {{birth date|1994|5|22}}<ref name="JBIS" />
+| death_date = {{death date and age|2020|7|31|1994|5|22}}<ref>{{cite web |url=https://www.yomiuri.co.jp/local/yamanashi/news/20210117-OYTNT50041/ |title=A gentle famous horse at a peaceful end and the rest of his life in Hokuto with fans |publisher=Yomiuri Shimbun |access-date=September 18, 2025 |archive-date=January 18, 2021 |archive-url=https://web.archive.org/web/20210118233725/https://www.yomiuri.co.jp/local/yamanashi/news/20210117-OYTNT50041/ |url-status=bot: unknown }}</ref>
+| country    = Japan<ref name="JBIS" />
+| colour     = [[Chestnut (horse color)|Chestnut]]<ref name="JBIS" />
+| breeder    = Shinsei Bokujo<ref name="JBIS" />
+| owner      = Masuo Hosokawa<ref name= "Racing Post">{{cite web | url=https://www.racingpost.com/profile/horse/468770/matikanefukukitaru |title=Matikanefukukitaru |website=Racing Post |access-date=September 18, 2025}}</ref>
+| trainer    = Hisao Nibun<ref name="Racing Post" />
+| jockey     = Katsumi Minai<ref name="netKeiba"/>
+| record     = 22: 6-4-1 <ref name="netKeiba">{{cite web |url=https://en.netkeiba.com/db/horse/1994100530/ |title=Matikanefukukitaru |website=netKeiba |access-date=October 24, 2025}}</ref>
+| earnings   = {{currency|370,250,000|JPY}}<ref name="NetKeiba">{{cite web |url=https://en.netkeiba.com/db/horse/1994100530/ |title=Matikanefukukitaru |website=Netkeiba |access-date=September 18, 2025}}</ref>
+| wins       = [[Kobe Shimbun Hai]] (1997)<br>[[Kyoto Shimbun Hai]] (1997)<br>[[Kikuka Sho]] (1997)<ref name="JBIS" />
+|racing_colours=[[File:Owner Hosokawa Masuo.svg|48px]]}}
+
+'''Matikanefukukitaru'''{{efn|The horse's name in Japanese is "Machikane Fukukitaru". However, racehorse names in English must be 18 characters or fewer including punctuation. Because of this, the ''chi'' was romanized with the alternate ''ti'', and the space was removed.<ref>{{cite web |url=https://media.britishhorseracing.com/bha/ownership/Horse_Naming_Guidelines.pdf |title=Horse Naming Guidelines |publisher=British Horseracing Association |access-date=September 18, 2025}}</ref>}} ({{langx|ja|マチカネフクキタル}}, [[Hepburn romanization|Hepburn]]: ''Machikanefukukitaru''; 22 May 1994 – 31 July 2020) was a Japanese [[Thoroughbred]] [[Horse racing|racehorse]] and {{Glossary link |glossary=Glossary of equestrian terms |sire}}. In his racing career, he won 6 of 22 races, the most notable of these being the 1997 [[Kikuka Sho]], [[Kobe Shimbun Hai]], and [[Kyoto Shimbun Hai]].<ref name="JBIS" />
+
+== Background ==
+
+Matikanefukukitaru was a chestnut horse with a white [[horse markings|star]] on his forehead bred by Shinsei Bokujo in Hokkaido.<ref name="JBIS" /> His damsire was [[Arima Kinen]] winner Tosho Boy, and he had famous mare [[Shiraoki]] in his mother's line.<ref name="JBIS" />
+
+Matikanefukukitaru's dam, Athena Tosho, would occasionally bite or kick her foals and was regarded by those who looked after her as being aggressive and badly tempered.  When Matikanefukukitaru was with Athena Tosho, he stayed close to avoid being kicked, and when he sensed her bad mood, he would quickly take refuge in the foal's room. His breeder was reportedly impressed and said, "This foal is clever."<ref>"Machikanefukukitaru", Gallop Extraordinary Supplement Weekly 100 Horses, vol.80, Industrial Keizai Shimbun, December 2001</ref>
+
+The name "Matikanefukukitaru" was chosen by public vote.<ref name="Yushun 1998">''Yushun'', January 1998, Central Horse Racing P.R. Center, pp. 40–41</ref> When Hosokawa was interviewed by an economic newspaper, he said that he struggled naming the horses he owned. In response, a reporter suggested that he should leave the name to a public vote, and Hosokawa jokingly replied "I wonder if that's okay". However, later, an article was published that decided to open a vote for horse names, and 8,999 applications were collected. Hosokawa himself established a judging committee, and also participated in the process. For Matikanefukukitaru, 5 applications were submitted, and the name "Fukukitaru" was adopted. "Machikane" is derived from [[Osaka University]] where Hosokawa spent his youth.<ref name="p31" />
+
+Since Matikanefukukitaru's [[resting heart rate]] was lower than that of a typical racehorse, there was a high expectation of improved cardiorespiratory function.<ref name="Yushunp80">''Yushun'', November 1997, p. 80</ref> A low resting heart rate meant that the heart could pump more blood around the body in a single beat.<ref>{{cite web |last=Urushiyama |first=Kiyoshi |date=2018-07-03 |script-title=ja:【ズームアップ】心臓の強さが名馬の条件！ＪＲＡ羽田獣医に聞く(2/5ページ) |trans-title=Heart strength is a prerequisite for a famous horse! Interview with JRA Veterenarian Mr. Hada (page 2 of 5) |url=http://race.sanspo.com/keiba/news/20180703/etc18070305050001-n2.html |url-status=dead |archive-url=https://web.archive.org/web/20210912014235/http://race.sanspo.com/keiba/news/20180703/etc18070305050001-n2.html |archive-date=2021-09-12 |access-date=2025-09-18 |website=Sanspo Zbat! |publisher=[[Sankei Shimbun]] |language=ja}}</ref> While the heart rate of a normal racehorse is more than 30 beats per minute, the heart rate of Matikanefukukitaru was 28–30 beats per minute.<ref name="Yushunp80" /> A similar trend can be seen in two-time [[Japanese Horse of the Year]] [[Kitasan Black]].<ref>{{cite web |last=Oe |first=Yoko |date=2017-12-21 |title=【有馬記念】キタサンブラックの担当医が証言！"現役最強馬"の強さの秘密 |trans-title=Kitasan Black's doctor testifies! The secret of the strength of the 'strongest active horse' |url=https://news.netkeiba.com/?pid=column_view&cid=39199 |url-status=live |archive-url=https://web.archive.org/web/20250119091001/https://news.netkeiba.com/?pid=column_view&cid=39199 |archive-date=2025-01-19 |access-date=2025-09-18 |website=netkeiba |publisher=Netkeiba News |language=ja}}</ref>
+
+== Racing career ==
+
+=== 1996: three-year-old season{{efn| In Japan, horses were 1 year old at the time of birth until 2000. It is necessary to keep this in mind when reading horse racing materials before 2000, as a horse that is "three years old" is really only 2 years old.<ref>{{cite web | title= Horse Racing Glossary - Japan Racing Association Official Website Horse Racing Glossary - |url= https://jra.jp/kouza/yougo/w335.html | publisher= Japan Racing Association |access-date=September 18, 2025}}</ref>}} ===
+Matikanefukukitaru's debut race was a dirt race over 1200 metres at [[Hanshin Racecourse]] on 30 November 1996. He started the race as the second favourite and came third behind Erimo Shiten O by a nose and winner [[Kyoei March]] by over ten [[horse length|lengths]].<ref name="NetKeiba" /> In his next race on 21 December, again at Hanshin Racecourse, he came fourth behind Last Call.<ref name="NetKeiba" />
+
+=== 1997: four-year-old season ===
+
+Matikanefukukitaru's first race in his 1997 season was a [[maiden race]] for four-year-olds, again at Hanshin Racecourse. He was the first favourite on the dirt track over 1800 metres, and came first, beating the second place horse Tenzan Glamour by five lengths.<ref name="NetKeiba" /> After this victory, he ran again at Hanshin in the [[allowance race]] Kunshinran Sho and came second behind Premium Thunder.<ref name="NetKeiba" /> His next race was another allowance race, the Moonee Valley Racing Club Sho at [[Kyoto Racecourse]], for horses who had won less than 5 million yen in their racing careers. Matikanefukukitaru came first in this race, beating T.M. Tokkyu by two and a half lengths.<ref name="NetKeiba" />
+
+After these victories, Matikanefukukitaru's owners set their sights on the [[Japanese Derby]], and thus had him run in the Principal Stakes, a trial race for the Derby. On 10 May 1997, Matikanefukukitaru came second behind [[Silence Suzuka]] and this allowed him to run in that year's Japanese Derby.<ref name="NetKeiba" />
+
+[[File:Matikanefukukitaru-1997-11-2.jpg|thumb|Matikanefukukitaru in November 1997 with Hisao Nibun (second on the left)]]
+
+On the day of the Derby, 1 June 1997, Matikanefukukitaru, as the eleventh favourite, finished the race at seventh place, coming behind Air Guts by a neck.<ref name="NetKeiba" /> Matikanefukukitaru's trainer, Hisao Nibun, expressed disappointment in the horse's performance at the Derby due to Crystal Glitters's offspring being known for their speed. Hisao Nibun said, "I thought it was a child of Crystal Glitters. The legs are fast for a moment, but they stop." He also expressed that learning "how to use the legs" will be essential.<ref name="Yushun Nov1997">''Yushun'', November 1997, Central Horse Racing P.R. Center, p. 81</ref>
+
+Matikanefukukitaru's next race would be the Sakurambo Stakes at [[Tokyo Racecourse]] on 5 July. This was his first race with renowned jockey [[Yutaka Take]] and started as the [[Fractional odds|1.4/1]] favourite against 10 other horses. He won this race by 3 lengths and would run in the [[Group races|Grade 2]] [[Kobe Shimbun Hai]], a trial race for the Kikuka Sho.<ref name="NetKeiba" /> Because of Yutaka Take riding [[Sakura Laurel]] in Europe at the time of this race, Matikanefukukitaru was ridden by Katsumi Minami.<ref name="Yushun Dec1997">''Yushun'', December 1997, Central Horse Racing P.R. Center</ref> The race began with Matikanefukukitaru as the second favourite behind Silence Suzuka. While Silence Suzuka ran away from the rest of the horses, Matikanefukukitaru stayed in the last position even until the last corner.<ref name="Famous Horses">''Weekly 100 Famous Horses'', vol. 80, page 18</ref> On the final straight, Matikanefukukitaru managed the close the distance of over ten lengths and defeated Silence Suzuka by 1 and a quarter lengths.<ref name="Famous Horses" /> This was jockey Katsumi Minami's first major victory and this race also allowed Matikanefukukitaru to run in the Kikuka Sho. Minami recalled, "I never thought I would catch Silence Suzuka ... there was a plan to go to the medium-distance route such as the [[Tenno Sho]] (autumn), but the camp that saw this run decided to run for the Kikuka Sho."<ref name="Yushun Dec1997" />
+
+Matikanefukukitaru would go on to run in the Kyoto Shimbun Hai, another trial race for the Kikuka Sho. Despite weighing an extra ten kilograms in this race, bringing his total weight up to 510&nbsp;kg, Matikanefukukitaru was able to defeat previous favourite of the [[Satsuki Sho]] and Japanese Derby<ref>{{cite web | url=https://en.netkeiba.com/db/horse/1994108411/ | title=Mejiro Bright | publisher=Netkeiba |access-date=September 18, 2025}}</ref> [[Mejiro Bright]].<ref>"Weekly 100 Famous Horses vol.80" page 8</ref>.
+
+On the day of the Kikuka Sho, having won two consecutive races, Matikanefukukitaru was originally meant to be the first favourite in the race.<ref name="Famous Horses" />  However, his father Crystal Glitters was considered a horse best suited for short and medium-distance races. Additionally, Matikanefukukitaru's damsire Tosho Boy previously came third in the Kikuka Sho. These factors contributed to the belief that Matikanefukukitaru, like his father, was not suited for a long-distance race like the Kikuka Sho.<ref>''Weekly 100 Famous Horses'', vol. 80, page 8</ref> The first favourite on the day of the race was Silk Justice,<ref name="Kikuka Sho" /> who had previously won the Grade 2 [[Kyoto Daishoten]].<ref name="Kikuka Sho">{{cite web | url=https://en.netkeiba.com/db/race/199708040211/ | title=Kikuka Sho Results | publisher=Netkeiba |access-date=September 18, 2025}}</ref> The second favourite was Mejiro Bright,<ref name="Kikuka Sho" /> who Matikanefukukitaru had previously defeated in the Kyoto Shimbun Hai.
+
+At the start of the race, the 14th favourite T.M. Top Dan ran away, and Matikanefukukitaru was in third place.<ref>''Yushun'', December 1997, Central Horse Racing P.R. Center, p. 32</ref> His time for passing the 1000 metre mark was 61.8 seconds, and the time for passing the 2000 metre mark was 2 minutes and 8 seconds. This was considered a slow time, however Matikanefukukitaru was able to move between fourth and fifth place.<ref>''Weekly 100 Famous Horses'', vol.80, page 9</ref> Near the third corner, Mejiro Bright moved to the outside and positioned himself in the middle of the pack, while Silk Justice was waiting for the right time to begin his spurt from the rear.<ref name="Yushunp10" /> T.M. Top Dan held his lead to the final straight, and Matikanefukukitaru stayed behind Mejiro Bright. At one point, Mejiro Bright took the lead, however Matikanefukukitaru managed to split through the other horses and won the race by one length.<ref name="p31">''Yushun'', December 1997, Central Horse Racing P.R. Center, p. 31</ref> With this victory, Masuo Hosokawa won a Grade 1 race and a [[Japanese Classic Races|Classic race]] for the first time in his 31 years as a horse owner.<ref name="Yushunp10">''Yushun'', January 1998, Central Horse Racing P.R. Center, p. 37</ref>
+
+=== 1998-2000: five to seven-year-old seasons ===
+
+Matikanefukukitaru's five-year-old season was plagued by hoof diseases such as a cracked hoof and [[arthiritis]] of the bulb joint. Because of his ailments, he could not race smoothly and had a poor result in this season with no races won.<ref name= "FH8010">''Weekly 100 Famous Horses'', vol. 80, page 10</ref>
+
+At six years old, his best results were reaching second place in the Grade 2 [[Kyoto Kinen]] and [[Osaka Hai]]. At seven, he finished tenth in the [[Kinko Sho]] and eighth in the [[Takarazuka Kinen]], but retired after developing flexor tendinitis during a training session.<ref name= "FH8010" />
+
+== Stud career ==
+[[File:マチカネフクキタル.jpg|thumb|150px|Matikanefukukitaru at Kosuda Ranch in 2012]]
+
+At the end of his racing career, Matikanefukukitaru was retired to become a breeding stallion at Kosuda Ranch in Hokuto City, Yamanashi Prefecture. Around 100 to 200 fans visited him at the ranch each year.<ref>{{Cite web |last=Sasaki |first=Sachie |date=2014-01-01 |title=[新春特別企画]マチカネフクキタルが暮らす小須田牧場を訪ねる |trans-title=[New Year Special Project] Visiting the Kosuda Ranch where Machikanefukukitaru lives |url=https://news.netkeiba.com/?pid=column_view&cid=25267 |url-status=live |archive-url=https://web.archive.org/web/20150522173636/https://news.netkeiba.com/?pid=column_view&cid=25267 |archive-date=2015-05-22 |access-date=2025-09-20 |website=netkeiba |language=ja}}</ref> He also appeared at an event at [[Kōfu Station]]<ref>{{cite web |date=2017-11-29 |title=菊花賞馬も登場「競走馬の余生考える」イベント |trans-title=An event to "consider the post-retirement life of a racehorse" is held with a Kikka Sho winner appearing |url=http://www.yomiuri.co.jp/national/20171126-OYT1T50051.html |url-status=dead |archive-url=https://web.archive.org/web/20171127005133/http://www.yomiuri.co.jp/national/20171126-OYT1T50051.html |archive-date=2017-11-27 |access-date=2025-09-18 |website=[[Yomiuri Shimbun]] |language=ja}}</ref> and a photoshoot at WINS Isawa, a JRA [[off-track betting]] site in [[Isawa, Yamanashi]].<ref>{{cite web |date=2010-12-18 |title=石和の有馬に福来たる！マチカネフクキタル来場！！【ウインズ石和】 |trans-title=Good luck comes to Isawa's Arima! Matikanefukukitaru is coming!! [WINS Isawa]　 |url=http://jra.jp/news/201012/121802.html |url-status=dead |archive-url=https://web.archive.org/web/20101224224743/http://jra.jp/news/201012/121802.html |archive-date=2010-12-24 |access-date=2025-09-18 |website=[[Japan Racing Association]] |language=ja }}</ref>
+
+At Kosuda Ranch, he showed a calm temperament, allowing visitors to pet his head and eating carrots offered to him. The farm's owner recalled, "He was a smart and gentle horse who was devoted to fan service."<ref>{{Cite news |date=2021-01-18 |title=優しき名馬穏やかな最期　ファンと触れ合い北杜で余生 : ニュース : 山梨 : 地域 : ニュース |url=https://www.yomiuri.co.jp/local/yamanashi/news/20210117-OYTNT50041/ |archive-url=https://web.archive.org/web/20210118233725/https://www.yomiuri.co.jp/local/yamanashi/news/20210117-OYTNT50041/ |archive-date=2021-01-18 |access-date=2026-01-21 |work=読売新聞オンライン |language=ja}}</ref>
+
+Matikanefukukitaru died at Kosuda Ranch on 31 July 2020.<ref>{{cite web |title=97年菊制覇マチカネフクキタル死す「最後は放牧場の草地で眠るように」 |trans-title=97 Kikka Sho winner Machikanefukukitaru Dies 'As he slept on the Pasture' |url=https://www.sponichi.co.jp/gamble/news/2020/07/31/kiji/20200731s00004000276000c.html |archive-url=https://web.archive.org/web/20250813080922/https://www.sponichi.co.jp/gamble/news/2020/07/31/kiji/20200731s00004000276000c.html |archive-date=2025-08-13 |access-date=2025-09-18 |website=[[Sports Nippon]]}}</ref>
+
+=== Notable progeny ===
+*Reward Present, ¥80 million earnings, [[Nakayama Grand Jump]] 2007 runner up<ref>{{cite web |title=Reward Present race results | url=https://en.netkeiba.com/db/horse/2003101614/// | publisher=Netkeiba |access-date=October 24, 2025}}</ref>
+
+== In popular culture ==
+An [[Moe anthropomorphism|anthropomorphized]] version of Matikanefukukitaru appears as a character in the Japanese multimedia franchise ''[[Umamusume: Pretty Derby]]'', voiced by [[Hiyori Nitta]].<ref>{{cite web |title=Matikanefukukitaru |url=https://umamusume.jp/character/matikanefukukitaru |url-status=live |archive-url=https://web.archive.org/web/20250904155710/https://umamusume.jp/character/matikanefukukitaru |archive-date=2025-09-04 |access-date=2025-09-20 |publisher=[[Cygames]] |language=ja}}</ref> She is depicted as being very superstitious and hyperactive, and relies on [[fortune-telling]] and various good luck charms to bring success to herself as well as others by providing [[divination]] services. Fukukitaru also suffers from low self-esteem and regularly attributes her victories to divine influence or luck. Her tendencies to make loud noises with her roommate, [[Matikanetannhauser]], oftentimes anger her neighbors, especially [[Air Shakur]]. Shiraoki, a fourth-generation ancestor of Matikanefukukitaru, is referenced in the franchise as a [[Shinto]] ''[[kami]]'' that she is especially devoted to.
+
+== Racing record ==
+Matikanefukukitaru participated in 22 races over his career, winning 6.<ref>{{cite web|url=https://www.jbis.jp/horse/0000278769/record/|title=Matikanefukukitaru race records|accessdate=20 September 2025|website=jbis.com|publisher=Japan Bloodhorse Breeders' Association}}</ref>
+
+{| class="wikitable" style="border-collapse: collapse; font-size: 90%; text-align: center; white-space: nowrap;"
+|-
+! scope="col" style="background:#dcd9dd;  " | Date
+! scope="col" style="background:#dcd9dd;  " |Age
+! scope="col" style="background:#dcd9dd;  " | Race
+! scope="col" style="background:#dcd9dd;  " | Grade
+! scope="col" style="background:#dcd9dd;" | Distance (condition) 
+! scope="col" style="background:#dcd9dd;" | Track
+! scope="col" style="background:#dcd9dd;" | Finish
+! scope="col" style="background:#dcd9dd;" | Field
+! scope="col" style="background:#dcd9dd;" | Time
+! scope="col" style="background:#dcd9dd;" | Jockey
+! scope="col" style="background:#dcd9dd;" | 1st Place (2nd Place)
+|-
+| 30 Nov 1996
+|rowspan=2|3
+| [[Maiden race|Two Year Old Newcomers]]
+|
+| 1200m (Fast)
+| [[Hanshin Racecourse|Hanshin]]
+| bgcolor="cc9966" |3
+| 13
+|1:15.1
+|Shinji Fujita
+| [[Kyoei March]]
+|-
+| 21 Dec 1996
+| Two Year Old Maiden
+|
+| 1600m (Firm)
+| Hanshin
+| 4
+| 16
+|1:37.3
+|Shinji Fujita
+| Osumi Giant
+|-
+| 15 Mar 1997
+|rowspan=9|4
+| Three Year Old Maiden
+|
+| 1800m (Muddy)
+| Hanshin
+| bgcolor="gold" |1
+| 8
+|1:53.3
+|Hiroyuki Uemura
+| (Tenzan Glamour)
+|-
+| 6 Apr 1997
+| Kunshiran Sho
+| OP
+| 1600m (Heavy)
+| Hanshin
+| bgcolor="silver" |2
+| 16
+|1:38.0
+|Hiroyuki Uemura
+| Premium Thunder
+|-
+| 19 Apr 1997
+| Moonee Valley Racing Club Sho
+| OP
+| 1800m (Firm)
+| [[Kyoto Racecourse|Kyoto]]
+| bgcolor="gold" |1
+| 14
+|1:46.4
+|Hiroyuki Uemura
+| (T. M. Tokkyu)
+|-
+| 10 May 1997
+| Principal Stakes
+| OP
+| 2200m (Firm)
+| [[Tokyo Racecourse|Tokyo]]
+| bgcolor="silver" |2
+| 16
+|2:13.4
+|[[Yoshitomi Shibata]]
+| [[Silence Suzuka]]
+|-
+| 1 Jun 1997
+| [[Tōkyō Yūshun]]
+| G1
+| 2400m (Firm)
+| Tokyo
+| 7
+| 17
+|2:26.4
+|Yoshitomi Shibata
+| [[Sunny Brian]]
+|-
+| 5 Jul 1997
+| Sakurambo Stakes
+| OP
+| 1700m (Firm)
+| [[Fukushima Racecourse|Fukushima]]
+| bgcolor="gold" |1
+| 11
+|1:41.8
+|[[Yutaka Take]]
+| (Shako Tesco)
+|-
+| 14 Sep 1997
+| [[Kobe Shimbun Hai]]
+| G2
+| 2000m (Firm)
+| Hanshin
+| bgcolor="gold" |1
+| 11
+|2:00.0
+|Katsumi Minai
+| (Silence Suzuka)
+|-
+| 12 Oct 1997
+| [[Kyoto Shimbun Hai]]
+| G2
+| 2200m (Firm)
+| Kyoto
+| bgcolor="gold" |1
+| 12
+|2:13.1
+|Katsumi Minai
+| (Pulsebeat)
+|-
+| 2 Nov 1997
+| [[Kikuka-shō]]
+| G1
+| 3000m (Firm)
+| Kyoto
+| bgcolor="gold" |1
+| 18
+|3:07.7
+|Katsumi Minai
+| (Daiwa Oshu)
+|-
+| 30 May 1998
+|rowspan=3|5
+| [[Kinko Sho]]
+| G2
+| 2000m (Firm)
+| [[Chukyo Racecourse|Chukyo]]
+| 6
+| 9
+|2:00.5
+|Katsumi Minai
+| Silence Suzuka
+|-
+| 21 Jun 1998
+| [[Naruo Kinen]]
+| G2
+| 2000m (Heavy)
+| Hanshin
+| 8
+| 14
+|2:05.1
+|Katsumi Minai
+| Sunrise Flag
+|-
+| 27 Dec 1998
+| [[Arima Kinen]]
+| G1
+| 2500m (Firm)
+| [[Nakayama Racecourse|Nakayama]]
+| 13
+| 16
+|2:34.3
+|[[Yukio Okabe]]
+| [[Grass Wonder]]
+|-
+| 14 Feb 1999
+|rowspan=6|6
+| [[Kyoto Kinen]]
+| G2
+| 2200m (Firm)
+| Kyoto
+| bgcolor="silver" |2
+| 10
+|2:15.6
+|Yutaka Take
+| Emocion
+|-
+| 7 Mar 1999
+| [[Yomiuri Milers Cup]]
+| G2
+| 1600m (Good)
+| Hanshin
+| 11
+| 14
+|1:38.1
+|[[Koshiro Take]]
+| Egao o Misete
+|-
+| 4 Apr 1999
+| [[Sankei Osaka Hai]]
+| G2
+| 2000m (Firm)
+| Hanshin
+| bgcolor="silver" |2
+| 11
+|2:00.0
+|Tetsuzo Sato
+| Silent Hunter
+|-
+| 2 May 1999
+| [[Tenno Sho (Spring)]]
+| G1
+| 3200m (Firm)
+| Kyoto
+| 7
+| 12
+|3:16.8
+|Tetsuzo Sato
+| [[Special Week]]
+|-
+| 11 Jul 1999
+| [[Takarazuka Kinen]]
+| G1
+| 2200m (Firm)
+| Hanshin
+| 5
+| 12
+|2:14.0
+|Tetsuzo Sato
+| Grass Wonder
+|-
+| 22 Aug 1999
+| [[Sapporo Kinen]]
+| G2
+| 2000m (Firm)
+| [[Sapporo Racecourse|Sapporo]]
+| 7
+| 10
+|2:01.4
+|Tetsuzo Sato
+| [[Seiun Sky]]
+|-
+| 27 May 2000
+|rowspan=2|7
+| Kinko Sho
+| G2
+| 2000m (Good)
+| Chukyo
+| 10
+| 11
+|2:00.5
+|Hirofumi Shii
+| [[Meisho Doto]]
+|-
+| 25 Jun 2000
+| Takarazuka Kinen
+| G1
+| 2200m (Firm)
+| Hanshin
+| 8
+| 11
+|2:15.6
+|Hideaki Miyuki
+| [[T. M. Opera O]]
+|}
+
+==Pedigree==
+{{Pedigree
+|name = Matikanefukukitaru (JPN), chestnut stallion, 1994<ref name="JBIS"/>
+|inf =
+|f = Crystal Glitters (USA)<br />1980
+|m = Athena Tosho (JPN)<br />1981
+|ff = [[Blushing Groom]] (FRA)<br />1974
+|fm = Tales to Tell (USA)<br />1967
+|mf = [[Tosho Boy]] (JPN)<br />1973
+|mm = Grey Tosho (JPN)<br />1974
+|fff = [[Red God]]
+|ffm = Runaway Bride
+|fmf = Donut King
+|fmm = Fleeting Doll
+|mff = [[Tesco Boy]]
+|mfm = Social Butterfly
+|mmf = Silver Shark
+|mmm = Rose Tosho
+|ffff = [[Nasrullah (horse)|Nasrullah]]
+|fffm = Spring Run
+|ffmf = [[Wild Risk]]
+|ffmm = Aimee
+|fmff = [[Determine]]
+|fmfm = Strayed
+|fmmf = Fleet Nasrullah
+|fmmm = Chinese Doll
+|mfff = [[Princely Gift]]
+|mffm = Suncourt
+|mfmf = [[Your Host]]
+|mfmm = Wisteria
+|mmff = Buisson Ardent
+|mmfm = Palsaka
+|mmmf = Tudor Period
+|mmmm = Waka Shiraoki (Family:3-l)<ref name="JBIS" />
+}}
+
+{{Notelist}}<references group="web" />
+
+== References ==
+
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}
+{{Kikuka-shō winners}}
+
+[[Category:1994 racehorse births]]
+[[Category:2020 racehorse deaths]]
+[[Category:Racehorses bred in Japan]]
+[[Category:Racehorses trained in Japan]]
+[[Category:Kikuka-shō winners]]
+[[Category:Thoroughbred family 3-l]]

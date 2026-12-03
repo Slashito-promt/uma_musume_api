@@ -1,0 +1,307 @@
+{
+  "generatedAt": "2026-11-17T18:01:25.242Z",
+  "tool": "tools/sync.mjs",
+  "files": {
+    "steve1316/skills.json": {
+      "key": "steve1316/skills.json",
+      "status": "OK",
+      "http": 200,
+      "url": "https://raw.githubusercontent.com/steve1316/uma-android-automation/683c927f55c7d4100eb43c1b7a050f60a1efcd32/src/data/skills.json",
+      "bytes": 342359,
+      "sha256": "3583330e4d37dbeebb0cc439f1369831ef6283344ac972575b9441edfcd5d6ba",
+      "fetchedAt": "2026-11-17T18:01:20.959Z",
+      "ms": 845,
+      "provides": [
+        "skill"
+      ],
+      "note": "Habilidades: id, nombre, descripción, coste, icono, condición, tier de comunidad.",
+      "sourceId": "steve1316",
+      "pinnedSha": "683c927f55c7d4100eb43c1b7a050f60a1efcd32",
+      "language": "en",
+      "confidence": "high",
+      "parseError": null,
+      "recordCount": 697,
+      "topLevelKeys": [
+        "#LookatCurren",
+        "1,500,000 CC",
+        "114th Time's the Charm"
+      ]
+    },
+    "steve1316/supportCards.json": {
+      "key": "steve1316/supportCards.json",
+      "status": "OK",
+      "http": 200,
+      "url": "https://raw.githubusercontent.com/steve1316/uma-android-automation/683c927f55c7d4100eb43c1b7a050f60a1efcd32/src/data/supportCards.json",
+      "bytes": 38267,
+      "sha256": "870080fdce5e980937e59609d4aca77ddde33d86375a9a6d7363e447260bc7ef",
+      "fetchedAt": "2026-11-17T18:01:21.280Z",
+      "ms": 314,
+      "provides": [
+        "supportCard"
+      ],
+      "note": "Cartas de apoyo: id, nombre, título, tipo y rareza.",
+      "sourceId": "steve1316",
+      "pinnedSha": "683c927f55c7d4100eb43c1b7a050f60a1efcd32",
+      "language": "en",
+      "confidence": "high",
+      "parseError": null,
+      "recordCount": 267,
+      "topLevelKeys": [
+        "10001",
+        "10002",
+        "10003"
+      ]
+    },
+    "steve1316/supports.json": {
+      "key": "steve1316/supports.json",
+      "status": "OK",
+      "http": 200,
+      "url": "https://raw.githubusercontent.com/steve1316/uma-android-automation/683c927f55c7d4100eb43c1b7a050f60a1efcd32/src/data/supports.json",
+      "bytes": 130731,
+      "sha256": "c88d26e844e6166efbc9e4efbe342b64dc637afc330807d9aa5ac3afaf73b5d1",
+      "fetchedAt": "2026-11-17T18:01:21.788Z",
+      "ms": 505,
+      "provides": [
+        "supportCardEvent"
+      ],
+      "note": "Eventos de cadena de apoyo por carta.",
+      "sourceId": "steve1316",
+      "pinnedSha": "683c927f55c7d4100eb43c1b7a050f60a1efcd32",
+      "language": "en",
+      "confidence": "high",
+      "parseError": null,
+      "recordCount": 89,
+      "topLevelKeys": [
+        "Admire Vega",
+        "Agnes Digital",
+        "Agnes Tachyon"
+      ]
+    },
+    "steve1316/characters.json": {
+      "key": "steve1316/characters.json",
+      "status": "OK",
+      "http": 200,
+      "url": "https://raw.githubusercontent.com/steve1316/uma-android-automation/683c927f55c7d4100eb43c1b7a050f60a1efcd32/src/data/characters.json",
+      "bytes": 617146,
+      "sha256": "cb7e40be666c6a9931573ddb2906391ccaf29e1d1d22894c1639cbc9d1dbb630",
+      "fetchedAt": "2026-11-17T18:01:22.244Z",
+      "ms": 455,
+      "provides": [
+        "characterRaceOutcome"
+      ],
+      "note": "Recompensas por resultado de carrera, por personaje.",
+      "sourceId": "steve1316",
+      "pinnedSha": "683c927f55c7d4100eb43c1b7a050f60a1efcd32",
+      "language": "en",
+      "confidence": "high",
+      "parseError": null,
+      "recordCount": 71,
+      "topLevelKeys": [
+        "Admire Vega",
+        "Agnes Digital",
+        "Agnes Tachyon"
+      ]
+    },
+    "steve1316/traineeCards.json": {
+      "key": "steve1316/traineeCards.json",
+      "status": "OK",
+      "http": 200,
+      "url": "https://raw.githubusercontent.com/steve1316/uma-android-automation/683c927f55c7d4100eb43c1b7a050f60a1efcd32/src/data/traineeCards.json",
+      "bytes": 61047,
+      "sha256": "6fedc4020969c49ac2e391385e93d20889a9ee6a2960f32f42d2f40c9a41db15",
+      "fetchedAt": "2026-11-17T18:01:22.545Z",
+      "ms": 299,
+      "provides": [
+        "character"
+      ],
+      "note": "Cartas de umamusume (personajes jugables).",
+      "sourceId": "steve1316",
+      "pinnedSha": "683c927f55c7d4100eb43c1b7a050f60a1efcd32",
+      "language": "en",
+      "confidence": "high",
+      "parseError": null,
+      "recordCount": 115,
+      "topLevelKeys": [
+        "100101",
+        "100102",
+        "100103"
+      ]
+    },
+    "steve1316/races.json": {
+      "key": "steve1316/races.json",
+      "status": "OK",
+      "http": 200,
+      "url": "https://raw.githubusercontent.com/steve1316/uma-android-automation/683c927f55c7d4100eb43c1b7a050f60a1efcd32/src/data/races.json",
+      "bytes": 186486,
+      "sha256": "95e24da2e21f4d9135ff70f95de4a457f87b1d980cc89b48b85e1d02f4fb96c6",
+      "fetchedAt": "2026-11-17T18:01:22.861Z",
+      "ms": 315,
+      "provides": [
+        "race"
+      ],
+      "note": "Calendario de carreras: pista, distancia, terreno, grado, fans.",
+      "sourceId": "steve1316",
+      "pinnedSha": "683c927f55c7d4100eb43c1b7a050f60a1efcd32",
+      "language": "en",
+      "confidence": "high",
+      "parseError": null,
+      "recordCount": 402,
+      "topLevelKeys": [
+        "Aichi Hai (Senior Class January, First Half)",
+        "Akamatsu Sho (Junior Class November, Second Half)",
+        "Akhalteke Stakes (Classic Class June, Second Half)"
+      ]
+    },
+    "steve1316/scenarios.json": {
+      "key": "steve1316/scenarios.json",
+      "status": "OK",
+      "http": 200,
+      "url": "https://raw.githubusercontent.com/steve1316/uma-android-automation/683c927f55c7d4100eb43c1b7a050f60a1efcd32/src/data/scenarios.json",
+      "bytes": 5081,
+      "sha256": "c0df59d58d62922c0c38f5bc4f8fbf9999da34a9369a7bf60bb1d401f146d3f2",
+      "fetchedAt": "2026-11-17T18:01:23.179Z",
+      "ms": 316,
+      "provides": [
+        "scenarioEvent"
+      ],
+      "note": "Eventos de escenario (URA, etc.).",
+      "sourceId": "steve1316",
+      "pinnedSha": "683c927f55c7d4100eb43c1b7a050f60a1efcd32",
+      "language": "en",
+      "confidence": "high",
+      "parseError": null,
+      "recordCount": 4,
+      "topLevelKeys": [
+        "URA Finale",
+        "Unity Cup",
+        "Grand Live"
+      ]
+    },
+    "steve1316/character_objectives.json": {
+      "key": "steve1316/character_objectives.json",
+      "status": "OK",
+      "http": 200,
+      "url": "https://raw.githubusercontent.com/steve1316/uma-android-automation/683c927f55c7d4100eb43c1b7a050f60a1efcd32/src/data/character_objectives.json",
+      "bytes": 234248,
+      "sha256": "5740ecb73e55b404ebf2fc3bca165a1479cebd180624b9b9ae5e033771f1e2ea",
+      "fetchedAt": "2026-11-17T18:01:23.675Z",
+      "ms": 495,
+      "provides": [
+        "characterObjective"
+      ],
+      "note": "Objetivos de carrera por personaje.",
+      "sourceId": "steve1316",
+      "pinnedSha": "683c927f55c7d4100eb43c1b7a050f60a1efcd32",
+      "language": "en",
+      "confidence": "high",
+      "parseError": null,
+      "recordCount": 71,
+      "topLevelKeys": [
+        "Admire Vega",
+        "Agnes Digital",
+        "Agnes Tachyon"
+      ]
+    },
+    "steve1316/characterPresets.json": {
+      "key": "steve1316/characterPresets.json",
+      "status": "OK",
+      "http": 200,
+      "url": "https://raw.githubusercontent.com/steve1316/uma-android-automation/683c927f55c7d4100eb43c1b7a050f60a1efcd32/src/data/characterPresets.json",
+      "bytes": 20993,
+      "sha256": "60a3bf149c59da63b22e50f9dfd84c18e3f5e27a36a6e8142ff7cc00a135da17",
+      "fetchedAt": "2026-11-17T18:01:23.998Z",
+      "ms": 322,
+      "provides": [
+        "characterPreset"
+      ],
+      "note": "Presets de entrenamiento por personaje.",
+      "sourceId": "steve1316",
+      "pinnedSha": "683c927f55c7d4100eb43c1b7a050f60a1efcd32",
+      "language": "en",
+      "confidence": "high",
+      "parseError": null,
+      "recordCount": 71,
+      "topLevelKeys": [
+        "Admire Vega",
+        "Agnes Digital",
+        "Agnes Tachyon"
+      ]
+    },
+    "steve1316/epithets.json": {
+      "key": "steve1316/epithets.json",
+      "status": "OK",
+      "http": 200,
+      "url": "https://raw.githubusercontent.com/steve1316/uma-android-automation/683c927f55c7d4100eb43c1b7a050f60a1efcd32/src/data/epithets.json",
+      "bytes": 136404,
+      "sha256": "89e94a1f882e6029b67c62d6b9cfefaa8a15a3fbf3c667921ad940eb74cb6992",
+      "fetchedAt": "2026-11-17T18:01:24.382Z",
+      "ms": 383,
+      "provides": [
+        "epithet"
+      ],
+      "note": "Epítetos / títulos.",
+      "sourceId": "steve1316",
+      "pinnedSha": "683c927f55c7d4100eb43c1b7a050f60a1efcd32",
+      "language": "en",
+      "confidence": "high",
+      "parseError": null,
+      "recordCount": 255,
+      "topLevelKeys": [
+        "All-Around Otaku",
+        "All-Rounder",
+        "Apple Far from the Tree"
+      ]
+    },
+    "steve1316/data_version.json": {
+      "key": "steve1316/data_version.json",
+      "status": "OK",
+      "http": 200,
+      "url": "https://raw.githubusercontent.com/steve1316/uma-android-automation/683c927f55c7d4100eb43c1b7a050f60a1efcd32/src/data/data_version.json",
+      "bytes": 659,
+      "sha256": "159a2a783e214e7eb4211a6618702fcf4816787b66173f0e2708cbc0beec4dbc",
+      "fetchedAt": "2026-11-17T18:01:24.692Z",
+      "ms": 308,
+      "provides": [
+        "meta"
+      ],
+      "note": "Versión de datos declarada por la fuente.",
+      "sourceId": "steve1316",
+      "pinnedSha": "683c927f55c7d4100eb43c1b7a050f60a1efcd32",
+      "language": "en",
+      "confidence": "high",
+      "parseError": null,
+      "recordCount": 4,
+      "topLevelKeys": [
+        "version",
+        "label",
+        "minAppVersion"
+      ]
+    },
+    "umamusumedb/characters.json": {
+      "key": "umamusumedb/characters.json",
+      "status": "NEW",
+      "http": 200,
+      "url": "https://raw.githubusercontent.com/shiyuzi-ship-it/umamusumedb/a156a44e814dce2f6cfe4ae7e7563d1de35fa656/public/data/characters.json",
+      "bytes": 586964,
+      "sha256": "f1d3f21198c5bc80a31e2df563d9ce032d59c35f639f3f59750cb7bfbb2c18bc",
+      "fetchedAt": "2026-11-17T18:01:25.241Z",
+      "ms": 547,
+      "provides": [
+        "characterJp"
+      ],
+      "note": "Personajes y variantes con `server` (jp|global), `release_date_jp` y `release_date_global`. Cubre también los personajes aún no disponibles en Global.",
+      "sourceId": "umamusumedb",
+      "pinnedSha": "a156a44e814dce2f6cfe4ae7e7563d1de35fa656",
+      "language": "en+jp",
+      "confidence": "medium",
+      "parseError": null,
+      "recordCount": 273,
+      "topLevelKeys": [
+        "0",
+        "1",
+        "2"
+      ]
+    }
+  },
+  "errors": []
+}

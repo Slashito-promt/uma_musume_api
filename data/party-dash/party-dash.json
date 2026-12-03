@@ -1,0 +1,273 @@
+{
+  "generatedAt": "2026-12-01T14:31:06.623Z",
+  "herramienta": "api/tools/build-partydash.mjs",
+  "juego": {
+    "titulo": "Uma Musume Pretty Derby — Party Dash",
+    "tituloOriginal": "ウマ娘 プリティーダービー パーティーダッシュ",
+    "tipo": "videojuego derivado (party/fiesta)",
+    "plataformas": [
+      "Nintendo Switch",
+      "PlayStation 4",
+      "Steam"
+    ],
+    "lanzamiento": "2024-08-30",
+    "anuncio": null,
+    "cobertura": "Wikipedia sólo confirma la presencia de unos pocos personajes en Party Dash; el resto de la sección «Video game characters» aparece en el juego, sin confirmación explícita en Party Dash.",
+    "fuente": {
+      "fuenteId": "cygames-party-dash",
+      "titulo": "Umamusume: Pretty Derby — Party Dash · Cygames",
+      "url": "https://hachamecha-umamusume.jp/en",
+      "urlLanzamiento": "https://cygames.co.jp/en/news/id-24051",
+      "confianza": "alta",
+      "nota": "Plataformas y fecha de lanzamiento tomados del sitio y comunicado oficial de Cygames."
+    },
+    "fuenteApariciones": {
+      "fuenteId": "wikipedia-party-dash",
+      "titulo": "Umamusume: Pretty Derby",
+      "revid": 1386769171,
+      "url": "https://en.wikipedia.org/wiki/Umamusume%3A%20Pretty%20Derby",
+      "oldidUrl": "https://en.wikipedia.org/w/index.php?oldid=1386769171",
+      "licencia": "CC BY-SA 4.0",
+      "confianza": "media",
+      "nota": "Apariciones de personajes derivadas de la lista comunitaria; solo se marca confirmado cuando el texto lo afirma explícitamente."
+    }
+  },
+  "notas": [
+    "ist = }} {{Infobox animanga/Other | title = Related | content = * [[",
+    "se racing events, and a booth was operated at Churchill Downs where attendees are able to play a demo of Umamusume: Pretty Derby. On April 27, 2025, a Paka Live TV livestream announced its release date, along with a PC version on Steam for both the Japanese and English versions. Pre-registration started on April 28, 2025, and the game was released on June 26, 2025. == Other media == ===Umamusume: Pretty Derby – Party Dash=== Umamusume: Pretty Derby – Party Dash, a party video game developed by Cygames and Arc System Works, was announced during the Nintendo Direct live stream on June 21, 2023. The game was released on Nintendo Switch, PlayStation 4, and Steam on August 30, 2024. === Live events === {|class=\"wikitabl",
+    "ill Downs]] where attendees are able to play a demo of Umamusume: Pretty Derby. On April 27, 2025, a Paka Live TV livestream announced its release date, along with a PC version on Steam for both the Japanese and English versions. Pre-registration started on April 28, 2025, and the game was released on June 26, 2025. == Other media == ===Umamusume: Pretty Derby – Party Dash=== Umamusume: Pretty Derby – Party Dash, a party video game developed by Cygames and Arc System Works, was announced during the Nintendo Direct live stream on June 21, 2023. The game was released on Nintendo Switch, PlayStation 4, and Steam on August 30, 2024. === Live events === {|class=\"wikitable sortable plainrowheaders\" style=\"text-align:center;\""
+  ],
+  "totalPersonajes": 1,
+  "personajes": [
+    {
+      "id": "mejiro-bright",
+      "nombre": "Mejiro Bright",
+      "nombreJa": "メジロブライト",
+      "enRoster": true,
+      "versiones": [
+        "jp",
+        "global"
+      ],
+      "equipo": "Freesia",
+      "apariciones": "Video game, Uma Musumeshi, Beginning of a New Era (cameo), Umayuru: Pretty Gray",
+      "reparto": "Ayaka Ōnishi",
+      "evidencia": "In the video game Party Dash, she is a member of Team Freesia.",
+      "fuente": {
+        "fuenteId": "wikipedia-party-dash",
+        "titulo": "List of Umamusume: Pretty Derby characters",
+        "revid": 1385890173,
+        "oldidUrl": "https://en.wikipedia.org/w/index.php?oldid=1385890173",
+        "licencia": "CC BY-SA 4.0"
+      }
+    }
+  ],
+  "posiblesEnElJuegoSinConfirmar": [
+    {
+      "nombre": "Hishi Akebono",
+      "id": "hishi-akebono",
+      "partyDash": "sin confirmar"
+    },
+    {
+      "nombre": "Rei Matsuzaki",
+      "id": null,
+      "partyDash": "sin confirmar"
+    },
+    {
+      "nombre": "Agnes Digital",
+      "id": "agnes-digital",
+      "partyDash": "sin confirmar"
+    },
+    {
+      "nombre": "Minori Suzuki",
+      "id": null,
+      "partyDash": "sin confirmar"
+    },
+    {
+      "nombre": "otaku",
+      "id": null,
+      "partyDash": "sin confirmar"
+    },
+    {
+      "nombre": "Aston Machan",
+      "id": "aston-machan",
+      "partyDash": "sin confirmar"
+    },
+    {
+      "nombre": "Honoka Inoue",
+      "id": null,
+      "partyDash": "sin confirmar"
+    },
+    {
+      "nombre": "Cygames",
+      "id": null,
+      "partyDash": "sin confirmar"
+    },
+    {
+      "nombre": "Tsurumaru Tsuyoshi",
+      "id": "tsurumaru-tsuyoshi",
+      "partyDash": "sin confirmar"
+    },
+    {
+      "nombre": "Yoshino Aoyama",
+      "id": null,
+      "partyDash": "sin confirmar"
+    },
+    {
+      "nombre": "Tanino Gimlet",
+      "id": "tanino-gimlet",
+      "partyDash": "sin confirmar"
+    },
+    {
+      "nombre": "Misato Matsuoka",
+      "id": null,
+      "partyDash": "sin confirmar"
+    },
+    {
+      "nombre": "Symboli Kris S",
+      "id": "symboli-kris-s",
+      "partyDash": "sin confirmar"
+    },
+    {
+      "nombre": "Rhein Kraft",
+      "id": "rhein-kraft",
+      "partyDash": "sin confirmar"
+    },
+    {
+      "nombre": "Nikkan Sports",
+      "id": null,
+      "partyDash": "sin confirmar"
+    },
+    {
+      "nombre": "Cesario (horse)",
+      "id": null,
+      "partyDash": "sin confirmar"
+    },
+    {
+      "nombre": "Gentildonna",
+      "id": "gentildonna",
+      "partyDash": "sin confirmar"
+    },
+    {
+      "nombre": "Yū Serizawa",
+      "id": null,
+      "partyDash": "sin confirmar"
+    },
+    {
+      "nombre": "Calstone Light O",
+      "id": "calstone-light-o",
+      "partyDash": "sin confirmar"
+    },
+    {
+      "nombre": "Yumiko Mochizuki",
+      "id": null,
+      "partyDash": "sin confirmar"
+    },
+    {
+      "nombre": "Still in Love (horse)",
+      "id": null,
+      "partyDash": "sin confirmar"
+    },
+    {
+      "nombre": "Saki Miyashita",
+      "id": null,
+      "partyDash": "sin confirmar"
+    },
+    {
+      "nombre": "Glossary of anime and manga#Yandere",
+      "id": null,
+      "partyDash": "sin confirmar"
+    },
+    {
+      "nombre": "user interface",
+      "id": null,
+      "partyDash": "sin confirmar"
+    },
+    {
+      "nombre": "Stay Gold (horse)",
+      "id": null,
+      "partyDash": "sin confirmar"
+    },
+    {
+      "nombre": "Satsumi Matsuda",
+      "id": null,
+      "partyDash": "sin confirmar"
+    },
+    {
+      "nombre": "Forever Young (horse)",
+      "id": null,
+      "partyDash": "sin confirmar"
+    },
+    {
+      "nombre": "Shuri Miyumi",
+      "id": null,
+      "partyDash": "sin confirmar"
+    },
+    {
+      "nombre": "Yukiyo Fujii",
+      "id": null,
+      "partyDash": "sin confirmar"
+    },
+    {
+      "nombre": "Tokino Minoru",
+      "id": null,
+      "partyDash": "sin confirmar"
+    },
+    {
+      "nombre": "Kaori Mizuhashi",
+      "id": null,
+      "partyDash": "sin confirmar"
+    },
+    {
+      "nombre": "hand fan",
+      "id": null,
+      "partyDash": "sin confirmar"
+    },
+    {
+      "nombre": "Northern Taste",
+      "id": null,
+      "partyDash": "sin confirmar"
+    },
+    {
+      "nombre": "Miho Okasaki",
+      "id": null,
+      "partyDash": "sin confirmar"
+    },
+    {
+      "nombre": "Romi Park",
+      "id": null,
+      "partyDash": "sin confirmar"
+    },
+    {
+      "nombre": "Saho Shirasu",
+      "id": null,
+      "partyDash": "sin confirmar"
+    },
+    {
+      "nombre": "Kana Ueda",
+      "id": null,
+      "partyDash": "sin confirmar"
+    },
+    {
+      "nombre": "Kikuko Inoue",
+      "id": null,
+      "partyDash": "sin confirmar"
+    },
+    {
+      "nombre": "acupuncture",
+      "id": null,
+      "partyDash": "sin confirmar"
+    },
+    {
+      "nombre": "chakra",
+      "id": null,
+      "partyDash": "sin confirmar"
+    },
+    {
+      "nombre": "Japan Racing Association",
+      "id": null,
+      "partyDash": "sin confirmar"
+    }
+  ],
+  "sinCoincidenciaEnRoster": [],
+  "descargo": "Datos derivados de Wikipedia (CC BY-SA 4.0) y enlazados con el roster unificado. «Party Dash» y «Uma Musume Pretty Derby» son propiedad de Cygames, Inc."
+}

@@ -1,0 +1,3620 @@
+{
+  "entity": "jpCharacters",
+  "count": 64,
+  "generatedAt": "2026-11-23T21:18:17.806Z",
+  "sources": [
+    {
+      "sourceId": "steve1316",
+      "file": "characters.json",
+      "url": "https://raw.githubusercontent.com/steve1316/uma-android-automation/683c927f55c7d4100eb43c1b7a050f60a1efcd32/src/data/characters.json",
+      "pinnedSha": "683c927f55c7d4100eb43c1b7a050f60a1efcd32",
+      "retrievedAt": "2026-11-17T18:01:22.244Z",
+      "language": "en",
+      "confidence": "high"
+    }
+  ],
+  "data": [
+    {
+      "id": "admire-groove",
+      "name": "Admire Groove",
+      "nameJa": "アドマイヤグルーヴ",
+      "variantCount": 1,
+      "variants": [
+        {
+          "cardId": "111801",
+          "title": null,
+          "titleJa": "Glacial Queen",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "G",
+            "mile": "B",
+            "medium": "A",
+            "long": "G",
+            "escape": "G",
+            "lead": "B",
+            "between": "A",
+            "chase": "C"
+          }
+        }
+      ],
+      "surfaceAptitudes": {
+        "Turf": "A",
+        "Dirt": "G"
+      },
+      "servers": {
+        "jp": true,
+        "global": false
+      },
+      "releaseDateJp": "2026-04-20",
+      "releaseDateGlobal": null,
+      "uniqueSkill": "Distant Far North",
+      "imagen": null,
+      "_meta": {
+        "sourceId": "umamusumedb",
+        "file": "characters.json",
+        "url": "https://raw.githubusercontent.com/shiyuzi-ship-it/umamusumedb/a156a44e814dce2f6cfe4ae7e7563d1de35fa656/public/data/characters.json",
+        "pinnedSha": "a156a44e814dce2f6cfe4ae7e7563d1de35fa656",
+        "retrievedAt": "2026-11-17T18:01:25.241Z",
+        "language": "en+jp",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "air-messiah",
+      "name": "Air Messiah",
+      "nameJa": "エアメサイア",
+      "variantCount": 1,
+      "variants": [
+        {
+          "cardId": "111101",
+          "title": null,
+          "titleJa": "Inherited Hope",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "C",
+            "mile": "B",
+            "medium": "A",
+            "long": "G",
+            "escape": "G",
+            "lead": "B",
+            "between": "A",
+            "chase": "E"
+          }
+        }
+      ],
+      "surfaceAptitudes": {
+        "Turf": "A",
+        "Dirt": "G"
+      },
+      "servers": {
+        "jp": true,
+        "global": false
+      },
+      "releaseDateJp": "2024-11-18",
+      "releaseDateGlobal": null,
+      "uniqueSkill": "Traced Bloodline, Budding Future",
+      "imagen": null,
+      "_meta": {
+        "sourceId": "umamusumedb",
+        "file": "characters.json",
+        "url": "https://raw.githubusercontent.com/shiyuzi-ship-it/umamusumedb/a156a44e814dce2f6cfe4ae7e7563d1de35fa656/public/data/characters.json",
+        "pinnedSha": "a156a44e814dce2f6cfe4ae7e7563d1de35fa656",
+        "retrievedAt": "2026-11-17T18:01:25.241Z",
+        "language": "en+jp",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "almond-eye",
+      "name": "Almond Eye",
+      "nameJa": "アーモンドアイ",
+      "variantCount": 1,
+      "variants": [
+        {
+          "cardId": "112901",
+          "title": null,
+          "titleJa": "The Changer",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "G",
+            "mile": "A",
+            "medium": "A",
+            "long": "F",
+            "escape": "G",
+            "lead": "A",
+            "between": "A",
+            "chase": "D"
+          }
+        }
+      ],
+      "surfaceAptitudes": {
+        "Turf": "A",
+        "Dirt": "G"
+      },
+      "servers": {
+        "jp": true,
+        "global": false
+      },
+      "releaseDateJp": "2026-02-24",
+      "releaseDateGlobal": null,
+      "uniqueSkill": "Peerless Heroine",
+      "imagen": null,
+      "_meta": {
+        "sourceId": "umamusumedb",
+        "file": "characters.json",
+        "url": "https://raw.githubusercontent.com/shiyuzi-ship-it/umamusumedb/a156a44e814dce2f6cfe4ae7e7563d1de35fa656/public/data/characters.json",
+        "pinnedSha": "a156a44e814dce2f6cfe4ae7e7563d1de35fa656",
+        "retrievedAt": "2026-11-17T18:01:25.241Z",
+        "language": "en+jp",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "believe",
+      "name": "Believe",
+      "nameJa": "ビリーヴ",
+      "variantCount": 1,
+      "variants": [
+        {
+          "cardId": "109501",
+          "title": null,
+          "titleJa": "精粋",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "A",
+            "mile": "D",
+            "medium": "G",
+            "long": "G",
+            "escape": "D",
+            "lead": "A",
+            "between": "D",
+            "chase": "G"
+          }
+        }
+      ],
+      "surfaceAptitudes": {
+        "Turf": "A",
+        "Dirt": "G"
+      },
+      "servers": {
+        "jp": true,
+        "global": false
+      },
+      "releaseDateJp": "2025-09-19",
+      "releaseDateGlobal": null,
+      "uniqueSkill": "Because I Believe",
+      "imagen": null,
+      "_meta": {
+        "sourceId": "umamusumedb",
+        "file": "characters.json",
+        "url": "https://raw.githubusercontent.com/shiyuzi-ship-it/umamusumedb/a156a44e814dce2f6cfe4ae7e7563d1de35fa656/public/data/characters.json",
+        "pinnedSha": "a156a44e814dce2f6cfe4ae7e7563d1de35fa656",
+        "retrievedAt": "2026-11-17T18:01:25.241Z",
+        "language": "en+jp",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "biko-pegasus",
+      "name": "Biko Pegasus",
+      "nameJa": "ビコーペガサス",
+      "variantCount": 1,
+      "variants": [
+        {
+          "cardId": "105401",
+          "title": null,
+          "titleJa": "疾風ペガサス・零式",
+          "rarity": 2,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "E",
+            "sprint": "A",
+            "mile": "B",
+            "medium": "G",
+            "long": "G",
+            "escape": "G",
+            "lead": "E",
+            "between": "A",
+            "chase": "B"
+          }
+        }
+      ],
+      "surfaceAptitudes": {
+        "Turf": "A",
+        "Dirt": "E"
+      },
+      "servers": {
+        "jp": true,
+        "global": false
+      },
+      "releaseDateJp": "2024-02-14",
+      "releaseDateGlobal": null,
+      "uniqueSkill": "Pegasus Full Power!",
+      "imagen": null,
+      "_meta": {
+        "sourceId": "umamusumedb",
+        "file": "characters.json",
+        "url": "https://raw.githubusercontent.com/shiyuzi-ship-it/umamusumedb/a156a44e814dce2f6cfe4ae7e7563d1de35fa656/public/data/characters.json",
+        "pinnedSha": "a156a44e814dce2f6cfe4ae7e7563d1de35fa656",
+        "retrievedAt": "2026-11-17T18:01:25.241Z",
+        "language": "en+jp",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "bubble-gum-fellow",
+      "name": "Bubble Gum Fellow",
+      "nameJa": "バブルガムフェロー",
+      "variantCount": 2,
+      "variants": [
+        {
+          "cardId": "112401",
+          "title": null,
+          "titleJa": "POPPING!",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "G",
+            "mile": "A",
+            "medium": "A",
+            "long": "G",
+            "escape": "E",
+            "lead": "A",
+            "between": "B",
+            "chase": "G"
+          }
+        },
+        {
+          "cardId": "112402",
+          "title": null,
+          "titleJa": "暁光",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "G",
+            "mile": "A",
+            "medium": "A",
+            "long": "G",
+            "escape": "E",
+            "lead": "A",
+            "between": "B",
+            "chase": "G"
+          }
+        }
+      ],
+      "surfaceAptitudes": {
+        "Turf": "A",
+        "Dirt": "G"
+      },
+      "servers": {
+        "jp": true,
+        "global": false
+      },
+      "releaseDateJp": "2024-10-11",
+      "releaseDateGlobal": null,
+      "uniqueSkill": "Growing Dreams, Pioneer's Path",
+      "imagen": null,
+      "_meta": {
+        "sourceId": "umamusumedb",
+        "file": "characters.json",
+        "url": "https://raw.githubusercontent.com/shiyuzi-ship-it/umamusumedb/a156a44e814dce2f6cfe4ae7e7563d1de35fa656/public/data/characters.json",
+        "pinnedSha": "a156a44e814dce2f6cfe4ae7e7563d1de35fa656",
+        "retrievedAt": "2026-11-17T18:01:25.241Z",
+        "language": "en+jp",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "buena-vista",
+      "name": "Buena Vista",
+      "nameJa": "ブエナビスタ",
+      "variantCount": 1,
+      "variants": [
+        {
+          "cardId": "111401",
+          "title": null,
+          "titleJa": "Heroína Inocente",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "F",
+            "sprint": "G",
+            "mile": "A",
+            "medium": "A",
+            "long": "C",
+            "escape": "G",
+            "lead": "B",
+            "between": "A",
+            "chase": "A"
+          }
+        }
+      ],
+      "surfaceAptitudes": {
+        "Turf": "A",
+        "Dirt": "F"
+      },
+      "servers": {
+        "jp": true,
+        "global": false
+      },
+      "releaseDateJp": "2025-11-19",
+      "releaseDateGlobal": null,
+      "uniqueSkill": "To Our Vista",
+      "imagen": null,
+      "_meta": {
+        "sourceId": "umamusumedb",
+        "file": "characters.json",
+        "url": "https://raw.githubusercontent.com/shiyuzi-ship-it/umamusumedb/a156a44e814dce2f6cfe4ae7e7563d1de35fa656/public/data/characters.json",
+        "pinnedSha": "a156a44e814dce2f6cfe4ae7e7563d1de35fa656",
+        "retrievedAt": "2026-11-17T18:01:25.241Z",
+        "language": "en+jp",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "calstone-light-o",
+      "name": "Calstone Light O",
+      "nameJa": "カルストンライトオ",
+      "variantCount": 1,
+      "variants": [
+        {
+          "cardId": "112001",
+          "title": null,
+          "titleJa": "真実一路",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "A",
+            "mile": "D",
+            "medium": "G",
+            "long": "G",
+            "escape": "A",
+            "lead": "C",
+            "between": "G",
+            "chase": "G"
+          }
+        }
+      ],
+      "surfaceAptitudes": {
+        "Turf": "A",
+        "Dirt": "G"
+      },
+      "servers": {
+        "jp": true,
+        "global": false
+      },
+      "releaseDateJp": "2024-07-19",
+      "releaseDateGlobal": null,
+      "uniqueSkill": "Path of Singular Focus",
+      "imagen": null,
+      "_meta": {
+        "sourceId": "umamusumedb",
+        "file": "characters.json",
+        "url": "https://raw.githubusercontent.com/shiyuzi-ship-it/umamusumedb/a156a44e814dce2f6cfe4ae7e7563d1de35fa656/public/data/characters.json",
+        "pinnedSha": "a156a44e814dce2f6cfe4ae7e7563d1de35fa656",
+        "retrievedAt": "2026-11-17T18:01:25.241Z",
+        "language": "en+jp",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "cesario",
+      "name": "Cesario",
+      "nameJa": "シーザリオ",
+      "variantCount": 2,
+      "variants": [
+        {
+          "cardId": "111001",
+          "title": null,
+          "titleJa": "Future Weaver",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "G",
+            "mile": "A",
+            "medium": "A",
+            "long": "F",
+            "escape": "G",
+            "lead": "A",
+            "between": "A",
+            "chase": "C"
+          }
+        },
+        {
+          "cardId": "111002",
+          "title": null,
+          "titleJa": "Twinbell Queen",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "G",
+            "mile": "A",
+            "medium": "A",
+            "long": "F",
+            "escape": "G",
+            "lead": "A",
+            "between": "A",
+            "chase": "C"
+          }
+        }
+      ],
+      "surfaceAptitudes": {
+        "Turf": "A",
+        "Dirt": "G"
+      },
+      "servers": {
+        "jp": true,
+        "global": false
+      },
+      "releaseDateJp": "2024-09-10",
+      "releaseDateGlobal": null,
+      "uniqueSkill": "Guiding Sea",
+      "imagen": null,
+      "_meta": {
+        "sourceId": "umamusumedb",
+        "file": "characters.json",
+        "url": "https://raw.githubusercontent.com/shiyuzi-ship-it/umamusumedb/a156a44e814dce2f6cfe4ae7e7563d1de35fa656/public/data/characters.json",
+        "pinnedSha": "a156a44e814dce2f6cfe4ae7e7563d1de35fa656",
+        "retrievedAt": "2026-11-17T18:01:25.241Z",
+        "language": "en+jp",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "cheval-grand",
+      "name": "Cheval Grand",
+      "nameJa": "シュヴァルグラン",
+      "variantCount": 2,
+      "variants": [
+        {
+          "cardId": "108901",
+          "title": null,
+          "titleJa": "Grand itinéraire",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "G",
+            "mile": "G",
+            "medium": "A",
+            "long": "A",
+            "escape": "G",
+            "lead": "A",
+            "between": "B",
+            "chase": "F"
+          }
+        },
+        {
+          "cardId": "108902",
+          "title": null,
+          "titleJa": "夏凪ネイビードロップ",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "G",
+            "mile": "G",
+            "medium": "A",
+            "long": "A",
+            "escape": "G",
+            "lead": "A",
+            "between": "B",
+            "chase": "F"
+          }
+        }
+      ],
+      "surfaceAptitudes": {
+        "Turf": "A",
+        "Dirt": "G"
+      },
+      "servers": {
+        "jp": true,
+        "global": false
+      },
+      "releaseDateJp": "2023-12-20",
+      "releaseDateGlobal": null,
+      "uniqueSkill": "Celeste Oath",
+      "imagen": null,
+      "_meta": {
+        "sourceId": "umamusumedb",
+        "file": "characters.json",
+        "url": "https://raw.githubusercontent.com/shiyuzi-ship-it/umamusumedb/a156a44e814dce2f6cfe4ae7e7563d1de35fa656/public/data/characters.json",
+        "pinnedSha": "a156a44e814dce2f6cfe4ae7e7563d1de35fa656",
+        "retrievedAt": "2026-11-17T18:01:25.241Z",
+        "language": "en+jp",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "chrono-genesis",
+      "name": "Chrono Genesis",
+      "nameJa": "クロノジェネシス",
+      "variantCount": 1,
+      "variants": [
+        {
+          "cardId": "113301",
+          "title": null,
+          "titleJa": "陸離の編纂者",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "G",
+            "mile": "B",
+            "medium": "A",
+            "long": "A",
+            "escape": "G",
+            "lead": "A",
+            "between": "C",
+            "chase": "E"
+          }
+        }
+      ],
+      "surfaceAptitudes": {
+        "Turf": "A",
+        "Dirt": "G"
+      },
+      "servers": {
+        "jp": true,
+        "global": false
+      },
+      "releaseDateJp": "2025-06-13",
+      "releaseDateGlobal": null,
+      "uniqueSkill": "Weaving History",
+      "imagen": null,
+      "_meta": {
+        "sourceId": "umamusumedb",
+        "file": "characters.json",
+        "url": "https://raw.githubusercontent.com/shiyuzi-ship-it/umamusumedb/a156a44e814dce2f6cfe4ae7e7563d1de35fa656/public/data/characters.json",
+        "pinnedSha": "a156a44e814dce2f6cfe4ae7e7563d1de35fa656",
+        "retrievedAt": "2026-11-17T18:01:25.241Z",
+        "language": "en+jp",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "curren-bouquetd-or",
+      "name": "Curren Bouquetd'or",
+      "nameJa": "カレンブーケドール",
+      "variantCount": 1,
+      "variants": [
+        {
+          "cardId": "113401",
+          "title": null,
+          "titleJa": "花宿しのクチュール",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "G",
+            "mile": "B",
+            "medium": "A",
+            "long": "B",
+            "escape": "E",
+            "lead": "A",
+            "between": "B",
+            "chase": "G"
+          }
+        }
+      ],
+      "surfaceAptitudes": {
+        "Turf": "A",
+        "Dirt": "G"
+      },
+      "servers": {
+        "jp": true,
+        "global": false
+      },
+      "releaseDateJp": "2026-06-15",
+      "releaseDateGlobal": null,
+      "uniqueSkill": "Flora That Will Bloom for You",
+      "imagen": null,
+      "_meta": {
+        "sourceId": "umamusumedb",
+        "file": "characters.json",
+        "url": "https://raw.githubusercontent.com/shiyuzi-ship-it/umamusumedb/a156a44e814dce2f6cfe4ae7e7563d1de35fa656/public/data/characters.json",
+        "pinnedSha": "a156a44e814dce2f6cfe4ae7e7563d1de35fa656",
+        "retrievedAt": "2026-11-17T18:01:25.241Z",
+        "language": "en+jp",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "daiichi-ruby",
+      "name": "Daiichi Ruby",
+      "nameJa": "ダイイチルビー",
+      "variantCount": 2,
+      "variants": [
+        {
+          "cardId": "108501",
+          "title": "Opulent Gem",
+          "titleJa": "華麗なる紅玉",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "A",
+            "mile": "A",
+            "medium": "C",
+            "long": "G",
+            "escape": "E",
+            "lead": "B",
+            "between": "A",
+            "chase": "A"
+          }
+        },
+        {
+          "cardId": "108502",
+          "title": null,
+          "titleJa": "Flowing Blue",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "A",
+            "mile": "A",
+            "medium": "C",
+            "long": "G",
+            "escape": "E",
+            "lead": "B",
+            "between": "A",
+            "chase": "A"
+          }
+        }
+      ],
+      "surfaceAptitudes": {
+        "Turf": "A",
+        "Dirt": "G"
+      },
+      "servers": {
+        "jp": true,
+        "global": false
+      },
+      "releaseDateJp": "2023-03-10",
+      "releaseDateGlobal": null,
+      "uniqueSkill": "Ever Supreme",
+      "imagen": null,
+      "_meta": {
+        "sourceId": "umamusumedb",
+        "file": "characters.json",
+        "url": "https://raw.githubusercontent.com/shiyuzi-ship-it/umamusumedb/a156a44e814dce2f6cfe4ae7e7563d1de35fa656/public/data/characters.json",
+        "pinnedSha": "a156a44e814dce2f6cfe4ae7e7563d1de35fa656",
+        "retrievedAt": "2026-11-17T18:01:25.241Z",
+        "language": "en+jp",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "dantsu-flame",
+      "name": "Dantsu Flame",
+      "nameJa": "ダンツフレーム",
+      "variantCount": 1,
+      "variants": [
+        {
+          "cardId": "109201",
+          "title": null,
+          "titleJa": "まんなか◎スポットライト",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "F",
+            "sprint": "E",
+            "mile": "B",
+            "medium": "A",
+            "long": "D",
+            "escape": "G",
+            "lead": "A",
+            "between": "B",
+            "chase": "D"
+          }
+        }
+      ],
+      "surfaceAptitudes": {
+        "Turf": "A",
+        "Dirt": "F"
+      },
+      "servers": {
+        "jp": true,
+        "global": false
+      },
+      "releaseDateJp": "2025-10-18",
+      "releaseDateGlobal": null,
+      "uniqueSkill": "My Flame Lights the Way",
+      "imagen": null,
+      "_meta": {
+        "sourceId": "umamusumedb",
+        "file": "characters.json",
+        "url": "https://raw.githubusercontent.com/shiyuzi-ship-it/umamusumedb/a156a44e814dce2f6cfe4ae7e7563d1de35fa656/public/data/characters.json",
+        "pinnedSha": "a156a44e814dce2f6cfe4ae7e7563d1de35fa656",
+        "retrievedAt": "2026-11-17T18:01:25.241Z",
+        "language": "en+jp",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "daring-heart",
+      "name": "Daring Heart",
+      "nameJa": "デアリングハート",
+      "variantCount": 1,
+      "variants": [
+        {
+          "cardId": "111201",
+          "title": null,
+          "titleJa": "Daring Darling!",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "D",
+            "sprint": "B",
+            "mile": "A",
+            "medium": "E",
+            "long": "G",
+            "escape": "D",
+            "lead": "A",
+            "between": "F",
+            "chase": "G"
+          }
+        }
+      ],
+      "surfaceAptitudes": {
+        "Turf": "A",
+        "Dirt": "D"
+      },
+      "servers": {
+        "jp": true,
+        "global": false
+      },
+      "releaseDateJp": "2026-05-11",
+      "releaseDateGlobal": null,
+      "uniqueSkill": "With All My Heart",
+      "imagen": null,
+      "_meta": {
+        "sourceId": "umamusumedb",
+        "file": "characters.json",
+        "url": "https://raw.githubusercontent.com/shiyuzi-ship-it/umamusumedb/a156a44e814dce2f6cfe4ae7e7563d1de35fa656/public/data/characters.json",
+        "pinnedSha": "a156a44e814dce2f6cfe4ae7e7563d1de35fa656",
+        "retrievedAt": "2026-11-17T18:01:25.241Z",
+        "language": "en+jp",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "dream-journey",
+      "name": "Dream Journey",
+      "nameJa": "ドリームジャーニー",
+      "variantCount": 2,
+      "variants": [
+        {
+          "cardId": "111901",
+          "title": null,
+          "titleJa": "夢路のよすが",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "F",
+            "mile": "C",
+            "medium": "A",
+            "long": "A",
+            "escape": "G",
+            "lead": "G",
+            "between": "A",
+            "chase": "A"
+          }
+        },
+        {
+          "cardId": "111902",
+          "title": null,
+          "titleJa": "雪白の夢路",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "F",
+            "mile": "C",
+            "medium": "A",
+            "long": "A",
+            "escape": "G",
+            "lead": "G",
+            "between": "A",
+            "chase": "A"
+          }
+        }
+      ],
+      "surfaceAptitudes": {
+        "Turf": "A",
+        "Dirt": "G"
+      },
+      "servers": {
+        "jp": true,
+        "global": false
+      },
+      "releaseDateJp": "2024-06-26",
+      "releaseDateGlobal": null,
+      "uniqueSkill": "«Bon Voyage»",
+      "imagen": null,
+      "_meta": {
+        "sourceId": "umamusumedb",
+        "file": "characters.json",
+        "url": "https://raw.githubusercontent.com/shiyuzi-ship-it/umamusumedb/a156a44e814dce2f6cfe4ae7e7563d1de35fa656/public/data/characters.json",
+        "pinnedSha": "a156a44e814dce2f6cfe4ae7e7563d1de35fa656",
+        "retrievedAt": "2026-11-17T18:01:25.241Z",
+        "language": "en+jp",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "duramente",
+      "name": "Duramente",
+      "nameJa": "ドゥラメンテ",
+      "variantCount": 2,
+      "variants": [
+        {
+          "cardId": "110801",
+          "title": null,
+          "titleJa": "Red in Black",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "G",
+            "mile": "A",
+            "medium": "A",
+            "long": "C",
+            "escape": "G",
+            "lead": "C",
+            "between": "A",
+            "chase": "A"
+          }
+        },
+        {
+          "cardId": "110802",
+          "title": null,
+          "titleJa": "Claret Nosferatu",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "G",
+            "mile": "A",
+            "medium": "A",
+            "long": "C",
+            "escape": "G",
+            "lead": "C",
+            "between": "A",
+            "chase": "A"
+          }
+        }
+      ],
+      "surfaceAptitudes": {
+        "Turf": "A",
+        "Dirt": "G"
+      },
+      "servers": {
+        "jp": true,
+        "global": false
+      },
+      "releaseDateJp": "2024-02-24",
+      "releaseDateGlobal": null,
+      "uniqueSkill": "Scarlet Ascension of the Rakshasa",
+      "imagen": null,
+      "_meta": {
+        "sourceId": "umamusumedb",
+        "file": "characters.json",
+        "url": "https://raw.githubusercontent.com/shiyuzi-ship-it/umamusumedb/a156a44e814dce2f6cfe4ae7e7563d1de35fa656/public/data/characters.json",
+        "pinnedSha": "a156a44e814dce2f6cfe4ae7e7563d1de35fa656",
+        "retrievedAt": "2026-11-17T18:01:25.241Z",
+        "language": "en+jp",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "durandal",
+      "name": "Durandal",
+      "nameJa": "デュランダル",
+      "variantCount": 1,
+      "variants": [
+        {
+          "cardId": "112101",
+          "title": null,
+          "titleJa": "Chevalier fidèle",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "A",
+            "mile": "A",
+            "medium": "F",
+            "long": "G",
+            "escape": "G",
+            "lead": "G",
+            "between": "C",
+            "chase": "A"
+          }
+        }
+      ],
+      "surfaceAptitudes": {
+        "Turf": "A",
+        "Dirt": "G"
+      },
+      "servers": {
+        "jp": true,
+        "global": false
+      },
+      "releaseDateJp": "2024-09-20",
+      "releaseDateGlobal": null,
+      "uniqueSkill": "Lame de Vent",
+      "imagen": null,
+      "_meta": {
+        "sourceId": "umamusumedb",
+        "file": "characters.json",
+        "url": "https://raw.githubusercontent.com/shiyuzi-ship-it/umamusumedb/a156a44e814dce2f6cfe4ae7e7563d1de35fa656/public/data/characters.json",
+        "pinnedSha": "a156a44e814dce2f6cfe4ae7e7563d1de35fa656",
+        "retrievedAt": "2026-11-17T18:01:25.241Z",
+        "language": "en+jp",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "epiphaneia",
+      "name": "Epiphaneia",
+      "nameJa": "エピファネイア",
+      "variantCount": 1,
+      "variants": [
+        {
+          "cardId": "114101",
+          "title": null,
+          "titleJa": "Fate's Chosen Star",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "G",
+            "mile": "E",
+            "medium": "A",
+            "long": "A",
+            "escape": "D",
+            "lead": "A",
+            "between": "B",
+            "chase": "G"
+          }
+        }
+      ],
+      "surfaceAptitudes": {
+        "Turf": "A",
+        "Dirt": "G"
+      },
+      "servers": {
+        "jp": true,
+        "global": false
+      },
+      "releaseDateJp": "2026-08-24",
+      "releaseDateGlobal": null,
+      "uniqueSkill": "Shine! Burst! Supernova!",
+      "imagen": null,
+      "_meta": {
+        "sourceId": "umamusumedb",
+        "file": "characters.json",
+        "url": "https://raw.githubusercontent.com/shiyuzi-ship-it/umamusumedb/a156a44e814dce2f6cfe4ae7e7563d1de35fa656/public/data/characters.json",
+        "pinnedSha": "a156a44e814dce2f6cfe4ae7e7563d1de35fa656",
+        "retrievedAt": "2026-11-17T18:01:25.241Z",
+        "language": "en+jp",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "espoir-city",
+      "name": "Espoir City",
+      "nameJa": "エスポワールシチー",
+      "variantCount": 1,
+      "variants": [
+        {
+          "cardId": "108101",
+          "title": null,
+          "titleJa": "Red Devil Gear",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "E",
+            "dirt": "A",
+            "sprint": "A",
+            "mile": "A",
+            "medium": "B",
+            "long": "G",
+            "escape": "A",
+            "lead": "A",
+            "between": "F",
+            "chase": "G"
+          }
+        }
+      ],
+      "surfaceAptitudes": {
+        "Turf": "E",
+        "Dirt": "A"
+      },
+      "servers": {
+        "jp": true,
+        "global": false
+      },
+      "releaseDateJp": "2025-09-09",
+      "releaseDateGlobal": null,
+      "uniqueSkill": "Punkish Bite",
+      "imagen": null,
+      "_meta": {
+        "sourceId": "umamusumedb",
+        "file": "characters.json",
+        "url": "https://raw.githubusercontent.com/shiyuzi-ship-it/umamusumedb/a156a44e814dce2f6cfe4ae7e7563d1de35fa656/public/data/characters.json",
+        "pinnedSha": "a156a44e814dce2f6cfe4ae7e7563d1de35fa656",
+        "retrievedAt": "2026-11-17T18:01:25.241Z",
+        "language": "en+jp",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "fenomeno",
+      "name": "Fenomeno",
+      "nameJa": "フェノーメノ",
+      "variantCount": 2,
+      "variants": [
+        {
+          "cardId": "112701",
+          "title": null,
+          "titleJa": "義心の黒焔",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "G",
+            "mile": "G",
+            "medium": "A",
+            "long": "A",
+            "escape": "C",
+            "lead": "A",
+            "between": "E",
+            "chase": "G"
+          }
+        },
+        {
+          "cardId": "112702",
+          "title": null,
+          "titleJa": "剛毅なる紫焔",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "G",
+            "mile": "G",
+            "medium": "A",
+            "long": "A",
+            "escape": "C",
+            "lead": "A",
+            "between": "E",
+            "chase": "G"
+          }
+        }
+      ],
+      "surfaceAptitudes": {
+        "Turf": "A",
+        "Dirt": "G"
+      },
+      "servers": {
+        "jp": true,
+        "global": false
+      },
+      "releaseDateJp": "2025-04-21",
+      "releaseDateGlobal": null,
+      "uniqueSkill": "Target Acquired! Serving Justice!",
+      "imagen": null,
+      "_meta": {
+        "sourceId": "umamusumedb",
+        "file": "characters.json",
+        "url": "https://raw.githubusercontent.com/shiyuzi-ship-it/umamusumedb/a156a44e814dce2f6cfe4ae7e7563d1de35fa656/public/data/characters.json",
+        "pinnedSha": "a156a44e814dce2f6cfe4ae7e7563d1de35fa656",
+        "retrievedAt": "2026-11-17T18:01:25.241Z",
+        "language": "en+jp",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "furioso",
+      "name": "Furioso",
+      "nameJa": "フリオーソ",
+      "variantCount": 1,
+      "variants": [
+        {
+          "cardId": "107901",
+          "title": null,
+          "titleJa": "衣錦還郷の瑞星",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "G",
+            "dirt": "A",
+            "sprint": "F",
+            "mile": "A",
+            "medium": "A",
+            "long": "F",
+            "escape": "A",
+            "lead": "A",
+            "between": "E",
+            "chase": "G"
+          }
+        }
+      ],
+      "surfaceAptitudes": {
+        "Turf": "G",
+        "Dirt": "A"
+      },
+      "servers": {
+        "jp": true,
+        "global": false
+      },
+      "releaseDateJp": "2025-01-20",
+      "releaseDateGlobal": null,
+      "uniqueSkill": "Funabashi Above All!",
+      "imagen": null,
+      "_meta": {
+        "sourceId": "umamusumedb",
+        "file": "characters.json",
+        "url": "https://raw.githubusercontent.com/shiyuzi-ship-it/umamusumedb/a156a44e814dce2f6cfe4ae7e7563d1de35fa656/public/data/characters.json",
+        "pinnedSha": "a156a44e814dce2f6cfe4ae7e7563d1de35fa656",
+        "retrievedAt": "2026-11-17T18:01:25.241Z",
+        "language": "en+jp",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "fusaichi-pandora",
+      "name": "Fusaichi Pandora",
+      "nameJa": "フサイチパンドラ",
+      "variantCount": 2,
+      "variants": [
+        {
+          "cardId": "111301",
+          "title": null,
+          "titleJa": "Assorted Cuteness♡",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "E",
+            "sprint": "G",
+            "mile": "B",
+            "medium": "A",
+            "long": "G",
+            "escape": "C",
+            "lead": "A",
+            "between": "B",
+            "chase": "F"
+          }
+        },
+        {
+          "cardId": "111302",
+          "title": null,
+          "titleJa": "Snatchin' Hearts ♡",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "E",
+            "sprint": "G",
+            "mile": "B",
+            "medium": "A",
+            "long": "G",
+            "escape": "C",
+            "lead": "A",
+            "between": "B",
+            "chase": "F"
+          }
+        }
+      ],
+      "surfaceAptitudes": {
+        "Turf": "A",
+        "Dirt": "E"
+      },
+      "servers": {
+        "jp": true,
+        "global": false
+      },
+      "releaseDateJp": "2025-07-22",
+      "releaseDateGlobal": null,
+      "uniqueSkill": "Hop Step Gotcha ♡",
+      "imagen": null,
+      "_meta": {
+        "sourceId": "umamusumedb",
+        "file": "characters.json",
+        "url": "https://raw.githubusercontent.com/shiyuzi-ship-it/umamusumedb/a156a44e814dce2f6cfe4ae7e7563d1de35fa656/public/data/characters.json",
+        "pinnedSha": "a156a44e814dce2f6cfe4ae7e7563d1de35fa656",
+        "retrievedAt": "2026-11-17T18:01:25.241Z",
+        "language": "en+jp",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "gentildonna",
+      "name": "Gentildonna",
+      "nameJa": "ジェンティルドンナ",
+      "variantCount": 2,
+      "variants": [
+        {
+          "cardId": "111601",
+          "title": null,
+          "titleJa": "Regina dei fiori",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "G",
+            "mile": "A",
+            "medium": "A",
+            "long": "A",
+            "escape": "E",
+            "lead": "A",
+            "between": "A",
+            "chase": "D"
+          }
+        },
+        {
+          "cardId": "111602",
+          "title": null,
+          "titleJa": "La dama perfetta",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "G",
+            "mile": "A",
+            "medium": "A",
+            "long": "A",
+            "escape": "E",
+            "lead": "A",
+            "between": "A",
+            "chase": "D"
+          }
+        }
+      ],
+      "surfaceAptitudes": {
+        "Turf": "A",
+        "Dirt": "G"
+      },
+      "servers": {
+        "jp": true,
+        "global": false
+      },
+      "releaseDateJp": "2024-08-24",
+      "releaseDateGlobal": null,
+      "uniqueSkill": "Rose Conquest",
+      "imagen": null,
+      "_meta": {
+        "sourceId": "umamusumedb",
+        "file": "characters.json",
+        "url": "https://raw.githubusercontent.com/shiyuzi-ship-it/umamusumedb/a156a44e814dce2f6cfe4ae7e7563d1de35fa656/public/data/characters.json",
+        "pinnedSha": "a156a44e814dce2f6cfe4ae7e7563d1de35fa656",
+        "retrievedAt": "2026-11-17T18:01:25.241Z",
+        "language": "en+jp",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "gran-alegria",
+      "name": "Gran Alegria",
+      "nameJa": "グランアレグリア",
+      "variantCount": 1,
+      "variants": [
+        {
+          "cardId": "113101",
+          "title": null,
+          "titleJa": "すまいる・まい・うぇい！",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "A",
+            "mile": "A",
+            "medium": "C",
+            "long": "G",
+            "escape": "F",
+            "lead": "A",
+            "between": "A",
+            "chase": "B"
+          }
+        }
+      ],
+      "surfaceAptitudes": {
+        "Turf": "A",
+        "Dirt": "G"
+      },
+      "servers": {
+        "jp": true,
+        "global": false
+      },
+      "releaseDateJp": "2025-03-11",
+      "releaseDateGlobal": null,
+      "uniqueSkill": "¡Qué alegría!",
+      "imagen": null,
+      "_meta": {
+        "sourceId": "umamusumedb",
+        "file": "characters.json",
+        "url": "https://raw.githubusercontent.com/shiyuzi-ship-it/umamusumedb/a156a44e814dce2f6cfe4ae7e7563d1de35fa656/public/data/characters.json",
+        "pinnedSha": "a156a44e814dce2f6cfe4ae7e7563d1de35fa656",
+        "retrievedAt": "2026-11-17T18:01:25.241Z",
+        "language": "en+jp",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "hishi-miracle",
+      "name": "Hishi Miracle",
+      "nameJa": "ヒシミラクル",
+      "variantCount": 2,
+      "variants": [
+        {
+          "cardId": "110601",
+          "title": "Miracle Maker",
+          "titleJa": "みらくるめーくあっぷ！",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "G",
+            "mile": "G",
+            "medium": "A",
+            "long": "A",
+            "escape": "G",
+            "lead": "C",
+            "between": "A",
+            "chase": "B"
+          }
+        },
+        {
+          "cardId": "110602",
+          "title": null,
+          "titleJa": "ハッピー・リトル・ノーツ",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "G",
+            "mile": "G",
+            "medium": "A",
+            "long": "A",
+            "escape": "G",
+            "lead": "C",
+            "between": "A",
+            "chase": "B"
+          }
+        }
+      ],
+      "surfaceAptitudes": {
+        "Turf": "A",
+        "Dirt": "G"
+      },
+      "servers": {
+        "jp": true,
+        "global": false
+      },
+      "releaseDateJp": "2023-05-10",
+      "releaseDateGlobal": null,
+      "uniqueSkill": "Bang! Miracle Shot ☆",
+      "imagen": null,
+      "_meta": {
+        "sourceId": "umamusumedb",
+        "file": "characters.json",
+        "url": "https://raw.githubusercontent.com/shiyuzi-ship-it/umamusumedb/a156a44e814dce2f6cfe4ae7e7563d1de35fa656/public/data/characters.json",
+        "pinnedSha": "a156a44e814dce2f6cfe4ae7e7563d1de35fa656",
+        "retrievedAt": "2026-11-17T18:01:25.241Z",
+        "language": "en+jp",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "ikuno-dictus",
+      "name": "Ikuno Dictus",
+      "nameJa": "イクノディクタス",
+      "variantCount": 2,
+      "variants": [
+        {
+          "cardId": "106301",
+          "title": null,
+          "titleJa": "Mantle of Steel",
+          "rarity": 2,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "D",
+            "mile": "A",
+            "medium": "A",
+            "long": "D",
+            "escape": "D",
+            "lead": "A",
+            "between": "A",
+            "chase": "D"
+          }
+        },
+        {
+          "cardId": "106302",
+          "title": null,
+          "titleJa": "逍遥、整然たる路を",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "D",
+            "mile": "A",
+            "medium": "A",
+            "long": "D",
+            "escape": "D",
+            "lead": "A",
+            "between": "A",
+            "chase": "D"
+          }
+        }
+      ],
+      "surfaceAptitudes": {
+        "Turf": "A",
+        "Dirt": "G"
+      },
+      "servers": {
+        "jp": true,
+        "global": false
+      },
+      "releaseDateJp": "2024-02-24",
+      "releaseDateGlobal": null,
+      "uniqueSkill": "Strike and Strengthen",
+      "imagen": null,
+      "_meta": {
+        "sourceId": "umamusumedb",
+        "file": "characters.json",
+        "url": "https://raw.githubusercontent.com/shiyuzi-ship-it/umamusumedb/a156a44e814dce2f6cfe4ae7e7563d1de35fa656/public/data/characters.json",
+        "pinnedSha": "a156a44e814dce2f6cfe4ae7e7563d1de35fa656",
+        "retrievedAt": "2026-11-17T18:01:25.241Z",
+        "language": "en+jp",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "jungle-pocket",
+      "name": "Jungle Pocket",
+      "nameJa": "ジャングルポケット",
+      "variantCount": 2,
+      "variants": [
+        {
+          "cardId": "109401",
+          "title": null,
+          "titleJa": "王者の喊声",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "G",
+            "mile": "C",
+            "medium": "A",
+            "long": "B",
+            "escape": "G",
+            "lead": "D",
+            "between": "A",
+            "chase": "B"
+          }
+        },
+        {
+          "cardId": "109402",
+          "title": null,
+          "titleJa": "ヴァーミリオン・ヘッド",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "G",
+            "mile": "C",
+            "medium": "A",
+            "long": "B",
+            "escape": "G",
+            "lead": "D",
+            "between": "A",
+            "chase": "B"
+          }
+        }
+      ],
+      "surfaceAptitudes": {
+        "Turf": "A",
+        "Dirt": "G"
+      },
+      "servers": {
+        "jp": true,
+        "global": false
+      },
+      "releaseDateJp": "2024-06-13",
+      "releaseDateGlobal": null,
+      "uniqueSkill": "Faith in the Feral",
+      "imagen": null,
+      "_meta": {
+        "sourceId": "umamusumedb",
+        "file": "characters.json",
+        "url": "https://raw.githubusercontent.com/shiyuzi-ship-it/umamusumedb/a156a44e814dce2f6cfe4ae7e7563d1de35fa656/public/data/characters.json",
+        "pinnedSha": "a156a44e814dce2f6cfe4ae7e7563d1de35fa656",
+        "retrievedAt": "2026-11-17T18:01:25.241Z",
+        "language": "en+jp",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "k-s-miracle",
+      "name": "K.S.Miracle",
+      "nameJa": "ケイエスミラクル",
+      "variantCount": 2,
+      "variants": [
+        {
+          "cardId": "109301",
+          "title": null,
+          "titleJa": "Prism",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "A",
+            "mile": "B",
+            "medium": "G",
+            "long": "G",
+            "escape": "E",
+            "lead": "A",
+            "between": "B",
+            "chase": "C"
+          }
+        },
+        {
+          "cardId": "109302",
+          "title": null,
+          "titleJa": "秋日色アンダンテ",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "A",
+            "mile": "B",
+            "medium": "G",
+            "long": "G",
+            "escape": "E",
+            "lead": "A",
+            "between": "B",
+            "chase": "C"
+          }
+        }
+      ],
+      "surfaceAptitudes": {
+        "Turf": "A",
+        "Dirt": "G"
+      },
+      "servers": {
+        "jp": true,
+        "global": false
+      },
+      "releaseDateJp": "2023-09-20",
+      "releaseDateGlobal": null,
+      "uniqueSkill": "Blue Ray of Happiness",
+      "imagen": null,
+      "_meta": {
+        "sourceId": "umamusumedb",
+        "file": "characters.json",
+        "url": "https://raw.githubusercontent.com/shiyuzi-ship-it/umamusumedb/a156a44e814dce2f6cfe4ae7e7563d1de35fa656/public/data/characters.json",
+        "pinnedSha": "a156a44e814dce2f6cfe4ae7e7563d1de35fa656",
+        "retrievedAt": "2026-11-17T18:01:25.241Z",
+        "language": "en+jp",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "katsuragi-ace",
+      "name": "Katsuragi Ace",
+      "nameJa": "カツラギエース",
+      "variantCount": 2,
+      "variants": [
+        {
+          "cardId": "110401",
+          "title": "Dragon Rising",
+          "titleJa": "登竜之頂",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "E",
+            "mile": "B",
+            "medium": "A",
+            "long": "B",
+            "escape": "A",
+            "lead": "A",
+            "between": "E",
+            "chase": "G"
+          }
+        },
+        {
+          "cardId": "110402",
+          "title": null,
+          "titleJa": "雅号・墨龍",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "E",
+            "mile": "B",
+            "medium": "A",
+            "long": "B",
+            "escape": "A",
+            "lead": "A",
+            "between": "E",
+            "chase": "G"
+          }
+        }
+      ],
+      "surfaceAptitudes": {
+        "Turf": "A",
+        "Dirt": "G"
+      },
+      "servers": {
+        "jp": true,
+        "global": false
+      },
+      "releaseDateJp": "2023-07-10",
+      "releaseDateGlobal": null,
+      "uniqueSkill": "Sunrise Banner—Katsuragi Ace!",
+      "imagen": null,
+      "_meta": {
+        "sourceId": "umamusumedb",
+        "file": "characters.json",
+        "url": "https://raw.githubusercontent.com/shiyuzi-ship-it/umamusumedb/a156a44e814dce2f6cfe4ae7e7563d1de35fa656/public/data/characters.json",
+        "pinnedSha": "a156a44e814dce2f6cfe4ae7e7563d1de35fa656",
+        "retrievedAt": "2026-11-17T18:01:25.241Z",
+        "language": "en+jp",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "kiseki",
+      "name": "Kiseki",
+      "nameJa": "キセキ",
+      "variantCount": 1,
+      "variants": [
+        {
+          "cardId": "113701",
+          "title": null,
+          "titleJa": "Miracle Author",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "G",
+            "mile": "C",
+            "medium": "A",
+            "long": "A",
+            "escape": "A",
+            "lead": "B",
+            "between": "A",
+            "chase": "E"
+          }
+        }
+      ],
+      "surfaceAptitudes": {
+        "Turf": "A",
+        "Dirt": "G"
+      },
+      "servers": {
+        "jp": true,
+        "global": false
+      },
+      "releaseDateJp": "2026-01-19",
+      "releaseDateGlobal": null,
+      "uniqueSkill": "Imagination × Creation = ∞",
+      "imagen": null,
+      "_meta": {
+        "sourceId": "umamusumedb",
+        "file": "characters.json",
+        "url": "https://raw.githubusercontent.com/shiyuzi-ship-it/umamusumedb/a156a44e814dce2f6cfe4ae7e7563d1de35fa656/public/data/characters.json",
+        "pinnedSha": "a156a44e814dce2f6cfe4ae7e7563d1de35fa656",
+        "retrievedAt": "2026-11-17T18:01:25.241Z",
+        "language": "en+jp",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "loves-only-you",
+      "name": "Loves Only You",
+      "nameJa": "ラヴズオンリーユー",
+      "variantCount": 2,
+      "variants": [
+        {
+          "cardId": "113201",
+          "title": null,
+          "titleJa": "9927 Wishes",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "G",
+            "mile": "C",
+            "medium": "A",
+            "long": "F",
+            "escape": "G",
+            "lead": "A",
+            "between": "A",
+            "chase": "G"
+          }
+        },
+        {
+          "cardId": "113202",
+          "title": null,
+          "titleJa": "Love-Linked Aster",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "G",
+            "mile": "C",
+            "medium": "A",
+            "long": "F",
+            "escape": "G",
+            "lead": "A",
+            "between": "A",
+            "chase": "G"
+          }
+        }
+      ],
+      "surfaceAptitudes": {
+        "Turf": "A",
+        "Dirt": "G"
+      },
+      "servers": {
+        "jp": true,
+        "global": false
+      },
+      "releaseDateJp": "2025-05-21",
+      "releaseDateGlobal": null,
+      "uniqueSkill": "Circulating Love♡",
+      "imagen": null,
+      "_meta": {
+        "sourceId": "umamusumedb",
+        "file": "characters.json",
+        "url": "https://raw.githubusercontent.com/shiyuzi-ship-it/umamusumedb/a156a44e814dce2f6cfe4ae7e7563d1de35fa656/public/data/characters.json",
+        "pinnedSha": "a156a44e814dce2f6cfe4ae7e7563d1de35fa656",
+        "retrievedAt": "2026-11-17T18:01:25.241Z",
+        "language": "en+jp",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "lucky-lilac",
+      "name": "Lucky Lilac",
+      "nameJa": "ラッキーライラック",
+      "variantCount": 1,
+      "variants": [
+        {
+          "cardId": "113001",
+          "title": null,
+          "titleJa": "万折不撓の纏",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "G",
+            "mile": "A",
+            "medium": "A",
+            "long": "C",
+            "escape": "F",
+            "lead": "A",
+            "between": "A",
+            "chase": "G"
+          }
+        }
+      ],
+      "surfaceAptitudes": {
+        "Turf": "A",
+        "Dirt": "G"
+      },
+      "servers": {
+        "jp": true,
+        "global": false
+      },
+      "releaseDateJp": "2026-04-10",
+      "releaseDateGlobal": null,
+      "uniqueSkill": "Blooming Star",
+      "imagen": null,
+      "_meta": {
+        "sourceId": "umamusumedb",
+        "file": "characters.json",
+        "url": "https://raw.githubusercontent.com/shiyuzi-ship-it/umamusumedb/a156a44e814dce2f6cfe4ae7e7563d1de35fa656/public/data/characters.json",
+        "pinnedSha": "a156a44e814dce2f6cfe4ae7e7563d1de35fa656",
+        "retrievedAt": "2026-11-17T18:01:25.241Z",
+        "language": "en+jp",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "marvelous-sunday",
+      "name": "Marvelous Sunday",
+      "nameJa": "マーベラスサンデー",
+      "variantCount": 2,
+      "variants": [
+        {
+          "cardId": "105501",
+          "title": "★Super∞Marvel∞Tastic☆",
+          "titleJa": "☆キラ★ドキ☆ワク∞マベ∞",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "F",
+            "sprint": "G",
+            "mile": "C",
+            "medium": "A",
+            "long": "B",
+            "escape": "G",
+            "lead": "A",
+            "between": "A",
+            "chase": "C"
+          }
+        },
+        {
+          "cardId": "105502",
+          "title": null,
+          "titleJa": "トリック☆リボネッタ",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "F",
+            "sprint": "G",
+            "mile": "C",
+            "medium": "A",
+            "long": "B",
+            "escape": "G",
+            "lead": "A",
+            "between": "A",
+            "chase": "C"
+          }
+        }
+      ],
+      "surfaceAptitudes": {
+        "Turf": "A",
+        "Dirt": "F"
+      },
+      "servers": {
+        "jp": true,
+        "global": false
+      },
+      "releaseDateJp": "2023-06-19",
+      "releaseDateGlobal": null,
+      "uniqueSkill": "Magical☆Marvelous★World",
+      "imagen": null,
+      "_meta": {
+        "sourceId": "umamusumedb",
+        "file": "characters.json",
+        "url": "https://raw.githubusercontent.com/shiyuzi-ship-it/umamusumedb/a156a44e814dce2f6cfe4ae7e7563d1de35fa656/public/data/characters.json",
+        "pinnedSha": "a156a44e814dce2f6cfe4ae7e7563d1de35fa656",
+        "retrievedAt": "2026-11-17T18:01:25.241Z",
+        "language": "en+jp",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "mejiro-ramonu",
+      "name": "Mejiro Ramonu",
+      "nameJa": "メジロラモーヌ",
+      "variantCount": 2,
+      "variants": [
+        {
+          "cardId": "108601",
+          "title": null,
+          "titleJa": "オニキス・ライン",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "F",
+            "sprint": "B",
+            "mile": "A",
+            "medium": "A",
+            "long": "E",
+            "escape": "G",
+            "lead": "A",
+            "between": "A",
+            "chase": "F"
+          }
+        },
+        {
+          "cardId": "108602",
+          "title": null,
+          "titleJa": "Untouchable Eden",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "F",
+            "sprint": "B",
+            "mile": "A",
+            "medium": "A",
+            "long": "E",
+            "escape": "G",
+            "lead": "A",
+            "between": "A",
+            "chase": "F"
+          }
+        }
+      ],
+      "surfaceAptitudes": {
+        "Turf": "A",
+        "Dirt": "F"
+      },
+      "servers": {
+        "jp": true,
+        "global": false
+      },
+      "releaseDateJp": "2023-10-19",
+      "releaseDateGlobal": null,
+      "uniqueSkill": "Melt in Love's Embrace",
+      "imagen": null,
+      "_meta": {
+        "sourceId": "umamusumedb",
+        "file": "characters.json",
+        "url": "https://raw.githubusercontent.com/shiyuzi-ship-it/umamusumedb/a156a44e814dce2f6cfe4ae7e7563d1de35fa656/public/data/characters.json",
+        "pinnedSha": "a156a44e814dce2f6cfe4ae7e7563d1de35fa656",
+        "retrievedAt": "2026-11-17T18:01:25.241Z",
+        "language": "en+jp",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "mr-c-b",
+      "name": "Mr. C.B.",
+      "nameJa": "ミスターシービー",
+      "variantCount": 2,
+      "variants": [
+        {
+          "cardId": "105701",
+          "title": "Clear Bliss",
+          "titleJa": "Clear Bliss",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "G",
+            "mile": "B",
+            "medium": "A",
+            "long": "A",
+            "escape": "G",
+            "lead": "E",
+            "between": "A",
+            "chase": "A"
+          }
+        },
+        {
+          "cardId": "105702",
+          "title": null,
+          "titleJa": "絢爛花道歌舞く君",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "G",
+            "mile": "B",
+            "medium": "A",
+            "long": "A",
+            "escape": "G",
+            "lead": "E",
+            "between": "A",
+            "chase": "A"
+          }
+        }
+      ],
+      "surfaceAptitudes": {
+        "Turf": "A",
+        "Dirt": "G"
+      },
+      "servers": {
+        "jp": true,
+        "global": false
+      },
+      "releaseDateJp": "2023-02-24",
+      "releaseDateGlobal": null,
+      "uniqueSkill": "Lyrical Journey",
+      "imagen": null,
+      "_meta": {
+        "sourceId": "umamusumedb",
+        "file": "characters.json",
+        "url": "https://raw.githubusercontent.com/shiyuzi-ship-it/umamusumedb/a156a44e814dce2f6cfe4ae7e7563d1de35fa656/public/data/characters.json",
+        "pinnedSha": "a156a44e814dce2f6cfe4ae7e7563d1de35fa656",
+        "retrievedAt": "2026-11-17T18:01:25.241Z",
+        "language": "en+jp",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "narita-top-road",
+      "name": "Narita Top Road",
+      "nameJa": "ナリタトップロード",
+      "variantCount": 3,
+      "variants": [
+        {
+          "cardId": "107701",
+          "title": null,
+          "titleJa": "The Proud Road",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "G",
+            "mile": "C",
+            "medium": "A",
+            "long": "A",
+            "escape": "F",
+            "lead": "A",
+            "between": "B",
+            "chase": "D"
+          }
+        },
+        {
+          "cardId": "107702",
+          "title": null,
+          "titleJa": "Celestial Road",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "G",
+            "mile": "C",
+            "medium": "A",
+            "long": "A",
+            "escape": "F",
+            "lead": "A",
+            "between": "B",
+            "chase": "D"
+          }
+        },
+        {
+          "cardId": "107703",
+          "title": null,
+          "titleJa": "万福龍湯伝・頂",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "G",
+            "mile": "C",
+            "medium": "A",
+            "long": "A",
+            "escape": "F",
+            "lead": "A",
+            "between": "B",
+            "chase": "D"
+          }
+        }
+      ],
+      "surfaceAptitudes": {
+        "Turf": "A",
+        "Dirt": "G"
+      },
+      "servers": {
+        "jp": true,
+        "global": false
+      },
+      "releaseDateJp": "2023-08-24",
+      "releaseDateGlobal": null,
+      "uniqueSkill": "Road to Glory",
+      "imagen": null,
+      "_meta": {
+        "sourceId": "umamusumedb",
+        "file": "characters.json",
+        "url": "https://raw.githubusercontent.com/shiyuzi-ship-it/umamusumedb/a156a44e814dce2f6cfe4ae7e7563d1de35fa656/public/data/characters.json",
+        "pinnedSha": "a156a44e814dce2f6cfe4ae7e7563d1de35fa656",
+        "retrievedAt": "2026-11-17T18:01:25.241Z",
+        "language": "en+jp",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "neo-universe",
+      "name": "Neo Universe",
+      "nameJa": "ネオユニヴァース",
+      "variantCount": 2,
+      "variants": [
+        {
+          "cardId": "110501",
+          "title": "Universe-Naut",
+          "titleJa": "Universe-Naut",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "F",
+            "mile": "B",
+            "medium": "A",
+            "long": "B",
+            "escape": "F",
+            "lead": "A",
+            "between": "A",
+            "chase": "C"
+          }
+        },
+        {
+          "cardId": "110502",
+          "title": null,
+          "titleJa": "Like “ZEER”",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "F",
+            "mile": "B",
+            "medium": "A",
+            "long": "B",
+            "escape": "F",
+            "lead": "A",
+            "between": "A",
+            "chase": "C"
+          }
+        }
+      ],
+      "surfaceAptitudes": {
+        "Turf": "A",
+        "Dirt": "G"
+      },
+      "servers": {
+        "jp": true,
+        "global": false
+      },
+      "releaseDateJp": "2023-04-19",
+      "releaseDateGlobal": null,
+      "uniqueSkill": "Ad Astra",
+      "imagen": null,
+      "_meta": {
+        "sourceId": "umamusumedb",
+        "file": "characters.json",
+        "url": "https://raw.githubusercontent.com/shiyuzi-ship-it/umamusumedb/a156a44e814dce2f6cfe4ae7e7563d1de35fa656/public/data/characters.json",
+        "pinnedSha": "a156a44e814dce2f6cfe4ae7e7563d1de35fa656",
+        "retrievedAt": "2026-11-17T18:01:25.241Z",
+        "language": "en+jp",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "no-reason",
+      "name": "No Reason",
+      "nameJa": "ノーリーズン",
+      "variantCount": 1,
+      "variants": [
+        {
+          "cardId": "109601",
+          "title": null,
+          "titleJa": "紅色塗早駆具足",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "G",
+            "mile": "B",
+            "medium": "A",
+            "long": "C",
+            "escape": "G",
+            "lead": "D",
+            "between": "A",
+            "chase": "F"
+          }
+        }
+      ],
+      "surfaceAptitudes": {
+        "Turf": "A",
+        "Dirt": "G"
+      },
+      "servers": {
+        "jp": true,
+        "global": false
+      },
+      "releaseDateJp": "2025-03-21",
+      "releaseDateGlobal": null,
+      "uniqueSkill": "Deceive Thy Foe and Be Certain of Victory",
+      "imagen": null,
+      "_meta": {
+        "sourceId": "umamusumedb",
+        "file": "characters.json",
+        "url": "https://raw.githubusercontent.com/shiyuzi-ship-it/umamusumedb/a156a44e814dce2f6cfe4ae7e7563d1de35fa656/public/data/characters.json",
+        "pinnedSha": "a156a44e814dce2f6cfe4ae7e7563d1de35fa656",
+        "retrievedAt": "2026-11-17T18:01:25.241Z",
+        "language": "en+jp",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "north-flight",
+      "name": "North Flight",
+      "nameJa": "ノースフライト",
+      "variantCount": 2,
+      "variants": [
+        {
+          "cardId": "108201",
+          "title": null,
+          "titleJa": "Looking Fly!",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "C",
+            "mile": "A",
+            "medium": "B",
+            "long": "G",
+            "escape": "D",
+            "lead": "A",
+            "between": "D",
+            "chase": "C"
+          }
+        },
+        {
+          "cardId": "108202",
+          "title": null,
+          "titleJa": "水縹の一閃",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "C",
+            "mile": "A",
+            "medium": "B",
+            "long": "G",
+            "escape": "D",
+            "lead": "A",
+            "between": "D",
+            "chase": "A"
+          }
+        }
+      ],
+      "surfaceAptitudes": {
+        "Turf": "A",
+        "Dirt": "G"
+      },
+      "servers": {
+        "jp": true,
+        "global": false
+      },
+      "releaseDateJp": "2024-05-20",
+      "releaseDateGlobal": null,
+      "uniqueSkill": "Shining Runway",
+      "imagen": null,
+      "_meta": {
+        "sourceId": "umamusumedb",
+        "file": "characters.json",
+        "url": "https://raw.githubusercontent.com/shiyuzi-ship-it/umamusumedb/a156a44e814dce2f6cfe4ae7e7563d1de35fa656/public/data/characters.json",
+        "pinnedSha": "a156a44e814dce2f6cfe4ae7e7563d1de35fa656",
+        "retrievedAt": "2026-11-17T18:01:25.241Z",
+        "language": "en+jp",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "orfevre",
+      "name": "Orfevre",
+      "nameJa": "オルフェーヴル",
+      "variantCount": 1,
+      "variants": [
+        {
+          "cardId": "111501",
+          "title": null,
+          "titleJa": "総攬",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "D",
+            "sprint": "G",
+            "mile": "C",
+            "medium": "A",
+            "long": "A",
+            "escape": "G",
+            "lead": "F",
+            "between": "A",
+            "chase": "A"
+          }
+        }
+      ],
+      "surfaceAptitudes": {
+        "Turf": "A",
+        "Dirt": "D"
+      },
+      "servers": {
+        "jp": true,
+        "global": false
+      },
+      "releaseDateJp": "2025-02-24",
+      "releaseDateGlobal": null,
+      "uniqueSkill": "None Shall Object My Rule",
+      "imagen": null,
+      "_meta": {
+        "sourceId": "umamusumedb",
+        "file": "characters.json",
+        "url": "https://raw.githubusercontent.com/shiyuzi-ship-it/umamusumedb/a156a44e814dce2f6cfe4ae7e7563d1de35fa656/public/data/characters.json",
+        "pinnedSha": "a156a44e814dce2f6cfe4ae7e7563d1de35fa656",
+        "retrievedAt": "2026-11-17T18:01:25.241Z",
+        "language": "en+jp",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "phalaenopsis",
+      "name": "Phalaenopsis",
+      "nameJa": "ファレノプシス",
+      "variantCount": 1,
+      "variants": [
+        {
+          "cardId": "114901",
+          "title": null,
+          "titleJa": "絶佳の暁闇",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "F",
+            "sprint": "D",
+            "mile": "A",
+            "medium": "A",
+            "long": "F",
+            "escape": "G",
+            "lead": "A",
+            "between": "A",
+            "chase": "C"
+          }
+        }
+      ],
+      "surfaceAptitudes": {
+        "Turf": "A",
+        "Dirt": "F"
+      },
+      "servers": {
+        "jp": true,
+        "global": false
+      },
+      "releaseDateJp": "2026-09-11",
+      "releaseDateGlobal": null,
+      "uniqueSkill": "Bloom Fiercely",
+      "imagen": null,
+      "_meta": {
+        "sourceId": "umamusumedb",
+        "file": "characters.json",
+        "url": "https://raw.githubusercontent.com/shiyuzi-ship-it/umamusumedb/a156a44e814dce2f6cfe4ae7e7563d1de35fa656/public/data/characters.json",
+        "pinnedSha": "a156a44e814dce2f6cfe4ae7e7563d1de35fa656",
+        "retrievedAt": "2026-11-17T18:01:25.241Z",
+        "language": "en+jp",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "red-desire",
+      "name": "Red Desire",
+      "nameJa": "レッドディザイア",
+      "variantCount": 1,
+      "variants": [
+        {
+          "cardId": "113601",
+          "title": null,
+          "titleJa": "Divine Raiment",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "B",
+            "sprint": "G",
+            "mile": "A",
+            "medium": "A",
+            "long": "F",
+            "escape": "G",
+            "lead": "B",
+            "between": "A",
+            "chase": "F"
+          }
+        }
+      ],
+      "surfaceAptitudes": {
+        "Turf": "A",
+        "Dirt": "B"
+      },
+      "servers": {
+        "jp": true,
+        "global": false
+      },
+      "releaseDateJp": "2026-05-20",
+      "releaseDateGlobal": null,
+      "uniqueSkill": "Innocent Prayer: Holy Light",
+      "imagen": null,
+      "_meta": {
+        "sourceId": "umamusumedb",
+        "file": "characters.json",
+        "url": "https://raw.githubusercontent.com/shiyuzi-ship-it/umamusumedb/a156a44e814dce2f6cfe4ae7e7563d1de35fa656/public/data/characters.json",
+        "pinnedSha": "a156a44e814dce2f6cfe4ae7e7563d1de35fa656",
+        "retrievedAt": "2026-11-17T18:01:25.241Z",
+        "language": "en+jp",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "rhein-kraft",
+      "name": "Rhein Kraft",
+      "nameJa": "ラインクラフト",
+      "variantCount": 2,
+      "variants": [
+        {
+          "cardId": "110901",
+          "title": null,
+          "titleJa": "Dream Successor",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "A",
+            "mile": "A",
+            "medium": "B",
+            "long": "G",
+            "escape": "E",
+            "lead": "A",
+            "between": "C",
+            "chase": "G"
+          }
+        },
+        {
+          "cardId": "110902",
+          "title": null,
+          "titleJa": "Eternal Fairytale",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "B",
+            "mile": "A",
+            "medium": "A",
+            "long": "G",
+            "escape": "E",
+            "lead": "A",
+            "between": "C",
+            "chase": "G"
+          }
+        }
+      ],
+      "surfaceAptitudes": {
+        "Turf": "A",
+        "Dirt": "G"
+      },
+      "servers": {
+        "jp": true,
+        "global": false
+      },
+      "releaseDateJp": "2024-03-21",
+      "releaseDateGlobal": null,
+      "uniqueSkill": "Connecting Dreams With the Future",
+      "imagen": null,
+      "_meta": {
+        "sourceId": "umamusumedb",
+        "file": "characters.json",
+        "url": "https://raw.githubusercontent.com/shiyuzi-ship-it/umamusumedb/a156a44e814dce2f6cfe4ae7e7563d1de35fa656/public/data/characters.json",
+        "pinnedSha": "a156a44e814dce2f6cfe4ae7e7563d1de35fa656",
+        "retrievedAt": "2026-11-17T18:01:25.241Z",
+        "language": "en+jp",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "rose-kingdom",
+      "name": "Rose Kingdom",
+      "nameJa": "ローズキングダム",
+      "variantCount": 1,
+      "variants": [
+        {
+          "cardId": "114401",
+          "title": null,
+          "titleJa": "Éclat de Roseraie",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "G",
+            "mile": "A",
+            "medium": "A",
+            "long": "C",
+            "escape": "G",
+            "lead": "A",
+            "between": "B",
+            "chase": "G"
+          }
+        }
+      ],
+      "surfaceAptitudes": {
+        "Turf": "A",
+        "Dirt": "G"
+      },
+      "servers": {
+        "jp": true,
+        "global": false
+      },
+      "releaseDateJp": "2026-09-18",
+      "releaseDateGlobal": null,
+      "uniqueSkill": "Épanouissement by Royal Decree",
+      "imagen": null,
+      "_meta": {
+        "sourceId": "umamusumedb",
+        "file": "characters.json",
+        "url": "https://raw.githubusercontent.com/shiyuzi-ship-it/umamusumedb/a156a44e814dce2f6cfe4ae7e7563d1de35fa656/public/data/characters.json",
+        "pinnedSha": "a156a44e814dce2f6cfe4ae7e7563d1de35fa656",
+        "retrievedAt": "2026-11-17T18:01:25.241Z",
+        "language": "en+jp",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "royce-and-royce",
+      "name": "Royce and Royce",
+      "nameJa": "ロイスアンドロイス",
+      "variantCount": 1,
+      "variants": [
+        {
+          "cardId": "110301",
+          "title": null,
+          "titleJa": "Inspiring Genius",
+          "rarity": 2,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "G",
+            "mile": "B",
+            "medium": "A",
+            "long": "E",
+            "escape": "E",
+            "lead": "A",
+            "between": "A",
+            "chase": "G"
+          }
+        }
+      ],
+      "surfaceAptitudes": {
+        "Turf": "A",
+        "Dirt": "G"
+      },
+      "servers": {
+        "jp": true,
+        "global": false
+      },
+      "releaseDateJp": "2026-02-14",
+      "releaseDateGlobal": null,
+      "uniqueSkill": "Showcase Time!",
+      "imagen": null,
+      "_meta": {
+        "sourceId": "umamusumedb",
+        "file": "characters.json",
+        "url": "https://raw.githubusercontent.com/shiyuzi-ship-it/umamusumedb/a156a44e814dce2f6cfe4ae7e7563d1de35fa656/public/data/characters.json",
+        "pinnedSha": "a156a44e814dce2f6cfe4ae7e7563d1de35fa656",
+        "retrievedAt": "2026-11-17T18:01:25.241Z",
+        "language": "en+jp",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "rulership",
+      "name": "Rulership",
+      "nameJa": "ルーラーシップ",
+      "variantCount": 1,
+      "variants": [
+        {
+          "cardId": "114501",
+          "title": null,
+          "titleJa": "Monochrome GM",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "G",
+            "mile": "B",
+            "medium": "A",
+            "long": "B",
+            "escape": "G",
+            "lead": "A",
+            "between": "A",
+            "chase": "A"
+          }
+        }
+      ],
+      "surfaceAptitudes": {
+        "Turf": "A",
+        "Dirt": "G"
+      },
+      "servers": {
+        "jp": true,
+        "global": false
+      },
+      "releaseDateJp": "2026-07-21",
+      "releaseDateGlobal": null,
+      "uniqueSkill": "Unmatched Tactics",
+      "imagen": null,
+      "_meta": {
+        "sourceId": "umamusumedb",
+        "file": "characters.json",
+        "url": "https://raw.githubusercontent.com/shiyuzi-ship-it/umamusumedb/a156a44e814dce2f6cfe4ae7e7563d1de35fa656/public/data/characters.json",
+        "pinnedSha": "a156a44e814dce2f6cfe4ae7e7563d1de35fa656",
+        "retrievedAt": "2026-11-17T18:01:25.241Z",
+        "language": "en+jp",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "sakura-laurel",
+      "name": "Sakura Laurel",
+      "nameJa": "サクラローレル",
+      "variantCount": 2,
+      "variants": [
+        {
+          "cardId": "107601",
+          "title": "Saisir le rêve",
+          "titleJa": "Saisir le rêve",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "E",
+            "sprint": "G",
+            "mile": "C",
+            "medium": "A",
+            "long": "A",
+            "escape": "G",
+            "lead": "B",
+            "between": "A",
+            "chase": "B"
+          }
+        },
+        {
+          "cardId": "107602",
+          "title": null,
+          "titleJa": "Nouvelle pousse",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "E",
+            "sprint": "G",
+            "mile": "C",
+            "medium": "A",
+            "long": "A",
+            "escape": "G",
+            "lead": "B",
+            "between": "A",
+            "chase": "B"
+          }
+        }
+      ],
+      "surfaceAptitudes": {
+        "Turf": "A",
+        "Dirt": "E"
+      },
+      "servers": {
+        "jp": true,
+        "global": false
+      },
+      "releaseDateJp": "2023-04-10",
+      "releaseDateGlobal": null,
+      "uniqueSkill": "World in Bloom",
+      "imagen": null,
+      "_meta": {
+        "sourceId": "umamusumedb",
+        "file": "characters.json",
+        "url": "https://raw.githubusercontent.com/shiyuzi-ship-it/umamusumedb/a156a44e814dce2f6cfe4ae7e7563d1de35fa656/public/data/characters.json",
+        "pinnedSha": "a156a44e814dce2f6cfe4ae7e7563d1de35fa656",
+        "retrievedAt": "2026-11-17T18:01:25.241Z",
+        "language": "en+jp",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "satono-crown",
+      "name": "Satono Crown",
+      "nameJa": "サトノクラウン",
+      "variantCount": 2,
+      "variants": [
+        {
+          "cardId": "108801",
+          "title": null,
+          "titleJa": "黒翠千里行",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "G",
+            "mile": "B",
+            "medium": "A",
+            "long": "E",
+            "escape": "G",
+            "lead": "B",
+            "between": "A",
+            "chase": "D"
+          }
+        },
+        {
+          "cardId": "108802",
+          "title": null,
+          "titleJa": "晴島花麗",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "G",
+            "mile": "B",
+            "medium": "A",
+            "long": "E",
+            "escape": "G",
+            "lead": "B",
+            "between": "A",
+            "chase": "D"
+          }
+        }
+      ],
+      "surfaceAptitudes": {
+        "Turf": "A",
+        "Dirt": "G"
+      },
+      "servers": {
+        "jp": true,
+        "global": false
+      },
+      "releaseDateJp": "2023-12-11",
+      "releaseDateGlobal": null,
+      "uniqueSkill": "Reversal Illusion",
+      "imagen": null,
+      "_meta": {
+        "sourceId": "umamusumedb",
+        "file": "characters.json",
+        "url": "https://raw.githubusercontent.com/shiyuzi-ship-it/umamusumedb/a156a44e814dce2f6cfe4ae7e7563d1de35fa656/public/data/characters.json",
+        "pinnedSha": "a156a44e814dce2f6cfe4ae7e7563d1de35fa656",
+        "retrievedAt": "2026-11-17T18:01:25.241Z",
+        "language": "en+jp",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "shinko-windy",
+      "name": "Shinko Windy",
+      "nameJa": "シンコウウインディ",
+      "variantCount": 2,
+      "variants": [
+        {
+          "cardId": "104301",
+          "title": "Wicked Punk",
+          "titleJa": "Wicked Punk",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "F",
+            "dirt": "A",
+            "sprint": "C",
+            "mile": "A",
+            "medium": "B",
+            "long": "G",
+            "escape": "G",
+            "lead": "A",
+            "between": "B",
+            "chase": "F"
+          }
+        },
+        {
+          "cardId": "104302",
+          "title": null,
+          "titleJa": "ガブガブ☆スキャンプ",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "F",
+            "dirt": "A",
+            "sprint": "C",
+            "mile": "A",
+            "medium": "B",
+            "long": "G",
+            "escape": "G",
+            "lead": "A",
+            "between": "B",
+            "chase": "F"
+          }
+        }
+      ],
+      "surfaceAptitudes": {
+        "Turf": "F",
+        "Dirt": "A"
+      },
+      "servers": {
+        "jp": true,
+        "global": false
+      },
+      "releaseDateJp": "2023-02-13",
+      "releaseDateGlobal": null,
+      "uniqueSkill": "Ding Dong, Boo!",
+      "imagen": null,
+      "_meta": {
+        "sourceId": "umamusumedb",
+        "file": "characters.json",
+        "url": "https://raw.githubusercontent.com/shiyuzi-ship-it/umamusumedb/a156a44e814dce2f6cfe4ae7e7563d1de35fa656/public/data/characters.json",
+        "pinnedSha": "a156a44e814dce2f6cfe4ae7e7563d1de35fa656",
+        "retrievedAt": "2026-11-17T18:01:25.241Z",
+        "language": "en+jp",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "sirius-symboli",
+      "name": "Sirius Symboli",
+      "nameJa": "シリウスシンボリ",
+      "variantCount": 2,
+      "variants": [
+        {
+          "cardId": "107001",
+          "title": "Féroce",
+          "titleJa": "Féroce",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "G",
+            "mile": "B",
+            "medium": "A",
+            "long": "C",
+            "escape": "E",
+            "lead": "A",
+            "between": "C",
+            "chase": "E"
+          }
+        },
+        {
+          "cardId": "107002",
+          "title": null,
+          "titleJa": "Louve stellaire",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "G",
+            "mile": "B",
+            "medium": "A",
+            "long": "C",
+            "escape": "E",
+            "lead": "A",
+            "between": "A",
+            "chase": "E"
+          }
+        }
+      ],
+      "surfaceAptitudes": {
+        "Turf": "A",
+        "Dirt": "G"
+      },
+      "servers": {
+        "jp": true,
+        "global": false
+      },
+      "releaseDateJp": "2023-07-21",
+      "releaseDateGlobal": null,
+      "uniqueSkill": "Seirios",
+      "imagen": null,
+      "_meta": {
+        "sourceId": "umamusumedb",
+        "file": "characters.json",
+        "url": "https://raw.githubusercontent.com/shiyuzi-ship-it/umamusumedb/a156a44e814dce2f6cfe4ae7e7563d1de35fa656/public/data/characters.json",
+        "pinnedSha": "a156a44e814dce2f6cfe4ae7e7563d1de35fa656",
+        "retrievedAt": "2026-11-17T18:01:25.241Z",
+        "language": "en+jp",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "sounds-of-earth",
+      "name": "Sounds of Earth",
+      "nameJa": "サウンズオブアース",
+      "variantCount": 2,
+      "variants": [
+        {
+          "cardId": "110201",
+          "title": null,
+          "titleJa": "リトモ・デッラ・テッラ",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "G",
+            "mile": "F",
+            "medium": "A",
+            "long": "A",
+            "escape": "G",
+            "lead": "B",
+            "between": "A",
+            "chase": "E"
+          }
+        },
+        {
+          "cardId": "110202",
+          "title": null,
+          "titleJa": "ソナタ・アッラ・メンタ",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "G",
+            "mile": "F",
+            "medium": "A",
+            "long": "A",
+            "escape": "G",
+            "lead": "A",
+            "between": "A",
+            "chase": "E"
+          }
+        }
+      ],
+      "surfaceAptitudes": {
+        "Turf": "A",
+        "Dirt": "G"
+      },
+      "servers": {
+        "jp": true,
+        "global": false
+      },
+      "releaseDateJp": "2024-04-19",
+      "releaseDateGlobal": null,
+      "uniqueSkill": "Vivace Volare",
+      "imagen": null,
+      "_meta": {
+        "sourceId": "umamusumedb",
+        "file": "characters.json",
+        "url": "https://raw.githubusercontent.com/shiyuzi-ship-it/umamusumedb/a156a44e814dce2f6cfe4ae7e7563d1de35fa656/public/data/characters.json",
+        "pinnedSha": "a156a44e814dce2f6cfe4ae7e7563d1de35fa656",
+        "retrievedAt": "2026-11-17T18:01:25.241Z",
+        "language": "en+jp",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "stay-gold",
+      "name": "Stay Gold",
+      "nameJa": "ステイゴールド",
+      "variantCount": 1,
+      "variants": [
+        {
+          "cardId": "113501",
+          "title": null,
+          "titleJa": "Sunlit Outsider",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "G",
+            "mile": "G",
+            "medium": "A",
+            "long": "A",
+            "escape": "G",
+            "lead": "B",
+            "between": "A",
+            "chase": "C"
+          }
+        }
+      ],
+      "surfaceAptitudes": {
+        "Turf": "A",
+        "Dirt": "G"
+      },
+      "servers": {
+        "jp": true,
+        "global": false
+      },
+      "releaseDateJp": "2025-12-21",
+      "releaseDateGlobal": null,
+      "uniqueSkill": "In Search of Gold",
+      "imagen": null,
+      "_meta": {
+        "sourceId": "umamusumedb",
+        "file": "characters.json",
+        "url": "https://raw.githubusercontent.com/shiyuzi-ship-it/umamusumedb/a156a44e814dce2f6cfe4ae7e7563d1de35fa656/public/data/characters.json",
+        "pinnedSha": "a156a44e814dce2f6cfe4ae7e7563d1de35fa656",
+        "retrievedAt": "2026-11-17T18:01:25.241Z",
+        "language": "en+jp",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "still-in-love",
+      "name": "Still in Love",
+      "nameJa": "スティルインラブ",
+      "variantCount": 1,
+      "variants": [
+        {
+          "cardId": "109701",
+          "title": null,
+          "titleJa": "緋想の誓衣",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "C",
+            "mile": "A",
+            "medium": "A",
+            "long": "G",
+            "escape": "G",
+            "lead": "A",
+            "between": "A",
+            "chase": "F"
+          }
+        }
+      ],
+      "surfaceAptitudes": {
+        "Turf": "A",
+        "Dirt": "G"
+      },
+      "servers": {
+        "jp": true,
+        "global": false
+      },
+      "releaseDateJp": "2025-08-24",
+      "releaseDateGlobal": null,
+      "uniqueSkill": "Scarlet Lily's Elation",
+      "imagen": null,
+      "_meta": {
+        "sourceId": "umamusumedb",
+        "file": "characters.json",
+        "url": "https://raw.githubusercontent.com/shiyuzi-ship-it/umamusumedb/a156a44e814dce2f6cfe4ae7e7563d1de35fa656/public/data/characters.json",
+        "pinnedSha": "a156a44e814dce2f6cfe4ae7e7563d1de35fa656",
+        "retrievedAt": "2026-11-17T18:01:25.241Z",
+        "language": "en+jp",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "symboli-kris-s",
+      "name": "Symboli Kris S",
+      "nameJa": "シンボリクリスエス",
+      "variantCount": 2,
+      "variants": [
+        {
+          "cardId": "108301",
+          "title": "Onyx Soldier",
+          "titleJa": "Onyx Soldier",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "G",
+            "mile": "E",
+            "medium": "A",
+            "long": "A",
+            "escape": "G",
+            "lead": "A",
+            "between": "A",
+            "chase": "D"
+          }
+        },
+        {
+          "cardId": "108302",
+          "title": null,
+          "titleJa": "Jetblack Automaton",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "G",
+            "mile": "E",
+            "medium": "A",
+            "long": "A",
+            "escape": "G",
+            "lead": "A",
+            "between": "A",
+            "chase": "D"
+          }
+        }
+      ],
+      "surfaceAptitudes": {
+        "Turf": "A",
+        "Dirt": "G"
+      },
+      "servers": {
+        "jp": true,
+        "global": false
+      },
+      "releaseDateJp": "2023-03-20",
+      "releaseDateGlobal": null,
+      "uniqueSkill": "Mission: Triumph",
+      "imagen": null,
+      "_meta": {
+        "sourceId": "umamusumedb",
+        "file": "characters.json",
+        "url": "https://raw.githubusercontent.com/shiyuzi-ship-it/umamusumedb/a156a44e814dce2f6cfe4ae7e7563d1de35fa656/public/data/characters.json",
+        "pinnedSha": "a156a44e814dce2f6cfe4ae7e7563d1de35fa656",
+        "retrievedAt": "2026-11-17T18:01:25.241Z",
+        "language": "en+jp",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "tanino-gimlet",
+      "name": "Tanino Gimlet",
+      "nameJa": "タニノギムレット",
+      "variantCount": 2,
+      "variants": [
+        {
+          "cardId": "108401",
+          "title": "Mantle of Keravnos",
+          "titleJa": "身に纏うケラヴノス",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "F",
+            "sprint": "F",
+            "mile": "A",
+            "medium": "A",
+            "long": "F",
+            "escape": "G",
+            "lead": "D",
+            "between": "A",
+            "chase": "A"
+          }
+        },
+        {
+          "cardId": "108402",
+          "title": null,
+          "titleJa": "With a Twist",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "F",
+            "sprint": "F",
+            "mile": "A",
+            "medium": "A",
+            "long": "F",
+            "escape": "G",
+            "lead": "D",
+            "between": "A",
+            "chase": "A"
+          }
+        }
+      ],
+      "surfaceAptitudes": {
+        "Turf": "A",
+        "Dirt": "F"
+      },
+      "servers": {
+        "jp": true,
+        "global": false
+      },
+      "releaseDateJp": "2023-05-19",
+      "releaseDateGlobal": null,
+      "uniqueSkill": "Sublimated Thunder",
+      "imagen": null,
+      "_meta": {
+        "sourceId": "umamusumedb",
+        "file": "characters.json",
+        "url": "https://raw.githubusercontent.com/shiyuzi-ship-it/umamusumedb/a156a44e814dce2f6cfe4ae7e7563d1de35fa656/public/data/characters.json",
+        "pinnedSha": "a156a44e814dce2f6cfe4ae7e7563d1de35fa656",
+        "retrievedAt": "2026-11-17T18:01:25.241Z",
+        "language": "en+jp",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "tap-dance-city",
+      "name": "Tap Dance City",
+      "nameJa": "タップダンスシチー",
+      "variantCount": 2,
+      "variants": [
+        {
+          "cardId": "110701",
+          "title": null,
+          "titleJa": "GLITTER!",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "G",
+            "mile": "E",
+            "medium": "A",
+            "long": "A",
+            "escape": "A",
+            "lead": "B",
+            "between": "F",
+            "chase": "G"
+          }
+        },
+        {
+          "cardId": "110702",
+          "title": null,
+          "titleJa": "Tap! Tap! Tap!",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "G",
+            "mile": "E",
+            "medium": "A",
+            "long": "A",
+            "escape": "A",
+            "lead": "B",
+            "between": "F",
+            "chase": "G"
+          }
+        }
+      ],
+      "surfaceAptitudes": {
+        "Turf": "A",
+        "Dirt": "G"
+      },
+      "servers": {
+        "jp": true,
+        "global": false
+      },
+      "releaseDateJp": "2023-11-20",
+      "releaseDateGlobal": null,
+      "uniqueSkill": "Billions of Stars",
+      "imagen": null,
+      "_meta": {
+        "sourceId": "umamusumedb",
+        "file": "characters.json",
+        "url": "https://raw.githubusercontent.com/shiyuzi-ship-it/umamusumedb/a156a44e814dce2f6cfe4ae7e7563d1de35fa656/public/data/characters.json",
+        "pinnedSha": "a156a44e814dce2f6cfe4ae7e7563d1de35fa656",
+        "retrievedAt": "2026-11-17T18:01:25.241Z",
+        "language": "en+jp",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "transcend",
+      "name": "Transcend",
+      "nameJa": "トランセンド",
+      "variantCount": 2,
+      "variants": [
+        {
+          "cardId": "108001",
+          "title": null,
+          "titleJa": "ZOKU-ZOKU GIZMO",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "F",
+            "dirt": "A",
+            "sprint": "G",
+            "mile": "A",
+            "medium": "A",
+            "long": "G",
+            "escape": "A",
+            "lead": "B",
+            "between": "F",
+            "chase": "G"
+          }
+        },
+        {
+          "cardId": "108002",
+          "title": null,
+          "titleJa": "宵闇ネオカグラ",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "F",
+            "dirt": "A",
+            "sprint": "G",
+            "mile": "A",
+            "medium": "A",
+            "long": "G",
+            "escape": "A",
+            "lead": "B",
+            "between": "F",
+            "chase": "G"
+          }
+        }
+      ],
+      "surfaceAptitudes": {
+        "Turf": "F",
+        "Dirt": "A"
+      },
+      "servers": {
+        "jp": true,
+        "global": false
+      },
+      "releaseDateJp": "2024-03-12",
+      "releaseDateGlobal": null,
+      "uniqueSkill": "Info: Acquired",
+      "imagen": null,
+      "_meta": {
+        "sourceId": "umamusumedb",
+        "file": "characters.json",
+        "url": "https://raw.githubusercontent.com/shiyuzi-ship-it/umamusumedb/a156a44e814dce2f6cfe4ae7e7563d1de35fa656/public/data/characters.json",
+        "pinnedSha": "a156a44e814dce2f6cfe4ae7e7563d1de35fa656",
+        "retrievedAt": "2026-11-17T18:01:25.241Z",
+        "language": "en+jp",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "tsurumaru-tsuyoshi",
+      "name": "Tsurumaru Tsuyoshi",
+      "nameJa": "ツルマルツヨシ",
+      "variantCount": 1,
+      "variants": [
+        {
+          "cardId": "107301",
+          "title": null,
+          "titleJa": "志、高し、強し！",
+          "rarity": 2,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "F",
+            "sprint": "F",
+            "mile": "D",
+            "medium": "A",
+            "long": "C",
+            "escape": "G",
+            "lead": "A",
+            "between": "A",
+            "chase": "E"
+          }
+        }
+      ],
+      "surfaceAptitudes": {
+        "Turf": "A",
+        "Dirt": "F"
+      },
+      "servers": {
+        "jp": true,
+        "global": false
+      },
+      "releaseDateJp": "2025-02-14",
+      "releaseDateGlobal": null,
+      "uniqueSkill": "Steel Your Heart, Tsuyoshi!",
+      "imagen": null,
+      "_meta": {
+        "sourceId": "umamusumedb",
+        "file": "characters.json",
+        "url": "https://raw.githubusercontent.com/shiyuzi-ship-it/umamusumedb/a156a44e814dce2f6cfe4ae7e7563d1de35fa656/public/data/characters.json",
+        "pinnedSha": "a156a44e814dce2f6cfe4ae7e7563d1de35fa656",
+        "retrievedAt": "2026-11-17T18:01:25.241Z",
+        "language": "en+jp",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "twin-turbo",
+      "name": "Twin Turbo",
+      "nameJa": "ツインターボ",
+      "variantCount": 1,
+      "variants": [
+        {
+          "cardId": "106601",
+          "title": "Turbo Engine! Full Throttle!",
+          "titleJa": "爆走！ターボエンジン",
+          "rarity": 1,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "F",
+            "sprint": "G",
+            "mile": "A",
+            "medium": "A",
+            "long": "E",
+            "escape": "A",
+            "lead": "G",
+            "between": "G",
+            "chase": "G"
+          }
+        }
+      ],
+      "surfaceAptitudes": {
+        "Turf": "A",
+        "Dirt": "F"
+      },
+      "servers": {
+        "jp": true,
+        "global": false
+      },
+      "releaseDateJp": "2023-02-24",
+      "releaseDateGlobal": null,
+      "uniqueSkill": "Engines LIT!",
+      "imagen": null,
+      "_meta": {
+        "sourceId": "umamusumedb",
+        "file": "characters.json",
+        "url": "https://raw.githubusercontent.com/shiyuzi-ship-it/umamusumedb/a156a44e814dce2f6cfe4ae7e7563d1de35fa656/public/data/characters.json",
+        "pinnedSha": "a156a44e814dce2f6cfe4ae7e7563d1de35fa656",
+        "retrievedAt": "2026-11-17T18:01:25.241Z",
+        "language": "en+jp",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "verxina",
+      "name": "Verxina",
+      "nameJa": "ヴィルシーナ",
+      "variantCount": 1,
+      "variants": [
+        {
+          "cardId": "109001",
+          "title": null,
+          "titleJa": "Le beau sommet",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "D",
+            "mile": "A",
+            "medium": "A",
+            "long": "G",
+            "escape": "A",
+            "lead": "A",
+            "between": "E",
+            "chase": "G"
+          }
+        }
+      ],
+      "surfaceAptitudes": {
+        "Turf": "A",
+        "Dirt": "G"
+      },
+      "servers": {
+        "jp": true,
+        "global": false
+      },
+      "releaseDateJp": "2025-05-12",
+      "releaseDateGlobal": null,
+      "uniqueSkill": "Queen's Rebirth",
+      "imagen": null,
+      "_meta": {
+        "sourceId": "umamusumedb",
+        "file": "characters.json",
+        "url": "https://raw.githubusercontent.com/shiyuzi-ship-it/umamusumedb/a156a44e814dce2f6cfe4ae7e7563d1de35fa656/public/data/characters.json",
+        "pinnedSha": "a156a44e814dce2f6cfe4ae7e7563d1de35fa656",
+        "retrievedAt": "2026-11-17T18:01:25.241Z",
+        "language": "en+jp",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "victoire-pisa",
+      "name": "Victoire Pisa",
+      "nameJa": "ヴィクトワールピサ",
+      "variantCount": 1,
+      "variants": [
+        {
+          "cardId": "114301",
+          "title": null,
+          "titleJa": "Lueur Angélique",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "A",
+            "sprint": "G",
+            "mile": "B",
+            "medium": "A",
+            "long": "B",
+            "escape": "G",
+            "lead": "A",
+            "between": "A",
+            "chase": "E"
+          }
+        }
+      ],
+      "surfaceAptitudes": {
+        "Turf": "A",
+        "Dirt": "A"
+      },
+      "servers": {
+        "jp": true,
+        "global": false
+      },
+      "releaseDateJp": "2026-03-19",
+      "releaseDateGlobal": null,
+      "uniqueSkill": "Ring-a-Link",
+      "imagen": null,
+      "_meta": {
+        "sourceId": "umamusumedb",
+        "file": "characters.json",
+        "url": "https://raw.githubusercontent.com/shiyuzi-ship-it/umamusumedb/a156a44e814dce2f6cfe4ae7e7563d1de35fa656/public/data/characters.json",
+        "pinnedSha": "a156a44e814dce2f6cfe4ae7e7563d1de35fa656",
+        "retrievedAt": "2026-11-17T18:01:25.241Z",
+        "language": "en+jp",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "vivlos",
+      "name": "Vivlos",
+      "nameJa": "ヴィブロス",
+      "variantCount": 2,
+      "variants": [
+        {
+          "cardId": "109101",
+          "title": null,
+          "titleJa": "Voyage étincelant",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "E",
+            "mile": "A",
+            "medium": "A",
+            "long": "G",
+            "escape": "G",
+            "lead": "D",
+            "between": "A",
+            "chase": "C"
+          }
+        },
+        {
+          "cardId": "109102",
+          "title": null,
+          "titleJa": "Éclat d'été",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "E",
+            "mile": "A",
+            "medium": "A",
+            "long": "G",
+            "escape": "G",
+            "lead": "D",
+            "between": "A",
+            "chase": "C"
+          }
+        }
+      ],
+      "surfaceAptitudes": {
+        "Turf": "A",
+        "Dirt": "G"
+      },
+      "servers": {
+        "jp": true,
+        "global": false
+      },
+      "releaseDateJp": "2024-01-19",
+      "releaseDateGlobal": null,
+      "uniqueSkill": "Deluxe☆Fountain",
+      "imagen": null,
+      "_meta": {
+        "sourceId": "umamusumedb",
+        "file": "characters.json",
+        "url": "https://raw.githubusercontent.com/shiyuzi-ship-it/umamusumedb/a156a44e814dce2f6cfe4ae7e7563d1de35fa656/public/data/characters.json",
+        "pinnedSha": "a156a44e814dce2f6cfe4ae7e7563d1de35fa656",
+        "retrievedAt": "2026-11-17T18:01:25.241Z",
+        "language": "en+jp",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "win-variation",
+      "name": "Win Variation",
+      "nameJa": "ウインバリアシオン",
+      "variantCount": 1,
+      "variants": [
+        {
+          "cardId": "111701",
+          "title": null,
+          "titleJa": "ドラマティック・チュチュ",
+          "rarity": 3,
+          "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "G",
+            "mile": "E",
+            "medium": "A",
+            "long": "A",
+            "escape": "G",
+            "lead": "E",
+            "between": "A",
+            "chase": "A"
+          }
+        }
+      ],
+      "surfaceAptitudes": {
+        "Turf": "A",
+        "Dirt": "G"
+      },
+      "servers": {
+        "jp": true,
+        "global": false
+      },
+      "releaseDateJp": "2024-12-10",
+      "releaseDateGlobal": null,
+      "uniqueSkill": "Allegro of Valor",
+      "imagen": null,
+      "_meta": {
+        "sourceId": "umamusumedb",
+        "file": "characters.json",
+        "url": "https://raw.githubusercontent.com/shiyuzi-ship-it/umamusumedb/a156a44e814dce2f6cfe4ae7e7563d1de35fa656/public/data/characters.json",
+        "pinnedSha": "a156a44e814dce2f6cfe4ae7e7563d1de35fa656",
+        "retrievedAt": "2026-11-17T18:01:25.241Z",
+        "language": "en+jp",
+        "confidence": "medium"
+      }
+    }
+  ]
+}

@@ -1,0 +1,561 @@
+{{Short description|Japanese-bred Thoroughbred racehorse}}
+{{Expand Japanese|メジロパーマー|date=February 2026}}
+{{Infobox racehorse
+| horsename = Mejiro Palmer<br>メジロパーマー
+| image = File:Mejiropa-ma.JPG
+| caption = Mejiro Palmer in 2002.
+| breed = [[Thoroughbred]]
+| sire = Mejiro Eagle<ref name="profile">{{cite web |title=Mejiro Palmer(JPN) {{!}} JBIS-Search |url=https://www.jbis.jp/horse/0000201493/ |website=www.jbis.jp |publisher=Japan Bloodhorse Breeders' Association |access-date=1 February 2026 |archive-date=5 January 2026 |archive-url=https://web.archive.org/web/20260105104324/https://www.jbis.jp/horse/0000201493/ |url-status=live }}</ref>
+| grandsire = Mejiro Samman<ref name="profile"/>
+| dam = Mejiro Fantasy<ref name="profile"/>
+| damsire = [[Gay Mecene]]<ref name="profile"/>
+| sex = [[Stallion (horse)|Stallion]]<ref name="profile"/>
+| foaled = {{Birth date|1987|3|21}}<ref name="pedigree">{{cite web |title=Free 5X Pedigrees for Thoroughbreds =Mejiro Palmer (JPN) |url=https://www.equineline.com/Free-5X-Pedigree.cfm/=Mejiro%20Palmer?page_state=DISPLAY_REPORT&reference_number=1579151&registry=T&horse_name==Mejiro%20Palmer&dam_name==Mejiro%20Fantasy&foaling_year=1987&include_sire_line=N&include_truenick=Y&sig=7ED00A052C78619168E9BCD1BAA24254 |website=www.equineline.com |publisher=The Jockey Club Information Systems, Inc. |access-date=1 February 2026}}</ref><ref name="pedigree2">{{cite web |title=Mejiro Palmer Pedigree {{!}} Horse Profile |url=https://en.netkeiba.com/db/horse/ped/1987105372/ |website=netkeiba |publisher=NET DREAMERS, Co., Ltd |access-date=1 February 2026 |language=en |archive-date=4 November 2023 |archive-url=https://web.archive.org/web/20231104011259/https://en.netkeiba.com/db/horse/ped/1987105372/ |url-status=live }}</ref>
+| death_date = {{Death date and age|2012|4|7|1987|3|21}}<ref name="death">{{cite web |title=競馬のメジロパーマー死ぬ／９２年宝塚、有馬記念制覇 |url=https://www.shikoku-np.co.jp/sports/general/20120409000453 |website=四国新聞社 |publisher=Shikoku Newspaper |access-date=1 February 2026 |language=ja |date=9 April 2012 |trans-title=Horse racing legend Mejiro Palmer dies / 1992 Takarazuka and Arima Kinen winner |archive-date=21 June 2012 |archive-url=https://web.archive.org/web/20120621114133/http://www.shikoku-np.co.jp/sports/general/20120409000453 |url-status=live }}</ref>
+| country = [[Japan]]<ref name="profile"/>
+| colour = [[Bay (horse)|Bay]]<ref name="profile"/>
+| breeder = Mejiro Stud<ref name="profile"/>
+| owner = Mejiro Stud
+| trainer = Masaaki Okubo
+| jockey = Taisei Yamada
+| racing_colours = [[File:Owner Mejiro Farm.svg|48px]]
+| record = 38: 9-5-2<ref name="nkrace">{{cite web |title=Mejiro Palmer Race Record and Form {{!}} Horse Profile |url=https://en.netkeiba.com/db/horse/result/1987105372/ |website=netkeiba |publisher=NET DREAMERS, Co., Ltd |access-date=1 February 2026 |language=en |archive-date=11 October 2025 |archive-url=https://web.archive.org/web/20251011101954/https://en.netkeiba.com/db/horse/result/1987105372/ |url-status=live }}</ref>
+| earnings = {{currency|536,742,200|JPY}}<ref name="profile"/>
+| race = [[Sapporo Kinen]] (1991)<br>[[Niigata Daishoten]] (1992)<br>[[Takarazuka Kinen]] (1992)<br>[[Arima Kinen]] (1992)<br>[[Hanshin Daishoten]] (1993)
+| awards = [[JRA Award for Best Older Male Horse]] (1992)<br>JRA Award for Best Home-Bred Sire (1992) 
+| honours = 
+}}
+
+{{nihongo|'''Mejiro Palmer'''|メジロパーマー|Mejiro Pāmā|lead=yes|March 21, 1987 – April 7, 2012}} was a Japanese [[Thoroughbred]] [[racehorse]] and [[Horse breeding#Terminology|sire]]. He was known as the fifth horse in history to win both grand prix races, the [[Takarazuka Kinen]] and [[Arima Kinen]] in the same season (1992).<ref name="gp1">{{cite web |last1=Miyoshi |first1=Tatsuhiko |title=【名馬列伝】波乱を呼び起こす個性派メジロパーマー。紆余曲折の競走馬生活だからこそ生まれた魅惑の逃走劇＜後編＞ |url=https://thedigestweb.com/topics_detail13_3/id=83038 |website=THE DIGEST |publisher=Nippon Sports Kikaku Publishing Inc. |access-date=1 February 2026 |language=ja |date=16 July 2024 |trans-title=[Legends of a Great Horse] Mejiro Palmer, the unique horse that stirs up trouble. A fascinating escape drama born out of the twists and turns of a racing horse's life. (Part 2)}}</ref> He was also known as the first Japanese horse to win a [[conditions race|G1]] race after switching back from steeplechase races to flat races.<ref>{{cite web |title=メジロパーマー |url=https://www.lakevillafarm.com/about/history/mejiropalmer/ |website=LAKE VILLA FARM |access-date=1 February 2026 |language=ja |date=18 October 2019 |trans-title=Mejiro Palmer |archive-date=8 December 2025 |archive-url=https://web.archive.org/web/20251208231729/https://www.lakevillafarm.com/about/history/mejiropalmer/ |url-status=live }}</ref> Together with [[Mejiro Ryan]] and [[Mejiro McQueen]], who were born in 1987 ([[Shōwa era#Conversion table|Showa 62]]), they were known as the ''flower class of 62'' (花の62年組).<ref>{{cite book |title=Yushun |date=October 2004 |page=18 |language=ja}}</ref>
+
+== Background ==
+Mejiro Palmer was foaled out of Mejiro Fantasy, who won one race out of four starts. Mejiro Fantasy's dam, Princess Lyphard, was a full sister to the sire Mogami, so she was expected to have good bloodlines.<ref name="bloodlines">{{cite web |title=メジロパーマー {{!}} アイケー血統研究所 |url=https://www.ik-x.com/100meiba/mejiropermer/ |website=www.ik-x.com |publisher=IK Pedigree Research Institute |access-date=1 February 2026 |language=ja |trans-title=Mejiro Palmer {{!}} IK Bloodline Research Institute |archive-date=14 November 2025 |archive-url=https://web.archive.org/web/20251114055556/http://www.ik-x.com/100meiba/mejiropermer/ |url-status=live }}</ref> His sire, Mejiro Eagle, won seven races in 19 starts, with his major win coming in the 1978 [[Kyoto Shimbun Hai]]. He also finished in third place behind Inter Gushiken in the 1978 [[Kikuka Sho]].<ref>{{cite web |title=メジロパーマー {{!}} 馬・牧場・施設検索 {{!}} 競走馬のふるさと案内所 |url=https://uma-furusato.com/search_horse/0000201493.html |website=uma-furusato.com |publisher=JBBA |access-date=1 February 2026 |language=ja |trans-title=Mejiro Palmer {{!}} Horse, Stud Farm & Facility Search {{!}} Racehorse Heritage Centre |archive-date=23 June 2025 |archive-url=https://web.archive.org/web/20250623201254/https://uma-furusato.com/search_horse/0000201493.html |url-status=live }}</ref> All of Mejiro Eagles' victories came in his trademark runaway front-running style, a trait inherited by Mejiro Palmer.<ref name="bloodlines"/>
+
+His name came from the crown name of Mejiro Stud - ''Mejiro'' and [[Arnold Palmer]], an American golfer.<ref name="Yushun">{{cite book |title=Yushun |date=August 1992 |pages=140–143 |language=ja}}</ref>
+
+== Racing career ==
+
+=== 1989–1991: two to four-year-old seasons ===
+Mejiro Palmer made his debut on August 12, 1989, at [[Hakodate Racecourse]]. He finished the race in second place six lengths behind the winner, Zogebune Megami.<ref name="jbisrace">{{cite web |title=Race Records {{!}} Mejiro Palmer(JPN) {{!}} JBIS-Search |url=https://www.jbis.jp/horse/0000201493/record/ |website=www.jbis.jp |publisher=Japan Bloodhorse Breeders' Association |access-date=1 February 2026 |archive-date=9 August 2025 |archive-url=https://web.archive.org/web/20250809233107/https://www.jbis.jp/horse/0000201493/record/ |url-status=live }}</ref><ref>{{cite web |title=2yo Debut Full Result {{!}} R2 |url=https://en.netkeiba.com/db/race/198902020302/ |website=netkeiba |publisher=NET DREAMERS, Co., Ltd |access-date=1 February 2026 |language=en |date=12 August 1989}}</ref> He then finished in second again in his second start before winning his third maiden race attempt.<ref name="ec">{{cite web |last1=Miyoshi |first1=Tatsuhiko |title=【名馬列伝】ライアン、マックイーンの同牧場同期に劣らぬ個性派メジロパーマー。障害入り試みるも、訪れた“相思相愛”ジョッキーと運命の出会い＜前編＞ |url=https://thedigestweb.com/topics_detail13/id=83001 |website=THE DIGEST |publisher=Nippon Sports Kikaku Publishing inc |access-date=1 February 2026 |language=ja |date=15 July 2024 |trans-title=[Legends of the Great Horse] Mejiro Palmer, a unique horse who is no less impressive than Ryan and McQueen's fellow ranchmates. He attempts to enter the hurdles, but meets a jockey with whom he has a mutual love. (Part 1) |archive-date=21 June 2025 |archive-url=https://web.archive.org/web/20250621203022/https://thedigestweb.com/topics_detail13/id=83001 |url-status=live }}</ref> He maintained his winning form at the Cosmos Sho before losing in the next two races. Unfortunately, he suffered a fracture in his left hind leg after the race and was placed on a recovery break of more than six months.<ref name="ec"/> When he made his comeback in the next season, he was placed in a semi-open class due to lack of prize money won.<ref>{{cite book |title=Yushun |date=April 2006 |pages=49–54 |language=ja}}</ref> Following his return in June 1990, he went on a losing streak of 11 straight races.<ref name="ec"/> During that time, he competed in two graded races, the [[Hakodate Kinen]] in which he finished seventh and the 1991 [[Tenno Sho (Spring)]] where he finished down in thirteenth-place.<ref>{{cite book |title=Yushun |date=October 1990 |pages=146–147 |language=ja}}</ref><ref>{{cite book |title=Yushun |date=July 1991 |pages=142–145 |language=ja}}</ref>
+
+Mejiro Palmer's performances would eventually improve, as he snatched a win in the Tokachidake Tokubetsu on June 22, 1991.<ref name="jbisrace"/> Riding this momentum, he entered the Sapporo Kinen (GIII), as the fourth favourite with a light 51kg handicap. Despite getting a slow start, he took the lead on the second corner and led the pack alone.<ref name="ec"/> He then held off G1 regulars such as Mogami Champion and Kamino Cresse, who chased him hard on the final straight to finish the race in first. This marked his first graded race victory in the summer of his fifth year.<ref name="ec"/><ref>{{cite web |title=Sapporo Kinen (G3) Full Result {{!}} R10 |url=https://en.netkeiba.com/db/race/199101010810/ |website=netkeiba |publisher=NET DREAMERS, Co., Ltd |access-date=1 February 2026 |language=en |date=30 June 1991 |archive-date=11 October 2025 |archive-url=https://web.archive.org/web/20251011104023/https://en.netkeiba.com/db/race/199101010810/ |url-status=live }}</ref> Then, his form slumped again as he failed to run well in the next three races, including a dismal last-place finish in the 1991 [[Kyoto Daishoten]].<ref name="nkrace"/> This poor streak of losses prompted his trainer to switch him to steeplechase races. He passed the test for the switching program in a record time.<ref name="rfh">{{cite book |title=Reading Famous Horses |pages=242–247 |language=ja}}</ref> This switch initially worked, and Mejiro Palmer won his maiden steeplechase race and placed second in the next race. At the end of the second race, his trainer Okubo felt that Mejiro Palmer was jumping too low to clear the hurdles, and began to doubt the switch to steeplechase.<ref name="ec"/> Upon inspection, Mejiro Palmer's legs were swollen, and there were abrasions from contact with the hurdles.<ref>{{cite web |last1=Hanaoka |first1=Takako |title=障害帰りのGI馬メジロパーマー列伝。障害界の怪物オジュウチョウサンは続けるか/ウマ娘史実シリーズ（花岡貴子） - 個人 - Yahoo!ニュース |url=https://news.yahoo.co.jp/byline/takakohanaoka/20180705-00088267/ |website=Yahoo!ニュース |publisher=Yahoo Japan Corporation |access-date=1 February 2026 |archive-url=https://web.archive.org/web/20210318034816/https://news.yahoo.co.jp/byline/takakohanaoka/20180705-00088267/ |archive-date=18 March 2021 |language=ja-JP |date=5 July 2018 |trans-title=The legend of Mejiro Palmer, a GI horse returning from an obstacle race. Will Oju Chosan, the monster of the obstacle race, continue?}}</ref><ref>{{cite book |title=Weekly 100 Famous Horses |page=6 |language=ja}}</ref> Despite the good results, Okubo cancelled the plan for Mejiro Palmer to became a steeplechase horse and readjusted him to flat races after a period of rest.<ref>{{cite book |title=Yushun |date=February 2000 |pages=92–95 |language=ja}}</ref>
+
+=== 1992: five-year-old season ===
+Mejiro Palmer started his five-year-old season in the Coral Stakes on March 29, where he ended up in fourth-place. In his next race, Mejiro Palmer was paired for the first time with 21-year-old Taisei Yamada, who would become Mejiro Palmer's regular jockey.<ref name="ec"/> At the [[Tenno Sho (Spring)]], Mejiro Palmer performed his trademark runaway style and surged to an early lead, but ran out of steam towards the end of the race and finished in seventh-place behind Mejiro McQueen.<ref>{{cite book |title=Yushun |date=June 1992 |pages=140–143 |language=ja}}</ref><ref name="nkrace"/> On May 17, he ran in the [[Niigata Daishoten]]. He took the lead from the start, held off the pack, stretched his legs in the straight, and won by four lengths to claim his second graded race win. Okubo was encouraged by this result and registered him for the [[Takarazuka Kinen]], as his win in the Niigata Daishoten earned him a starting gate despite not qualifying for entry via the public vote.<ref>{{cite book |title=Yushun |date=July 1992 |page=174 |language=ja}}</ref><ref name="rfh"/>
+
+The 1992 Takarazuka Kinen was supposed to be the battleground between [[Tokai Teio]] and Mejiro McQueen, but both did not participate due to injuries. As a result, entries for this Takarazuka Kinen was thin as there were only 2 G1 winners present in the field; Daiyusaku (1991 Arima Kinen winner) and Daitaku Helios (1991 [[Mile Championship]] winner).<ref>{{cite book |title=Yushun |date=July 1992 |pages=36–38 |language=ja}}</ref> Mejiro Palmer sat at ninth favourite whilst the major favourite for the race was Kamino Cresse.<ref name="tk92">{{cite web |title=第33回宝塚記念(GI) |url=https://db.netkeiba.com/race/199209030810/ |website=netkeiba |publisher=NET DREAMERS, Co., Ltd |access-date=1 February 2026 |language=ja |date=14 June 1992 |trans-title=The 33rd Takarazuka Kinen (GI) |archive-date=26 December 2024 |archive-url=https://web.archive.org/web/20241226121845/https://db.netkeiba.com/race/199209030810/ |url-status=live }}</ref> Starting from the second outermost gate 12, Mejiro Palmer surged to the front, challenging Daitaku Helios, who was trying to take the lead from the inside. Daitaku Helios did not push too hard, and Mejiro Palmer was able to break away alone. In the second half of the race, Daitaku Helios and Kamino Cresse led the chase of the runaway leader but were unable to close the gap that Mejiro Palmer had built up. Instead, Mr. Spain overtook the flagging Daitaku Helios late in the race to move into third, and although Mejiro Palmer was beginning to lose pace as he entered the final straight, he held on to win his first G1 race by three lengths over Kamino Cresse.<ref name="tk92"/><ref name="gp1"/> After the race, Yamada stated that the horse was already losing momentum at the third corner and fading after the fourth, but he never looked back and kept on going for the win.<ref name="Yushun"/>
+
+He was rested at the Mejiro Stud the whole summer and started his autumn campaign in the Kyoto Daishoten. Although Yamada was injured from falling the day before the race, he nevertheless opted to ride Mejiro Palmer.<ref>{{cite book |title=Weekly Top 100 Horses |page=8 |language=ja}}</ref> As usual, Mejiro Palmer broke early for the lead but got caught by the pack on the final corner and finished in ninth.<ref>{{cite book |title=Yushun |date=November 1992 |page=25 |language=ja}}</ref> He then entered the Autumn Tenno Sho, with Shinji Fujita replacing Yamada, who had not fully healed from his fall in Kyoto.<ref name="gp1"/> In this race, he was in a battle with Daitaku Helios from the start. Although he ran the first 1000 meters at a high pace of 57.5 seconds, he lost momentum on the home straight and fell back to 17th place.<ref name="qak92">{{cite book |title=Yushun |date=January 1993 |pages=136–139 |language=ja}}</ref> After those poor performances, Okubo opted for Mejiro Palmer to skip the [[Japan Cup]] and instead prepare for the [[Arima Kinen]].<ref name="qak92"/> In the voting list, Mejiro Palmer was not qualified for the race, but as he was the reigning Takarazuka Kinen winner, he was offered a slot and accepted it.<ref name="runaway">{{cite book |title=Yushun |date=February 1993 |pages=8, 150–153 |language=ja}}</ref> Yamada would come back for the reins on race day.<ref name="ak92"/>
+
+Unlike in the Takarazuka Kinen, the field for the 1992 Arima Kinen was full of great horses. With the likes of [[Tokai Teio]], [[Rice Shower]], [[Nice Nature]], Hishi Masaru, [[Legacy World]], White Stone, [[Leo Durban]], Let's Go Tarquin and Daitaku Helios joining in, Mejiro Palmer started 15th favourite at 49.4 odds.<ref name="ak92">{{cite web |title=Arima Kinen (G1) Full Result {{!}} R9 |url=https://en.netkeiba.com/db/race/199206050809/ |website=netkeiba |publisher=NET DREAMERS, Co., Ltd |access-date=1 February 2026 |language=en |date=27 December 1992 |archive-date=30 July 2025 |archive-url=https://web.archive.org/web/20250730110046/https://en.netkeiba.com/db/race/199206050809/ |url-status=live }}</ref> The strength of the field did not faze Yamada and Mejiro Palmer as they boldly took the lead, whilst Daitaku Helios was held back by his jockey and dropped to second place.<ref name="gp1"/> These two horses would challenge each other and together built up a lead that grew to 15 lengths over the other competitors.<ref name="gp1"/> As the two runaways entered the third corner together, the rest of the pack began to give chase. Mejiro Palmer would overtake the wavering Daitaku Helios for the lead and ran as fast as he could to the line as the rest of the field swallowed Daitaku Helios and began to catch up. Legacy World surged from the back pack and almost caught Mejiro Palmer on the line, but he held on to win by a nose margin.<ref name="runaway"/><ref name="ak92"/> With this win, Mejiro Palmer snatched both grand prix races and became the fifth horse since [[Inari One]] in the 1989 season to win both grand prix races in the same year.<ref name="gp1"/> Yamada would reminisce after the win, saying that: "Even when Daitaku Helios came at me on the home stretch, I was able to release the bit myself and maintain the horse's pace without getting caught. Palmer held on well until the end. He really did his best."<ref name="runaway"/>
+
+Mejiro Palmer won three races out of seven starts in 1992. He was awarded the [[JRA Award for Best Older Male Horse]] and for best home-bred sire. He was also the runner-up to [[Mihono Bourbon]] for the [[Japanese Horse of the Year]] award.<ref name="runaway"/>
+
+=== 1993–1994: six to seven-year-old seasons ===
+At the beginning of the 1993 season, Mejiro Palmer ran in the [[Hanshin Daishoten]]. As the race started, he asserted his lead and made a solo breakaway. The horses behind him closed in on him in the third corner of the second lap. In the straight, he became locked in a close race with Takeno Velvet, Nice Nature, and others. Yamada waited for the horses behind to close in before ordering Mejiro Palmer to make a sprint. He overtook Takeno Velvet and Nice Nature and crossed the finish line by half a length.<ref>{{cite book |title=Yushun |date=May 1993 |pages=136–137 |language=ja}}</ref> This would be the final win of his career.<ref name="jbisrace"/>
+
+In the upcoming Spring Tenno Sho, Mejiro Palmer ran away at the start like usual.  In the third corner of the second lap, Rice Shower and Mejiro McQueen came alongside him on the uphill slope, but he was overtaken in the straight as he continued to hang onto the third position. Both of the horses battled it out to the line, while Mejiro Palmer finished in third behind those two.<ref>{{cite book |title=Yushun |date=June 1993 |pages=140–143 |language=ja}}</ref> For the rest of the year, he competed in five graded races and finished outside of the podium in all of them.<ref name="rfh"/> He began showing signs of a return to form at the beginning of the 1994 season when he placed second in the [[Nikkei Shinshun Hai]], two lengths behind Monsieur Siecle.<ref>{{cite web |title=Nikkei Shinshun Hai (G2) Full Result {{!}} R11 |url=https://en.netkeiba.com/db/race/199409010811/ |website=netkeiba |publisher=NET DREAMERS, Co., Ltd |access-date=1 February 2026 |language=en |date=23 January 1994 |archive-date=7 August 2025 |archive-url=https://web.archive.org/web/20250807045842/https://en.netkeiba.com/db/race/199409010811 |url-status=live }}</ref> However, he was diagnosed with [[flexor]] [[tendonitis]] in his left foreleg after the race. This injury eventually led to his retirement due to his age.<ref name="gp1"/> He was retired and deregistered from racing on September 22, 1994.<ref>{{cite book |title=Horse Racing Famous Horse Reader 3 |page=159 |language=ja}}</ref>
+
+== Stud record and death ==
+Mejiro Palmer started his [[stud (horse)|stud]] duty at Arrow Stud in Hokkaido.<ref name="stud">{{cite book |title=Yushun |date=April 2006 |page=55 |language=ja}}</ref> He retired as a stud in 2002 and moved back to the Mejiro Farm (later renamed Lake Villa Farm in 2011).<ref name="death" /><ref name="stud" /> Overall, he bred with 102 mares and produced 62 foals from 1995 until 2002.<ref>{{cite web |title=Statistics {{!}} Stallion Reports {{!}} Mejiro Palmer(JPN) {{!}} JBIS-Search |url=https://www.jbis.jp/horse/0000201493/sire/generation/ |website=www.jbis.jp |publisher=Japan Bloodhorse Breeders' Association |access-date=1 February 2026 |archive-date=9 August 2025 |archive-url=https://web.archive.org/web/20250809233107/https://www.jbis.jp/horse/0000201493/sire/generation/ |url-status=live }}</ref> His best progeny was Mejiro Raiden, who won the JG2 race, Kyoto High Jump.<ref>{{cite web |title=Mejiro Raiden(JPN) {{!}} JBIS-Search |url=https://www.jbis.jp/horse/0000308831/ |website=www.jbis.jp |publisher=Japan Bloodhorse Breeders' Association |access-date=1 February 2026}}</ref>
+
+On April 7, 2012, Mejiro Palmer died due to sudden heart attack.<ref name="death" />
+
+== In popular culture ==
+An [[Moe anthropomorphism|anthropomorphized]] version of Mejiro Palmer appears as a character in the Japanese multimedia franchise ''[[Umamusume: Pretty Derby]]'', voiced by [[Yuri Noguchi]].<ref>{{Cite web |title=メジロパーマー｜ウマ娘 プリティーダービー 公式ポータルサイト｜Cygames |url=https://umamusume.jp/character/mejiropalmer |access-date=2026-07-29 |website=umamusume.jp |language=ja}}</ref> While friendly and popular among the student body in addition to being a member of the storied Mejiro family, Palmer tends to get overlooked and unappreciated in comparison to champions such as [[Mejiro McQueen]], and as such developed a deep-seated [[inferiority complex]] towards her family. She is best friends with [[Daitaku Helios]], with whom she develops a more extreme variant of the front-running race strategy called the "runaway" style. Palmer also adopts Helios' ''[[gyaru]]'' behavior and slang (localized as [[Glossary of 2020s slang|zoomer slang]] in the global release of the mobile game), though she occasionally needs clarification with the latter. References to her real-life namesake [[Arnold Palmer]] can be found in her racing outfit motif, and her non-racing hobby of playing golf.
+
+== Racing form ==
+Mejiro Palmer won nine races out of 38 starts (36 flats, 2 steeplechase). This data is available in JBIS and netkeiba.<ref name="jbisrace" /><ref name="nkrace" />
+{| class="wikitable" style="border-collapse: collapse; font-size: 90%; text-align: center; width: 100%; white-space: nowrap" 
+!Date
+!Age
+!Track
+!Name
+!Grade
+!Distance<br>(Condition)
+!Field
+!Finished
+!Time
+!Jockey
+!Winner (2nd Place)
+|-
+|{{dts|1989|Aug|12|format=mdy}}
+|rowspan=6|2
+|[[Hakodate Racecourse|Hakodate]]
+|[[Maiden race|2YO debut]]
+|
+|1000m (Firm)
+|7
+|{{color|darkblue|2nd}}
+|1:00.1
+|Masato Shibata
+|Zogebune Megami
+|-
+|{{dts|1989|Aug|26|format=mdy}}
+|Hakodate
+|2YO debut
+|
+|1000m (Firm)
+|7
+|{{color|darkblue|2nd}}
+|0:59.2
+|Masato Shibata
+|Golden Stella
+|-
+|{{dts|1989|Sep|9|format=mdy}}
+|Hakodate
+|2YO maiden
+|
+|1200m (Soft)
+|9
+|{{color|darkred|1st}}
+|1:13.6
+|Hiroshi Tamogi
+|(Pot Mitsuru Boy)
+|-
+|{{dts|1989|Sep|23|format=mdy}}
+|Hakodate
+|Cosmos Sho
+|OP
+|1700m (Soft)
+|7
+|{{color|darkred|1st}}
+|1:47.7
+|Hiroshi Tamogi
+|(King of Track)
+|-
+|{{dts|1989|Oct|14|format=mdy}}
+|[[Kyoto Racecourse|Kyoto]]
+|Hagi Stakes
+|OP
+|1200m (Firm)
+|9
+|{{color|black|9th}}
+|1:11.9
+|Yoshiyuki Muramoto
+|Heisei Tomi O
+|-
+|{{dts|1989|Nov|25|format=mdy}}
+|Kyoto
+|Kyoto Sansai Stakes
+|OP
+|1600m (Firm)
+|10
+|{{color|black|8th}}
+|1:38.2
+|Yoshiyasu Tajima
+|Nichido Thunder
+|-
+|{{dts|1990|Jun|17|format=mdy}}
+|rowspan=5|3
+|[[Sapporo Racecourse|Sapporo]]
+|Elm Stakes
+|
+|1800m (Firm)
+|6
+|{{color|black|5th}}
+|1:51.7
+|Hiroshi Kawachi
+|Uto Time
+|-
+|{{dts|1990|Jul|8|format=mdy}}
+|Sapporo
+|Hochi Hai Daisetsu Handicap
+|
+| bgcolor="cc9966" |1700m (Fast)
+|6
+|{{color|black|6th}}
+|1:45.1
+|[[Mikio Matsunaga]]
+|Shin Noble
+|-
+|{{dts|1990|Jul|22|format=mdy}}
+|Sapporo
+|Doshin Hai 
+|OP
+|1800m (Firm)
+|11
+|{{color|black|5th}}
+|1:49.9
+|Mikio Matsunaga
+|Uto Time
+|-
+|{{dts|1990|Aug|5|format=mdy}}
+|Hakodate
+|Tomoe Sho
+|OP
+|1800m (Firm)
+|9
+|{{color|black|8th}}
+|1:48.0
+|Mikio Matsunaga
+|Lucky Guerlain
+|-
+|{{dts|1990|Aug|19|format=mdy}}
+|Hakodate
+|[[Hakodate Kinen]]
+|G3
+|2000m (Firm)
+|15
+|{{color|black|7th}}
+|2:00.4
+|Mikio Matsunaga
+|Lucky Guerlain
+|-
+|{{dts|1991|Mar|2|format=mdy}}
+|rowspan=12|4
+|[[Chukyo Racecourse|Chukyo]]
+|Suzuka Stakes
+|
+|1200m (Firm)
+|16
+|{{color|black|12th}}
+|1:10.8
+|Yoshiyuki Muramoto
+|Golden Rikka
+|-
+|{{dts|1991|Mar|24|format=mdy}}
+|Kyoto
+|Ohara Stakes
+|
+|2400m (Good)
+|14
+|{{color|darkgreen|3rd}}
+|2:26.5
+|Koichi Tsunoda
+|Tai Eagle
+|-
+|{{dts|1991|Apr|6|format=mdy}}
+|Kyoto
+|Osaka Jo Stakes
+|OP
+|2400m (Firm)
+|12
+|{{color|black|4th}}
+|2:27.2
+|Yoshiyuki Muramoto
+|Erimo Passer
+|-
+|{{dts|1991|Apr|28|format=mdy}}
+|Kyoto
+|[[Tenno Sho (Spring)]]
+|G1
+|3200m (Firm)
+|18
+|{{color|black|13th}}
+|3:21.6
+|Yoshiyuki Muramoto
+|[[Mejiro McQueen]]
+|-
+|{{dts|1991|Jun|8|format=mdy}}
+|Sapporo
+|Niseko Tokubetsu
+|ALW (1W)
+|1800m (Firm)
+|14
+|{{color|darkblue|2nd}}
+|1:48.7
+|Mikio Matsunaga
+|Super Shinzan
+|-
+|{{dts|1991|Jun|22|format=mdy}}
+|Sapporo
+|Tokachidake Tokubetsu
+|ALW (1W)
+|1800m (Firm)
+|6
+|{{color|darkred|1st}}
+|1:48.8
+|Mikio Matsunaga
+|(Largest)
+|-
+|{{dts|1991|Jun|30|format=mdy}}
+|Sapporo
+|[[Sapporo Kinen]]
+|G3
+|2000m (Firm)
+|16
+|{{color|darkred|1st}}
+|2:00.9
+|Mikio Matsunaga
+|(Mogami Champion)
+|-
+|{{dts|1991|Aug|4|format=mdy}}
+|Hakodate
+|Tomoe Sho
+|OP
+|1800m (Heavy)
+|14
+|{{color|black|6th}}
+|1:51.7
+|Mikio Matsunaga
+|Tsurumai Nus
+|-
+|{{dts|1991|Aug|18|format=mdy}}
+|Hakodate
+|Hakodate Kinen
+|G3
+|2000m (Firm)
+|14
+|{{color|black|5th}}
+|1:59.8
+|Mikio Matsunaga
+|Mejiro Marsyas
+|-
+|{{dts|1991|Oct|6|format=mdy}}
+|Kyoto
+|[[Kyoto Daishoten]]
+|G2
+|2400m (Firm)
+|7
+|{{color|black|7th}}
+|2:29.7
+|Koichi Tsunoda
+|Mejiro McQueen
+|-
+|{{dts|1991|Nov|2|format=mdy}}
+|Kyoto
+|3YO+ debut jump
+|
+| bgcolor="FA8072" |3000m (Fast)
+|9
+|{{color|darkred|1st}}
+|3:24.5
+|Toshiro Oshida
+|(Calstone Parthia)
+|-
+|{{dts|1991|Dec|1|format=mdy}}
+|[[Hanshin Racecourse|Hanshin]]
+|3YO+ allowance jump
+|
+| bgcolor="FA8072" |3150m (Fast)
+|11
+|{{color|darkblue|2nd}}
+|3:32.5
+|Toshiro Oshida
+|Ein Kaiser
+|-
+|{{dts|1992|Mar|29|format=mdy}}
+|rowspan=7|5
+|Hanshin
+|Coral Stakes
+|OP
+|1400m (Soft)
+|13
+|{{color|black|4th}}
+|1:24.8
+|Takayuki Yasuda
+|Bamboo Passion
+|-
+|{{dts|1992|Apr|26|format=mdy}}
+|Kyoto
+|Tenno Sho (Spring)
+|G1
+|3200m (Firm)
+|14
+|{{color|black|7th}}
+|3:22.9
+|Taisei Yamada
+|Mejiro McQueen
+|-
+|{{dts|1992|May|17|format=mdy}}
+|[[Niigata Racecourse|Niigata]]
+|[[Niigata Daishoten]]
+|G3
+|2200m (Firm)
+|13
+|{{color|darkred|1st}}
+|2:13.4
+|Taisei Yamada
+|(Tanino Borero)
+|-
+|{{dts|1992|Jun|14|format=mdy}}
+|Hanshin
+|[[Takarazuka Kinen]]
+|G1
+|2200m (Firm)
+|13
+|{{color|darkred|1st}}
+|2:18.6
+|Taisei Yamada
+|(Kamino Cresse)
+|-
+|{{dts|1992|Oct|11|format=mdy}}
+|Kyoto
+|Kyoto Daishoten
+|G2
+|2400m (Firm)
+|14
+|{{color|black|9th}}
+|2:26.1
+|Taisei Yamada
+|Osumi Roch
+|-
+|{{dts|1992|Nov|1|format=mdy}}
+|[[Tokyo Racecourse|Tokyo]]
+|[[Tenno Sho (Autumn)]]
+|G1
+|2000m (Firm)
+|18
+|{{color|black|17th}}
+|2:00.4
+|Shinji Fujita
+|Let's Go Tarquin
+|-
+|{{dts|1992|Dec|27|format=mdy}}
+|[[Nakayama Racecourse|Nakayama]]
+|[[Arima Kinen]]
+|G1
+|2500m (Firm)
+|16
+|{{color|darkred|1st}}
+|2:33.5
+|Taisei Yamada
+|([[Legacy World]])
+|-
+|{{dts|1993|Mar|14|format=mdy}}
+|rowspan=7|6
+|Hanshin
+|[[Hanshin Daishoten]]
+|G2
+|3000m (Firm)
+|11
+|{{color|darkred|1st}}
+|{{color|darkred|R3:09.2}}
+|Taisei Yamada
+|(Takeno Velvet)
+|-
+|{{dts|1993|Apr|25|format=mdy}}
+|Kyoto
+|Tenno Sho (Spring)
+|G1
+|3200m (Firm)
+|15
+|{{color|darkgreen|3rd}}
+|3:17.6
+|Taisei Yamada
+|[[Rice Shower]]
+|-
+|{{dts|1993|Jun|13|format=mdy}}
+|Hanshin
+|Takarazuka Kinen
+|G1
+|2200m (Firm)
+|11
+|{{color|black|10th}}
+|2:21.5
+|Taisei Yamada
+|Mejiro McQueen
+|-
+|{{dts|1993|Oct|10|format=mdy}}
+|Kyoto
+|Kyoto Daishoten
+|G2
+|2400m (Firm)
+|10
+|{{color|black|9th}}
+|2:25.7
+|Taisei Yamada
+|Mejiro McQueen
+|-
+|{{dts|1993|Oct|30|format=mdy}}
+|Kyoto
+|[[Swan Stakes]]
+|G2
+|1400m (Soft)
+|16
+|{{color|black|11th}}
+|1:22.7
+|Taisei Yamada
+|[[Shinko Lovely]]
+|-
+|{{dts|1993|Nov|28|format=mdy}}
+|Tokyo
+|[[Japan Cup]]
+|G1
+|2400m (Firm)
+|16
+|{{color|black|10th}}
+|2:25.4
+|Taisei Yamada
+|Legacy World
+|-
+|{{dts|1993|Dec|26|format=mdy}}
+|Nakayama
+|Arima Kinen
+|G1
+|2500m (Firm)
+|14
+|{{color|black|6th}}
+|2:31.9
+|[[Norihiro Yokoyama]]
+|[[Tokai Teio]]
+|-
+|{{dts|1994|Jan|23|format=mdy}}
+|7
+|Hanshin
+|[[Nikkei Shinshun Hai]]
+|G2
+|2500m (Firm)
+|16
+|{{color|darkblue|2nd}}
+|2:35.8
+|Taisei Yamada
+|Monsieur Siecle
+|}
+'''''Legend:'''''
+<br/>
+{{Legend inline|#f8f9fa|Turf}}
+{{Legend inline|#cc9966|Dirt}}
+{{Legend inline|#FA8072|Steeplechase}}
+*{{color|darkred|R}} indicated that it was a record time finish
+
+== Pedigree ==
+{{Pedigree
+|name = Mejiro Palmer<ref name="pedigree"/><ref name="pedigree2"/>
+|f = Mejiro Eagle
+|m = Mejiro Fantasy
+|ff = Mejiro Samman
+|fm = Amazon Warrior
+|mf = [[Gay Mecene]]
+|mm = Princess Lyphard
+|fff = [[Charlottesville (horse)|Charlottesville]]
+|ffm = Paradisea
+|fmf = [[Khaled (horse)|Khaled]]
+|fmm = War Betsy
+|mff = [[Vaguely Noble]]
+|mfm = Gay Missile
+|mmf = [[Lyphard]]
+|mmm = No Luck
+|ffff = Prince Chevalier
+|fffm = Noorani
+|ffmf = [[Aureole (horse)|Aureole]]
+|ffmm = Chenille
+|fmff = [[Hyperion (horse)|Hyperion]]
+|fmfm = Eclair
+|fmmf = [[War Relic]]
+|fmmm = Betsy Ross
+|mfff = Vienna
+|mffm = Noble Lassie
+|mfmf = [[Sir Gaylord]]
+|mfmm = Missy Baba
+|mmff = [[Northern Dancer]]
+|mmfm = Goofed
+|mmmf = [[Lucky Debonair]]
+|mmmm = No Teasing (Family 1-x)<ref name="pedigree2"/>
+|}}
+*Mejiro Palmer was [[inbred]] by 5 x 4 to [[Hyperion (horse)|Hyperion]] ([[Aureole (horse)|Aureole]]'s sire), 4 x 5 to [[Aureole (horse)|Aureole]] (Vienna's sire) and 5 x 5 to [[Nearco]] (Noorani's and Noble Lassie's sire)
+
+== References ==
+{{reflist}}
+
+{{Takarazuka Kinen winners}}
+{{Arima Kinen winners}}
+
+[[Category:1987 racehorse births]]
+[[Category:2012 racehorse deaths]]
+[[Category:Racehorses bred in Japan]]
+[[Category:Racehorses trained in Japan]]
+[[Category:Thoroughbred family 1-x]]
+[[Category:Takarazuka Kinen winners]]
+[[Category:Arima Kinen winners]]

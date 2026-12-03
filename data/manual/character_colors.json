@@ -1,0 +1,23 @@
+{
+  "nota": "Colores representativos por umamusume, usados para generar el mosaico de color de cada manga. Se mantienen separados de los datos del juego: son curaduría visual, no información oficial.",
+  "metodo": "Cada umamusume aporta un color principal y un acento. El mosaico del manga mezcla los colores de sus protagonistas; si una obra no tuviera protagonistas registradas, se usa un color neutro derivado del identificador.",
+  "colors": {
+    "special-week": { "principal": "#3f6fb5", "acento": "#8fb8e8", "nombre": "Special Week" },
+    "silence-suzuka": { "principal": "#2f6f6a", "acento": "#79b7b0", "nombre": "Silence Suzuka" },
+    "tokai-teio": { "principal": "#b4472f", "acento": "#e79a70", "nombre": "Tokai Teio" },
+    "mejiro-mcqueen": { "principal": "#4d7a3a", "acento": "#95bd7d", "nombre": "Mejiro McQueen" },
+    "rice-shower": { "principal": "#5a5f8c", "acento": "#9aa0c8", "nombre": "Rice Shower" },
+    "gold-ship": { "principal": "#7a5a3a", "acento": "#f0a6c0", "nombre": "Gold Ship" },
+    "oguri-cap": { "principal": "#8a6b45", "acento": "#d8c39a", "nombre": "Oguri Cap" },
+    "haru-urara": { "principal": "#d9768f", "acento": "#ffd1dc", "nombre": "Haru Urara" },
+    "narita-top-road": { "principal": "#3f7f9e", "acento": "#a7d8e6", "nombre": "Narita Top Road" },
+    "admire-vega": { "principal": "#4b4f9c", "acento": "#9ba0e0", "nombre": "Admire Vega" },
+    "tm-opera-o": { "principal": "#6a5aa0", "acento": "#b0a4e0", "nombre": "TM Opera O" },
+    "daiwa-scarlet": { "principal": "#a8353c", "acento": "#e59aa0", "nombre": "Daiwa Scarlet" },
+    "king-halo": { "principal": "#9a7a2f", "acento": "#e0d18a", "nombre": "King Halo" },
+    "line-craft": { "principal": "#8f3f6f", "acento": "#d99ab8", "nombre": "Line Craft" },
+    "cesario": { "principal": "#3f8f7f", "acento": "#a0ddcd", "nombre": "Cesario" },
+    "fuji-kiseki": { "principal": "#7f4f9e", "acento": "#c4a0dd", "nombre": "Fuji Kiseki" },
+    "marvelous-sunday": { "principal": "#b06a2f", "acento": "#f0c48a", "nombre": "Marvelous Sunday" }
+  }
+}

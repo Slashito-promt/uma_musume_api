@@ -1,0 +1,125 @@
+@import "tailwindcss";
+
+/*
+ * Paleta clara “vibrante”: se toma como referencia el portal oficial (rosa fuerte, magenta, azul celeste y dorado).
+ * El azul celeste sigue presente, pero con acentos con más fuerza: rosa saturado en enlaces y CTA con degradado.
+ * Los mismos nombres de tokens alimentan Tailwind v4 mediante @theme.
+ */
+:root {
+  color-scheme: light;
+  --negro: #000000;
+  --tinta: #241528;
+  --gris: #71657c;
+  --superficie-suave: #fdeef4;
+  --borde: #e9c9d6;
+  --blanco: #ffffff;
+  --azul-pastel: #cfe8ff;
+  --azul-pastel-borde: #9cc9f0;
+  --gris-fuerte: #4b3d55;
+  --rosa: #ff2f74;
+  --rosa-profundo: #c31e58;
+  --rosa-suave: #ffe3ec;
+  --oro: #f2a83c;
+  --ink: var(--tinta);
+  --muted: #55405f;
+  --line: var(--borde);
+  --accent: var(--rosa);
+  --accent-deep: var(--rosa-profundo);
+  --accent-soft: var(--rosa-suave);
+  --gold: var(--oro);
+  --bg: #fff6fa;
+  --card: var(--blanco);
+}
+
+@theme {
+  --color-brand-ink: #241528;
+  --color-brand-muted: #4b3d55;
+  --color-brand-soft: #fdeef4;
+  --color-brand-line: #e9c9d6;
+  --color-brand-white: #ffffff;
+  --color-uma-blue: #cfe8ff;
+  --color-uma-pink: #ff2f74;
+  --color-uma-pink-deep: #c31e58;
+  --color-uma-pink-chip: #c31e58;
+  --color-uma-pink-soft: #ffe3ec;
+  --color-uma-gold: #f2a83c;
+  --color-uma-gold-ink: #8a5208;
+  --color-brand-cta: #12040c;
+  --font-sans: "Inter", "Noto Sans JP", ui-sans-serif, system-ui, sans-serif;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --tinta: #f4eff5;
+  --gris: #c4b8c8;
+  --superficie-suave: #29242e;
+  --borde: #4a414f;
+  --blanco: #302a36;
+  --azul-pastel: #202f43;
+  --azul-pastel-borde: #405570;
+  --gris-fuerte: #d3cad6;
+  --rosa: #f18ca9;
+  --rosa-profundo: #ff9bb5;
+  --rosa-suave: #442834;
+  --oro: #e0b961;
+  --bg: #18151b;
+  --card: #24202a;
+
+  --color-brand-ink: #f4eff5;
+  --color-brand-muted: #d3cad6;
+  --color-brand-soft: #29242e;
+  --color-brand-line: #4a414f;
+  --color-brand-white: #302a36;
+  --color-uma-blue: #202f43;
+  --color-uma-pink: #f18ca9;
+  --color-uma-pink-deep: #ff9bb5;
+  --color-uma-pink-soft: #442834;
+  --color-uma-gold: #e0b961;
+  --color-uma-gold-ink: #f0cf82;
+  --color-brand-cta: #08070a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  margin: 0;
+  background: var(--bg);
+  color: var(--tinta);
+  font: 16px/1.55 var(--font-sans);
+}
+
+a:not([class]) {
+  color: var(--rosa-profundo);
+}
+
+:focus-visible {
+  outline: 3px solid var(--rosa-profundo);
+  outline-offset: 3px;
+}
+
+/* Mejora progresiva: sin JS se ven todos los registros; con JS se pagina por lotes. */
+html.js [data-character-card][data-pending="true"],
+html.js [data-character-card][data-filtered-out] {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}

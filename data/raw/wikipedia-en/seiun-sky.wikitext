@@ -1,0 +1,340 @@
+{{Short description|Japanese thoroughbred racehorse (1995–2011)}}{{Expand Japanese|date=June 2026}}{{Infobox racehorse
+|name=Seiun Sky <br> セイウンスカイ
+|image=SeiunSky-1998-11-8.jpg
+|caption=Seiun Sky at the 1998 [[Kikuka-shō|Kikuka Shō]]. 
+|breed=[[Thoroughbred]]<ref name="jbis">{{cite web|url=https://www.jbis.jp/horse/0000297806/|title=Seiun Sky(JPN)|website=JBIS-Search|lang=en|access-date=2024-07-14}}</ref>
+|sire=[[Sheriff's Star]] ({{abbreviation|GB|Great Britain}})<ref name="jbis" />
+|grandsire=[[Posse (horse)|Posse]] ({{abbreviation|USA|United States}})<ref name="jbis" />
+|dam=Sister Mill ({{abbreviation|JPN|Japan}})<ref name="jbis" />
+|damsire=[[Mill George]] ({{abbreviation|USA|United States}})<ref name="jbis" />
+|sex=[[Stallion]]<ref name="jbis" />
+|foaled={{birth date|1995|04|26}}<ref name="jbis" />
+|country=Japan<ref name="jbis" />
+|death_date={{death date and age|2011|08|16|1995|04|26}}
+|breeder=Nishiyama Stud<ref name="jbis" />
+|owner=Nishiyama Stud
+|earnings={{currency|610,282,000|JPY}}<ref name="jbis" />
+|wins=[[Kyoto Daishoten]] (1998)<br>[[Nikkei Sho]] (1999)<br>[[Sapporo Kinen]] (1999)<br>'''[[Japanese Classic Races|Japanese Classic Race]] wins:'''<br>[[Satsuki Shō]] (1998)<br>[[Kikuka-shō|Kikuka Shō]] (1998)
+|record=13: 7-1-1-4<ref name="jbis" />
+|trainer=Kazutaka Yasuda
+|jockey=[[Norihiro Yokoyama]]
+|racing_colours=[[File:Owner Nishiyama Farm (Seiun).svg|48px]]
+|colour=[[Gray horse|Gray]]}}
+
+{{nihongo|'''Seiun Sky'''|セイウンスカイ|Seiun Sukai|lead=yes|April 26, 1995 – August 16, 2011}} was a Japanese [[Thoroughbred]] [[Horse racing|racehorse]] and [[Sire (horse)|sire]]. His major wins include the [[Satsuki Shō]] and [[Kikuka-shō|Kikuka Shō]] of 1998, two of the [[Triple Crown of Thoroughbred Racing#Japan|Triple Crown in Japan]].
+
+== Background ==
+Seiun Sky was foaled on April 26, 1995, at Nishiyama Ranch in [[Mukawa, Hokkaido]]. At the time of his birth, Nishiyama Ranch—under the leadership of its founder, Masayuki Nishiyama—operated a mass-production, mass-consumption system centered on up to 250 broodmares and the offspring of both in-house stallions and those with low breeding fees. However, the ranch had fallen on hard times due to the resulting ballooning management costs, stagnation in the renewal of broodmare bloodlines, and the failure of imported stallions.<ref name="Reference-1">別冊宝島413『競馬名馬＆名人読本Vol.3』、pp.24-33、pp.194-195、宝島社、1998年</ref><ref name="Reference-2">大月隆寛「躍進西山牧場を支える元ジョッキー本間茂の役割」『書斎の競馬』第4号、pp.46-57、飛鳥新社、1999年</ref>
+
+The following year, in 1996, Masayuki Nishiyama’s son, Shigeyuki Nishiyama, took the reins of the farm’s management after his father was diagnosed with Parkinson’s disease. This marked the beginning of Nishiyama Farm’s transition from its previous mass-production and mass-consumption model to a “small but elite” approach. The farm underwent significant reforms, reducing the number of broodmares from 250 to 50 and selling nearly all of its in-house stallions to outside buyers.<ref name="Reference-1" /><ref name="Reference-2" /> Seiun Sky’s sire, [[Sheriff's Star|Sheriff’s Star]], was also retired as part of this restructuring, and his remaining offspring were sold off one after another at exceptionally high prices.<ref name="Reference-1" /><ref name="Reference-2" />{{NoteTag|At that time, the offspring of Sheriff's Star were offered for 600,000 yen for colts and 400,000 yen for fillies, and it is said that all of them were sold within a single day.<ref name="Reference-2" />}} As a result, among the three offspring retained at the request of a trainer were Seiun Sky and Seiun Area, who would later finish second in the Nikkei Sho.<ref name="Reference-2" />
+
+He did not show anything particularly remarkable during his training phase, and a certain trainer in Ritto—with whom initial discussions had been underway regarding his placement—did not come to pick up Seiun Sky.<ref name="Reference-1" /> Later, Kazutaka Yasuda, who had just obtained his trainer’s license, visited Nishiyama Farm—with which his family had had a long-standing relationship dating back to his father’s generation—in search of horses to bring into his stable, as he was opening his own stable just as his father, Takayoshi Yasuda, was retiring due to reaching the mandatory retirement age. However, there were only four 2-year-olds left without a stable—including Seiun Sky. At the time, Seiun Sky had poor physical balance and a dull coat, so he did not look particularly impressive. Nevertheless, Yasuda decided to take him on because he absolutely needed a colt to balance the stable’s roster, and he hoped the horse would improve given the quality of the maternal line originating from Symboli Farm.<ref name="Reference-3">田中直成「【記憶の中の名馬たち】セイウンスカイ①」『週刊Gallop』2007年6月24日号、pp.140-141</ref>{{NoteTag|Furthermore, according to another interview with Shigeyuki Nishiyama, he stated that he kept Seiun Sky because, just before selling off the offspring of Sheriff’s Star, Takayoshi Yasuda told him, “My son is going to become a trainer, so please keep this one for him,” and he kept it accordingly.<ref name="Reference-2" />}}
+
+As Seiun Sky matured, his physique became remarkably well-balanced by the fall of his three-year-old season, surprising Yasuda; however, he also began to display a fiery temperament.<ref name="Reference-3" />
+
+On October 1, 1997, he entered the Yasuda stable at [[Miho Training Center]]. With each training session, he demonstrated his potential, leading Yoshihiro Aoyagi—an assistant trainer who had previously trained the two-time Classic winner Miho Shinzan—to conclude, “This horse is going to run.” Although there were plans to enter him in a maiden race in December, to ensure he was in peak condition, his debut was postponed until the following year.<ref name="Reference-3" />
+
+== Racing career ==
+
+=== 1998: three-year old season ===
+Seiun Sky ran his first race on January 5 at a debut race for [[East Asian age reckoning|four year olds]] held at [[Nakayama Racecourse]] over a distance of 1600 meters, with Koji Tokuyoshi as his jockey. He was the fifth most favored to win but comfortably scored a victory with a 6 [[Horse length|length]] lead.<ref name=":0">{{Cite web |title=セイウンスカイ |url=https://jra-van.jp/fun/memorial/1995107393.html |access-date=2024-07-15 |website=JRA-VAN |language=ja}}</ref> He also then won the Junior Cup, where he held on to the lead for the entire race, finishing the race with a 5 length lead against the 2nd place.<ref name=":0" />
+
+He was then entered into the [[Yayoi Sho]], which was the first graded race for the horse. He was the third most favored to win behind [[King Halo]] and [[Special Week]], who would be considered two of the "big three" of their generation alongside Seiun Sky.<ref name=":0" /><ref name=":1">{{Cite web |date=2006-04-15 |title=灰色の魔術師 セイウンスカイ |url=https://www.jra.go.jp/topics/bn/mc_tm/tm06_0415.html |url-status=dead |archive-url=https://web.archive.org/web/20160304233937/https://www.jra.go.jp/topics/bn/mc_tm/tm06_0415.html |archive-date=2016-03-04 |access-date=2024-07-16 |website=[[Japan Racing Association]]}}</ref> Seiun Sky became the front runner in that race and kept the lead for most of the way, but was caught up by Special Week at the final slope, ultimately finishing in second place.<ref name=":1" /> Following the horse's defeat, the horse's main jockey was switched from Tokuyoshi to [[Norihiro Yokoyama]].<ref name=":1" />
+
+Seiun Sky was then entered into the [[Satsuki Shō|Satsuki Sho]], where he kept his second place position among the pack until the fourth corner, where he overtook the frontrunner and took the lead, holding on to it until the finishing line, winning the Satsuki Sho by a half-length lead over King Halo.<ref name=":0" /><ref name=":2">{{Cite web|title=RECENT FORM|url=https://en.netkeiba.com/db/horse/result/1995107393/|website=netkeiba.com|accessdate=2024-07-14}}</ref>
+
+After the Satsuki Sho, the horse was entered into the [[Tōkyō Yūshun|Tokyo Yushun]] (Japanese Derby). In that race, Seiun Sky followed King Halo, who was the front-runner in that race. However, he only managed to finish in 4th place behind Special Week.<ref name=":0" /><ref name=":1" /> After this race, Seiun Sky took a summer break.
+
+After the summer break, with the Kikuka Sho in mind, the horse started the autumn off with the [[Kyōto Daishōten|Kyoto Daishoten]], rather than the [[Kyoto Shimbun Hai]] which was a step race for that race. As the Kyoto Daishoten was a graded race that allowed older horses to participate in the race, Seiun Sky was only 4th most favored to win, with the horse facing off older horses such as [[Mejiro Bright]], [[Stay Gold (horse)|Stay Gold]], and [[Silk Justice]]. In that race, Seiun Sky took the lead and became the front-runner, with the horse having a 20-length lead at one point. The rest of the pack closed in on the horse, however, as the horse had slowed down midway, and was caught up around the final 600m point, but held on to the lead before once again widening the gap on the final stretch, holding on to the lead to the end.<ref name=":1" /><ref>{{Cite web |last=Shimada |first=Akihiro |date=2021-10-09 |title=サイレンススズカの「伝説の毎日王冠」の同日に…セイウンスカイが京都大賞典で披露した「もうひとつの歴史的逃走劇」 |url=https://number.bunshun.jp/articles/-/850127 |access-date=2024-07-29 |website=Number Web – ナンバー |language=ja}}</ref>
+[[File:59th-kikka-shou.jpg|thumb|Seiun Sky finishing the 1998 [[Kikuka-shō|Kikuka Sho]].]]
+Following the victory, the horse was entered in to the Kikuka Sho, where he was the 2nd most favored to win behind Special Week. Seiun Sky took the lead at the start, and while the horse did not run with as large of a lead as he did in the Kyoto Daishoten, he still held a 7 to 8 length lead, before slowing down briefly midway through. The horse then sped up in the latter part of the race and held on to the lead to the end, beating Special Week by 3-and-a-half length gap and becoming the first Kikuka Sho race since {{Interlanguage link|Haku Kuruma|ja|ハククラマ}} won in 1959 where the frontrunner won the race.<ref>{{Cite web |last=Ishida |first=Toshinori |date=2021-10-26 |title=《父子制覇》菊花賞の鉄則は「逃げたら勝てない」…セイウンスカイと"伝説の名騎手"の息子が成し遂げた「世代を超えた逃走劇」 |url=https://number.bunshun.jp/articles/-/850369 |access-date=2024-07-29 |website=Number Web – ナンバー |language=ja}}</ref><ref>{{Cite web |last=Tsuchiya |first=Masamitsu |date=2022-10-19 |title=ウマ娘でも強い逃げ馬のセイウンスカイ。菊花賞で見せた策士ぶりを振り返る |url=https://sportiva.shueisha.co.jp/clm/keiba/keiba/2022/10/19/post_233/ |access-date=2024-07-29 |website=web Sportiva |publisher=[[Shueisha]] |language=ja}}</ref>
+
+After clinching two of the Triple Crowns, the horse was entered in to the [[Arima Kinen]] to finish the season off, where he finished fourth behind [[Grass Wonder]] in spite of being the most favored to win.<ref>{{Cite web |title=ARIMA KINEN (43RD THE GRAND PRIX) (G1) Full Result {{!}} 27 DEC 1998 R9 Nakayama Racing Information (JRA) |url=https://en.netkeiba.com/db/race/199806050809/ |access-date=2024-07-29 |website=netkeiba |language=en}}</ref>
+
+=== 1999: four-year old season ===
+Seiun Sky started his 4 year old season off with the [[Nikkei Sho]], where he won the race.<ref name=":0" /> After the win, he was entered in to the [[Tenno Sho]] (Spring), but finished 3rd behind Special Week.
+
+After a summer break, the horse was entered in to the [[Sapporo Kinen]]. In that race, rather than taking the lead as he did in the previous year, the horse was placed in the rear of the pack; before moving up at the 3rd corner and taking the lead on the final stretch, beating [[Phalaenopsis (horse)|Phalaenopsis]] by a half-length lead.<ref name=":0" /><ref name=":3">{{Cite web |title=平成11年（1999年） 第35回札幌記念（GII） セイウンスカイ VS ファレノプシス 驚天動地の待機策 |url=http://www.jra.go.jp/topics/column/meibamen/2007/tme07_0903b.html |url-status=dead |archive-url=https://web.archive.org/web/20080122160243/http://www.jra.go.jp/topics/column/meibamen/2007/tme07_0903b.html |archive-date=2008-01-22 |access-date=2024-07-29 |website=Japan Racing Association |language=ja}}</ref> This wound up being Seiun Sky's final victory in his career, with his next race, the Tenno Sho (Autumn), seeing him finishing 5th, and later developing [[Tendinopathy|tendonitis]] which forced him out of the race for over a year.<ref name=":3" />
+
+=== 2001: six-year old season ===
+After a prolonged break to recover, Seiun Sky entered the Tenno Sho (Spring) of that year, but finished the race at last place with more than a 15 second gap between the winner, [[T M Opera O]].<ref>{{Cite web |title=TENNO SHO (SPRING) (G1) Full Result {{!}} 29 APR 2001 R11 Kyoto Racing Information (JRA) |url=https://en.netkeiba.com/db/race/200108030411/ |access-date=2024-07-29 |website=netkeiba |language=en}}</ref>
+
+Following the race, there were plans to enter him in to the [[Takarazuka Kinen]], but those plans were scrapped due to health issues, and after the horse hurt its [[Radius (bone)|radius]] in the summer it was decided that the horse would be retired.<ref>{{Cite web |date=2001-07-23 |title=セイウンスカイ引退 |url=http://www.keibado.ne.jp/keibabook/010723/itwnp.html |url-status=dead |archive-url=https://web.archive.org/web/20020827013820/http://www.keibado.ne.jp/keibabook/010723/itwnp.html#04 |archive-date=2002-08-27 |access-date=2024-07-29 |website=Keiba Book |language=ja}}</ref><ref>{{Cite web |date=2001-07-10 |title=中央競馬を振り返る |url=http://keibanihon.co.jp/free/2001/2001_07.htm |url-status=dead |archive-url=https://web.archive.org/web/20020710212435/http://keibanihon.co.jp/free/2001/2001_07.htm |archive-date=2002-07-10 |access-date=2024-07-29 |website=競馬ニホン}}</ref>
+
+== Stud career ==
+[[File:Ｓeiunsukai.JPG|thumb|Seiun Sky in 2006.]]
+After retiring, Seiun Sky was put to stud at the {{Interlanguage link|Arrow Stud|ja|アロースタッド}} before being moved to the Nishiyama Stud a few years later. To date his best progeny was Mayol, who came in third in the Fuyo Stakes.<ref>{{Cite web |title=Seiun Sky(JPN) {{!}} JBIS-Search |url=https://www.jbis.jp/horse/0000297806/sire/record/ |access-date=2024-07-29 |website=www.jbis.jp}}</ref>
+
+On August 16, 2011, Seiun Sky passed away. While the [[Japan Racing Association|JRA]] officially announced that the horse died from a heart attack,<ref>{{Cite web |date=2011-08-16 |title=セイウンスカイ号が死亡 |trans-title=Seiun Sky has passed away |url=http://www.jra.go.jp/news/201108/081603.html |url-status=dead |archive-url=https://web.archive.org/web/20110910184323/http://www.jra.go.jp/news/201108/081603.html |archive-date=2011-09-10 |access-date=2024-07-29 |website=Japan Racing Association |language=ja}}</ref> the horse's owner wrote on his blog that he died from hitting his head in his stable when he stood up.<ref>{{Cite web |last=Shigeyuki |first=Nishiyama |date=2011-08-16 |title=セイウンスカイよ、永遠なれ… |url=https://ameblo.jp/nybokujo/entry-10987596643.html |url-status= |archive-url= |access-date=2024-07-29 |website=西山茂行オフィシャルブログ 西山牧場オーナーの（笑）気分 |language=ja}}</ref> A [[gravestone]] was erected within the Nishiyama Stud property several months later.<ref>{{Cite web |date=2011-11-21 |title=セイウンスカイの墓碑が完成 |url=https://uma-furusato.com/news/61163.html |access-date=2024-07-29 |website=競走馬のふるさと案内所 |language=ja}}</ref>
+
+== In popular culture ==
+An [[Moe anthropomorphism|anthropomorphized]] version of Seiun Sky appears as a character in the Japanese multimedia franchise ''[[Umamusume: Pretty Derby]]'', voiced by [[Akari Kitō]].<ref>{{Cite web |title=セイウンスカイ｜ウマ娘 プリティーダービー 公式ポータルサイト｜Cygames |url=https://umamusume.jp/character/seiunsky |access-date=2025-12-01 |website=ウマ娘 プリティーダービー 公式ポータルサイト |language=ja}}</ref> She is depicted as a laid-back slacker who compensates for her unimpressive speed and stamina by using psychological manipulation and subversive running tactics to outpace faster opponents, earning a reputation as a devious trickster. Despite her tendencies to appear unsympathetic and not take others seriously, she is immensely compassionate and attentive towards close friends, particularly when she is with [[Nishino Flower]], referencing how their real-life counterparts were stablemates owned by Nishiyama Stud.
+
+== Racing form ==
+The following racing form is based on information available on netkeiba.com.<ref name=":2" />
+{| class="wikitable" style="border-collapse: collapse; font-size: 90%; text-align: center; white-space: nowrap" 
+!Date
+!Age
+!Track
+!Race
+!Grade
+!Distance<br>(Condition)
+!Entry
+!HN
+!Odds<br>(Favored)
+!Finish
+!Time
+!Margins
+!Jockey
+!Winner<br>(Runner-up)
+|-
+|Jan 5, 1998
+|rowspan=8|3
+|[[Nakayama Racecourse|Nakayama]]
+|4YO Debut
+|
+|1600m（Good）
+|16
+|16
+|12.0（5）
+|{{Color|darkred|1st}}
+|1:36.7
+| −1.0
+| Koji Tokuyoshi
+|(Meine Carol)
+|-
+|Jan 25, 1998
+|Nakayama
+|Junior Cup
+|OP
+|2000m（Firm）
+|11
+|2
+|{{0}}6.8（3）
+|{{Color|darkred|1st}}
+|2:03.5
+| −0.8
+| Koji Tokuyoshi
+|(Mega Hit)
+|-
+|Mar 8, 1998
+|Nakayama
+|[[Yayoi Sho]]
+|GII
+|2000m（Firm）
+|13
+|10
+|{{0}}4.4（3）
+|{{Color|darkblue|2nd}}
+|2:01.9
+|{{0|-}}0.1
+|Koji Tokuyoshi
+|[[Special Week]]
+|-
+|Apr 19, 1998
+|Nakayama
+|[[Satsuki Shō|Satsuki Sho]]
+|GI
+|2000m（Firm）
+|18
+|3
+|{{0}}5.4（2）
+|{{Color|darkred|1st}}
+|2:01.3
+| −0.1
+| [[Norihiro Yokoyama]]
+|([[King Halo]])
+|-
+|Jun 7, 1998
+|[[Tokyo Racecourse|Tokyo]]
+|[[Tōkyō Yūshun|Tokyo Yushun]]
+|GI
+|2400m（Good）
+|18
+|12
+|{{0}}4.9（3）
+|4th
+|2:26.8
+|{{0|-}}1.0
+|Norihiro Yokoyama
+|Special Week
+|-
+|Oct 11, 1998
+|[[Kyoto Racecourse|Kyoto]]
+|[[Kyōto Daishōten|Kyoto Daishoten]]
+|GII
+|2400m（Good）
+|7
+|1
+|{{0}}6.0（4）
+|{{Color|darkred|1st}}
+|2:25.6
+| −0.1
+| Norihiro Yokoyama
+|([[Mejiro Bright]])
+|-
+|Nov 8, 1998
+|Kyoto
+|[[Kikuka-shō|Kikuka Sho]]
+|GI
+|3000m（Firm）
+|17
+|4
+|{{0}}4.3（2）
+|{{Color|darkred|1st}}
+|{{Color|darkred|3:03.2}} {{efn|Set a stakes record for the event}}
+| −0.6
+| Norihiro Yokoyama
+|(Special Week)
+|-
+|Dec 27, 1998
+|Nakayama
+|[[Arima Kinen]]
+|GI
+|2500m（Firm）
+|16
+|11
+|{{0}}2.7（1）
+|4th
+|2:32.7
+|{{0|-}}0.6
+|Norihiro Yokoyama
+|[[Grass Wonder]]
+|-
+|Mar 28, 1999
+|rowspan=4|4
+|Nakayama
+|[[Nikkei Sho]]
+|GII
+|2500m（Good）
+|13
+|7
+|{{0}}1.3（1）
+|{{Color|darkred|1st}}
+|2:35.3
+| −0.9
+| Norihiro Yokoyama
+|(Seiun Area)
+|-
+|May 2, 1999
+|Kyoto
+|[[Tenno Sho (Spring)]]
+|GI
+|3200m（Firm）
+|12
+|8
+|{{0}}2.8（2）
+|{{Color|darkgreen|3rd}}
+|3:15.8
+|{{0|-}}0.5
+|Norihiro Yokoyama
+|Special Week
+|-
+|Aug 22, 1999
+|[[Sapporo Racecourse|Sapporo]]
+|[[Sapporo Kinen]]
+|GII
+|2000m（Firm）
+|10
+|3
+|{{0}}1.4（1）
+|{{Color|darkred|1st}}
+|2:00.1
+| −0.1
+| Norihiro Yokoyama
+|([[Phalaenopsis (horse)|Phalaenopsis]])
+|-
+|Oct 31, 1999
+|Tokyo
+|[[Tenno Sho (Autumn)]]
+|GI
+|2000m（Firm）
+|17
+|7
+|{{0}}3.8（1）
+|5th
+|1:58.3
+|{{0|-}}0.3
+|Norihiro Yokoyama
+|Special Week
+|-
+|Apr 29, 2001
+|6
+|Kyoto
+|Tenno Sho (Spring)
+|GI
+|3200m（Firm）
+|12
+|6
+|22.2（6）
+|12th
+|3:32.0
+|15.8
+|Norihiro Yokoyama
+|[[T M Opera O]]
+|}
+
+{{refbegin}}
+'''''Legend:'''''
+<br/>
+<!-- {{Legend inline|#E8E8E8 |All-weather track}} --> 
+{{Legend inline|#F8F9FA |Turf}} 
+<!-- {{Legend inline|lightcyan |Dirt}} --> 
+<br/>
+{{refend}}
+;''Notes:''
+{{Notelist}}
+
+== Pedigree ==
+{{pedigree
+|name = Seiun Sky<ref name="jbisp">{{Cite web|title=Five-generation Pedigree Table|url=https://www.jbis.jp/horse/0000297806/pedigree/|website=JBIS-Search|lang=en|accessdate=2024-07-14}}</ref><ref>{{Cite web|title=PEDIGREE (5-GEN)|url=https://en.netkeiba.com/db/horse/ped/1995107393/|website=netkeiba.com|lang=en|accessdate=2024-07-14}}</ref>
+|f = [[Sheriff's Star]]<br />1985 [[Gray horse|gr.]]
+|m = Sister Mill<br />1990 [[Chestnut (horse color)|d.ch.]]
+|ff = [[Posse (horse)|Posse]]<br />1977 ch.
+|fm = Castle Moon<br />1975 gr.
+|mf = [[Mill George]]<br />1975 b.
+|mm = Sweet Angelet<br />1985 b.
+|fff = [[Forli (horse)|Forli]]
+|ffm = In Hot Pursuit
+|fmf = [[Kalamoun]]
+|fmm = Fotheringay
+|mff = [[Mill Reef]]
+|mfm = Miss Charisma
+|mmf = Mogami
+|mmm = Angelet Sweet
+|ffff = Aristophanes
+|fffm = Trevisa
+|ffmf = [[Bold Ruler]]
+|ffmm = Lady Be Good
+|fmff = Zedaan
+|fmfm = Khairunissa
+|fmmf = Right Royal
+|fmmm = La Fresnes
+|mfff = [[Never Bend]]
+|mffm = Milan Mill
+|mfmf = Ragusa
+|mfmm = Matatina
+|mmff = [[Lyphard]]
+|mmfm = No Luck
+|mmmf = Colonel Symboli
+|mmmm = Sweet France
+}}
+
+== Notes ==
+{{reflist|group=note}}
+
+== References ==
+{{Reflist}}
+
+== External links ==
+
+* {{Find a Grave|id=258127845}}
+{{Satsuki Shō winners}}
+{{Kikuka-shō winners}}
+[[Category:1995 racehorse births]]
+[[Category:2011 racehorse deaths]]
+[[Category:Satsuki Shō winners]]
+[[Category:Kikuka-shō winners]]
+[[Category:Racehorses bred in Japan]]
+[[Category:Racehorses trained in Japan]]
+[[Category:Thoroughbred family 23-b]]

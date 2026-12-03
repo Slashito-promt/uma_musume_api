@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Uma Musume: Pretty Derby · API</title>
+<meta name="description" content="API REST de Uma Musume: Pretty Derby: umamusume, cartas de apoyo, habilidades, carreras, epítetos y escenarios. 1.766 registros con trazabilidad de fuente (commit, archivo y sha256) en cada respuesta." />
+<meta name="theme-color" content="#e2557a" />
+<style>
+  :root {
+    --ink: #2b2330;
+    --muted: #554a60;
+    --line: #e6dfe9;
+    --accent: #e2557a;
+    --accent-deep: #c9436a;
+    --accent-soft: #fdeef2;
+    --gold: #c08a2e;
+    --bg: #fffaf9;
+    --card: #ffffff;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  a { color: var(--accent-deep); }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 0 20px; }
+
+  .bar {
+    display: flex; align-items: center; gap: 16px;
+    padding: 14px 0; flex-wrap: wrap;
+  }
+
+  /* ---------- Cabecera ---------- */
+  header {
+    background:
+      radial-gradient(115% 150% at 92% -25%, var(--accent-soft) 0%, rgba(253, 238, 242, 0) 62%),
+      radial-gradient(90% 130% at -5% 0%, #ffffff 0%, rgba(255, 255, 255, 0) 58%),
+      var(--card);
+    border-bottom: 1px solid var(--line);
+  }
+  header::before {
+    content: ""; display: block; height: 4px;
+    background: linear-gradient(90deg, var(--accent) 0%, #f7a9c0 48%, var(--gold) 100%);
+  }
+  header .bar { padding: 16px 0; }
+  .marca { display: flex; align-items: center; gap: 14px; text-decoration: none; color: inherit; }
+  .marca img { height: 58px; width: auto; display: block; }
+  .marca h1 { margin: 0; font-size: 21px; letter-spacing: -0.01em; }
+  .marca p { margin: 3px 0 0; color: var(--muted); font-size: 13px; }
+  nav { margin-left: auto; display: flex; gap: 8px; font-size: 14px; flex-wrap: wrap; }
+  nav a {
+    text-decoration: none; font-weight: 600; color: var(--ink);
+    padding: 8px 14px; border-radius: 999px;
+    border: 1px solid var(--line); background: #fff;
+    transition: border-color .15s, color .15s, background .15s;
+  }
+  nav a:hover { border-color: var(--accent); color: var(--accent); background: var(--accent-soft); }
+  nav a.destacado { background: var(--accent-deep); border-color: var(--accent-deep); color: #fff; }
+  nav a.destacado:hover { background: #ab355a; border-color: #ab355a; color: #fff; }
+  nav a:focus-visible, .marca:focus-visible, .pie-nav a:focus-visible {
+    outline: 2px solid var(--accent); outline-offset: 2px;
+  }
+
+  section { margin: 28px 0; }
+  h2 { font-size: 17px; margin: 0 0 12px; }
+  .nota { color: var(--muted); font-size: 14px; margin: 0 0 14px; }
+
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; }
+  .card {
+    background: var(--card); border: 1px solid var(--line); border-radius: 10px;
+    padding: 14px; text-decoration: none; color: inherit; display: block;
+  }
+  .card:hover { border-color: var(--accent); background: var(--accent-soft); }
+  .card .n { font-size: 26px; font-weight: 700; }
+  .card .l { font-size: 15px; font-weight: 600; }
+  .card code { font-size: 12px; color: var(--muted); }
+
+  form { display: flex; gap: 8px; flex-wrap: wrap; }
+  input[type="search"] {
+    flex: 1 1 260px; padding: 11px 13px; font-size: 15px;
+    border: 1px solid var(--line); border-radius: 8px; background: #fff;
+  }
+  button {
+    padding: 11px 18px; font-size: 15px; font-weight: 600; cursor: pointer;
+    border: none; border-radius: 8px; background: var(--accent-deep); color: #fff;
+  }
+  button:hover { background: #ab355a; }
+  table { width: 100%; border-collapse: collapse; margin-top: 14px; font-size: 14px; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); }
+  th { color: var(--muted); font-weight: 600; font-size: 12px; text-transform: uppercase; }
+  .tag {
+    display: inline-block; padding: 1px 8px; border-radius: 999px;
+    background: #fff; border: 1px solid var(--line);
+    color: var(--accent-deep); font-size: 12px; font-weight: 600;
+  }
+  .exacta { color: #1a7f4b; font-weight: 600; }
+  .vacio, .error { color: var(--muted); padding: 14px 0; }
+  .error { color: #b3261e; }
+
+  .uma-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(146px, 1fr)); gap: 12px; }
+  .uma {
+    background: var(--card); border: 1px solid var(--line); border-radius: 10px;
+    padding: 10px; text-decoration: none; color: inherit; display: block;
+  }
+  .uma:hover { border-color: var(--accent); background: var(--accent-soft); }
+  .uma img {
+    width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: top center;
+    border-radius: 8px; background: #f6f1f4; display: block;
+  }
+  .uma .nom { font-weight: 600; font-size: 14px; margin-top: 8px; }
+  .uma .ja { color: var(--muted); font-size: 12px; }
+  .uma .vars { color: var(--muted); font-size: 11.5px; margin-top: 2px; }
+  .sin-img {
+    display: flex; align-items: center; justify-content: center; aspect-ratio: 3 / 4;
+    background: #f6f1f4; border-radius: 8px; color: var(--muted); font-size: 12px;
+    text-align: center; padding: 8px;
+  }
+  .ver-mas { margin-top: 14px; background: transparent; color: var(--accent-deep); border: 1px solid var(--line); }
+  .oculto { display: none; }
+
+  /* ---------- Pie ---------- */
+  footer {
+    margin-top: 44px;
+    border-top: 1px solid var(--line);
+    background: linear-gradient(180deg, #ffffff 0%, var(--accent-soft) 100%);
+  }
+  footer .pie { display: flex; align-items: center; gap: 28px; flex-wrap: wrap; padding: 24px 0 18px; }
+  .pie-marca { display: flex; align-items: center; gap: 14px; }
+  .pie-marca img { height: 44px; width: auto; display: block; }
+  .pie-marca strong { display: block; font-size: 14px; }
+  .pie-marca span { color: var(--muted); font-size: 12.5px; }
+  .pie-nav { margin-left: auto; display: flex; gap: 18px; flex-wrap: wrap; }
+  .pie-nav a {
+    text-decoration: none; font-weight: 600; font-size: 13px; color: var(--muted);
+    padding-bottom: 3px; border-bottom: 2px solid transparent;
+  }
+  .pie-nav a:hover { color: var(--accent); border-bottom-color: var(--accent); }
+  .pie-legal { border-top: 1px solid var(--line); padding: 12px 0 22px; }
+  .pie-legal p { margin: 0; font-size: 12px; color: var(--muted); }
+
+  @media (prefers-reduced-motion: reduce) {
+    * { transition: none !important; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a class="marca" href="/ui">
+      <img src="/logo.png" alt="Uma Musume: Pretty Derby" />
+      <div class="titulo">
+        <h1>Uma Musume: Pretty Derby · API</h1>
+        <p id="subtitulo">Consulta los datos del juego con trazabilidad de fuente</p>
+      </div>
+    </a>
+    <nav aria-label="Navegación principal">
+      <a class="destacado" href="/docs">Docs</a>
+      <a href="/openapi.json">Spec</a>
+      <a href="/health">Estado</a>
+      <a href="/v1/sources">Fuentes</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section>
+    <h2>Endpoints</h2>
+    <div class="grid" id="entidades">
+      <div class="card"><div class="l">Cargando…</div></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Umamusume</h2>
+    <p class="nota">
+      Ilustraciones oficiales del portal de la franquicia, una por personaje.
+      Cada tarjeta enlaza con su ficha completa en la API.
+    </p>
+    <div class="uma-grid" id="umas"><div class="vacio">Cargando…</div></div>
+    <button type="button" id="ver-mas" class="ver-mas oculto">Ver todas</button>
+  </section>
+
+  <section>
+    <h2>Buscar</h2>
+    <p class="nota">
+      Escribe un nombre y pulsa Buscar. <code>score</code> 1000 = coincidencia exacta;
+      cuanto menor, más aproximada. Funciona también con alias (p. ej. <code>teio</code>).
+    </p>
+    <form id="buscador">
+      <input type="search" id="q" placeholder="Ej.: Tokai Teio, uphill, Haru Urara…" autocomplete="off" />
+      <button type="submit">Buscar</button>
+    </form>
+    <div id="resultados"></div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap pie">
+    <div class="pie-marca">
+      <img src="/logo.png" alt="Uma Musume: Pretty Derby" />
+      <div>
+        <strong id="version">Datos del juego</strong>
+        <span>Cada respuesta incluye <code>_meta</code> con la fuente exacta: URL anclada a commit, archivo y fecha.</span>
+      </div>
+    </div>
+    <nav class="pie-nav" aria-label="Enlaces del pie">
+      <a href="/docs">Documentación</a>
+      <a href="/openapi.json">Especificación</a>
+      <a href="/health">Estado</a>
+      <a href="/v1/sources">Fuentes</a>
+    </nav>
+  </div>
+  <div class="wrap pie-legal">
+    <p>
+      Logo e ilustraciones de <em>Uma Musume: Pretty Derby</em> pertenecen a Cygames (portal oficial);
+      se usan aquí sólo con fines informativos, junto a una API no oficial de datos.
+    </p>
+  </div>
+</footer>
+
+<script>
+// Misma ruta para todos los recursos: así la página y la API no se desincronizan.
+const RUTAS = {
+  umamusume: '/v1/umamusume',
+  supportCard: '/v1/support-cards',
+  skill: '/v1/skills',
+  race: '/v1/races',
+  epithet: '/v1/epithets',
+  scenario: '/v1/scenarios'
+};
+const ETIQUETAS = {
+  umamusume: 'Umamusume',
+  supportCard: 'Cartas de apoyo',
+  skill: 'Habilidades',
+  race: 'Carreras',
+  epithet: 'Epítetos',
+  scenario: 'Escenarios'
+};
+
+const $ = (id) => document.getElementById(id);
+
+async function cargarEstado() {
+  try {
+    const health = await fetch('/health').then((r) => r.json());
+    const grid = $('entidades');
+    grid.innerHTML = '';
+    for (const [entidad, ruta] of Object.entries(RUTAS)) {
+      const total = health.counts?.[entidad] ?? 0;
+      const a = document.createElement('a');
+      a.className = 'card';
+      a.href = ruta;
+      a.innerHTML =
+        '<div class="l">' + ETIQUETAS[entidad] + '</div>' +
+        '<div class="n">' + total + '</div>' +
+        '<code>' + ruta + '</code>';
+      grid.appendChild(a);
+    }
+    if (health.gameDataVersion?.label) {
+      $('version').textContent = 'Datos del juego: ' + health.gameDataVersion.label;
+    }
+    if (health.counts) {
+      const total = Object.values(health.counts).reduce((a, b) => a + b, 0);
+      $('subtitulo').textContent =
+        total.toLocaleString('es') + ' registros servidos, cada uno con su fuente verificable';
+    }
+  } catch (e) {
+    $('entidades').innerHTML = '<div class="error">No se pudo leer /health: ' + e.message + '</div>';
+  }
+}
+
+async function buscar(evento) {
+  evento.preventDefault();
+  const q = $('q').value.trim();
+  const caja = $('resultados');
+  if (!q) return;
+  caja.innerHTML = '<div class="vacio">Buscando…</div>';
+  try {
+    const datos = await fetch('/v1/search?q=' + encodeURIComponent(q) + '&limit=15').then((r) => r.json());
+    if (!datos.data?.length) {
+      caja.innerHTML = '<div class="vacio">Sin resultados para «' + q + '».</div>';
+      return;
+    }
+    const filas = datos.data
+      .map(
+        (h) =>
+          '<tr><td><span class="tag">' + ETIQUETAS[h.entity] + '</span></td>' +
+          '<td><a href="' + RUTAS[h.entity] + '/' + encodeURIComponent(h.id) + '">' + h.name + '</a>' +
+          (h.subtitle ? '<br><small>' + h.subtitle + '</small>' : '') + '</td>' +
+          '<td>' + h.score + (h.exact ? ' <span class="exacta">exacta</span>' : '') + '</td></tr>'
+      )
+      .join('');
+    caja.innerHTML =
+      '<table><thead><tr><th>Entidad</th><th>Nombre</th><th>Score</th></tr></thead><tbody>' +
+      filas + '</tbody></table>';
+  } catch (e) {
+    caja.innerHTML = '<div class="error">Error en la búsqueda: ' + e.message + '</div>';
+  }
+}
+
+const VISIBLES = 24; // el resto se carga con "Ver todas" para no descargar 71 imágenes de golpe
+
+async function cargarUmas() {
+  const caja = $('umas');
+  try {
+    const [lista, manifiesto] = await Promise.all([
+      fetch('/v1/umamusume?limit=100').then((r) => r.json()),
+      fetch('/umas/manifest.json').then((r) => r.json()).catch(() => ({ imagenes: {} }))
+    ]);
+    const imagenes = manifiesto.imagenes ?? {};
+    caja.innerHTML = '';
+
+    lista.data.forEach((u, i) => {
+      const info = imagenes[u.id];
+      const a = document.createElement('a');
+      a.className = 'uma' + (i >= VISIBLES ? ' oculto' : '');
+      a.href = '/v1/umamusume/' + encodeURIComponent(u.id);
+      a.innerHTML =
+        (info
+          ? '<img src="' + info.archivo + '" alt="' + u.name + '" loading="lazy" decoding="async">'
+          : '<div class="sin-img">Sin ilustración<br>en el portal</div>') +
+        '<div class="nom">' + u.name + '</div>' +
+        (info?.nombreJa ? '<div class="ja">' + info.nombreJa + '</div>' : '') +
+        '<div class="vars">' + u.variantCount + (u.variantCount === 1 ? ' variante' : ' variantes') + '</div>';
+      caja.appendChild(a);
+    });
+
+    const boton = $('ver-mas');
+    const resto = lista.data.length - VISIBLES;
+    if (resto > 0) {
+      boton.textContent = 'Ver todas (' + resto + ' más)';
+      boton.classList.remove('oculto');
+      boton.onclick = () => {
+        document.querySelectorAll('.uma.oculto').forEach((el) => el.classList.remove('oculto'));
+        boton.classList.add('oculto');
+      };
+    }
+  } catch (e) {
+    caja.innerHTML = '<div class="error">No se pudieron cargar las umamusume: ' + e.message + '</div>';
+  }
+}
+
+$('buscador').addEventListener('submit', buscar);
+cargarEstado();
+cargarUmas();
+</script>
+
+</body>
+</html>

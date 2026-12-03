@@ -1,0 +1,163 @@
+---
+import type { Character } from '../lib/data';
+import UmaCard from './UmaCard.astro';
+
+interface Props {
+  characters: Character[];
+  title?: string;
+  description?: string;
+  initialBatch?: number;
+}
+
+const {
+  characters,
+  title = 'El roster',
+  description = 'Busca por nombre y filtra por servidor.',
+  initialBatch = 24
+} = Astro.props;
+const catalogId = `catalog-${Astro.url.pathname.replace(/[^a-z0-9]/gi, '-')}-${characters[0]?.id ?? 'empty'}`;
+---
+
+<section data-character-catalog id={catalogId} class="space-y-5">
+  <div class="flex flex-col gap-1">
+    <h2 class="text-2xl font-black tracking-tight sm:text-3xl">{title}</h2>
+    <p class="text-sm text-brand-muted">{description}</p>
+  </div>
+
+  <form data-filter-form class="grid gap-3 rounded-2xl border border-brand-line bg-brand-white p-4 shadow-sm sm:grid-cols-[1fr_auto]">
+    <label class="sr-only" for={`${catalogId}-search`}>Buscar personaje</label>
+    <input
+      id={`${catalogId}-search`}
+      data-character-search
+      type="search"
+      placeholder="Nombre en inglés o japonés…"
+      autocomplete="off"
+      class="min-h-12 min-w-0 rounded-xl border border-brand-line bg-brand-soft px-4 text-sm outline-none transition placeholder:text-brand-muted focus:border-uma-pink-deep focus:bg-brand-white focus:ring-2 focus:ring-uma-pink/20"
+    />
+    <label class="sr-only" for={`${catalogId}-server`}>Filtrar por servidor</label>
+    <select
+      id={`${catalogId}-server`}
+      data-server-filter
+      class="min-h-12 rounded-xl border border-brand-line bg-brand-white px-4 text-sm font-semibold text-brand-ink outline-none focus:border-uma-pink-deep focus:ring-2 focus:ring-uma-pink/20"
+    >
+      <option value="all">Todos los servidores</option>
+      <option value="global">Disponible en Global</option>
+      <option value="jp-only">Solo Japón</option>
+    </select>
+  </form>
+
+  <p data-result-count aria-live="polite" class="text-xs font-medium text-brand-muted">
+    {Math.min(initialBatch, characters.length)} de {characters.length} personajes
+  </p>
+
+  <div data-character-grid class="grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-4 xl:grid-cols-5">
+    {characters.map((character, index) => (
+      <UmaCard character={character} hidden={index >= initialBatch} />
+    ))}
+  </div>
+  <div data-scroll-sentinel class="h-px" aria-hidden="true"></div>
+  <p data-empty-state class="hidden rounded-2xl border border-dashed border-brand-line bg-brand-white p-8 text-center text-sm text-brand-muted">
+    No encontramos personajes con esos filtros. Prueba otro nombre o servidor.
+  </p>
+</section>
+
+<script>
+  const BATCH_SIZE = 24;
+
+  document.querySelectorAll<HTMLElement>('[data-character-catalog]').forEach((catalog) => {
+    const form = catalog.querySelector<HTMLFormElement>('[data-filter-form]');
+    const search = catalog.querySelector<HTMLInputElement>('[data-character-search]');
+    const server = catalog.querySelector<HTMLSelectElement>('[data-server-filter]');
+    const count = catalog.querySelector<HTMLElement>('[data-result-count]');
+    const grid = catalog.querySelector<HTMLElement>('[data-character-grid]');
+    const sentinel = catalog.querySelector<HTMLElement>('[data-scroll-sentinel]');
+    const empty = catalog.querySelector<HTMLElement>('[data-empty-state]');
+    if (!form || !search || !server || !count || !grid || !sentinel || !empty) return;
+
+    const cards = [...grid.querySelectorAll<HTMLElement>('[data-character-card]')];
+    let observer: IntersectionObserver | undefined;
+    let checkingFrame = false;
+
+    const matchingCards = () => cards.filter((card) => {
+      const query = search.value.trim().toLocaleLowerCase();
+      const haystack = `${card.dataset.name ?? ''} ${card.querySelector('[lang="ja"]')?.textContent ?? ''}`
+        .toLocaleLowerCase();
+      const matchesText = !query || haystack.includes(query);
+      const serverValue = server.value;
+      const matchesServer =
+        serverValue === 'all' ||
+        (serverValue === 'global' && (card.dataset.server ?? '').includes('global')) ||
+        (serverValue === 'jp-only' && card.dataset.server === 'jp');
+      return matchesText && matchesServer;
+    });
+
+    const updateCount = (visible: number, total: number) => {
+      count.textContent = total === 0
+        ? '0 personajes'
+        : `${visible} de ${total} personajes`;
+    };
+
+    const filterCards = () => {
+      const matches = matchingCards();
+      const matchingSet = new Set(matches);
+      cards.forEach((card) => {
+        card.toggleAttribute('data-filtered-out', !matchingSet.has(card));
+        card.removeAttribute('data-pending');
+      });
+
+      const firstBatch = matches.slice(0, BATCH_SIZE);
+      firstBatch.forEach((card) => card.removeAttribute('data-pending'));
+      matches.slice(BATCH_SIZE).forEach((card) => card.setAttribute('data-pending', 'true'));
+      empty.classList.toggle('hidden', matches.length > 0);
+      sentinel.classList.toggle('hidden', matches.length <= BATCH_SIZE);
+      updateCount(Math.min(matches.length, BATCH_SIZE), matches.length);
+      observer?.disconnect();
+      if (matches.length > BATCH_SIZE) {
+        observer?.observe(sentinel);
+        requestAnimationFrame(checkSentinel);
+      }
+    };
+
+    form.addEventListener('submit', (event) => event.preventDefault());
+    search.addEventListener('input', filterCards);
+    server.addEventListener('change', filterCards);
+
+    const revealNextBatch = () => {
+      const matches = matchingCards();
+      const pending = matches.filter((card) => card.hasAttribute('data-pending')).slice(0, BATCH_SIZE);
+      pending.forEach((card) => card.removeAttribute('data-pending'));
+      const remaining = matches.filter((card) => card.hasAttribute('data-pending')).length;
+      updateCount(matches.length - remaining, matches.length);
+      if (remaining === 0) {
+        observer?.disconnect();
+        sentinel.classList.add('hidden');
+      }
+    };
+
+    const checkSentinel = () => {
+      if (checkingFrame || sentinel.classList.contains('hidden')) return;
+      checkingFrame = true;
+      requestAnimationFrame(() => {
+        checkingFrame = false;
+        if (sentinel.getBoundingClientRect().top <= window.innerHeight + 700) revealNextBatch();
+      });
+    };
+
+    if ('IntersectionObserver' in window) {
+      observer = new IntersectionObserver((entries) => {
+        if (entries.some((entry) => entry.isIntersecting)) revealNextBatch();
+      }, { rootMargin: '700px 0px' });
+
+      if (cards.length > BATCH_SIZE) observer.observe(sentinel);
+      window.addEventListener('scroll', checkSentinel, { passive: true });
+      window.addEventListener('resize', checkSentinel);
+    } else {
+      cards.forEach((card) => card.removeAttribute('data-pending'));
+      updateCount(cards.length, cards.length);
+      sentinel.classList.add('hidden');
+    }
+
+    const initialVisible = cards.filter((card) => !card.hasAttribute('data-pending')).length;
+    updateCount(initialVisible, cards.length);
+  });
+</script>

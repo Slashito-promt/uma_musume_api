@@ -1,0 +1,340 @@
+---
+import Base from '../../layouts/Base.astro';
+import { characterHref, getCharacterColors, getCharacters, getMangaCatalog, getMangaCovers } from '../../lib/data';
+
+const [catalog, characters, paleta, portadas] = await Promise.all([
+  getMangaCatalog(),
+  getCharacters(),
+  getCharacterColors(),
+  getMangaCovers()
+]);
+const entries = catalog.entries ?? [];
+const principal = entries.find((entry) => entry.role === 'principal') ?? entries[0];
+
+const porId = new Map(characters.map((character) => [character.id, character]));
+
+/** Color estable por identificador, para obras o personajes sin color curado. */
+function respaldo(id: string): { principal: string; acento: string } {
+  let suma = 0;
+  for (const letra of id) suma = (suma * 31 + letra.charCodeAt(0)) % 360;
+  return { principal: `hsl(${suma} 45% 42%)`, acento: `hsl(${(suma + 40) % 360} 60% 68%)` };
+}
+
+/** Convierte una lista de ids en fichas de personaje con su color y enlace. */
+function fichas(ids: string[]) {
+  return ids.map((id) => {
+    const conocido = porId.get(id);
+    // El color se toma SIEMPRE del personaje: el círculo y el mosaico hablan del mismo personaje.
+    const color = paleta.colors?.[id] ?? respaldo(id);
+    return {
+      id,
+      nombre: conocido?.name ?? paleta.colors?.[id]?.nombre ?? id,
+      nombreJa: conocido?.nameJa ?? null,
+      principal: color.principal,
+      acento: color.acento,
+      href: characterHref({ id })
+    };
+  });
+}
+
+function mosaico(entry: (typeof entries)[number]) {
+  const celdas = fichas(entry.protagonistas ?? []);
+
+  // Si no hay protagonistas registradas, se genera una celda neutra derivada del id.
+  const base = celdas.length
+    ? celdas
+    : [{ id: entry.id, nombre: entry.titleEs, nombreJa: null, ...respaldo(entry.id), href: null }];
+
+  const fondo = `linear-gradient(135deg, ${base
+    .flatMap((celda, i) => {
+      const inicio = Math.round((i / base.length) * 100);
+      const fin = Math.round(((i + 1) / base.length) * 100);
+      return [`${celda.principal} ${inicio}%`, `${celda.acento} ${fin}%`];
+    })
+    .join(', ')})`;
+
+  return { celdas: base, fondo };
+}
+---
+
+<Base
+  title="Manga · Uma Musume"
+  description="Mangas y cómics de Umamusume: Pretty Derby con sinopsis, protagonistas y mosaico de color representativo de cada obra."
+>
+  <div class="mb-8 max-w-3xl">
+    <p class="text-xs font-black uppercase tracking-[0.18em] text-uma-pink-deep">Manga &amp; cómic · apartado independiente</p>
+    <h1 class="mt-2 text-4xl font-black tracking-tight sm:text-5xl">Mangas de Umamusume</h1>
+    <p class="mt-4 leading-relaxed text-brand-muted">
+      Tarjetas tipo “contenido”: el mosaico de color mezcla los colores representativos de las umamusume
+      protagonistas de cada obra y enlaza con su ficha. Al lado, la sinopsis y los datos de publicación.
+    </p>
+  </div>
+
+  <div class="grid gap-4">
+    {
+      entries.map((entry) => {
+        const { celdas, fondo } = mosaico(entry);
+        const esPrincipal = entry.id === principal?.id;
+        const portada = portadas.portadas?.[entry.id];
+        const secundarios = fichas(entry.secundarios ?? []);
+        return (
+          <article
+            class:list={[
+              'overflow-hidden rounded-2xl border bg-brand-white shadow-sm transition hover:border-uma-pink-deep hover:shadow-md',
+              esPrincipal ? 'border-uma-pink-deep' : 'border-brand-line'
+            ]}
+          >
+            <div class="grid gap-0 sm:grid-cols-[minmax(180px,220px)_1fr]">
+              <div class="mosaico" style={`background-image: ${fondo};`}>
+                {
+                  portada ? (
+                    <img
+                      src={portada.archivo}
+                      alt={`Portada de ${entry.titleEs}`}
+                      width="220"
+                      height="300"
+                      loading="lazy"
+                      decoding="async"
+                      class="mosaico-portada"
+                    />
+                  ) : (
+                    <span class="mosaico-titulo">{entry.titleEs}</span>
+                  )
+                }
+                <span class="mosaico-rol">{portada ? 'Portada oficial' : entry.role}</span>
+              </div>
+
+              <div class="p-4 sm:p-5">
+                <div class="flex flex-wrap items-center gap-2">
+                  {esPrincipal && (
+                    <span class="rounded-full bg-uma-pink-soft px-3 py-1 text-xs font-bold uppercase tracking-wide text-uma-pink-deep">
+                      Obra principal
+                    </span>
+                  )}
+                  <span class="rounded-full bg-brand-soft px-3 py-1 text-xs font-bold text-brand-muted">
+                    {entry.serializationEs}
+                  </span>
+                  {entry.start && (
+                    <span class="rounded-full bg-brand-soft px-3 py-1 text-xs font-bold text-brand-muted">
+                      Desde {entry.start}
+                    </span>
+                  )}
+                </div>
+
+                <h2 class="mt-3 text-2xl font-black tracking-tight">{entry.title}</h2>
+                <p lang="ja" class="text-sm text-brand-muted">{entry.titleEs}</p>
+
+                <p class="mt-3 leading-relaxed text-brand-muted">{entry.synopsisEs}</p>
+
+                <div class="mt-4 space-y-3">
+                  <div>
+                    <p class="text-xs font-black uppercase tracking-[0.15em] text-brand-muted">Protagonista</p>
+                    <ul class="mt-2 flex flex-wrap gap-2">
+                      {
+                        celdas.map((celda) => (
+                          <li>
+                            <a href={celda.href} class="chip chip-fuerte" title={`Color de ${celda.nombre}`}>
+                              <span class="punto" style={`background: linear-gradient(135deg, ${celda.principal}, ${celda.acento});`} aria-hidden="true" />
+                              {celda.nombre}
+                              {celda.nombreJa && <span lang="ja" class="text-brand-muted">{celda.nombreJa}</span>}
+                            </a>
+                          </li>
+                        ))
+                      }
+                    </ul>
+                  </div>
+                  {
+                    secundarios.length > 0 && (
+                      <div>
+                        <p class="text-xs font-black uppercase tracking-[0.15em] text-brand-muted">Secundarios</p>
+                        <ul class="mt-2 flex flex-wrap gap-2">
+                          {
+                            secundarios.map((celda) => (
+                              <li>
+                                <a href={celda.href} class="chip" title={`Color de ${celda.nombre}`}>
+                                  <span class="punto" style={`background: linear-gradient(135deg, ${celda.principal}, ${celda.acento});`} aria-hidden="true" />
+                                  {celda.nombre}
+                                  {celda.nombreJa && <span lang="ja" class="text-brand-muted">{celda.nombreJa}</span>}
+                                </a>
+                              </li>
+                            ))
+                          }
+                        </ul>
+                      </div>
+                    )
+                  }
+                </div>
+
+                <details class="mt-4 rounded-2xl bg-brand-soft p-4">
+                  <summary class="cursor-pointer text-sm font-bold">Ficha y texto original</summary>
+                  <dl class="mt-3 grid gap-2 text-sm sm:grid-cols-2">
+                    <div>
+                      <dt class="font-semibold text-brand-muted">Autoría</dt>
+                      <dd>
+                        <ul class="mt-1 space-y-1">{entry.authors.map((autor) => <li>{autor}</li>)}</ul>
+                      </dd>
+                    </div>
+                    <div>
+                      <dt class="font-semibold text-brand-muted">Publicación</dt>
+                      <dd>{entry.serialization}</dd>
+                      {entry.startDetail && <dd class="text-brand-muted">{entry.startDetail}</dd>}
+                    </div>
+                  </dl>
+                  <p lang="ja" class="mt-3 text-sm leading-relaxed text-brand-muted">{entry.synopsis}</p>
+                </details>
+
+                <div class="mt-3 flex flex-wrap items-center justify-between gap-2">
+                  <a href={entry.sourceUrl} rel="noreferrer" class="text-sm font-bold text-uma-pink-deep underline">
+                    Fuente: {entry.sourceTitle}
+                  </a>
+                  <span class="text-xs text-brand-muted">{entry.license}</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        );
+      })
+    }
+  </div>
+
+  <details class="mt-10 rounded-2xl border border-brand-line bg-brand-white p-5">
+    <summary class="cursor-pointer font-bold">Procedencia y límites de este apartado</summary>
+    <div class="mt-4 space-y-3 text-sm leading-relaxed text-brand-muted">
+      <p>{catalog.nota}</p>
+      <p>
+        Los colores del mosaico son una <strong>curaduría visual</strong> del proyecto, guardada en
+        <code class="rounded bg-brand-soft px-1.5 py-0.5">data/manual/character_colors.json</code>;
+        no proceden de una fuente oficial.
+      </p>
+      <p>
+        Las portadas se descargan <strong>solo de fichas oficiales</strong> declaradas en
+        <code class="rounded bg-brand-soft px-1.5 py-0.5">data/media/manga.json</code>
+        (se valida dominio, tipo de imagen y tamaño) y se registran con su sha256 en
+        <code class="rounded bg-brand-soft px-1.5 py-0.5">api/public/manga/manifest.json</code>.
+        No se usa ningún agregador no autorizado. Las obras sin portada verificada conservan el mosaico.
+      </p>
+      {
+        Object.keys(portadas.portadas ?? {}).length > 0 && (
+          <ul class="space-y-1">
+            {
+              Object.entries(portadas.portadas ?? {}).map(([id, portada]) => (
+                <li class="text-xs">
+                  <strong>{id}</strong>: portada de {portada.fuente} ·{' '}
+                  <a href={portada.paginaPortada} rel="noreferrer" class="font-bold text-uma-pink-deep underline">
+                    ver ficha
+                  </a>
+                </li>
+              ))
+            }
+          </ul>
+        )
+      }
+      <p>
+        Índice de cómics del portal:
+        <a href={catalog.source.portalIndex.url} rel="noreferrer" class="font-bold text-uma-pink-deep underline">
+          {catalog.source.portalIndex.title}
+        </a>
+      </p>
+      <p class="text-xs">{catalog.source.portalIndex.note}</p>
+      <ul class="space-y-1">
+        {
+          catalog.source.publisherPages.map((page) => (
+            <li>
+              <a href={page.url} rel="noreferrer" class="font-bold text-uma-pink-deep underline">{page.title}</a>
+            </li>
+          ))
+        }
+      </ul>
+      <p class="text-xs">{catalog.source.licenseNote}</p>
+    </div>
+  </details>
+</Base>
+
+<style>
+  .mosaico {
+    position: relative;
+    display: flex;
+    min-height: 190px;
+    flex-direction: column;
+    justify-content: flex-end;
+    gap: 2px;
+    padding: 14px;
+    overflow: hidden;
+  }
+
+  .mosaico::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: linear-gradient(to top, rgb(0 0 0 / 0.45), transparent 60%);
+  }
+
+  .mosaico > * {
+    position: relative;
+  }
+
+  .mosaico-portada {
+    position: absolute;
+    inset: 0;
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    object-position: center top;
+  }
+
+  .mosaico-titulo {
+    font-size: 1rem;
+    font-weight: 800;
+    line-height: 1.2;
+    color: #fff;
+    text-shadow: 0 1px 6px rgb(0 0 0 / 0.5);
+  }
+
+  .mosaico-rol {
+    align-self: flex-start;
+    border-radius: 999px;
+    background: rgb(255 255 255 / 0.9);
+    padding: 2px 10px;
+    font-size: 0.68rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #24202a;
+  }
+
+  .chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    border-radius: 999px;
+    border: 1px solid var(--borde);
+    padding: 0.25rem 0.75rem;
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--tinta);
+    text-decoration: none;
+    transition:
+      border-color 0.15s,
+      background 0.15s;
+  }
+
+  .chip:hover {
+    border-color: var(--rosa-profundo);
+    background: var(--rosa-suave);
+  }
+
+  .chip-fuerte {
+    border-width: 2px;
+    border-color: var(--rosa-profundo);
+    background: var(--rosa-suave);
+  }
+
+  .punto {
+    display: inline-block;
+    height: 0.7rem;
+    width: 0.7rem;
+    border-radius: 999px;
+    border: 1px solid rgb(0 0 0 / 0.18);
+    flex: none;
+  }
+</style>

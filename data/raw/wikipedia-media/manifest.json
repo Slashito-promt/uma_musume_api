@@ -1,0 +1,66 @@
+{
+  "generatedAt": "2026-12-01T14:23:25.462Z",
+  "tool": "api/tools/sync-media.mjs",
+  "paginas": {
+    "episodes": {
+      "id": "episodes",
+      "lang": "en",
+      "title": "List of Umamusume: Pretty Derby episodes",
+      "revid": 1388678955,
+      "revidAnterior": null,
+      "estado": "NUEVO",
+      "bytes": 156125,
+      "url": "https://en.wikipedia.org/wiki/List%20of%20Umamusume%3A%20Pretty%20Derby%20episodes",
+      "oldidUrl": "https://en.wikipedia.org/w/index.php?oldid=1388678955",
+      "fetchedAt": "2026-12-01T14:23:21.683Z"
+    },
+    "tvseries": {
+      "id": "tvseries",
+      "lang": "en",
+      "title": "Umamusume: Pretty Derby (TV series)",
+      "revid": 1388636748,
+      "revidAnterior": null,
+      "estado": "NUEVO",
+      "bytes": 45859,
+      "url": "https://en.wikipedia.org/wiki/Umamusume%3A%20Pretty%20Derby%20(TV%20series)",
+      "oldidUrl": "https://en.wikipedia.org/w/index.php?oldid=1388636748",
+      "fetchedAt": "2026-12-01T14:23:22.302Z"
+    },
+    "characters": {
+      "id": "characters",
+      "lang": "en",
+      "title": "List of Umamusume: Pretty Derby characters",
+      "revid": 1385890173,
+      "revidAnterior": null,
+      "estado": "NUEVO",
+      "bytes": 78270,
+      "url": "https://en.wikipedia.org/wiki/List%20of%20Umamusume%3A%20Pretty%20Derby%20characters",
+      "oldidUrl": "https://en.wikipedia.org/w/index.php?oldid=1385890173",
+      "fetchedAt": "2026-12-01T14:23:23.237Z"
+    },
+    "cinderella": {
+      "id": "cinderella",
+      "lang": "en",
+      "title": "Umamusume: Cinderella Gray",
+      "revid": 1383957995,
+      "revidAnterior": null,
+      "estado": "NUEVO",
+      "bytes": 48828,
+      "url": "https://en.wikipedia.org/wiki/Umamusume%3A%20Cinderella%20Gray",
+      "oldidUrl": "https://en.wikipedia.org/w/index.php?oldid=1383957995",
+      "fetchedAt": "2026-12-01T14:23:23.893Z"
+    },
+    "tvseries-ja": {
+      "id": "tvseries-ja",
+      "lang": "ja",
+      "title": "ウマ娘 プリティーダービー (テレビアニメ)",
+      "revid": 111979271,
+      "revidAnterior": null,
+      "estado": "NUEVO",
+      "bytes": 144795,
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%A6%E3%83%9E%E5%A8%98%20%E3%83%97%E3%83%AA%E3%83%86%E3%82%A3%E3%83%BC%E3%83%80%E3%83%BC%E3%83%93%E3%83%BC%20(%E3%83%86%E3%83%AC%E3%83%93%E3%82%A2%E3%83%8B%E3%83%A1)",
+      "oldidUrl": "https://ja.wikipedia.org/w/index.php?oldid=111979271",
+      "fetchedAt": "2026-12-01T14:23:25.462Z"
+    }
+  }
+}

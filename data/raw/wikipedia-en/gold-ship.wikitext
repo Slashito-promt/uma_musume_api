@@ -1,0 +1,614 @@
+{{Short description|Japanese-bred Thoroughbred racehorse}}
+{{for|the ''Umamusume: Pretty Derby'' character based on the horse|Gold Ship (Umamusume: Pretty Derby){{!}}Gold Ship (''Umamusume: Pretty Derby'')}}
+{{Use dmy dates|date=July 2026}}
+{{Infobox racehorse
+| horsename = Gold Ship <br> ゴールドシップ
+| image_name = Gold Ship Tenno Sho(Spring) 2015.jpg
+| caption =Gold Ship at the [[Tennō Shō (Spring)|Spring Tennō Shō]] in 2015.
+| sire = [[Stay Gold (horse)|Stay Gold]] ({{abbreviation|JPN|Japan}})
+| grandsire = [[Sunday Silence]] ({{abbreviation|USA|United States}})
+| dam = Point Flag ({{abbreviation|JPN|Japan}})
+| damsire = [[Mejiro McQueen]] ({{abbreviation|JPN|Japan}})
+| sex = [[Stallion]]
+| foaled = {{birth date and age|2009|3|6}}<br />Deguchi Farm, [[Hidaka, Hokkaido]], Japan
+| country = [[Japan]]
+| colour = [[Grey (horse)|Grey]]
+| breeder = Deguchi Bokujo
+| owner = Eiichi Kobayashi
+| trainer = [[Naosuke Sugai]]
+| jockey = {{ubl|Hiroyuki Uchida|[[Yasunari Iwata]]|[[Norihiro Yokoyama]]}}
+| record = 28: 13-3-2
+| earnings = {{currency|1,397,767,000|jpy}}
+({{currency|8,818,440|usd}})
+| race = [[Kyodo Tsushin Hai]] (2012)<br>[[Kobe Shimbun Hai]] (2012)<br>[[Arima Kinen]] (2012)<br>[[Hanshin Daishoten]] (2013, 2014, 2015)<br>[[Takarazuka Kinen]] (2013, 2014)<br>[[Tennō Shō#Spring|Tennō Shō (Spring)]] (2015)<br>'''[[Japanese Classic Races|Japanese Classic Race]] wins:'''<br>[[Satsuki Shō]] (2012)<br>[[Kikuka Shō]] (2012)
+|awards= [[JRA Award for Best Three-Year-Old Colt]] (2012)
+| honours =  
+|racing_colours=[[File:Owner Kobayashi Eiichi.svg|48px]]|breed=[[Thoroughbred]]}}
+
+{{Nihongo|'''Gold Ship'''|ゴールドシップ|Gōrudo Shippu|lead=yes|foaled 6 March 2009}} is a retired Japanese [[Thoroughbred]] [[Horse racing|racehorse]] and [[Horse breeding|sire]]. In a racing career which began in July 2011, he ran twenty-eight times and won thirteen races. As a two-year-old in 2011, he won two of his four races. In 2012, he won the [[Satsuki Shō]] and the [[Kikuka Shō]], the first and third legs of the [[Triple Crown of Thoroughbred Racing#Japan|Japanese Triple Crown]]. In December, he defeated a strong field in the [[weight-for-age]] invitational [[Arima Kinen]], which led to his being rated the best three-year-old racehorse in the world by some authorities. As a four-year-old, he ran disappointingly in the [[Tennō Shō]] but returned to form to win the [[Takarazuka Kinen]]. As a five-year-old, Gold Ship became the first horse to record a second victory in the Takarazuka Kinen and in 2015 he added a win in the Tennō Shō. He is known for his unpredictable temperament, with major wins being interspersed with inexplicably poor efforts.
+
+==Background==
+Gold Ship is a light-coloured grey stallion bred in Japan by his owner Eiichi Kobayashi. His sire, [[Stay Gold (horse)|Stay Gold]], a son of the thirteen-time [[leading sire in Japan]] [[Sunday Silence]], was a successful international performer, winning the [[Dubai Sheema Classic]] and the [[Hong Kong Vase]]. Standing at stud at the Big Red Farm in [[Hokkaido]], he produced numerous important winners including [[Dream Journey]], [[Orfevre]], [[Nakayama Festa]], [[Fenomeno (horse)|Fenomeno]], and [[Oju Chosan]].<ref>{{cite web |url=https://www.racingpost.com/profile/horse/476873/stay-gold |title=Stay Gold Stud Record |publisher=Racing Post |date=15 February 2012 |accessdate=23 December 2012 |archive-date=18 July 2021 |archive-url=https://web.archive.org/web/20210718130543/https://www.racingpost.com/profile/horse/476873/stay-gold |url-status=live }}</ref> Gold Ship's dam, Point Flag, from whom he [[Gray (horse)#The genetics of gray|inherited his grey coat]], was a daughter of the [[Japan Racing Association Hall of Fame|Hall of Fame]] inductee [[Mejiro McQueen]].
+
+Point Flag was a large horse, weighing well over 500&nbsp;kg during her career, with her previous offspring reaching similar sizes. On the other hand, Stay Gold was much the opposite, short and light, being only 161&nbsp;cm in height and under 450&nbsp;kg during his racing career, but had a much stronger and more resilient body.<ref>{{cite web | title=Stallions in Japan 2025| website= JRHA | url=http://www.jrha.or.jp/stallion_e/horse/?name=Stay_Gold | archive-url=https://web.archive.org/web/20140611042931/http://www.jrha.or.jp/stallion_e/horse/?name=Stay_Gold | archive-date=11 June 2014 }}</ref> By pairing the two, it had been hoped by the breeders at Deguchi Bokujo farm that it would result in a horse that would be more average sized and therefore less prone to the same leg problems that Point Flag had faced due to her size. The experiment was a failure; while Gold Ship inherited his sire's hardy constitution, he also inherited his dam's size; even when young, Gold Ship was big enough to stand out amongst the other horses his age.<ref>{{cite web|script-title=ja:2012年02月12日 共同通信杯 G3|trans-title=February 12, 2012 Kyodo News Cup G3|trans-website=Racehorse Hometown Information Center|script-website=ja:競走馬のふるさと案内所|url=https://uma-furusato.com/winner_info/62545.html|language=ja|ref={{sfnref|競走馬のふるさと案内所}}|access-date=5 November 2025|script-quote=ja:「母のポイントフラッグは現役時でも500kgを優に超える大型馬で、子供たちも皆大きくて常に脚元の不安に悩まされました。そこで小柄な種馬ということで、ステイゴールドを配合したんです。だけど、生まれて来たらやっぱり大きかった」と苦笑い。放牧地では同い年の他馬より一回り大きく、毛色も手伝ってかなり目立つ存在だったそうだ。|trans-quote="The mother, Point Flag, was a large horse, easily weighing over 500kg even when she was active, and her offspring were all large, so I was always worried about her legs. So I bred her with Stay Gold, who is a small stallion. But when he was born, he was still big," [Satoru] said with a wry smile. In the pasture, he was a size larger than other horses his age, and his coat color helped make him quite a noticeable presence.|url-status=live|archive-date=24 February 2025|archive-url=https://web.archive.org/web/20250224042828/https://uma-furusato.com/winner_info/62545.html}}</ref>
+
+==Racing career==
+
+===2011: two-year-old season===
+Gold Ship began his racing career in Hokkaido by winning a maiden race at [[Hakodate Racecourse]] on 9 July and followed up with a win in the nine-[[furlong]] Cosmos Shō at [[Sapporo Racecourse]] on 10 September.<ref>{{cite web |url=http://www.jbis.or.jp/race/result/20110910/101/10/ |title=Sapporo Stakes result |publisher=JBIS |accessdate=23 December 2012 |archive-date=30 April 2021 |archive-url=https://web.archive.org/web/20210430140025/https://www.jbis.or.jp/race/result/20110910/101/10/ |url-status=live }}</ref> He was then moved up to [[Group races|Grade Three]] class to contest the [[Sapporo Nisai Stakes]] over the same course and distance on 1 October. He started at odds of [[Fractional odds|7/2]] and finished second, half a [[Horse length|length]] behind the winner, {{Interlanguage link|Grandezza|ja|グランデッツァ}}. On his only other start of the season, he finished second to {{Interlanguage link|Adam's Peak (horse)|lt=Adam's Peak|ja|アダムスピーク (競走馬)}} in the Grade Three [[Hopeful Stakes (Japan)|Radio Nikkei Hai Nisai Stakes]] over ten furlongs at [[Hanshin Racecourse]] on 24 December.<ref>{{cite web |url=https://www.racingpost.com/results/491/hanshin/2011-12-24/545804 |publisher=Racing Post |title=Radio Nikkei Hai Nisai Stakes |accessdate=23 December 2012 |archive-date=2 May 2021 |archive-url=https://web.archive.org/web/20210502092326/https://www.racingpost.com/results/491/hanshin/2011-12-24/545804/ |url-status=live }}</ref>
+
+===2012: three-year-old season===
+[[File:ゴールドシップ.JPG|thumb|Gold Ship after winning the 2012 Arima Kinen]]
+On his first appearance as a three-year-old, Gold Ship contested the Grade Three [[Kyodo Tsushin Hai]] at [[Tokyo Racecourse]] in February. Ridden for the first time by {{Interlanguage link|Hiroyuki Uchida|ja|内田博幸}}, he overtook the leader, [[Deep Brillante]], inside the final furlong to record his first win by one and three quarter lengths.<ref>{{cite web |url=https://www.racingpost.com/results/315/tokyo/2012-02-12/548297 |publisher=Racing Post |title=Kyodo Tsushin Hai (Tokinominoru Kinen) result |accessdate=23 December 2012 |archive-date=1 May 2021 |archive-url=https://web.archive.org/web/20210501023816/https://www.racingpost.com/results/315/tokyo/2012-02-12/548297/ |url-status=live }}</ref> In April at [[Nakayama Racecourse]] Gold Ship started at odds of 6.1/1 for the [[Satsuki Shō]], the first leg of the [[Triple Crown of Thoroughbred Racing#Japan|Japanese Triple Crown]]. Apparently relishing the extremely wet conditions,<ref>{{cite news|url=http://www.japantimes.co.jp/text/sp20120416a3.html |title=Gold Ship strikes first jewel of Japanese Triple Crown |publisher=Japantimes.co.jp |date=16 April 2012 |accessdate=23 December 2012}}</ref> he came from last place to take the lead in the straight and won by two and a half lengths from {{Interlanguage link|World Ace|ja|ワールドエース}} and Deep Brilante, with Grandezza and Adam's Peak unplaced.<ref>{{cite web |url=https://www.racingpost.com/results/514/nakayama/2012-04-15/553385 |publisher=Racing Post |title=Satsuki Shō result |accessdate=23 December 2012 |archive-date=1 May 2021 |archive-url=https://web.archive.org/web/20210501095127/https://www.racingpost.com/results/514/nakayama/2012-04-15/553385/ |url-status=live }}</ref> For Gold Ship's jockey, Uchida, this Satsuki Shō marked his first victory after recovering from a broken back sustained in a fall in May 2011. Gold Ship was made the 2.1/1 second favourite for the [[Tokyo Yushun]] (Japanese Derby) over one and a half miles and finished fifth, one and a half lengths behind the winner, Deep Brillante.<ref>{{cite web |url=http://www.bloodhorse.com/horse-racing/articles/70103/son-of-deep-impact-knocks-off-japanese-derby |title=Son of Deep Impact Knocks Off Japanese Derby |work=BloodHorse |accessdate=23 December 2012 |archive-date=4 March 2016 |archive-url=https://web.archive.org/web/20160304072655/http://www.bloodhorse.com/horse-racing/articles/70103/son-of-deep-impact-knocks-off-japanese-derby |url-status=live }}</ref>
+
+Gold Ship returned from the summer break in the Grade Two [[Kobe Shimbun Hai]], a trial race for the [[Kikuka-shō]] (Japanese St Leger), at Hanshin on 27 September. He started the 1.3/1 favourite and won by two and a half lengths from fifteen opponents. A month later, he started odds-on favourite for the Kikuka-shō over fifteen furlongs at [[Kyoto Racecourse]] and won by one and three quarter lengths from Sky Dignity.<ref>{{cite web |url=https://www.racingpost.com/results/504/kyoto/2012-10-21/566297 |publisher=Racing Post |title=Kikuka Shō result |accessdate=23 December 2012 |archive-date=1 May 2021 |archive-url=https://web.archive.org/web/20210501111315/https://www.racingpost.com/results/504/kyoto/2012-10-21/566297/ |url-status=live }}</ref> As in the Satsuki Shō, the colt came from last place before he "cruised" to victory, although the competition was less strong than anticipated following the late withdrawal of Deep Brillante, who had sustained a tendon injury.<ref>{{cite web |last=Lewyn |first=Myra |date=21 October 2012 |title=Gold Ship Wins Kikuka Shō for Classic Double |url=http://www.bloodhorse.com/horse-racing/articles/73746/gold-ship-wins-kikuka-sho-for-classic-double |accessdate=23 December 2012 |work=BloodHorse |archive-date=4 March 2016 |archive-url=https://web.archive.org/web/20160304132137/http://www.bloodhorse.com/horse-racing/articles/73746/gold-ship-wins-kikuka-sho-for-classic-double |url-status=live }}</ref>
+
+Gold Ship was one of sixteen horses to be invited to contest the all-aged [[Arima Kinen]] at Nakayama on 23 December. He was towards the back of the field before moving up on the wide outside on the approach to the straight. In the closing stages, he overtook the leaders and won by one and a half lengths from {{Interlanguage link|Ocean Blue (horse)|lt=Ocean Blue|ja|オーシャンブルー (競走馬)}}, with Uchida standing up in the irons and saluting the crowd as he crossed the line. [[Naosuke Sugai]] said that the horse would stay in Japan in 2013 before challenging for international races such as the [[Dubai World Cup]] and [[Prix de l'Arc de Triomphe]] in 2014, saying that "this is just the beginning for him".<ref>{{cite news |title=Gold Ship cruises to Arima Kinen victory |url=http://www.japantimes.co.jp/sports/2012/12/24/sports/gold-ship-cruises-to-arima-kinen-victory/ |url-status=dead |archive-url=https://web.archive.org/web/20141012180409/http://www.japantimes.co.jp/sports/2012/12/24/sports/gold-ship-cruises-to-arima-kinen-victory/ |archive-date=12 October 2014 |accessdate=23 December 2012 |work=[[The Japan Times]] |language=en}}</ref> Britain's ''[[Racing Post]]'' described the winner's performance as "a stunning display" whilst pointing out that Japan's other two outstanding middle-distance horses, [[Orfevre]] and [[Gentildonna]], had bypassed the race.<ref>{{cite web|author=Nick Godfrey |work=[[Racing Post]] |url=http://www.racingpost.com/news/horse-racing/japan-stunning-gold-ship-lifts-arima-kinen/1174768/international/#newsArchiveTabs=last7DaysNews |archive-url=https://web.archive.org/web/20141006103735/http://www.racingpost.com/news/horse-racing/japan-stunning-gold-ship-lifts-arima-kinen/1174768/international/#newsArchiveTabs=last7DaysNews |url-status=dead |archive-date=6 October 2014 |title=JAPAN Stunning Gold Ship lifts Arima Kinen |accessdate=23 December 2012}}</ref>
+
+===2013: four-year-old season===
+[[File:Gold Ship Takarazuka kinen 2013.jpg|thumb|Gold Ship at the 2013 Takarazuka Kinen]]
+Gold Ship began his four-year-old season on 17 March in the Grade Two [[Hanshin Daishoten]], a trial race for the Spring [[Tennō Shō]]. Starting at odds of 1/10 he won the fourteen-furlong race by two lengths from {{Interlanguage link|Desperado (horse)|lt=Desperado|ja|デスペラード (競走馬)}}. On 28 April, the colt was moved up further in distance for the two-mile Spring Tennō Shō at Kyoto. He started odds-on favourite and finished fifth of the eighteen runners behind [[Fenomeno (horse)|Fenomeno]]. On 23 June, Gold Ship met Fenomeno again in the [[Takarazuka Kinen]] at Hanshin Racecourse where the field, which was decided by public ballot, also included Gentildonna. Orfevre was withdrawn from the race after bleeding after an exercise gallop on 14 June. Uchida positioned the grey just behind the early leaders before moving up on the outside in the straight. He hit the front inside the final furlong and drew clear to win by three and a half lengths from the five-year-old {{Interlanguage link|Danon Ballade|ja|ダノンバラード}}, with Gentildonna third and Fenomeno fourth.<ref>{{cite web |url=https://www.racingpost.com/results/491/hanshin/2013-06-23/582594 |publisher=Racing Post |title=Takarazuka Kinen result |date=23 June 2013 |accessdate=23 June 2013 |archive-date=1 May 2021 |archive-url=https://web.archive.org/web/20210501032535/https://www.racingpost.com/results/491/hanshin/2013-06-23/582594/ |url-status=live }}</ref>
+
+Gold Ship's autumn campaign began in the Grade II [[Kyōto Daishōten|Kyoto Daishoten]] on 2 October. He was made the 1/5 favourite and finished fifth of the thirteen runners behind the 165/1 outsider {{Interlanguage link|Hit The Target (horse)|lt=HIt The Target|ja|ヒットザターゲット}}. Sugai offered several explanations for the colt's poor run, including the unseasonably hot weather, the fast track, and an unfavourable draw.<ref>{{cite web|author=Nicholas Godfrey |work=[[Racing Post]] |url=http://www.racingpost.com/news/horse-racing/joshua-tree-simenon-dunaden-tokyo-japan-euro-raiders-face-strong-home-team-in-cup/1567838/international/#newsArchiveTabs=last7DaysNews |archive-url=https://web.archive.org/web/20141006081515/http://www.racingpost.com/news/horse-racing/joshua-tree-simenon-dunaden-tokyo-japan-euro-raiders-face-strong-home-team-in-cup/1567838/international/#newsArchiveTabs=last7DaysNews |url-status=dead |archive-date=6 October 2014 |title=Japan Euro raiders face strong home team in Cup |date=22 November 2013 |accessdate=23 November 2013}}</ref> On 24 November, Gold Ship started second favourite behind Gentildonna for the [[Japan Cup]]. He was never in contention at any stage and finished fifteenth of the seventeen runners. For the horse's last race of the year, the British jockey [[Ryan Moore (jockey)|Ryan Moore]] took over from Uchida in the Arima Kinen. He started at odds of 17/5 and finished third behind [[Orfevre]] and [[Win Variation]].
+
+===2014: five-year-old season===
+[[File:Gold Ship Hanshin Daishoten 2014(IMG1).jpg|thumb|Gold Ship at the 2014 Hanshin Daishoten]]
+Gold Ship began his fourth season by repeating his 2013 success in the Hanshin Daishoten: he started the 7/10 favourite and won by three and a half lengths from [[Admire Rakti]]. On 4 May, Gold Ship started 3.3/1 second favourite for the Tennō Shō but was never near enough to challenge and finished seventh of the eighteen runners behind Fenomeno. On 29 June at Hanshin, he attempted to become the first horse to record back-to-back victories in the Takarazuka Kinen. Ridden by [[Norihiro Yokoyama]], he started the 17/10 favourite in a field of twelve which included Gentildonna, [[Meisho Mambo]], [[Tosen Jordan]], [[Verxina]], {{Interlanguage link|Denim And Ruby|ja|デニムアンドルビー}}, and Win Variation. Gold Ship started poorly but recovered well and raced behind the leaders on the outside before taking the lead in the straight. He drew away in the closing stages to win by three lengths from the 55/1 outsider {{Interlanguage link|Curren Mirotic|ja|カレンミロティック}}. After the race, Yokoyama said, "He's a clever horse and whether he performs well or not depends on his mood. So I'm relieved that he lived up to the expectations of many fans".<ref>{{cite web |last=Lewyn |first=Myra |url=http://www.bloodhorse.com/horse-racing/articles/85927/gold-ship-repeats-in-takarazuka-kinen |title=Gold Ship Repeats in Takarazuka Kinen |work=BloodHorse |accessdate=29 June 2014 |archive-date=5 March 2016 |archive-url=https://web.archive.org/web/20160305202414/http://www.bloodhorse.com/horse-racing/articles/85927/gold-ship-repeats-in-takarazuka-kinen |url-status=live }}</ref>
+
+Gold Ship was then aimed at the [[Prix de l'Arc de Triomphe]] in France and began his preparation for the race with a run in the Grade 2 [[Sapporo Kinen]] over ten furlongs at [[Sapporo Racecourse]] on 24 August. He finished second, beaten three-quarters of a length by [[Oka Shō]] winner [[Harp Star]]. Sugai said that it was "no disgrace to fail" when attempting to concede eleven pounds to the three-year-old filly.<ref>{{cite web|author=Masakazu Takahashi |work=[[Racing Post]] |url=http://www.racingpost.com/news/horse-racing/gold-ship-just-a-way-japan-harp-star-cut-for-arc-after-latest-win/1709949/top/#newsArchiveTabs=last7DaysNews |archive-url=https://web.archive.org/web/20140826115006/http://www.racingpost.com/news/horse-racing/gold-ship-just-a-way-japan-harp-star-cut-for-arc-after-latest-win/1709949/top/#newsArchiveTabs=last7DaysNews |url-status=dead |archive-date=26 August 2014 |title=Japan Harp Star cut for Arc after latest win |date=24 August 2014 |accessdate=25 August 2014}}</ref> In the Arc de Triomphe on 5 October, Gold Ship started at odds of 12.9/1 in a three-horse Japanese challenge which also included Harp Star and [[Just A Way]]. After becoming agitated in the pre-race parade, he started poorly and raced at the back of the twenty-runner field for most of the way. He made some progress in the straight but never looked likely to make a serious challenge and finished fourteenth of the twenty runners, seven lengths behind the winner, [[Treve (horse)|Treve]]. Shortly after his return from Europe, Gold Ship topped the poll to decide the runners for the Arima Kinen. At Nakayama on 28 December he started the favourite for the Arima Kinen ahead of [[Epiphaneia (horse)|Epiphaneia]], Just A Way and Gentildonna. He made steady progress on the outside in the straight but was unable to reach the leaders and finished third, beaten three quarters of a length and a nose by Gentildonna and {{Interlanguage link|To The World (horse)|lt=To The World|ja|トゥザワールド}}.
+
+===2015: six-year-old season===
+[[File:Gold Ship Takarazuka kinen 2015.jpg|thumb|Gold Ship at the 2015 Takarazuka Kinen]]
+On his first appearance of the new year, Gold Ship produced what the ''Racing Post'' described as a "dismal display"<ref>{{cite web|url=http://www.racingpost.com/news/horse-racing/courir-kaiser-ikuo-aizawa-hironobu-tanabe-nakayama-japan-gold-ship-slammed-in-grade-2/1811589/#newsArchiveTabs=last7DaysNews|archive-url=https://web.archive.org/web/20150128164258/http://www.racingpost.com/news/horse-racing/courir-kaiser-ikuo-aizawa-hironobu-tanabe-nakayama-japan-gold-ship-slammed-in-grade-2/1811589/#newsArchiveTabs=last7DaysNews|url-status=dead|archive-date=28 January 2015|title=Japan Gold Ship slammed in Grade 2|work=[[Racing Post]]}}</ref> when finishing unplaced in the [[American Jockey Club Cup]] at Nakayama on 25 January. On 23 March, Gold Ship recorded his first success of his 2015 campaign by winning the Hanshin Daishoten for the third consecutive time. On 4 May, he made his third attempt to win the spring edition of the Tennō Shō and started second favourite behind [[Kizuna (horse)|Kizuna]] in a seventeen-runner field. He started slowly and was towards the rear for the first half of the race, but made rapid progress on the back straight and turned for home in fourth place. Curren Mirotic opened up a clear lead, but Gold Ship produced a sustained run to take the lead in the final strides and won by a neck from the fast-finishing {{Interlanguage link|Fame Game (horse)|lt=Fame Game|ja|フェイムゲーム}}. After the race Yokoyama said "I was thinking of going front if he started well, which obviously was not the case. From there on, I just concentrated on following the pace and careful not to turn him off. In the straight, he really showed his stamina and perseverance".<ref>{{cite web|url=http://www.bloodhorse.com/horse-racing/articles/91785/gold-ship-sails-to-breakthrough-tenno-sho-win|title=Gold Ship Sails to Breakthrough  Tennō Shō Win|author=Myra Lewyn|date=3 May 2015|work=BloodHorse.com|access-date=28 June 2015|archive-date=4 March 2016|archive-url=https://web.archive.org/web/20160304100721/http://www.bloodhorse.com/horse-racing/articles/91785/gold-ship-sails-to-breakthrough-tenno-sho-win|url-status=live}}</ref> On 28 June, the grey started 9/10 favourite as he attempted a record third win in the Takarazuka Kinen. In what would later be referred to as the "12 billion yen incident", Gold Ship appeared to panic in the starting stalls. He lost many lengths at the start and finished fifteenth of the sixteen runners behind [[Lovely Day (horse)|Lovely Day]]. This is estimated to have lost 12 billion yen ($135 million) in betting tickets.<ref>{{cite web |last1=Carpenter |first1=Lincoln |date=9 July 2025 |title=The anime horse girl who's terrorizing gacha players in Umamusume is based on a real, chaotic racing horse who once instantly obliterated 12 billion yen in betting losses |url=https://www.pcgamer.com/games/sim/the-anime-horse-girl-whos-terrorizing-gacha-players-in-umamusume-is-based-on-a-real-chaotic-racing-horse-who-once-instantly-obliterated-12-billion-yen-in-betting-losses/ |access-date=27 July 2025 |website=PC Gamer |publisher=Future plc |language=en |archive-date=8 September 2025 |archive-url=https://web.archive.org/web/20250908175907/https://www.pcgamer.com/games/sim/the-anime-horse-girl-whos-terrorizing-gacha-players-in-umamusume-is-based-on-a-real-chaotic-racing-horse-who-once-instantly-obliterated-12-billion-yen-in-betting-losses/ |url-status=live }}</ref><ref>{{cite web |title=Umamusume's Gold Ship amuses fans, reflecting the real horse's chaotic racing history |url=https://tribune.com.pk/story/2554561/umamusumes-gold-ship-amuses-fans-reflecting-the-real-horses-chaotic-racing-history |website=The Express Tribune |access-date=27 July 2025 |language=en |date=7 July 2025 |archive-date=31 July 2025 |archive-url=https://web.archive.org/web/20250731085356/https://tribune.com.pk/story/2554561/umamusumes-gold-ship-amuses-fans-reflecting-the-real-horses-chaotic-racing-history |url-status=live }}</ref> Yokoyama commented "I'm not sure what had happened in his mind because he can't tell us... he is just Gold Ship".<ref>{{cite web|url=http://www.racingpost.com/news/horse-racing/japan-gold-ship-blows-chance-as-lovely-day-profits/1906013/international/#newsArchiveTabs=last7DaysNews|archive-url=https://web.archive.org/web/20150630223708/http://www.racingpost.com/news/horse-racing/japan-gold-ship-blows-chance-as-lovely-day-profits/1906013/international/#newsArchiveTabs=last7DaysNews|url-status=dead|archive-date=30 June 2015|title=Japan Gold Ship blows chance as Lovely Day profits|author=Masazaku Takahashi|date=28 June 2015|work=[[Racing Post]]}}</ref>
+
+Gold Ship returned in the autumn of 2015 for two more races before retirement. On 29 November he started the 3.7/1 second favourite for the Japan Cup. He finished tenth but was only three lengths behind the winner [[Shonan Pandora]]. He ended his racing career by running for the fourth time in the Arima Kinen on 27 December. He was made 3.1/1 favourite but finished eighth of the sixteen runners behind [[Gold Actor]]. Gold Ship's retirement ceremony followed the race.<ref>{{cite web|url=http://www.japantimes.co.jp/sports/2015/12/27/more-sports/horse-racing/gold-actor-nabs-first-g1-victory/#.VsBNTbSLSt9|title=Gold Actor nabs first G1 victory|date=27 December 2015|author=Shintaro Kano|work=[[The Japan Times]]|access-date=14 February 2016|archive-date=30 April 2021|archive-url=https://web.archive.org/web/20210430192643/https://www.japantimes.co.jp/sports/2015/12/27/more-sports/horse-racing/gold-actor-nabs-first-g1-victory/#.VsBNTbSLSt9|url-status=live}}</ref>
+
+== Assessment and awards ==
+Following his win in the 2012 Arima Kinen, the ''Racing Post'' rated Gold Ship the best three-year-old in the world, one pound ahead of [[Camelot (horse)|Camelot]], [[I'll Have Another]], and [[Dullahan (horse)|Dullahan]].<ref>{{cite web|author=Sam Walker |work=[[Racing Post]] |url=http://www.racingpost.com/news/horse-racing/world-class-gold-ship-sails-to-top-of-three-year-old-rankings/1177248/#newsArchiveTabs=last7DaysNews |archive-url=https://web.archive.org/web/20140826115147/http://www.racingpost.com/news/horse-racing/world-class-gold-ship-sails-to-top-of-three-year-old-rankings/1177248/#newsArchiveTabs=last7DaysNews |url-status=dead |archive-date=26 August 2014 |title=WORLD CLASS Gold Ship sails to top of three year old rankings |accessdate=29 December 2012}}</ref> Although he finished a distant second to the [[filly]] Gentildonna in the vote for [[Japanese Horse of the Year]], he was the unanimous winner of the [[JRA Award for Best Three-Year-Old Colt]].<ref>{{cite web |url=http://japanracing.jp/_news2013/130109.html |title=2013.01.09 Winners of the 2012 JRA Awards announced |publisher=Japanracing.jp |date=31 December 2012 |accessdate=9 January 2013 |archive-date=4 March 2016 |archive-url=https://web.archive.org/web/20160304194635/http://japanracing.jp/_news2013/130109.html |url-status=live }}</ref> In the [[2012 World Thoroughbred Rankings|2012 edition of the World Thoroughbred Racehorse Rankings]] Gold Ship was rated the second-best three-year-old colt, one pound behind I'll Have Another, and the thirteenth best horse in the world.<ref>{{cite web|url=http://www.horseracingintfed.com/resources/2012Rankings/2012_WorldRankings.asp |title=The 2012 World Thoroughbred Rankings |publisher=International Federation of Horse Racing Authorities |accessdate=1 June 2013 |url-status=dead |archive-url=https://web.archive.org/web/20131020051300/http://www.horseracingintfed.com/resources/2012Rankings/2012_WorldRankings.asp |archive-date=20 October 2013 }}</ref>
+
+In 2013, Gold Ship was rated the eleventh-best racehorse in the world in the [[2013 World's Best Racehorse Rankings|World's Best Racehorse Rankings]]  and the equal second best four-year-old behind [[Novellist (horse)|Novellist]] and level with [[Declaration of War (horse)|Declaration of War]].<ref>{{cite web |url=http://www.horseracingintfed.com/resources/2013Rankings/2013_LWBRR.asp |title=2013 World's Best Racecourse Rankings |publisher=IFHA |accessdate=25 August 2014 |url-status=dead |archive-url=https://web.archive.org/web/20140714212357/http://www.horseracingintfed.com/resources/2013Rankings/2013_LWBRR.asp |archive-date=14 July 2014 }}</ref> He was again rated eleventh in the 2014 edition of the rankings.
+
+In the JRA Awards for 2014, Gold Ship finished third to Just A Way and Epiphaneia in the poll for the [[JRA Award for Best Older Male Horse]].<ref>{{cite web|url=http://japanracing.jp/_news2015/150107.html|title=2015.01.07 Winners of the 2014 JRA Awards announced – News – Horse Racing in Japan|publisher=japanracing.jp|accessdate=7 January 2015|archive-date=30 April 2021|archive-url=https://web.archive.org/web/20210430213708/https://japanracing.jp/_news2015/150107.html|url-status=live}}</ref>
+
+== Stud record ==
+As of 2026, Gold Ship stands at Big Red Farm in [[Niikappu, Hokkaido]] at a stud fee of [[Japanese yen|JPY]] 5,000,000.<ref>{{Cite web |title=ゴールドシップ Big red farm|url=https://www.bigredfarm.jp/stallion |url-status=live |language=en}}</ref>
+
+=== Notable progeny ===
+''c = [[Colt (horse)|colt]], f = [[filly]], g = [[gelding]]''
+{| class="wikitable sortable" style="font-size:90%"
+! width="35px" | Foaled
+! width="120px" | Name
+! width="35px" | Sex
+! width="510px" | Major wins
+|-
+|2017
+|Black Hole
+|c
+|[[Sapporo Nisai Stakes]]
+|-
+|2017
+|Win Kiitos
+|f
+|[[Meguro Kinen]]
+|-
+|2017
+|Win Mighty
+|f
+|[[Mermaid Stakes (Japan)|Mermaid Stakes]]
+|-
+|2018
+|[[Uberleben]]
+|f
+|'''[[Yushun Himba]]'''
+|-
+|2018
+|Meiner Grand
+|c
+|Tokyo High Jump, '''[[Nakayama Daishogai]]''', Hanshin Spring Jump
+|-
+|2020
+|Golden Hind
+|f
+|[[Flora Stakes]]
+|-
+|2020
+|Verehrung
+|f
+|[[Kokura Himba Stakes]]
+|-
+|2020
+|[[Meiner Emperor]]
+|c
+|[[Nikkei Sho]]
+|-
+|2021
+|[[Meisho Tabaru]]
+|c
+|[[Mainichi Hai]], [[Kobe Shimbun Hai]], '''[[Takarazuka Kinen]]''' (twice)
+|-
+|2021
+|Koganeno Sora
+|f
+|[[Queen Stakes]], [[Fukushima Himba Stakes]]
+|}
+
+== In popular culture ==
+{{Main|Gold Ship (Umamusume: Pretty Derby){{!}}Gold Ship (''Umamusume: Pretty Derby'')}}
+
+An [[Moe anthropomorphism|anthropomorphized]] version of Gold Ship appears as a character in the Japanese multimedia franchise ''[[Umamusume: Pretty Derby]]'', voiced by [[Hitomi Ueda]]. She appears as a tall, silver-haired teenage girl or young woman [[Gold Ship (Umamusume: Pretty Derby)|of the same name]], with a mischievous streak and an unpredictable personality. She appears both as a recruitable trainee in the game and as one of the main characters in the [[Umamusume: Pretty Derby (TV series)|anime]],<ref>{{Cite web |title=キャラクター一覧 {{!}} ウマ娘 プリティーダービー 公式ポータルサイト{{pipe}}Cygames |url=https://umamusume.jp/character/detail |access-date=8 February 2023 |website=ウマ娘 プリティーダービー 公式ポータルサイト |language=ja |archive-date=30 November 2022 |archive-url=https://web.archive.org/web/20221130105714/https://umamusume.jp/character/detail/ |url-status=dead }}</ref><ref>{{Cite web |title=TVアニメ『ウマ娘 プリティーダービー Season 2』公式サイト |url=https://anime-umamusume.jp/ |access-date=8 February 2023 |website=TVアニメ『ウマ娘 プリティーダービー Season 2』公式サイト |language=ja |archive-date=28 January 2023 |archive-url=https://web.archive.org/web/20230128141319/https://anime-umamusume.jp/ |url-status=live }}</ref> as well as being the main host of the series' official [[YouTube]] channel (which began activities in 2018). The series' popularity helped reignite public interest in the featured racehorses, with Gold Ship in particular attracting heavy interest. He came in 5th place at the "2021 [[Internet Buzzword Award|Net Buzz Word of the Year]]" while his ''Umamusume'' counterpart came in 2nd place.<ref>{{Cite web |date=15 December 2021 |title=【ネット流行語100】『ウマ娘 プリティーダービー』が2021年の年間大賞を受賞、5位にゴールドシップ {{!}} 競馬ニュース |url=https://news.netkeiba.com/?pid=news_view&no=197341 |url-status=live |archive-url=https://web.archive.org/web/20211215131239/https://news.netkeiba.com/?pid=news_view&no=197341 |archive-date=15 December 2021 |access-date=8 February 2023 |website=netkeiba.com |language=ja}}</ref><ref>{{Cite web |date=15 December 2021 |title=ネット流行語年間大賞2021に「ウマ娘 プリティーダービー」関連用語も〝ゴルシ祭り〟 |url=https://www.tokyo-sports.co.jp/articles/-/133089 |archive-url=https://web.archive.org/web/20221115105950/https://www.tokyo-sports.co.jp/articles/-/133089 |archive-date=15 November 2022 |access-date=8 February 2023 |website=東スポWEB |language=ja}}</ref> In addition, a comedy [[manga]] spinoff featuring the character titled ''Uma Musume Pretty Derby PisuPisu☆SupiSupi Golshi-chan'' launched on ''[[CoroCoro Comic]]'''s website in November 2023.<ref>{{Cite web |last=Cayanan |first=Joanna |date=7 July 2024 |title=Uma Musume Pretty Derby Reveals New Manga Adaptation's Title, Late November Launch |url=https://www.animenewsnetwork.com/news/2023-11-16/uma-musume-pretty-derby-reveals-new-manga-adaptation-title-late-november-launch/.204472 |archive-url=https://web.archive.org/web/20231116222153/https://www.animenewsnetwork.com/news/2023-11-16/uma-musume-pretty-derby-reveals-new-manga-adaptation-title-late-november-launch/.204472 |archive-date=16 November 2023 |access-date=8 July 2024 |website=[[Anime News Network]] |language=en}}</ref>
+
+== Racing record ==
+The following results are tabulated from netkeiba, the JRA, and JBIS Search.<ref>{{Cite web |title=Gold Ship Race Record and Form {{!}} Horse Profile |url=https://en.netkeiba.com/db/horse/result/2009102739/ |access-date=8 January 2026 |website=netkeiba |language=en |archive-date=30 December 2025 |archive-url=https://web.archive.org/web/20251230215701/https://en.netkeiba.com/db/horse/result/2009102739/ |url-status=live }}</ref><ref>{{Cite web |title=ゴールドシップ{{pipe}}3分でわかった気になる名馬 JRA |url=https://www.jra.go.jp/gallery/3minmeiba/horse6/ |access-date=8 January 2026 |website=www.jra.go.jp |archive-date=1 April 2025 |archive-url=https://web.archive.org/web/20250401001237/https://www.jra.go.jp/gallery/3minmeiba/horse6/ |url-status=live }}</ref><ref>{{cite web |title= Race Records {{!}} Gold Ship(JPN)|url=https://www.jbis.jp/horse/0001104811/record/ |work=JBIS |access-date=11 February 2026 }}</ref>
+{| class="wikitable" style="border-collapse: collapse; font-size: 90%; width: 100%; text-align: center;" 
+!Date
+!Age
+!Track
+!Race
+!Grade
+!Distance (Condition)
+!Field
+!Odds <br>(Favourite)
+!Finish
+!Time
+!Winning<br />(Losing)<br />Margin
+!Jockey
+!Winner <br> (2nd Place)
+!Ref
+|-
+|9 Jul, 2011
+|rowspan=4|2
+|[[Hakodate Racecourse|Hakodate]]
+|[[Maiden race|Two Year Old Debut]]
+|
+|Turf 1800 m (Firm)
+|10
+|{{0}}7.0 (2nd)
+|{{color|darkred|1st}}
+|{{color|darkred|R1:51.1}}
+|head
+|Shinichiro Akiyama
+|(Cosmo Yucca)
+|<ref name="Race1">{{cite web |title= 5R サラ系2歳新馬 {{!}} 2011年7月9日 |url=https://www.jbis.or.jp/race/result/20110709/102/05/ |language=Japanese |work=JBIS |date=9 July 2011 |access-date=11 February 2026 }}</ref>
+|-
+|10 Sep, 2011
+|[[Sapporo Racecourse|Sapporo]]
+|Cosmos Sho
+|OP
+|Turf 1800 m (Firm)
+|8
+|{{0}}1.2 (1st)
+|{{color|darkred|1st}}
+|1:53.6
+|{{fraction|3|4}} [[horse length|length]]
+|Shinichiro Akiyama
+|(Nishinokachizukusi)
+|<ref name="Race2">{{cite web |title= 10R コスモス賞 オープン {{!}} 2011年9月10日 |url=https://www.jbis.or.jp/race/result/20110910/101/10/ |language=Japanese |work=JBIS |date=10 September 2011 |access-date=11 February 2026 }}</ref>
+|-
+|1 Oct, 2011
+|Sapporo
+|[[Sapporo Nisai Stakes]]
+|GIII
+|Turf 1800 m (Good)
+|13
+|{{0}}4.5 (2nd)
+|{{color|darkblue|2nd}}
+|1:50.9
+|({{fraction|1|2}} length)
+|Katsumi Ando
+|Grandezza
+|<ref name="Race3">{{cite web |title= 11R 札幌2歳S {{!}} 2011年10月1日 |url=https://www.jbis.or.jp/race/result/20111001/101/11/ |language=Japanese |work=JBIS |date=1 October 2011 |access-date=11 February 2026 }}</ref>
+|-
+|24 Dec, 2011
+|[[Hanshin Racecourse|Hanshin]]
+|[[Hopeful Stakes (Japan)|Radio Nikkei Hai Nisai Stakes]]
+|GIII
+|Turf 2000 m (Firm)
+|16
+|{{0}}5.9 (3rd)
+|{{color|darkblue|2nd}}
+|2:02.6
+|({{fraction|1|1|2}} lengths)
+|Katsumi Ando
+|Adam's Peak
+|<ref name="Race4">{{cite web |title= 11R R－NIKKEI杯2歳S {{!}} 2011年12月24日 |url=https://www.jbis.or.jp/race/result/20111224/109/11/ |language=Japanese |work=JBIS |date=24 December 2011 |access-date=11 February 2026 }}</ref>
+|-
+|12 Feb, 2012
+|rowspan=6|3
+|[[Tokyo Racecourse|Tokyo]]
+|[[Kyodo Tsushin Hai]]
+|GIII
+|Turf 1800 m (Firm)
+|11
+|{{0}}4.1 (2nd)
+|{{color|darkred|1st}}
+|1:48.3
+|{{fraction|1|3|4}} lengths
+|Hiroyuki Uchida
+|([[Deep Brillante]])
+|<ref name="Race5">{{cite web |title= 11R 共同通信杯 {{!}} 2012年2月12日 |url=https://www.jbis.or.jp/race/result/20120212/105/11/ |language=Japanese |work=JBIS |date=12 February 2012 |access-date=11 February 2026 }}</ref>
+|-
+|15 Apr, 2012
+|[[Nakayama Racecourse|Nakayama]]
+|[[Satsuki Sho]]
+|GI
+|Turf 2000 m (Good)
+|18
+|{{0}}7.1 (4th)
+|{{color|darkred|1st}}
+|2:01.3
+|{{fraction|2|1|2}} lengths
+|Hiroyuki Uchida
+|(World Ace)
+|<ref name="Race6">{{cite web |title= 11R 皐月賞 {{!}} 2012年4月15日 |url=https://www.jbis.or.jp/race/result/20120415/106/11/ |language=Japanese |work=JBIS |date=15 April 2012 |access-date=11 February 2026 }}</ref>
+|-
+|27 May, 2012
+|Tokyo
+|[[Tokyo Yushun]]
+|GI
+|Turf 2400 m (Firm)
+|18
+|{{0}}3.1 (2nd)
+|5th
+|2:24.0
+|({{fraction|1|1|2}} lengths)
+|Hiroyuki Uchida
+|Deep Brillante
+|<ref name="Race7">{{cite web |title= 10R 日本ダービー {{!}} 2012年5月27日 |url=https://www.jbis.or.jp/race/result/20120527/105/10/ |language=Japanese |work=JBIS |date=27 May 2012 |access-date=11 February 2026 }}</ref>
+|-
+|23 Sep, 2012
+|Hanshin
+|[[Kobe Shimbun Hai]]
+|GII
+|Turf 2400 m (Firm)
+|15
+|{{0}}2.3 (1st)
+|{{color|darkred|1st}}
+|2:25.2
+|{{fraction|2|1|2}} lengths
+|Hiroyuki Uchida
+|(Lord Acclaim)
+|<ref name="Race8">{{cite web |title= 11R 神戸新聞杯 {{!}} 2012年9月23日 |url=https://www.jbis.or.jp/race/result/20120923/109/11/ |language=Japanese |work=JBIS |date=23 September 2012 |access-date=11 February 2026 }}</ref>
+|-
+|21 Oct, 2012
+|[[Kyoto Racecourse|Kyoto]]
+|[[Kikuka-shō|Kikuka Sho]]
+|GI
+|Turf 3000 m (Firm)
+|18
+|{{0}}1.4 (1st)
+|{{color|darkred|1st}}
+|3:02.9
+|{{fraction|1|3|4}} lengths
+|Hiroyuki Uchida
+|(Sky Dignity)
+|<ref name="Race9">{{cite web |title= 11R 菊花賞 {{!}} 2012年10月21日 |url=https://www.jbis.or.jp/race/result/20121021/108/11/ |language=Japanese |work=JBIS |date=21 October 2012 |access-date=11 February 2026 }}</ref>
+|-
+|23 Dec, 2012
+|Nakayama
+|[[Arima Kinen]]
+|GI
+|Turf 2500 m (Firm)
+|16
+|{{0}}2.7 (1st)
+|{{color|darkred|1st}}
+|2:31.9
+|{{fraction|1|1|2}} lengths
+|Hiroyuki Uchida
+|(Ocean Blue)
+|<ref name="Race10">{{cite web |title= 10R 有馬記念 {{!}} 2012年12月23日 |url=https://www.jbis.or.jp/race/result/20121223/106/10/ |language=Japanese |work=JBIS |date=23 December 2012 |access-date=11 February 2026 }}</ref>
+|-
+|17 Mar, 2013
+|rowspan=6|4
+|Hanshin
+|[[Hanshin Daishōten|Hanshin Daishoten]]
+|GII
+|Turf 3000 m (Firm)
+|9
+|{{0}}1.1 (1st)
+|{{color|darkred|1st}}
+|3:05.0
+|2 lengths
+|Hiroyuki Uchida
+|(Desperado)
+|<ref name="Race11">{{cite web |title= 11R 阪神大賞典 {{!}} 2013年3月17日 |url=https://www.jbis.or.jp/race/result/20130317/109/11/ |language=Japanese |work=JBIS |date=17 March 2013 |access-date=11 February 2026 }}</ref>
+|-
+|28 Apr, 2013
+|Kyoto
+|[[Tennō Shō#Spring|Tenno Sho (Spring)]]
+|GI
+|Turf 3200 m (Firm)
+|18
+|{{0}}1.3 (1st)
+|5th
+|3:15.1
+|({{fraction|5|1|4}} lengths)
+|Hiroyuki Uchida
+|[[Fenomeno (horse)|Fenomeno]]
+|<ref name="Race12">{{cite web |title= 11R 天皇賞(春) {{!}} 2013年4月28日 |url=https://www.jbis.or.jp/race/result/20130428/108/11/ |language=Japanese |work=JBIS |date=28 April 2013 |access-date=11 February 2026 }}</ref>
+|-
+|23 Jun, 2013
+|Hanshin
+|[[Takarazuka Kinen]]
+|GI
+|Turf 2200 m (Firm)
+|11
+|{{0}}2.9 (2nd)
+|{{color|darkred|1st}}
+|2:13.2
+|{{fraction|3|1|2}} lengths
+|Hiroyuki Uchida
+|(Danon Ballade)
+|<ref name="Race13">{{cite web |title= 11R 宝塚記念 {{!}} 2013年6月23日 |url=https://www.jbis.or.jp/race/result/20130623/109/11/ |language=Japanese |work=JBIS |date=23 June 2013 |access-date=11 February 2026 }}</ref>
+|-
+|6 Oct, 2013
+|Kyoto
+|[[Kyōto Daishōten|Kyoto Daishoten]]
+|GII
+|Turf 2400 m (Firm)
+|13
+|{{0}}1.2 (1st)
+|5th
+|2:23.2
+|({{fraction|2|1|2}} lengths)
+|Hiroyuki Uchida
+|Hit The Target
+|<ref name="Race14">{{cite web |title= 11R 京都大賞典 {{!}} 2013年10月6日 |url=https://www.jbis.or.jp/race/result/20131006/108/11/ |language=Japanese |work=JBIS |date=6 October 2013 |access-date=11 February 2026 }}</ref>
+|-
+|24 Nov, 2013
+|Tokyo
+|[[Japan Cup]]
+|GI
+|Turf 2400 m (Firm)
+|17
+|{{0}}3.4 (2nd)
+|15th
+|2:27.5
+|({{fraction|8|1|4}} lengths)
+|Hiroyuki Uchida
+|[[Gentildonna]]
+|<ref name="Race15">{{cite web |title= 11R ジャパンC {{!}} 2013年11月24日 |url=https://www.jbis.or.jp/race/result/20131124/105/11/ |language=Japanese |work=JBIS |date=24 November 2013 |access-date=11 February 2026 }}</ref>
+|-
+|22 Dec, 2013
+|Nakayama
+|Arima Kinen
+|GI
+|Turf 2500 m (Firm)
+|16
+|{{0}}4.4 (2nd)
+|{{color|darkgreen|3rd}}
+|2:33.8
+|({{fraction|9|1|2}} lengths)
+|[[Ryan Moore (jockey)|Ryan Moore]]
+|[[Orfevre]]
+|<ref name="Race16">{{cite web |title= 10R 有馬記念 {{!}} 2013年12月22日 |url=https://www.jbis.or.jp/race/result/20131222/106/10/ |language=Japanese |work=JBIS |date=22 December 2013 |access-date=11 February 2026 }}</ref>
+|-
+|23 Mar, 2014
+|rowspan=6|5
+|Hanshin
+|Hanshin Daishoten
+|GII
+|Turf 3000 m (Firm)
+|9
+|{{0}}1.7 (1st)
+|{{color|darkred|1st}}
+|3:06.6
+|{{fraction|3|1|2}} lengths
+|[[Yasunari Iwata]]
+|([[Admire Rakti]])
+|<ref name="Race17">{{cite web |title= 11R 阪神大賞典 {{!}} 2014年3月23日 |url=https://www.jbis.or.jp/race/result/20140323/109/11/ |language=Japanese |work=JBIS |date=23 March 2014 |access-date=11 February 2026 }}</ref>
+|-
+|4 May, 2014
+|Kyoto
+|Tenno Sho (Spring)
+|GI
+|Turf 3200 m (Firm)
+|18
+|{{0}}4.3 (2nd)
+|7th
+|3:15.6
+|({{fraction|3|1|4}} lengths)
+|[[Craig Williams (jockey)|Craig Williams]]
+|Fenomeno
+|<ref name="Race18">{{cite web |title= 11R 天皇賞(春) {{!}} 2014年5月4日 |url=https://www.jbis.or.jp/race/result/20140504/108/11/ |language=Japanese |work=JBIS |date=4 May 2014 |access-date=11 February 2026 }}</ref>
+|-
+|29 Jun, 2014
+|Hanshin
+|Takarazuka Kinen
+|GI
+|Turf 2200 m (Firm)
+|12
+|{{0}}2.7 (1st)
+|{{color|darkred|1st}}
+|2:13.9
+|3 lengths
+|[[Norihiro Yokoyama]]
+|(Curren Mirotic)
+|<ref name="Race19">{{cite web |title= 11R 宝塚記念 {{!}} 2014年6月29日 |url=https://www.jbis.or.jp/race/result/20140629/109/11/ |language=Japanese |work=JBIS |date=29 June 2014 |access-date=11 February 2026 }}</ref>
+|-
+|24 Aug, 2014
+|Sapporo
+|[[Sapporo Kinen]]
+|GII
+|Turf 2000 m (Firm)
+|14
+|{{0}}1.8 (1st)
+|{{color|darkblue|2nd}}
+|1:59.2
+|({{fraction|3|4}} lengths)
+|Norihiro Yokoyama
+|[[Harp Star]]
+|<ref name="Race20">{{cite web |title= 11R 札幌記念 {{!}} 2014年8月24日 |url=https://www.jbis.or.jp/race/result/20140824/101/11/ |language=Japanese |work=JBIS |date=24 August 2014 |access-date=11 February 2026 }}</ref>
+|-
+|5 Oct, 2014
+|[[Longchamp Racecourse|Longchamp]]
+|[[Prix de l'Arc de Triomphe]]
+|GI
+|Turf 2400 m (Firm)
+|20
+|13.0 (7th)
+|14th
+| --
+| ({{fraction|7|3|4}} lengths)
+|Norihiro Yokoyama
+|[[Treve (horse)|Treve]]
+|<ref name="Race21.1">{{Cite web |title=Full Result {{!}} 15:30 Qatar Prix De L'Arc De Triomphe (Group 1) {{!}} ParisLongchamp (FR) {{!}} Sky Sports Horse Racing |url=https://www.skysports.com/racing/results/full-result/643654/parislongchamp/05-10-2014/qatar-prix-de-larc-de-triomphe-group-1 |date= 5 October 2014 |access-date=8 January 2026 |website=Sky Sports |language=en}}</ref><ref name="Race21.2">{{cite web |title= Qatar Prix de l'Arc de Triomphe (Group 1) |url=https://www.racingpost.com/results/211/longchamp/2014-10-05/609604/ |work=Racing Post |date=5 October 2014 |access-date=11 February 2026 }}</ref>
+|-
+|28 Dec, 2014
+|Nakayama
+|Arima Kinen
+|GI
+|Turf 2500 m (Firm)
+|16
+|{{0}}3.5 (1st)
+|{{color|darkgreen|3rd}}
+|2:35.4
+|({{fraction|3|4}} lengths)
+|Yasunari Iwata
+|Gentildonna
+|<ref name="Race22">{{cite web |title= 10R 有馬記念 {{!}} 2014年12月28日 |url=https://www.jbis.or.jp/race/result/20141228/106/10/ |language=Japanese |work=JBIS |date=28 December 2014 |access-date=11 February 2026 }}</ref>
+|-
+|25 Jan, 2015
+|rowspan=6|6
+|Nakayama
+|[[American Jockey Club Cup]]
+|GII
+|Turf 2200 m (Firm)
+|17
+|{{0}}1.3 (1st)
+|7th
+|2:14.1
+|({{fraction|3|1|4}} lengths)
+|Yasunari Iwata
+|Courir Kaiser
+|<ref name="Race23">{{cite web |title= 11R AAJC {{!}} 2015年1月25日 |url=https://www.jbis.or.jp/race/result/20150125/106/11/ |language=Japanese |work=JBIS |date=25 January 2015 |access-date=11 February 2026 }}</ref>
+|-
+|22 Mar, 2015
+|Hanshin
+|Hanshin Daishoten
+|GII
+|Turf 3000 m (Firm)
+|10
+|{{0}}1.6 (1st)
+|{{color|darkred|1st}}
+|3:05.9
+|{{fraction|1|1|4}} lengths
+|Yasunari Iwata
+|(Denim And Ruby)
+|<ref name="Race24">{{cite web |title= 11R 阪神大賞典 {{!}} 2015年3月22日 |url=https://www.jbis.or.jp/race/result/20150322/109/11/ |language=Japanese |work=JBIS |date=22 March 2015 |access-date=11 February 2026 }}</ref>
+|-
+|3 May, 2015
+|Kyoto
+|Tenno Sho (Spring)
+|GI
+|Turf 3200 m (Firm)
+|17
+|{{0}}4.6 (2nd)
+|{{color|darkred|1st}}
+|3:14.7
+|neck
+|Norihiro Yokoyama
+|(Fame Game)
+|<ref name="Race25">{{cite web |title= 11R 天皇賞(春) {{!}} 2015年5月3日 |url=https://www.jbis.or.jp/race/result/20150503/108/11/ |language=Japanese |work=JBIS |date=3 May 2015 |access-date=11 February 2026 }}</ref>
+|-
+|28 Jun, 2015
+|Hanshin
+|Takarazuka Kinen
+|GI
+|Turf 2200 m (Firm)
+|16
+|{{0}}1.9 (1st)
+|15th
+|2:15.6
+|({{fraction|7|3|4}} lengths)
+|Norihiro Yokoyama
+|[[Lovely Day (horse)|Lovely Day]]
+|<ref name="Race26">{{cite web |title= 11R 宝塚記念 {{!}} 2015年6月28日 |url=https://www.jbis.or.jp/race/result/20150628/109/11/ |language=Japanese |work=JBIS |date=28 June 2015 |access-date=11 February 2026 }}</ref>
+|-
+|29 Nov, 2015
+|Tokyo
+|Japan Cup
+|GI
+|Turf 2400 m (Firm)
+|18
+|{{0}}4.7 (2nd)
+|10th
+|2:25.1
+|(3 lengths)
+|Norihiro Yokoyama
+|[[Shonan Pandora]]
+|<ref name="Race27">{{cite web |title= 11R ジャパンC {{!}} 2015年11月29日 |url=https://www.jbis.or.jp/race/result/20151129/105/11/ |language=Japanese |work=JBIS |date=29 November 2015 |access-date=11 February 2026 }}</ref>
+|-
+|27 Dec, 2015
+|Nakayama
+|Arima Kinen 
+|GI
+|Turf 2500 m (Firm)
+|16
+|{{0}}4.1 (1st)
+|8th
+|2:33.3
+|({{fraction|2|1|2}} lengths)
+|Hiroyuki Uchida
+|[[Gold Actor]]
+|<ref name="Race28">{{cite web |title= 10R 有馬記念 {{!}} 2015年12月27日 |url=https://www.jbis.or.jp/race/result/20151227/106/10/ |language=Japanese |work=JBIS |date=27 December 2015 |access-date=11 February 2026 }}</ref>
+|}
+{{refbegin}}
+*{{color|darkred|R}} in the chart and the time written in red indicates the horse finished in record time.
+{{refend}}
+
+==Pedigree==
+{{Pedigree
+|name = Gold Ship (JPN), grey colt, 2009<ref>{{cite web|url=https://www.jbis.jp/horse/0001104811/pedigree/|title=Five-generation Pedigree Table|website=JBIS-Search|access-date=6 August 2024|archive-date=6 August 2024|archive-url=https://web.archive.org/web/20240806132015/https://www.jbis.jp/horse/0001104811/pedigree/|url-status=live}}</ref><ref>{{cite web|url=https://en.netkeiba.com/db/horse/ped/2009102739/|title=PEDIGREE (5-GEN)|website=netkeiba.com|access-date=6 August 2024|archive-date=6 August 2024|archive-url=https://web.archive.org/web/20240806132015/https://en.netkeiba.com/db/horse/ped/2009102739/|url-status=live}}</ref>
+|inf =
+|f = [[Stay Gold (horse)|Stay Gold]] (JPN)<br />1994
+|m = Point Flag (JPN)<br />1998
+|ff = [[Sunday Silence]] (USA)<br />1986
+|fm = Golden Sash (JPN)<br />1988
+|mf = [[Mejiro McQueen]] (JPN)<br />1987
+|mm = Pastoralism (JPN)<br />1987
+|fff = [[Halo (horse)|Halo]] (USA)
+|ffm = [[Wishing Well (horse)|Wishing Well]] (USA)
+|fmf = Dictus (FR)
+|fmm = Dyna Sash (JPN)
+|mff = Mejiro Titan (JPN)
+|mfm = Mejiro Aurora (JPN)
+|mmf = Pluralisme (USA)
+|mmm = Tokuno Eighty (JPN)
+|ffff = [[Hail To Reason]] (USA)
+|fffm = Cosmah (USA)
+|ffmf = Understanding (USA)
+|ffmm = Mountain Flower (USA)
+|fmff = Sanctus (FR)
+|fmfm = Doronic (FR)
+|fmmf = [[Northern Taste]] (CAN)
+|fmmm = Royal Sash (GB)
+|mfff = Mejiro Asama (JPN)
+|mffm = Cheryl (FR)
+|mfmf = Remand (GB)
+|mfmm = Mejiro Iris (JPN)
+|mmff =[[The Minstrel]] (CAN)
+|mmfm = Cambretta (USA)
+|mmmf = Tribal Chief (GB)
+|mmmm = Iron Ruby (JPN)(Family:16-h)}}
+
+==References==
+{{reflist|2}}
+
+==External links==
+{{Commons category}}
+
+{{Satsuki Shō winners}}
+{{Spring Tennō Shō winners}}
+{{Takarazuka Kinen winners}}
+{{Kikuka-shō winners}}
+{{Arima Kinen winners}}
+
+[[Category:Racehorses bred in Japan]]
+[[Category:Racehorses trained in Japan]]
+[[Category:2009 racehorse births]]
+[[Category:Thoroughbred family 16-h]]
+[[Category:Satsuki Shō winners]]
+[[Category:Kikuka-shō winners]]
+[[Category:Arima Kinen winners]]
+[[Category:Takarazuka Kinen winners]]
+[[Category:Tennō Shō winners]]

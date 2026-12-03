@@ -1,0 +1,718 @@
+{
+  "generatedAt": "2026-11-15T19:27:15.592Z",
+  "fuente": "https://umamusume.jp/character/",
+  "nota": "Ilustraciones oficiales de Cygames; uso informativo en una API no oficial.",
+  "imagenes": {
+    "admire-vega": {
+      "archivo": "/umas/admire-vega.png",
+      "personaje": "Admire Vega",
+      "slugOficial": "admirevega",
+      "nombreJa": "アドマイヤベガ",
+      "nombreEn": "Admire Vega",
+      "urlOficial": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/925d48819455476abc12ff3577a35ea9/admirevega_list.png",
+      "bytes": 123451,
+      "sha256": "cec413a43a19475367855db07a58604d0cfb98d93ed0726aed1c7db6a9c72e0a"
+    },
+    "agnes-digital": {
+      "archivo": "/umas/agnes-digital.png",
+      "personaje": "Agnes Digital",
+      "slugOficial": "agnesdigital",
+      "nombreJa": "アグネスデジタル",
+      "nombreEn": "Agnes Digital",
+      "urlOficial": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/6b560061c3234a36be1640bc6c67e00d/agnesdigital_list.png",
+      "bytes": 145735,
+      "sha256": "d51947885a6c60019289f74b50a4dfcbd8a40bf54cc995a87861ef8bbd3c4d12"
+    },
+    "agnes-tachyon": {
+      "archivo": "/umas/agnes-tachyon.png",
+      "personaje": "Agnes Tachyon",
+      "slugOficial": "agnestachyon",
+      "nombreJa": "アグネスタキオン",
+      "nombreEn": "Agnes Tachyon",
+      "urlOficial": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/0b6e09c2dbdb4cacb16c87571f3b257b/agnestachyon_list.png",
+      "bytes": 130302,
+      "sha256": "093c75ccef593e69b221cff044f9b9ca8d533da438bf1ed12445cbd8ecdd49d3"
+    },
+    "air-groove": {
+      "archivo": "/umas/air-groove.png",
+      "personaje": "Air Groove",
+      "slugOficial": "airgroove",
+      "nombreJa": "エアグルーヴ",
+      "nombreEn": "Air Groove",
+      "urlOficial": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/479656c2d22a4ca18480c52185335b15/airgroove_list.png",
+      "bytes": 128739,
+      "sha256": "45d713873cab47ca38af351e819a464de345029d6e388d4cd2db7b0936d4ea63"
+    },
+    "air-shakur": {
+      "archivo": "/umas/air-shakur.png",
+      "personaje": "Air Shakur",
+      "slugOficial": "airshakur",
+      "nombreJa": "エアシャカール",
+      "nombreEn": "Air Shakur",
+      "urlOficial": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/774a464f460547fe9a153b535d2b1984/airshakur_list.png",
+      "bytes": 141006,
+      "sha256": "eb9631df9e056c5f14ce8c30751645e1f41b639b7034099544e0edc0f0ed0388"
+    },
+    "aston-machan": {
+      "archivo": "/umas/aston-machan.png",
+      "personaje": "Aston Machan",
+      "slugOficial": "astonmachan",
+      "nombreJa": "アストンマーチャン",
+      "nombreEn": "Aston Machan",
+      "urlOficial": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/0ca3971ec9fd4a998cef1328f23ba730/astonmachan_list.png",
+      "bytes": 139168,
+      "sha256": "88b03034e358ecd0f88d68660792593ae2245c5c2ae32da1e0d0d7846dc365cb"
+    },
+    "bamboo-memory": {
+      "archivo": "/umas/bamboo-memory.png",
+      "personaje": "Bamboo Memory",
+      "slugOficial": "bamboomemory",
+      "nombreJa": "バンブーメモリー",
+      "nombreEn": "Bamboo Memory",
+      "urlOficial": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/6f5207cad44044c5a5b7ebffda2d80e7/bamboomemory_list.png",
+      "bytes": 137764,
+      "sha256": "8a125eaadc9b690aface4613d098d7cba868ee8c936b29d98e3a5f124bbad3ff"
+    },
+    "biwa-hayahide": {
+      "archivo": "/umas/biwa-hayahide.png",
+      "personaje": "Biwa Hayahide",
+      "slugOficial": "biwahayahide",
+      "nombreJa": "ビワハヤヒデ",
+      "nombreEn": "Biwa Hayahide",
+      "urlOficial": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/5a779ba26d434e409062c6ac89e7db2d/biwahayahide_list.png",
+      "bytes": 162477,
+      "sha256": "91df9c59b5e7515d9a2ea708c96efcdf1546d4b8539ae44d76efbd19b8ca0439"
+    },
+    "copano-rickey": {
+      "archivo": "/umas/copano-rickey.png",
+      "personaje": "Copano Rickey",
+      "slugOficial": "copanorickey",
+      "nombreJa": "コパノリッキー",
+      "nombreEn": "Copano Rickey",
+      "urlOficial": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/2072a3ff37c343e9a0669eee3894b6fa/copanorickey_list.png",
+      "bytes": 152076,
+      "sha256": "7c149f969b394872029d6a385ddd409c94887ec21818be128603f6aa0bc41781"
+    },
+    "curren-chan": {
+      "archivo": "/umas/curren-chan.png",
+      "personaje": "Curren Chan",
+      "slugOficial": "currenchan",
+      "nombreJa": "カレンチャン",
+      "nombreEn": "Curren Chan",
+      "urlOficial": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/bbd93a3db4c54416bb3f7792689d106b/currenchan_list.png",
+      "bytes": 126326,
+      "sha256": "233f7b4e831035b3fa3b641c52c846755b301f8a63630d258a668dc53952b276"
+    },
+    "daitaku-helios": {
+      "archivo": "/umas/daitaku-helios.png",
+      "personaje": "Daitaku Helios",
+      "slugOficial": "daitakuhelios",
+      "nombreJa": "ダイタクヘリオス",
+      "nombreEn": "Daitaku Helios",
+      "urlOficial": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/decc332003964b6db79967dda717fee6/daitakuhelios_list.png",
+      "bytes": 160079,
+      "sha256": "1b0ea61e638a81e187bdd3e310a04f8fb75b0938bd34af36efa33a92b6dce1ef"
+    },
+    "daiwa-scarlet": {
+      "archivo": "/umas/daiwa-scarlet.png",
+      "personaje": "Daiwa Scarlet",
+      "slugOficial": "daiwascarlet",
+      "nombreJa": "ダイワスカーレット",
+      "nombreEn": "Daiwa Scarlet",
+      "urlOficial": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/bc82096dd018407690fcbca17a20ae18/daiwascarlet_list.png",
+      "bytes": 165245,
+      "sha256": "4a3380945a3a920436deb4949ceabb37b912c0d33a90a1674fc399f4e7cd609b"
+    },
+    "eishin-flash": {
+      "archivo": "/umas/eishin-flash.png",
+      "personaje": "Eishin Flash",
+      "slugOficial": "eishinflash",
+      "nombreJa": "エイシンフラッシュ",
+      "nombreEn": "Eishin Flash",
+      "urlOficial": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/2e87602a093f4e6ab13a3d5215f63038/eishinflash_list.png",
+      "bytes": 125640,
+      "sha256": "cdfc624839da644cfab224b71206ce5deaf0ddc24a7a72b6ef197356f8872099"
+    },
+    "el-condor-pasa": {
+      "archivo": "/umas/el-condor-pasa.png",
+      "personaje": "El Condor Pasa",
+      "slugOficial": "elcondorpasa",
+      "nombreJa": "エルコンドルパサー",
+      "nombreEn": "El Condor Pasa",
+      "urlOficial": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/d29681f88e0746508ab45ed552f9ae6e/elcondorpasa_list.png",
+      "bytes": 164942,
+      "sha256": "061d07c184ca36455f58d56107b03e342fb0a0772353bcf974e3806db27ca673"
+    },
+    "fine-motion": {
+      "archivo": "/umas/fine-motion.png",
+      "personaje": "Fine Motion",
+      "slugOficial": "finemotion",
+      "nombreJa": "ファインモーション",
+      "nombreEn": "Fine Motion",
+      "urlOficial": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/6bd53dfa4a6a49dc8478e225943ee0e3/finemotion_list.png",
+      "bytes": 135683,
+      "sha256": "aacbac62264cb58815b746aef95f940c51867d98b1c31455bdc7c57173ac2a87"
+    },
+    "fuji-kiseki": {
+      "archivo": "/umas/fuji-kiseki.png",
+      "personaje": "Fuji Kiseki",
+      "slugOficial": "fujikiseki",
+      "nombreJa": "フジキセキ",
+      "nombreEn": "Fuji Kiseki",
+      "urlOficial": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/ce7748228f1944deab2d263f2f527638/fujikiseki_list.png",
+      "bytes": 125238,
+      "sha256": "2e75d29fe5013bb0b412d91ab2562e21ea5134a497e2037c344ca00f3c53fab1"
+    },
+    "gold-city": {
+      "archivo": "/umas/gold-city.png",
+      "personaje": "Gold City",
+      "slugOficial": "goldcity",
+      "nombreJa": "ゴールドシチー",
+      "nombreEn": "Gold City",
+      "urlOficial": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/096e7b2787ea40c9882f5a797d545d23/goldcity_list.png",
+      "bytes": 152505,
+      "sha256": "bb20a1e941deb36ffe9d43f05ddada8c696bedc810b9adf3e01f3d3b9147a147"
+    },
+    "gold-ship": {
+      "archivo": "/umas/gold-ship.png",
+      "personaje": "Gold Ship",
+      "slugOficial": "goldship",
+      "nombreJa": "ゴールドシップ",
+      "nombreEn": "Gold Ship",
+      "urlOficial": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/b6b50669a65f4c3ba0434206532c561d/goldship_list.png",
+      "bytes": 122903,
+      "sha256": "858d979ee243017b766012092d58d87d76b1ab5dbd0b651bedad08b547fd7f50"
+    },
+    "grass-wonder": {
+      "archivo": "/umas/grass-wonder.png",
+      "personaje": "Grass Wonder",
+      "slugOficial": "grasswonder",
+      "nombreJa": "グラスワンダー",
+      "nombreEn": "Grass Wonder",
+      "urlOficial": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/aee4caf3e84244a492c21e6e8fe49b6b/grasswonder_list.png",
+      "bytes": 129142,
+      "sha256": "16006937dd3a7f6c7b0356971003af33572c43af543ff9b6f53ad832083b672d"
+    },
+    "haru-urara": {
+      "archivo": "/umas/haru-urara.png",
+      "personaje": "Haru Urara",
+      "slugOficial": "haruurara",
+      "nombreJa": "ハルウララ",
+      "nombreEn": "Haru Urara",
+      "urlOficial": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/ab34862a2ae0421ca01b42c161761f21/haruurara_list.png",
+      "bytes": 134101,
+      "sha256": "5b0a89ff797b90dbd61d73891489f47b34b1be2dfe8244751dc6659a0e1e96a6"
+    },
+    "hishi-akebono": {
+      "archivo": "/umas/hishi-akebono.png",
+      "personaje": "Hishi Akebono",
+      "slugOficial": "hishiakebono",
+      "nombreJa": "ヒシアケボノ",
+      "nombreEn": "Hishi Akebono",
+      "urlOficial": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/c6ecf416eb414e24ac53bacd057fd2ad/hishiakebono_list.png",
+      "bytes": 167556,
+      "sha256": "e121a447be8531499ea2b20d26aa699740e0c396ad038b0e2031415760ccace3"
+    },
+    "hishi-amazon": {
+      "archivo": "/umas/hishi-amazon.png",
+      "personaje": "Hishi Amazon",
+      "slugOficial": "hishiamazon",
+      "nombreJa": "ヒシアマゾン",
+      "nombreEn": "Hishi Amazon",
+      "urlOficial": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/eb835aeb20374658ab98d6fc2b38f538/hishiamazon_list.png",
+      "bytes": 138443,
+      "sha256": "a982645a03ccdbe89806df14316c99c0f6838e98c3d037447afa970f7ca95063"
+    },
+    "hokko-tarumae": {
+      "archivo": "/umas/hokko-tarumae.png",
+      "personaje": "Hokko Tarumae",
+      "slugOficial": "hokkotarumae",
+      "nombreJa": "ホッコータルマエ",
+      "nombreEn": "Hokko Tarumae",
+      "urlOficial": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/f53900276c384a5884e81476465bcbe0/hokkotarumae_list.png",
+      "bytes": 140389,
+      "sha256": "818f9df36761232e149f0ba8e9be94f56fa714c0e36749696506004b5aa248a0"
+    },
+    "inari-one": {
+      "archivo": "/umas/inari-one.png",
+      "personaje": "Inari One",
+      "slugOficial": "inarione",
+      "nombreJa": "イナリワン",
+      "nombreEn": "Inari One",
+      "urlOficial": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/3f76404022de4285b5af8e9bb1a5648f/inarione_list.png",
+      "bytes": 148038,
+      "sha256": "326a2471074751a57301eacbbdb698e196688da54c1b29022235d1886a9f44b1"
+    },
+    "ines-fujin": {
+      "archivo": "/umas/ines-fujin.png",
+      "personaje": "Ines Fujin",
+      "slugOficial": "inesfujin",
+      "nombreJa": "アイネスフウジン",
+      "nombreEn": "Ines Fujin",
+      "urlOficial": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/aa6edad3e72244a08b0299e5435f35b8/inesfujin_list.png",
+      "bytes": 139605,
+      "sha256": "2b1b7fc4ea57c58b729e5d7b3e4f3f5284adb39eb4409211874386c2782918bd"
+    },
+    "kawakami-princess": {
+      "archivo": "/umas/kawakami-princess.png",
+      "personaje": "Kawakami Princess",
+      "slugOficial": "kawakamiprincess",
+      "nombreJa": "カワカミプリンセス",
+      "nombreEn": "Kawakami Princess",
+      "urlOficial": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/e4e38a1329b94e4391cb1be2455ad120/kawakamiprincess_list.png",
+      "bytes": 139547,
+      "sha256": "dfcbc159ec94c9ba977e2ae349fdeeefbd207f1e57ccce3dc9723f9ec7b045b0"
+    },
+    "king-halo": {
+      "archivo": "/umas/king-halo.png",
+      "personaje": "King Halo",
+      "slugOficial": "kinghalo",
+      "nombreJa": "キングヘイロー",
+      "nombreEn": "King Halo",
+      "urlOficial": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/eb01acda524d4f28b38d4d699fbaa47e/kinghalo_list.png",
+      "bytes": 142240,
+      "sha256": "275e73d1dde707738804b10f31b18508bd9cdc0e41c24019e50abb4b4c77debf"
+    },
+    "kitasan-black": {
+      "archivo": "/umas/kitasan-black.png",
+      "personaje": "Kitasan Black",
+      "slugOficial": "kitasanblack",
+      "nombreJa": "キタサンブラック",
+      "nombreEn": "Kitasan Black",
+      "urlOficial": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/94e780747b6c447fa48c99052cd7e2de/kitasanblack_list.png",
+      "bytes": 159721,
+      "sha256": "5e6b022999292259786041cf875f539cb3f1376e598ac455eefad320d5333228"
+    },
+    "manhattan-cafe": {
+      "archivo": "/umas/manhattan-cafe.png",
+      "personaje": "Manhattan Cafe",
+      "slugOficial": "manhattancafe",
+      "nombreJa": "マンハッタンカフェ",
+      "nombreEn": "Manhattan Cafe",
+      "urlOficial": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/ca853da2596e4a339222b293579fa889/manhattancafe_list.png",
+      "bytes": 136296,
+      "sha256": "7245fbf4e5f07271fc0ccea1eb8f7879efd16ca48e20e32677928a34109baa1a"
+    },
+    "maruzensky": {
+      "archivo": "/umas/maruzensky.png",
+      "personaje": "Maruzensky",
+      "slugOficial": "maruzensky",
+      "nombreJa": "マルゼンスキー",
+      "nombreEn": "Maruzensky",
+      "urlOficial": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/caaeb3fdb43a4056943b2849e43402fb/maruzensky_list.png",
+      "bytes": 161530,
+      "sha256": "c4cf135e29ff991cce0dcda48e0b48b1e7903a56bc569b8eea5f2667b63af74d"
+    },
+    "matikanefukukitaru": {
+      "archivo": "/umas/matikanefukukitaru.png",
+      "personaje": "Matikanefukukitaru",
+      "slugOficial": "matikanefukukitaru",
+      "nombreJa": "マチカネフクキタル",
+      "nombreEn": "Matikanefukukitaru",
+      "urlOficial": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/77837c8a379c452aa44e55a3b36a07c9/matikanefukukitaru_list.png",
+      "bytes": 127576,
+      "sha256": "d0db9227c4c42bcf2253d51d0c3d7c4184a9c4ef0723d233fb45ae6e59faf052"
+    },
+    "matikanetannhauser": {
+      "archivo": "/umas/matikanetannhauser.png",
+      "personaje": "Matikanetannhauser",
+      "slugOficial": "matikanetannhauser",
+      "nombreJa": "マチカネタンホイザ",
+      "nombreEn": "Matikanetannhauser",
+      "urlOficial": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/e7c65191769c49acab4fbbbf43887de1/matikanetannhauser_list.png",
+      "bytes": 156742,
+      "sha256": "74934445c586612fad6d7d28201d2027bc3a66d52cd215bcc5f4ba26f2dceba6"
+    },
+    "mayano-top-gun": {
+      "archivo": "/umas/mayano-top-gun.png",
+      "personaje": "Mayano Top Gun",
+      "slugOficial": "mayanotopgun",
+      "nombreJa": "マヤノトップガン",
+      "nombreEn": "Mayano Top Gun",
+      "urlOficial": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/653ba32321a240728d848fe16b8660a9/mayanotopgun_list.png",
+      "bytes": 171317,
+      "sha256": "140ad7a8d6cd250f406b4e58aadcd7abf85a24ad1776f0f665cd3d3702e1d363"
+    },
+    "meisho-doto": {
+      "archivo": "/umas/meisho-doto.png",
+      "personaje": "Meisho Doto",
+      "slugOficial": "meishodoto",
+      "nombreJa": "メイショウドトウ",
+      "nombreEn": "Meisho Doto",
+      "urlOficial": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/c45afaaf78dd481c9e918e50e6181134/meishodoto_list.png",
+      "bytes": 142380,
+      "sha256": "4e7dd7d44e4ef39340de406c9689f9298a2786385485ea6de2a716d3141799f1"
+    },
+    "mejiro-ardan": {
+      "archivo": "/umas/mejiro-ardan.png",
+      "personaje": "Mejiro Ardan",
+      "slugOficial": "mejiroardan",
+      "nombreJa": "メジロアルダン",
+      "nombreEn": "Mejiro Ardan",
+      "urlOficial": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/5882fc435fab47278954eb9cd756f7a2/mejiroardan_list.png",
+      "bytes": 141140,
+      "sha256": "b6b27b0099388789d8b7a49d390025f8fd084e933cb99553b5e30ad631925535"
+    },
+    "mejiro-bright": {
+      "archivo": "/umas/mejiro-bright.png",
+      "personaje": "Mejiro Bright",
+      "slugOficial": "mejirobright",
+      "nombreJa": "メジロブライト",
+      "nombreEn": "Mejiro Bright",
+      "urlOficial": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/e97d5a3de746495593b33c225e2902e5/mejirobright_list.png",
+      "bytes": 168442,
+      "sha256": "34eaa88790596764ad7ae764419e364bacc9344f5f382f33a70e547c015fc66e"
+    },
+    "mejiro-dober": {
+      "archivo": "/umas/mejiro-dober.png",
+      "personaje": "Mejiro Dober",
+      "slugOficial": "mejirodober",
+      "nombreJa": "メジロドーベル",
+      "nombreEn": "Mejiro Dober",
+      "urlOficial": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/35293ceb39e54f9c8ebfb4407dc4eb48/mejirodober_list.png",
+      "bytes": 153251,
+      "sha256": "aa8f5aabcb072bf1fef5a32d7c6fe27327800ee2dc817d4d957694bfa29eca79"
+    },
+    "mejiro-mcqueen": {
+      "archivo": "/umas/mejiro-mcqueen.png",
+      "personaje": "Mejiro McQueen",
+      "slugOficial": "mejiromcqueen",
+      "nombreJa": "メジロマックイーン",
+      "nombreEn": "Mejiro McQueen",
+      "urlOficial": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/b54190968d3644ecb42a708d0f6a084c/mejiromcqueen_list.png",
+      "bytes": 132720,
+      "sha256": "ed3d3e25dd0a242c8fe4c19800901e26be63153c7b87b76b5bceb804dedcec31"
+    },
+    "mejiro-palmer": {
+      "archivo": "/umas/mejiro-palmer.png",
+      "personaje": "Mejiro Palmer",
+      "slugOficial": "mejiropalmer",
+      "nombreJa": "メジロパーマー",
+      "nombreEn": "Mejiro Palmer",
+      "urlOficial": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/54e5614a3eac44e6a0e8b4f4a2e3ed4d/mejiropalmer_list.png",
+      "bytes": 150348,
+      "sha256": "b8589b9cf20627962c8a647c0c072b7e5713113d801353a8f4cf1caaf7087ebd"
+    },
+    "mejiro-ryan": {
+      "archivo": "/umas/mejiro-ryan.png",
+      "personaje": "Mejiro Ryan",
+      "slugOficial": "mejiroryan",
+      "nombreJa": "メジロライアン",
+      "nombreEn": "Mejiro Ryan",
+      "urlOficial": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/48ba7bf78f364f819e141d8e54594a8e/mejiroryan_list.png",
+      "bytes": 106985,
+      "sha256": "60e49d03ec74116f0337154ff1c5e252e09a6ae43c6f4694cb3c9cf55af0d7b5"
+    },
+    "mihono-bourbon": {
+      "archivo": "/umas/mihono-bourbon.png",
+      "personaje": "Mihono Bourbon",
+      "slugOficial": "mihonobourbon",
+      "nombreJa": "ミホノブルボン",
+      "nombreEn": "Mihono Bourbon",
+      "urlOficial": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/480c33efca85474aa5818d01a4b1e59c/mihonobourbon_list.png",
+      "bytes": 161989,
+      "sha256": "790ab149df98ef58f6673487254774e2addff89b365c8a33ecfed57de4b41f60"
+    },
+    "nakayama-festa": {
+      "archivo": "/umas/nakayama-festa.png",
+      "personaje": "Nakayama Festa",
+      "slugOficial": "nakayamafesta",
+      "nombreJa": "ナカヤマフェスタ",
+      "nombreEn": "Nakayama Festa",
+      "urlOficial": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/5720bd42899f47499c079d5cc2458e50/nakayamafesta_list.png",
+      "bytes": 140025,
+      "sha256": "85fa55c642a58951da75765837dbd6e7863bab0f86b0380d95c70594a8642147"
+    },
+    "narita-brian": {
+      "archivo": "/umas/narita-brian.png",
+      "personaje": "Narita Brian",
+      "slugOficial": "naritabrian",
+      "nombreJa": "ナリタブライアン",
+      "nombreEn": "Narita Brian",
+      "urlOficial": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/cdf5701489cb4d3da86b76de708418db/naritabrian_list.png",
+      "bytes": 153697,
+      "sha256": "e2b5be075cae4ab2ff592fb0fb2aaa2afd68b73b4218007f00250f56cbce65dd"
+    },
+    "narita-taishin": {
+      "archivo": "/umas/narita-taishin.png",
+      "personaje": "Narita Taishin",
+      "slugOficial": "naritataishin",
+      "nombreJa": "ナリタタイシン",
+      "nombreEn": "Narita Taishin",
+      "urlOficial": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/4371cd67a6e04442b7d9e03626aa39da/naritataishin_list.png",
+      "bytes": 120015,
+      "sha256": "5e5594972d07a7ea5d2d2b8df10cb1cd65c186d31006035061dc6c2ddd5a1bbb"
+    },
+    "nice-nature": {
+      "archivo": "/umas/nice-nature.png",
+      "personaje": "Nice Nature",
+      "slugOficial": "nicenature",
+      "nombreJa": "ナイスネイチャ",
+      "nombreEn": "Nice Nature",
+      "urlOficial": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/edb0ea3aa20248799927528bc8726e08/nicenature_list.png",
+      "bytes": 148970,
+      "sha256": "e8d3d0dfb4ef4c54ef1fc7e5a8a4c1d74720177127fe8555dd428551fc16e67d"
+    },
+    "nishino-flower": {
+      "archivo": "/umas/nishino-flower.png",
+      "personaje": "Nishino Flower",
+      "slugOficial": "nishinoflower",
+      "nombreJa": "ニシノフラワー",
+      "nombreEn": "Nishino Flower",
+      "urlOficial": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/acff3a5cc385458383764856832a82c5/nishinoflower_list.png",
+      "bytes": 114606,
+      "sha256": "addb3ebe49dc700acd83d878bc9246398e5b1afda878bf0f4b2785b8cfb6cfad"
+    },
+    "oguri-cap": {
+      "archivo": "/umas/oguri-cap.png",
+      "personaje": "Oguri Cap",
+      "slugOficial": "oguricap",
+      "nombreJa": "オグリキャップ",
+      "nombreEn": "Oguri Cap",
+      "urlOficial": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/0095545db55e4030b50f0e58604e0520/oguricap_list.png",
+      "bytes": 119892,
+      "sha256": "487c2e2b0adede566f2b3dc572df671e61d5239b082288b411155cbef2588f9b"
+    },
+    "rice-shower": {
+      "archivo": "/umas/rice-shower.png",
+      "personaje": "Rice Shower",
+      "slugOficial": "riceshower",
+      "nombreJa": "ライスシャワー",
+      "nombreEn": "Rice Shower",
+      "urlOficial": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/8c203ea11f8a47d0b58296fdcdadd82b/riceshower_01_list.png",
+      "bytes": 134976,
+      "sha256": "c69386e30d5be9e649c30d47513a13478fd05beb00cdd1f3b4f587739405ed21"
+    },
+    "sakura-bakushin-o": {
+      "archivo": "/umas/sakura-bakushin-o.png",
+      "personaje": "Sakura Bakushin O",
+      "slugOficial": "sakurabakushino",
+      "nombreJa": "サクラバクシンオー",
+      "nombreEn": "Sakura Bakushin O",
+      "urlOficial": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/84bea2aa55464ce1814700575202f21a/sakurabakushino_list.png",
+      "bytes": 123380,
+      "sha256": "e1b29894747d1921278fef3b907750108c923f5184b781e1e2121e2b200a8e39"
+    },
+    "sakura-chiyono-o": {
+      "archivo": "/umas/sakura-chiyono-o.png",
+      "personaje": "Sakura Chiyono O",
+      "slugOficial": "sakurachiyonoo",
+      "nombreJa": "サクラチヨノオー",
+      "nombreEn": "Sakura Chiyono O",
+      "urlOficial": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/07f4b9a6a6984b74b0e9f4c06cff07f0/sakurachiyonoo_list.png",
+      "bytes": 144806,
+      "sha256": "6ae99593c7832fcd4d1e8c09a4a8dc8b2d7f9623c287579df90cab412c0dc8d1"
+    },
+    "satono-diamond": {
+      "archivo": "/umas/satono-diamond.png",
+      "personaje": "Satono Diamond",
+      "slugOficial": "satonodiamond",
+      "nombreJa": "サトノダイヤモンド",
+      "nombreEn": "Satono Diamond",
+      "urlOficial": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/75073e52e88c432f80a4e60333884f77/satonodiamond_list.png",
+      "bytes": 149278,
+      "sha256": "ab29d73d31537428e9e18b73ae2104e27611f8b1e16cc925ccda66139f495310"
+    },
+    "seeking-the-pearl": {
+      "archivo": "/umas/seeking-the-pearl.png",
+      "personaje": "Seeking the Pearl",
+      "slugOficial": "seekingthepearl",
+      "nombreJa": "シーキングザパール",
+      "nombreEn": "Seeking the Pearl",
+      "urlOficial": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/7ae751ce6dfd4cf08b6dc81b6e0526ab/seekingthepearl_list.png",
+      "bytes": 145063,
+      "sha256": "b6c14a1f046b674d9ffa16b3e007a6abf8f6db3fb95571f99d95a5fe11a97417"
+    },
+    "seiun-sky": {
+      "archivo": "/umas/seiun-sky.png",
+      "personaje": "Seiun Sky",
+      "slugOficial": "seiunsky",
+      "nombreJa": "セイウンスカイ",
+      "nombreEn": "Seiun Sky",
+      "urlOficial": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/97e45e2926de43e79c55295a7378c2d4/seiunsky_list.png",
+      "bytes": 112042,
+      "sha256": "4351cfe4bda0aeb2f78a2fa0ab17d587c38e6a8ad1eeee2b789e7638c10ef7f7"
+    },
+    "silence-suzuka": {
+      "archivo": "/umas/silence-suzuka.png",
+      "personaje": "Silence Suzuka",
+      "slugOficial": "silencesuzuka",
+      "nombreJa": "サイレンススズカ",
+      "nombreEn": "Silence Suzuka",
+      "urlOficial": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/3192b6b2ec81493ca2cdb901f31fabab/silencesuzuka_list.png",
+      "bytes": 116925,
+      "sha256": "e123c022267b2b88aedee74781ec494b8901577ffd1723ed95b23370512e786b"
+    },
+    "smart-falcon": {
+      "archivo": "/umas/smart-falcon.png",
+      "personaje": "Smart Falcon",
+      "slugOficial": "smartfalcon",
+      "nombreJa": "スマートファルコン",
+      "nombreEn": "Smart Falcon",
+      "urlOficial": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/7ceffc005e594501822ac3d58db4e1e1/smartfalcon_list.png",
+      "bytes": 138022,
+      "sha256": "c1f31ca5abbce08473da1bb075fc7f3121191ee1ff0a4bc4c3e6690e970ebca4"
+    },
+    "special-week": {
+      "archivo": "/umas/special-week.png",
+      "personaje": "Special Week",
+      "slugOficial": "specialweek",
+      "nombreJa": "スペシャルウィーク",
+      "nombreEn": "Special Week",
+      "urlOficial": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/2e5d34d593f5460caf8045671798d4e4/specialweek_list.png",
+      "bytes": 124332,
+      "sha256": "1dfe4e7ef2563ee0d046c4fa30b4ad323e45fd58a2ab5f0f12a141763b06c8d3"
+    },
+    "super-creek": {
+      "archivo": "/umas/super-creek.png",
+      "personaje": "Super Creek",
+      "slugOficial": "supercreek",
+      "nombreJa": "スーパークリーク",
+      "nombreEn": "Super Creek",
+      "urlOficial": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/3316aa27ddf54fa0bb4af195af3e67de/supercreek_list.png",
+      "bytes": 137645,
+      "sha256": "f0fc72dec8494dc751171c8f937c6940723e216871c97c9eb6facd382de0b2a5"
+    },
+    "sweep-tosho": {
+      "archivo": "/umas/sweep-tosho.png",
+      "personaje": "Sweep Tosho",
+      "slugOficial": "sweeptosho",
+      "nombreJa": "スイープトウショウ",
+      "nombreEn": "Sweep Tosho",
+      "urlOficial": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/5d243633c0ef415bb48702d0c8531308/sweeptosho_list.png",
+      "bytes": 150934,
+      "sha256": "805cc1d732af64b5ee2202da842fcd497018644a3115a2f28aa614b46565f164"
+    },
+    "symboli-rudolf": {
+      "archivo": "/umas/symboli-rudolf.png",
+      "personaje": "Symboli Rudolf",
+      "slugOficial": "symbolirudolf",
+      "nombreJa": "シンボリルドルフ",
+      "nombreEn": "Symboli Rudolf",
+      "urlOficial": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/ff6ad42816db4b82bb7393c7b987f817/symbolirudolf_list.png",
+      "bytes": 136634,
+      "sha256": "09d650744e370c75551c7f7b311c1d54703a6de0e2eb33e2cf25851971ab569a"
+    },
+    "taiki-shuttle": {
+      "archivo": "/umas/taiki-shuttle.png",
+      "personaje": "Taiki Shuttle",
+      "slugOficial": "taikishuttle",
+      "nombreJa": "タイキシャトル",
+      "nombreEn": "Taiki Shuttle",
+      "urlOficial": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/02bf653dc681485c958cff8768ca5fd5/taikishuttle_list.png",
+      "bytes": 164000,
+      "sha256": "7631fa9fd8b9e9e1a6dce1571c436a6e815cae37242d62b40469b0c40d527ffa"
+    },
+    "tamamo-cross": {
+      "archivo": "/umas/tamamo-cross.png",
+      "personaje": "Tamamo Cross",
+      "slugOficial": "tamamocross",
+      "nombreJa": "タマモクロス",
+      "nombreEn": "Tamamo Cross",
+      "urlOficial": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/380fca1269d048abb5a0db0e01cc4ac0/tamamocross_list.png",
+      "bytes": 135689,
+      "sha256": "bc20699ec74f0a3d02f720219d00e7c1392932e2d7c9cd42db9d8cd36f4768b3"
+    },
+    "tm-opera-o": {
+      "archivo": "/umas/tm-opera-o.png",
+      "personaje": "TM Opera O",
+      "slugOficial": "tmoperao",
+      "nombreJa": "テイエムオペラオー",
+      "nombreEn": "T.M. Opera O",
+      "urlOficial": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/64289b3630bf46d3aa4a97039b3923f3/tmoperao_list.png",
+      "bytes": 131666,
+      "sha256": "27b4f1d33be0e7aaf8e56c2e9f5ee6c349064296e8203d84285eeb8bd09bec11"
+    },
+    "tokai-teio": {
+      "archivo": "/umas/tokai-teio.png",
+      "personaje": "Tokai Teio",
+      "slugOficial": "tokaiteio",
+      "nombreJa": "トウカイテイオー",
+      "nombreEn": "Tokai Teio",
+      "urlOficial": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/cadcd418eba148898a2621f878da87ea/tokaiteio_list.png",
+      "bytes": 157401,
+      "sha256": "42292916a2cc7bf7951bb2e973a3761421ec748cb4e19879ceb4995ca4915045"
+    },
+    "tosen-jordan": {
+      "archivo": "/umas/tosen-jordan.png",
+      "personaje": "Tosen Jordan",
+      "slugOficial": "tosenjordan",
+      "nombreJa": "トーセンジョーダン",
+      "nombreEn": "Tosen Jordan",
+      "urlOficial": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/a4ed11cb612f4cc1ad6ea3c167c9ac85/tosenjordan_list.png",
+      "bytes": 173353,
+      "sha256": "1d031a950656cfa8913b9f0bb586d5f6089df8878bb50180d5224b7db02ddc19"
+    },
+    "vodka": {
+      "archivo": "/umas/vodka.png",
+      "personaje": "Vodka",
+      "slugOficial": "vodka",
+      "nombreJa": "ウオッカ",
+      "nombreEn": "Vodka",
+      "urlOficial": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/8ac7b341d0d94da092a76dbb568581d6/vodka_list.png",
+      "bytes": 125490,
+      "sha256": "3fd7d844bcaf846b7ab70fe9646270be974a3b710da97dae0841388b5a1c4dc9"
+    },
+    "winning-ticket": {
+      "archivo": "/umas/winning-ticket.png",
+      "personaje": "Winning Ticket",
+      "slugOficial": "winningticket",
+      "nombreJa": "ウイニングチケット",
+      "nombreEn": "Winning Ticket",
+      "urlOficial": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/b3fb7ecb2a2d4529b788ce72cd10e4c6/winningticket_list.png",
+      "bytes": 117191,
+      "sha256": "6b4b41187cb5145f49e2adad300f0a8babf7611a337ed974f18b54568942754e"
+    },
+    "wonder-acute": {
+      "archivo": "/umas/wonder-acute.png",
+      "personaje": "Wonder Acute",
+      "slugOficial": "wonderacute",
+      "nombreJa": "ワンダーアキュート",
+      "nombreEn": "Wonder Acute",
+      "urlOficial": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/0035d494d1d447a5b09f103ae0983b80/wonderacute_list.png",
+      "bytes": 158084,
+      "sha256": "d406e140f90f4e7a73514db9102dc2a59d82e28ab55cef0016218e03c4261700"
+    },
+    "yaeno-muteki": {
+      "archivo": "/umas/yaeno-muteki.png",
+      "personaje": "Yaeno Muteki",
+      "slugOficial": "yaenomuteki",
+      "nombreJa": "ヤエノムテキ",
+      "nombreEn": "Yaeno Muteki",
+      "urlOficial": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/caa3ad8e1507499ab727e27bd353f59c/yaenomuteki_list.png",
+      "bytes": 114142,
+      "sha256": "5204dca22265d81c7ad4b8bdeb5777efb571d88486e207657b1bf2ce0068db45"
+    },
+    "yamanin-zephyr": {
+      "archivo": "/umas/yamanin-zephyr.png",
+      "personaje": "Yamanin Zephyr",
+      "slugOficial": "yamaninzephyr",
+      "nombreJa": "ヤマニンゼファー",
+      "nombreEn": "Yamanin Zephyr",
+      "urlOficial": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/e62bd533503649a785c537401292f159/yamaninzephyr_list.png",
+      "bytes": 158063,
+      "sha256": "99545bd4990d6e9f5e3cb6359c50abac9bfe9216bbf5e1095c82bb0afd4f873b"
+    },
+    "yukino-bijin": {
+      "archivo": "/umas/yukino-bijin.png",
+      "personaje": "Yukino Bijin",
+      "slugOficial": "yukinobijin",
+      "nombreJa": "ユキノビジン",
+      "nombreEn": "Yukino Bijin",
+      "urlOficial": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/5dcb22f3b1ad45778c9ecb4d44d4213f/yukinobijin_list.png",
+      "bytes": 130177,
+      "sha256": "056c96757b4c9eac82f933bad2727f4d17a1563315630a9f0f79c5db8b6c666c"
+    },
+    "zenno-rob-roy": {
+      "archivo": "/umas/zenno-rob-roy.png",
+      "personaje": "Zenno Rob Roy",
+      "slugOficial": "zennorobroy",
+      "nombreJa": "ゼンノロブロイ",
+      "nombreEn": "Zenno Rob Roy",
+      "urlOficial": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/61ce5a3a4d6b46018c8f68e3f503d9c6/zennorobroy_list.png",
+      "bytes": 122524,
+      "sha256": "dd648e470f7e16c02e6469496d66d00acfc18cb70fc2c9cb4d7b31d2c19baa97"
+    }
+  },
+  "sinImagen": []
+}

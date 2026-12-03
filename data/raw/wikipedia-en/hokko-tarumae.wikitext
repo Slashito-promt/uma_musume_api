@@ -1,0 +1,705 @@
+{{Short description|Japanese racehorse (foaled 2009)}}
+{{use mdy dates|date=August 2025}}
+{{Infobox racehorse
+|name=Hokko Tarumae<br>ホッコータルマエ
+|image=Hokko_Tarumae_Champions_Cup_2014(IMG2).jpg
+|image_size=250px
+|caption=Hokko Tarumae after winning the 2014 [[Champions Cup (horse race)|Champions Cup]].
+|breed=[[Thoroughbred]]<ref name="jbis"/>
+|sire=[[King Kamehameha (horse)|King Kamehameha]]<ref name="jbis"/>
+|grandsire=[[Kingmambo]]<ref name="jbis"/>
+|dam=Madam Cherokee<ref name="jbis"/>
+|damsire=[[Cherokee Run]]<ref name="jbis"/>
+|sex=[[Stallion]]<ref name="jbis"/>
+|foaled_place=[[Urakawa, Hokkaido]]<ref name="jbis"/>
+|country=Japan
+|color=[[Bay (horse)|Bay]]
+|owner=Koichi Yabe<br>→Michiaki Yabe<br>→Hokko Shoji<ref name="jbis"/>
+|racing_colours=[[File:Owner Hokko Shoji.svg|48px]]
+|breeder=Ichikawa Farm<ref name="jbis"/>
+|trainer=Katsuichi Nishiura<ref name="jbis"/>
+|earnings={{currency|1,114,591,800|JPY}}<ref>{{Cite news|title=ホッコータルマエが競走馬登録抹消へ |newspaper=スポーツニッポン |date=2016-12-09 |url=https://www.sponichi.co.jp/gamble/news/2016/12/09/kiji/K20161209013872060.html |accessdate=2025-08-04}}</ref><br />JRA: ¥351,056,000<ref name="jbis"/><br />NAR: ¥727,650,000<ref name="jbis"/><br />UAE: {{currency|300,000|USD}}<ref>{{Cite web |url=https://www.pedigreequery.com/hokko+tarumae |title=Hokko Tarumae Horse Pedigree |website=Thoroughbred Horse Pedigree Query |accessdate=2025-08-04}}</ref>
+|foaled={{birth date and age|2009|05|26}}
+|jockey=Hideaki Miyuki
+|race=[[Tokyo Daishoten]] (2013, 2014)<br>[[Champions Cup (horse race)|Champions Cup]] (2014)<br>[[Kashiwa Kinen]] (2013)<br>[[Teio Sho]] (2013, 2015)<br>[[Japan Breeding Farms' Cup Classic]] (2013)<br>[[Kawasaki Kinen]] (2014–16)<br>[[Leopard Stakes]] (2012)<br>[[Antares Stakes]] (2013)<br>Saga Kinen (2013)<br>Nagoya Daishoten (2013)
+|record=39: 17-5-7-10<ref name="jbis"/><br>JRA: 17: 6-2-5-4<br>NAR: 19: 11-3-2-3<br>UAE: 3: 0-0-0-3
+|awards=[[JRA Award for Best Dirt Horse]] (2014)<br>NAR Grand Prix Dirt Grade Race Special Prize (2013–15)}}
+
+{{Nihongo|'''Hokko Tarumae'''|ホッコータルマエ|Hokkō Tarumae|lead=yes|foaled May 26, 2009}} is a Japanese [[Thoroughbred]] [[Horse racing|racehorse]] and [[Sire (horse)|sire]].<ref name="jbis">{{Cite web |title=Hokko Tarumae(JPN) |url=https://www.jbis.jp/horse/0001107477/ |accessdate=2025-08-04 |website=JBIS-Search}}</ref> He won the NAR Grand Prix Dirt Grade Race Special Prize for the 2013-2015 season, and won the [[JRA Award for Best Dirt Horse]] in 2014. After receiving this award, the Tomakomai Tourism Association made him into the tourism ambassador of [[Tomakomai]].
+
+== Background ==
+Hokko Tarumae was put up for auction at the Hokkaido Selection Sale for yearlings in 2010 and was sold to {{Interlanguage link|Koichi Yabe|ja|矢部幸一}} for 15,750,000 [[Japanese yen]].<ref>{{Cite web |title=Results {{!}} Hokkaido Selection Sale: Yearlings {{!}} JBIS-Search |url=https://www.jbis.jp/seri/2010/11B2/sale/ |access-date=2025-08-04 |website=jbis.jp}}</ref>
+
+The horse is named after [[Mount Tarumae]],<ref>{{Cite web |title=ホッコータルマエHokko Tarumae（JPN） |url=https://jra.jp/JRADB/accessU.html?CNAME=pw01dud002009100921/20 |access-date=2025-08-04 |website=[[Japan Racing Association]]}}</ref><ref name=":0">{{Cite news |date=2015-02-10 |title=観光大使にホッコータルマエ 最優秀ダート馬を祝福 |url=https://www.tomamin.co.jp/news/main/4840/ |url-status=dead |archive-url=https://web.archive.org/web/20211105125938/https://www.tomamin.co.jp/news/main/4840/ |archive-date=2021-11-05 |access-date=2025-08-04 |work=Tomakomai Minpo |language=ja}}</ref><ref>{{Cite news |date=2014-12-09 |title=親子でつかんだＧ１初制覇 ホッコータルマエの勇姿に喜ぶ矢部さん |url=https://www.tomamin.co.jp/news/main/4301/ |url-status=dead |archive-url=https://web.archive.org/web/20211105125936/https://www.tomamin.co.jp/news/main/4301/ |archive-date=2021-11-05 |access-date=2025-08-04 |work=Tomakomai Minpo |language=ja}}</ref> a volcano located within the city of [[Tomakomai]], where the owner (who uses the eponym ''Hokko'') is from.
+
+== Racing career ==
+=== 2012: three-year-old season ===
+Hokko Tarumae debuted on January 14 at [[Kyoto Racecourse]] with {{Interlanguage link|Kodai Hasegawa|ja|長谷川浩大 (競馬)}} as his [[jockey]] but finished at 11th.<ref name=":1">{{Cite web |title=Hokko Tarumae Race Record and Form |url=https://en.netkeiba.com/db/horse/result/2009100921/ |access-date=2025-08-04 |website=netkeiba |language=en}}</ref> He won his first race at the next race, a maiden race held at [[Kokura Racecourse]], with {{Interlanguage link|Issei Murata|ja|村田一誠}} as his jockey.<ref name=":1" /> He won his second race after two unremarkable starts at an allowance race at [[Hanshin Racecourse]], which was the first race the horse was ridden by {{Interlanguage link|Hideaki Miyuki|ja|幸英明}}; who would become his main jockey.<ref>{{Cite web |date=2012-04-07 |title=【３歳５００万下】（阪神６～７Ｒ） |url=https://www.radionikkei.jp/keiba_article/news/entry-217220.html |access-date=2025-08-04 |website=ラジオNIKKEI |language=ja}}</ref> He then won his third race victory at the Oume Tokubetsu on June 3 at [[Tokyo Racecourse]].<ref>{{Cite web |title=【青梅特別】（東京）～ホッコータルマエ ２番手から抜けて押し切る |url=https://www.radionikkei.jp/keiba_article/news/entry-219031.html |access-date=2025-08-04 |website=ラジオNIKKEI |language=ja}}</ref>
+
+Hokko Tarumae was then entered on to the [[Japan Dirt Classic|Japan Dirt Derby]] on July 11 but finished 5th behind {{Interlanguage link|Hatano Vainqueur|ja|ハタノヴァンクール}}. Miyuki stated that the horse lost not because he was a weaker horse but was because the horse was distracted and had to place him in a position further behind than what he had hoped for.<ref>{{Cite web |date=2012-07-11 |title=【ジャパンダートダービー】（大井・JpnI）～ハタノヴァンクールが戴冠 |url=https://www.radionikkei.jp/keiba_article/news/entry-220266.html |access-date=2025-08-04 |website=ラジオNIKKEI |language=ja |quote=ハナに行ってもいい、と思っていましたが、物見をしていたので控える競馬をしました。その分、勝負どころで位置が悪くなってしまいました。外目の枠なら、揉まれない２，３番手から競馬が出来たと思います。力負けではないですから、巻き返しに期待したいですね}}</ref> On August 5, Hokko Tarumae was entered in to his second graded race, the [[Leopard Stakes]], of which he won; marking his first graded race victory.<ref>{{Cite web |date=2012-08-05 |title=ホッコータルマエが押し切り重賞初制覇/レパードS |url=https://news.netkeiba.com/?pid=news_view&no=66707 |access-date=2025-08-04 |website=netkeiba |language=ja}}</ref> While Hokko Tarumae did not win a single race for the rest of the season, he still managed to finish 3rd in the Japan Cup Dirt despite being the 9th favored to win.<ref>{{Cite web |date=2012-12-02 |title=ニホンピロアワーズと15年目酒井学、人馬一体万感G1・V/JCD |url=https://news.netkeiba.com/?pid=news_view&no=70484 |access-date=2025-08-04 |website=netkeiba |language=ja}}</ref>
+
+=== 2013: four-year-old season ===
+Hokko Tarumae started the season with the [[Tokai Stakes]]. For the first time in his career, he was the most favored to win a race but ultimately finished third behind {{Interlanguage link|Grape Brandy|ja|グレープブランデー}},<ref>{{Cite web |date=2013-01-20 |title=グレープブランデー、差し切りVで久々重賞制覇の美酒/東海S |url=https://news.netkeiba.com/?pid=news_view&no=71931 |access-date=2025-08-04 |website=netkeiba |language=ja}}</ref> he won the next three races, the {{Interlanguage link|Saga Kinen|ja|佐賀記念}}, the {{Interlanguage link|Nagoya Daishoten|ja|名古屋大賞典}}, and the [[Antares Stakes]], consecutively.<ref name=":1" /> He would then go on to win his first JpnI race, the [[Kashiwa Kinen]], after beating [[Espoir City]] in that race.<ref>{{Cite web |date=2013-05-06 |title=ホッコータルマエ、好位追走から力強く抜け出しGI初制覇/かしわ記念 |url=https://news.netkeiba.com/?pid=news_view&no=75194 |access-date=2025-08-04 |website=netkeiba |language=ja}}</ref> He would also win the next race, the JpnI [[Teio Sho]], after beating {{Interlanguage link|Nihonpiro Ours|ja|ニホンピロアワーズ}}.<ref>{{Cite web |date=2013-06-26 |title=ホッコータルマエが5連勝！豪華決戦を制して上半期ダート界の頂点へ/帝王賞 |url=https://news.netkeiba.com/?pid=news_view&no=76696 |access-date=2025-08-04 |website=netkeiba |language=ja}}</ref>
+
+After a three-and-a-half months long break, Hokko Tarumae was entered in to the [[Mile Championship Nambu Hai]], but his winning streak was broken in that race as he failed to catch up to the front-runner Espoir City.<ref>{{Cite web |date=2013-10-15 |title=【盛岡・南部杯】エスポワールシチー連覇 後藤ド派手復活！ |url=https://www.sponichi.co.jp/gamble/news/2013/10/15/kiji/K20131015006811300.html?page=1 |access-date=2025-08-04 |website=スポニチ Sponichi Annex |language=ja}}</ref> Hokko Tarumae became the front runner in his next race, the [[Japan Breeding Farms' Cup Classic]], where he held on to the lead and finished the race in record time for the course.<ref>{{Cite web |date=2013-11-04 |title=ホッコータルマエがレコードタイムで逃げ切りGI・3勝目/JBCクラシック・金沢 |url=https://news.netkeiba.com/?pid=news_view&no=80965 |access-date=2025-08-04 |website=netkeiba |language=ja}}</ref> On his next race, the Japan Cup Dirt, Hokko Tarumae managed to take the lead from the front running Espoir City, but finished third after he was passed by both {{Interlanguage link|Belshazzar (horse)|lt=Belshazzar|ja|ベルシャザール (競走馬)}} and [[Wonder Acute]] after the final 100 meter mark.<ref>{{Cite web |date=2013-12-02 |title=【ＪＣダート】断然人気タルマエ、今年も３着…早め先頭がアダに |url=https://www.sponichi.co.jp/gamble/news/2013/12/02/kiji/K20131202007121130.html?page=1 |access-date=2025-08-04 |website=スポニチ Sponichi Annex |language=ja}}</ref> On his next and final race of the season, the [[Tokyo Daishōten]], Hokko Tarumae won the race by beating Wonder Acute by a length and a half; marking his fourth JpnI/GI race wins of his career.<ref>{{Cite web |date=2013-12-29 |title=ホッコータルマエが人気3頭の争い制しGI・4勝目！/東京大賞典・大井 |url=https://news.netkeiba.com/?pid=news_view&no=82916 |access-date=2025-08-04 |website=netkeiba |language=ja}}</ref>
+
+For the horse's accomplishment of this season, the [[National Association of Racing]] awarded the NAR Grand Prix Dirt Grade Race Special Prize for that year.<ref>{{Cite press release |title=『ＮＡＲグランプリ2013』表彰馬・表彰者決定 |date=2014-01-14 |publisher=National Association of Racing |url=https://www.keiba.go.jp/old_topics/2014/0114.html |language=ja |access-date=2025-08-04}}</ref>
+<gallery>
+File:Hokko_Tarumae_Nagoya_Daishoten_2013(IMG1).jpg|Nagoya Daishoten
+File:Hokko_Tarumae_Nagoya_Daishoten_2013(IMG2).jpg|Nagoya Daishoten awards ceremony
+File:Hokko_Tarumae_Antares_Stakes_2013(IMG1).jpg|Antares Stakes
+File:Hokko_Tarumae_Antares_Stakes_2013(IMG2).jpg|Antares Stakes awards ceremony
+File:Hokko_Tarumae_JBC_Classic_2013(IMG1).jpg|JBC Classic
+File:Hokko_Tarumae_JBC_Classic_2013(IMG2).jpg|JBC Classic awards ceremony
+</gallery>
+
+=== 2014: five-year-old season ===
+[[File:Hokko Tarumae Champions Cup 2014(IMG1).jpg|thumb|Champions' Cup]]
+Hokko Tarumae's first race of the season was the [[Kawasaki Kinen]], where he was the most favored to win by far, and won his 5th GI/JpnI race.<ref>{{Cite web |date=2014-01-29 |title=ホッコータルマエが断然人気に応えGI・5勝目/川崎記念・川崎 |url=https://news.netkeiba.com/?pid=news_view&no=83733 |access-date=2025-08-04 |website=netkeiba |language=ja}}</ref> He finished second on his next race, the [[February Stakes]], as he was unable to catch up to [[Copano Rickey]], who was the [[underdog]] of the race that scored an upset victory after he took the lead relatively early on.<ref>{{Cite web |date=2014-02-23 |title=第３１回 フェブラリーＳ |url=https://www.jra.go.jp/datafile/seiseki/g1/feb/result/feb2014.html |access-date=2025-08-04 |website=Japan Racing Association |language=ja}}</ref><ref>{{Cite web |date=2014-02-23 |title=最低人気コパノリッキーが強敵完封！鞍上ともどもGI初制覇！/フェブラリーS |url=https://news.netkeiba.com/?pid=news_view&no=84536 |access-date=2025-08-04 |website=netkeiba |language=ja}}</ref>
+
+Hokko Tarumae was then entered in to his first race abroad, which was the [[Dubai World Cup]], but finished last.<ref name=":2">{{Cite web |title=Hokko Tarumae (JPN) |url=http://www.racingpost.com/horses/horse_home.sd?horse_id=813476#topHorseTabs=horse_race_record&bottomHorseTabs=horse_form |url-status=dead |archive-url=https://web.archive.org/web/20151101103749/http://www.racingpost.com/horses/horse_home.sd?horse_id=813476#topHorseTabs=horse_race_record&bottomHorseTabs=horse_form |archive-date=2015-11-01 |access-date=2025-08-04 |website=[[Racing Post]]}}</ref> Following the race, the horse fell ill and was diagnosed as stress induced [[enterocolitis]] by the [[Veterinarian|veterinarians]], which led to his return to Japan being delayed a week.<ref>{{Cite web |date=2014-04-03 |title=【ドバイ】ホッコータルマエ、ストレス性腸炎で帰国延期 |url=https://www.sponichi.co.jp/gamble/news/2014/04/03/kiji/K20140403007898820.html?page=1 |access-date=2025-08-04 |website=スポニチ Sponichi Annex |language=ja}}</ref> Following his return, it was announced that the horse would rest until Autumn.<ref>{{Cite web |date=2014-04-13 |title=ホッコータルマエ ドバイから帰国、秋まで休養 |url=https://www.sponichi.co.jp/gamble/news/2014/04/13/kiji/K20140413007963520.html?page=1 |access-date=2025-08-04 |website=スポニチ Sponichi Annex |language=ja}}</ref>
+
+After recuperating, he ran the Japan Breeding Farms' Cup Classic where he finished fourth. Later, he was entered in to the Champions' Cup, where he ran second for most of the race before taking over front runner {{Interlanguage link|Kurino Star O|ja|クリノスターオー}} and winning the race, scoring his first ever JRA GI win and a total of his 6th GI/JpnI win,<ref>{{Cite web |date=2014-12-07 |title=【チャンピオンズＣ】ホッコータルマエ 押し切り中央Ｇ１初優勝！ |url=https://www.sponichi.co.jp/gamble/news/2014/12/07/kiji/K20141207009419340.html |access-date=2025-08-04 |website=スポニチ Sponichi Annex |language=ja}}</ref> although his jockey Miyuki was fined 50,000 yen for poor use of his [[whip]] on the final stretch.<ref>{{Cite web |date=2014-12-07 |title=第15回チャンピオンズカップ |url=https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1007201404021120141207/90 |access-date=2025-08-04 |website=Japan Racing Association |language=ja |quote=ホッコータルマエ号の騎手幸英明は，最後の直線コースでの御法（鞭の使用）について過怠金５０，０００円。}}</ref> He was then entered in to the Tokyo Daishōten where he took the lead from Copano Rickey at the third corner and beating him with a four length lead, becoming the third horse ever to win the race two years in a row.<ref>{{Cite web |date=2014-12-30 |title=【東京大賞典】タルマエ強すぎ！史上３頭目の連覇達成 |url=https://www.sponichi.co.jp/gamble/news/2014/12/30/kiji/K20141230009546700.html?page=1 |access-date=2025-08-04 |website=スポニチ Sponichi Annex |language=ja}}</ref>
+
+For his feats of the season, the horse was awarded the [[JRA Award for Best Dirt Horse]] that year.<ref name=":0" />
+
+=== 2015: six-year-old season ===
+[[File:Hokko Tarumae 2015 Kawasaki Kinen.jpg|thumb|Kawasaki Kinen]]
+Hokko Tarumae started the season with the Kawasaki Kinen, of which he won.<ref name=":1" /> He was then sent to Dubai to once again contest the Dubai World Cup, this time finishing 5th.<ref name=":2" /><ref>{{Cite web |date=2015-03-29 |title=日本勢は完敗、プリンスビショップが4度目の挑戦で初制覇/ドバイワールドC |url=https://news.netkeiba.com/?pid=news_view&no=96998 |access-date=2025-08-04 |website=netkeiba |language=ja}}</ref> He was then entered in to the Teio Sho which he won, winning his 9th Grade I title, tying him with Espoir City and [[Vermilion (horse)|Vermilion]] in being the Japanese-trained horse with the most Grade I wins.<ref name=":1" /><ref>{{Cite web |date=2015-06-24 |title=【帝王賞】（大井）～ホッコータルマエがGI9勝のタイ記録を達成 |url=https://www.radionikkei.jp/keiba_article/news/gi9.html |access-date=2025-08-04 |website=ラジオNIKKEI |language=ja}}</ref>
+
+After taking a break for the summer, he was entered in to the Japan Breeding Farms' Cup Classic, Champions' Cup, and Tokyo Daishōten, but he was unable to win any of them, with his best race being the final race where he came in second.<ref>{{Cite web |date=2015-11-03 |title=コパノリッキーが逃げ切り連覇達成！ ホッコータルマエ3着/JBCクラシック・大井 |url=https://news.netkeiba.com/?pid=news_view&no=103765 |access-date=2025-08-04 |website=netkeiba |language=ja}}</ref><ref>{{Cite web |date=2015-12-06 |title=12番人気サンビスタが牡馬撃破！ 史上初の牝馬V！/チャンピオンズC |url=https://news.netkeiba.com/?pid=news_view&no=105010 |access-date=2025-08-04 |website=netkeiba |language=ja}}</ref><ref>{{Cite web |date=2015-12-29 |title=サウンドトゥルーが突き抜けGI初制覇！/東京大賞典・大井 |url=https://news.netkeiba.com/?pid=news_view&no=105840 |access-date=2025-08-04 |website=netkeiba |language=ja}}</ref>
+
+=== 2016: seven-year-old season ===
+Hokko Tarumae once again started the season off and won the Kawasaki Kinen, held on January 27. This made the horse the first horse in Japan ever to have won 10 GI/JpnI races in their career.<ref name=":3">{{Cite web |date=2016-01-27 |title=ホッコータルマエが3連覇＆史上初のGI・10勝達成！/川崎記念・川崎 |url=https://news.netkeiba.com/?pid=news_view&no=106675 |access-date=2025-08-04 |website=netkeiba |language=ja}}</ref> This also made Hokko Tarumae the second horse ever (since {{Interlanguage link|Countess Up|ja|カウンテスアップ}} from 1985 to 1987) to win the Kawasaki Kinen for three years in a row.<ref name=":3" /> Hokko Tarumae was then once again entered in to the Dubai World Cup,<ref>{{Cite web |date=2016-03-08 |title=タルマエのドバイワールドＣ決定 ラニもＵＡＥダービーに「びっくり」選出 |url=http://headlines.yahoo.co.jp/hl?a=20160308-00000012-dal-horse |archive-url=https://web.archive.org/web/20160308174114/http://headlines.yahoo.co.jp/hl?a=20160308-00000012-dal-horse |archive-date=2016-03-08 |access-date=2025-08-04 |language=ja}}</ref> where he finished at 9th place.<ref>{{Cite web |date=2016-03-30 |title=ドバイワールドカップデー ～レース結果～ |url=http://www.jra.go.jp/news/201603/032702.html#6 |url-status=dead |archive-url=https://web.archive.org/web/20160329041304/http://www.jra.go.jp/news/201603/032702.html |archive-date=2016-03-29 |access-date=2025-08-04 |website=Japan Racing Association |language=ja}}</ref> He was then entered in to the Teio Sho where he finished fourth.<ref>{{Cite web |date=2016-06-29 |title=コパノリッキー鮮やか押し切りV！ GI・7勝目！/帝王賞・大井 |url=https://news.netkeiba.com/?pid=news_view&no=111648 |access-date=2025-08-04 |website=netkeiba |language=ja}}</ref>
+
+After taking the summer off, the horse placed 3rd in the Mile Championship Nambu Hai and 2nd in the Japan Breeding Farms' Cup Classic,<ref>{{Cite web |date=2016-10-10 |title=コパノリッキーがレコードV！ GI・3連勝で8勝目！/マイルCS南部杯・盛岡 |url=https://news.netkeiba.com/?pid=news_view&no=114711 |access-date=2025-08-04 |website=netkeiba |language=ja}}</ref> and was slated to run the Champions' Cup and Tokyo Daishōten. However, in preparation for the race the horse was found to show [[Lameness (equine)|lameness]] on his left forearm, leading to the horse to be retired from racing.<ref name=":4">{{Cite web |date=2016-12-01 |title=ホッコータルマエ電撃引退！左前脚ハ行で年内出走取りやめ |url=https://www.daily.co.jp/horse/2016/12/01/0009712861.shtml |access-date=2025-08-04 |website=デイリースポーツ online |language=ja}}</ref> This resulted in plans for a retirement ceremony that was scheduled to be held after running the Tokyo Daishōten at [[Ohi Racecourse]] (a first for any horse affiliated with the JRA) to be scrapped as well.<ref>{{Cite web |date=2016-11-10 |title=ホッコータルマエ ＪＲＡ所属馬初！１２・２９大井で引退式 |url=https://www.sponichi.co.jp/gamble/news/2016/11/10/kiji/K20161110013692840.html |access-date=2025-08-04 |website=スポニチ Sponichi Annex |language=ja}}</ref><ref>{{Cite web |date=2016-12-02 |title=ホッコータルマエ、大井競馬場での引退式を中止 |url=https://news.netkeiba.com/?pid=news_view&no=116754 |access-date=2025-08-04 |website=netkeiba |language=ja}}</ref>
+== Breeding career ==
+Following his retirement, Hokko Tarumae assumed stud duties at the {{Interlanguage link|Yushun Stallion Station|ja|優駿スタリオンステーション}}.<ref name=":4" /><ref>{{Cite web |date=2016-12-11 |title=ホッコータルマエが優駿スタリオンステーションに到着 |url=https://news.netkeiba.com/?pid=news_view&no=117169 |access-date=2025-08-04 |website=netkeiba |language=ja}}</ref> He is switched between Yushun Stallion Station and {{Interlanguage link|East Stud|ja|イーストスタッド}}every two years.<ref>{{Cite web |date=2024-12-01 |title=ホッコータルマエが優駿スタリオンステーションに再入厩！ |url=https://www.yushun-company.com/topics/20241201/ |access-date=2025-08-04 |website=優駿 |language=ja}}</ref>
+
+On May 15, 2020, Mega Million became the first crop to enter and win a race following his victory at a maiden race at [[Kawasaki Racecourse]].<ref>{{Cite web |date=2020-05-22 |title=ホッコータルマエ産駒が初勝利 |url=https://uma-furusato.com/news/102203.html |access-date=2025-08-04 |website=競走馬のふるさと案内所 |language=ja}}</ref> He went on to become the first season champion sire of the NAR.<ref>{{Cite web |date=2021-02-12 |title=【優駿スタリオンステーション種牡馬展示会2021】が開催(新種牡馬ミスターメロディなど25頭) |url=https://blog.goo.ne.jp/umaichi_news/e/a6119089cb7b0ad102897c7200f3576c |access-date=2025-08-04 |website=馬市.com |language=ja}}</ref>
+
+=== Notable progenies ===
+{| class="wikitable" style="font-size:90%"
+! width="35px" |Foaled
+! width="120px" |Name
+! width="35px" |Sex
+! width="510px" |Major Wins
+|-
+|2018
+|Ladybug<ref>{{Cite web |title=Ladybug(JPN) |url=https://www.jbis.jp/horse/0001264478/ |access-date=2025-08-11 |website=JBIS-Search}}</ref>
+|f
+|Sparking Lady Cup
+|-
+|2018
+|Meisho Funjin<ref>{{Cite web |title=Meisho Funjin(JPN) |url=https://www.jbis.jp/horse/0001266877/ |access-date=2025-08-11 |website=JBIS-Search}}</ref>
+|c
+|Saga Kinen
+|-
+|2019
+|Blitz Fang<ref>{{Cite web |title=Blitz Fang(JPN) |url=https://www.jbis.jp/horse/0001309381/ |access-date=2025-08-11 |website=JBIS-Search}}</ref>
+|c
+|Hyogo Championship
+|-
+|2020
+|Goraiko<ref>{{Cite web |title=Goraiko(JPN) |url=https://www.jbis.jp/horse/0001318081/ |access-date=2025-08-11 |website=JBIS-Search}}</ref>
+|c
+|[[Japan Breeding Farms' Cup Nisai Yushun]]
+|-
+|2020
+|Brian Sense<ref>{{Cite web |title=Brian Sense(JPN) |url=https://www.jbis.jp/horse/0001320859/ |access-date=2025-08-11 |website=JBIS-Search}}</ref>
+|c
+|[[March Stakes (Japan)|March Stakes]]
+|}
+
+== In popular culture ==
+Hokko Tarumae is named the tourism ambassador of Tomakomai by the Tomakomai Tourism Association following him being awarded the [[JRA Award for Best Dirt Horse]] of 2014.<ref name=":0" />
+
+An [[Moe anthropomorphism|anthropomorphized]] version of Hokko Tarumae appears as a character in the Japanese multimedia franchise ''[[Umamusume: Pretty Derby]]'', voiced by [[Sayaka Kikuchi]].<ref>{{Cite web |title=ホッコータルマエ｜ウマ娘 プリティーダービー 公式ポータルサイト｜Cygames |url=https://umamusume.jp/character/hokkotarumae |access-date=2025-12-12 |website=ウマ娘 プリティーダービー 公式ポータルサイト |language=ja}}</ref> Like her real-life counterpart, she assumes the role of a tourism ambassador of her hometown, Tomakomai, by becoming an accomplished racer. She is also the rival of [[Copano Rickey]], who she often clashes with ideologically due to being more of a logic-driven pragmatist.<ref>{{Cite web |title=ホッコータルマエ |url=https://umamusume.jp/character/hokkotarumae |access-date=2025-08-04 |website=Umamusume Pretty Derby |publisher=[[Cygames]] |language=ja |quote=その熱い郷土愛は地元の人々から正式に『とまこまい観光大使』に任命されるほど。 自分の走りとライブで苫小牧をPRすべく、日々真面目に試行錯誤中。}}</ref><ref>{{Cite web |title=「ホッコータルマエ」パネルおよび関連資料の展示を行います！ |url=https://www.city.tomakomai.hokkaido.jp/hakubutsukan/gyoji/kako/hokko.html |access-date=2025-08-04 |website=Tomakomai City Museum}}</ref><ref>{{Cite web |date=2025-02-13 |title=ホッコータルマエの関連資料およびウマ娘パネルの展示がスタート |url=https://uma-furusato.com/news/entry-65396.html |access-date=2025-08-04 |website=競走馬のふるさと案内所}}</ref>
+
+== Racing statistics ==
+The following is based on the racing form available on netkeiba.com and JBIS.<ref name=":1" /><ref>{{Cite web |title=Race Records {{!}} Hokko Tarumae(JPN) |url=https://www.jbis.jp/horse/0001107477/record/ |access-date=2025-08-05 |website=JBIS-Search}}</ref>
+{| class="wikitable" style="border-collapse: collapse; font-size: 90%; text-align: center; white-space: nowrap"
+!Date
+!Track
+!Race
+!Grade
+!Entry
+!Odds 
+!Finish
+!Jockey
+!Distance (Condition)
+!Time
+!Margins
+!Winner (2nd place)
+|- style="background-color:white"
+| colspan="12" align="left" |'''2012 &ndash; three-year-old season'''
+|-
+|Jan 14
+|[[Kyoto Racecourse|Kyoto]]
+|3YO Debut
+|
+|16
+|107.7
+|11th
+|Kodai Hasegawa
+|1400m (Fast)
+|1:28.8
+|{{0|-}}3.1
+|Ganges
+|-
+|Jan 29
+|[[Kokura Racecourse|Kokura]]
+|3YO Maiden
+|
+|14
+|{{0}}49.1
+|{{Color|darkred|1st}}
+|Issei Murata
+|1700m (Good)
+|1:46.7
+| -0.1
+|(Namura Conquer)
+|-
+|Feb 19
+|Kyoto
+|3YO Allowance
+|1 win
+|16
+|{{0}}57.3
+|4th
+|Issei Murata
+|1800m (Good)
+|1:53.4
+|{{0|-}}0.3
+|Laughing in May
+|-
+|Mar 11
+|[[Chukyo Racecourse|Chukyo]]
+|Jinchoge Sho
+|1 win
+|16
+|{{0|00}}7.1
+|6th
+|Issei Murata
+|1800m (Good)
+|1:56.4
+|{{0|-}}0.8
+|Sanmaru Duke
+|-
+|Apr 7
+|[[Hanshin Racecourse|Hanshin]]
+|3YO Allowance
+|1 win
+|16
+|{{0}}10.1
+|{{Color|darkred|1st}}
+|Hideaki Miyuki
+|1800m (Fast)
+|1:53.5
+| -1.0
+|(Special the Dia)
+|-
+|Apr 29
+|Kyoto
+|Tango Stakes
+|OP
+|14
+|{{0}}23.2
+|{{color|darkgreen|3rd}}
+|Hideaki Miyuki
+|1800m (Fast)
+|1:50.9
+|{{0|-}}0.0
+|Hatano Vainqueur
+|-
+|Jun 3
+|[[Tokyo Racecourse|Tokyo]]
+|Oume Tokubetsu
+|2 win
+|13
+|{{0|00}}3.1
+|{{Color|darkred|1st}}
+|Hideaki Miyuki
+|1600m (Fast)
+|1:37.3
+| -0.1
+|(Air Khalifa)
+|-
+|Jul 11
+|[[Ohi Racecourse|Ohi]]
+|[[Japan Dirt Classic]]
+|JpnI
+|11
+|{{0}}10.8
+|5th
+|Hideaki Miyuki
+|2000m (Fast)
+|2:06.3
+|{{0|-}}1.0
+|Hatano Vainqueur
+|-
+|Aug 5
+|[[Niigata Racecourse|Niigata]]
+|[[Leopard Stakes]]
+|GIII
+|15
+|{{0|00}}4.6
+|{{Color|darkred|1st}}
+|Hideaki Miyuki
+|1800m (Fast)
+|1:51.8
+|{{0|-}}0.0
+|(Namura Victor)
+|-
+|Nov 4
+|Kyoto
+|[[Miyako Stakes]]
+|GIII
+|16
+|{{0}}18.9
+|{{color|darkgreen|3rd}}
+|Hideaki Miyuki
+|1800m (Fast)
+|1:49.7
+|{{0|-}}0.1
+|Roman Legend
+|-
+|Dec 2
+|Hanshin
+|[[Champions Cup (horse race)|Japan Cup Dirt]]
+|GI
+|16
+|{{0}}31.6
+|{{color|darkgreen|3rd}}
+|Hideaki Miyuki
+|1800m (Fast)
+|1:49.5
+|{{0|-}}0.7
+|Nihonpiro Ours
+|-
+|Dec 24
+|[[Nakayama Racecourse|Nakayama]]
+|Farewell Stakes
+|OP
+|16
+|{{0|00}}1.8
+|{{color|darkblue|2nd}}
+|Hideaki Miyuki
+|1800m (Good)
+|1:51.9
+|{{0|-}}0.4
+|Grand City
+|- style="background-color:white"
+| colspan="12" align="left" |'''2013 &ndash; four-year-old season'''
+|-
+|Jan 20
+|Chukyo
+|[[Tokai Stakes]]
+|GII
+|16
+|{{0|00}}2.8
+|{{color|darkgreen|3rd}}
+|Hideaki Miyuki
+|1800m (Fast)
+|1:51.6
+|{{0|-}}0.6
+|Grape Brandy
+|-
+|Feb 11
+|Saga
+|Saga Kinen
+|JpnIII
+|12
+|{{0|00}}1.5
+|{{Color|darkred|1st}}
+|Hideaki Miyuki
+|2000m (Good)
+|2:05.7
+| -0.6
+|(A Shin Moreover)
+|-
+|Mar 20
+|[[Nagoya Racecourse|Nagoya]]
+|Nagoya Daishoten
+|JpnIII
+|12
+|{{0|00}}1.2
+|{{Color|darkred|1st}}
+|Hideaki Miyuki
+|1900m (Sloppy)
+|1:59.8
+| -0.7
+|(A Shin Moreover)
+|-
+|Apr 13
+|Hanshin
+|[[Antares Stakes]]
+|GIII
+|16
+|{{0|00}}2.8
+|{{Color|darkred|1st}}
+|[[Yasunari Iwata]]
+|1800m (Fast)
+|1:49.7
+| -0.1
+|(Nihonpiro Ours)
+|-
+|May 6
+|[[Funabashi Racecourse|Funabashi]]
+|[[Kashiwa Kinen]]
+|JpnI
+|11
+|{{0|00}}2.4
+|{{Color|darkred|1st}}
+|Hideaki Miyuki
+|1600m (Fast)
+|1:37.8
+| -0.3
+|([[Espoir City]])
+|-
+|Jun 26
+|Ohi
+|[[Teio Sho]]
+|JpnI
+|12
+|{{0|00}}4.1
+|{{Color|darkred|1st}}
+|Hideaki Miyuki
+|2000m (Muddy)
+|2:03.0
+| -0.2
+|(Nihonpiro Ours)
+|-
+|Oct 14
+|[[Morioka Racecourse|Morioka]] 
+|[[Mile Championship Nambu Hai]]
+|JpnI
+|13
+|{{0|00}}1.3
+|{{color|darkblue|2nd}}
+|Hideaki Miyuki
+|1600m (Fast)
+|1:35.3
+|{{0|-}}0.2
+|Espoir City
+|-
+|Nov 4
+|Kanazawa
+|[[Japan Breeding Farms' Cup Classic|JBC Classic]]
+|JpnI
+|12
+|{{0|00}}1.4
+|{{Color|darkred|1st}}
+|Hideaki Miyuki
+|2100m（Muddy）
+|{{color|darkred|R2:12.6}}
+| -0.4
+|([[Wonder Acute]])
+|-
+|Dec 1
+|Hanshin
+|Japan Cup Dirt
+|GI
+|16
+|{{0|00}}1.9
+|{{color|darkgreen|3rd}}
+|Hideaki Miyuki
+|1800m (Fast)
+|1:50.5
+|{{0|-}}0.1
+|Belshazzar
+|-
+|Dec 29
+|Ohi
+|[[Tokyo Daishōten]]
+|GI
+|10
+|{{0|00}}1.9
+|{{Color|darkred|1st}}
+|Hideaki Miyuki
+|2000m (Fast)
+|2:06.6
+| -0.3
+|(Wonder Acute)
+|- style="background-color:white"
+| colspan="12" align="left" |'''2014 &ndash; five-year-old season'''
+|-
+|Jan 29
+|[[Kawasaki Racecourse|Kawasaki]] 
+|[[Kawasaki Kinen]]
+|JpnI
+|11
+|{{0|00}}1.1
+|{{Color|darkred|1st}}
+|Hideaki Miyuki
+|2100m（Fast）
+|2:13.8
+| -0.1
+|(Mousquetaire)
+|-
+|Feb 23
+|Tokyo
+|[[February Stakes]]
+|GI
+|16
+|{{0|00}}3.6
+|{{color|darkblue|2nd}}
+|Hideaki Miyuki
+|1600m (Fast)
+|1:36.1
+|{{0|-}}0.1
+|[[Copano Rickey]]
+|-
+|Mar 29
+|[[Meydan Racecourse|Meydan]]
+|[[Dubai World Cup]]
+|G1
+|16
+| ---.-
+|16th
+|Hideaki Miyuki
+|[[Synthetic racetrack surfaces for horse racing|AW]] 2000m（St）
+| ---
+|{{0|-}}-.-
+|[[African Story]]
+|-
+|Nov 3
+|Morioka
+|JBC Classic
+|JpnI
+|16
+|{{0|00}}5.7
+|4th
+|Hideaki Miyuki
+|2000m (Sloppy)
+|2:01.6
+|{{0|-}}0.8
+|Copano Rickey
+|-
+|Dec 7
+|Chukyo
+|[[Champions Cup (horse race)|Champions' Cup]]
+|GI
+|16
+|{{0|00}}5.9
+|{{Color|darkred|1st}}
+|Hideaki Miyuki
+|1800m (Fast)
+|1:51.0
+| -0.1
+|(Namura Victor)
+|-
+|Dec 29
+|Ohi
+|Tokyo Daishōten
+|GI
+|16
+|{{0|00}}1.7
+|{{Color|darkred|1st}}
+|Hideaki Miyuki
+|2000m (Sloppy)
+|2:03.0
+| -0.8
+|(Copano Rickey)
+|- style="background-color:white"
+| colspan="12" align="left" |'''2015 &ndash; six-year-old season'''
+|-
+|Jan 28
+|Kawasaki 
+|Kawasaki Kinen
+|JpnI
+|11
+|{{0|00}}1.0
+|{{Color|darkred|1st}}
+|Hideaki Miyuki
+|2100m（Sloppy）
+|2:16.9
+| -0.1
+|(Kazenoko)
+|-
+|Mar 28
+|Meydan
+|Dubai World Cup
+|G1
+|9
+| ---.-
+|5th
+|Hideaki Miyuki
+|2000m（Fs）
+| ---
+|{{0|-}}-.-
+|[[Prince Bishop (horse)|Prince Bishop]]
+|-
+|Jun 24
+|Ohi
+|Teio Sho
+|JpnI
+|12
+|{{0|00}}1.5
+|{{Color|darkred|1st}}
+|Hideaki Miyuki
+|2000m (Fast)
+|2:02.7
+| -0.2
+|(Chrysolite)
+|-
+|Nov 3
+|Ohi
+|JBC Classic
+|JpnI
+|16
+|{{0|00}}1.4
+|{{color|darkgreen|3rd}}
+|Hideaki Miyuki
+|2000m (Muddy)
+|2:05.0
+|{{0|-}}0.6
+|Copano Rickey
+|-
+|Dec 6
+|Chukyo
+|Champions' Cup
+|GI
+|16
+|{{0|00}}3.7
+|5th
+|Hideaki Miyuki
+|1800m (Fast)
+|1:50.7
+|{{0|-}}0.3
+|Sambista
+|-
+|Dec 29
+|Ohi
+|Tokyo Daishōten
+|GI
+|14
+|{{0|00}}2.3
+|{{color|darkblue|2nd}}
+|Hideaki Miyuki
+|2000m (Fast)
+|2:03.3
+|{{0|-}}0.3
+|Sound True
+|- style="background-color:white"
+| colspan="12" align="left" |'''2016 &ndash; seven-year-old season'''
+|-
+|Jan 27
+|Kawasaki 
+|Kawasaki Kinen
+|JpnI
+|13
+|{{0|00}}2.1
+|{{Color|darkred|1st}}
+|Hideaki Miyuki
+|2100m（Fast）
+|2:14.1
+|{{0|-}}0.0
+|(Sound True)
+|-
+|Mar 26
+|Meydan
+|Dubai World Cup
+|G1
+|12
+| ---.-
+|9th
+|Hideaki Miyuki
+|2000m（Fs）
+| ---
+|{{0|-}}-.-
+|[[California Chrome]]
+|-
+|Jun 29
+|Ohi
+|Teio Sho
+|JpnI
+|12
+|{{0|00}}4.9
+|4th
+|Hideaki Miyuki
+|2000m (Sloppy)
+|2:05.9
+|{{0|-}}2.4
+|Copano Rickey
+|-
+|Oct 10
+|Morioka 
+|Mile Championship Nambu Hai
+|JpnI
+|13
+|{{0|00}}7.4
+|{{color|darkgreen|3rd}}
+|Hideaki Miyuki
+|1600m（Good）
+|1:34.3
+|{{0|-}}0.8
+|Copano Rickey
+|-
+|Nov 3
+|Kawasaki 
+|JBC Classic
+|JpnI
+|14
+|{{0|00}}6.6
+|{{color|darkblue|2nd}}
+|Hideaki Miyuki
+|2100m（Sloppy）
+|2:15.4
+|{{0|-}}0.1
+|Awardee
+|}
+== Pedigree ==
+{{pedigree
+|name=Hokko Tarumae<ref>{{Cite web|url= https://www.jbis.jp/horse/0001107477/pedigree/|title= Five-generation Pedigree Table|website= JBIS-Search|accessdate=2025-08-04}}</ref><ref>{{Cite web|url= https://en.netkeiba.com/db/horse/ped/2009100921/|title= PEDIGREE (5-GEN)|website= [[netkeiba.com]]|accessdate=2025-08-02}}</ref><ref>{{Cite web|url=https://umatoku.hochi.co.jp/data/horse/09100921|title=ホッコータルマエ - 競走馬詳細 - UMATOKU|website=馬トク|publisher=報知新聞社|lang=ja|accessdate=2025-08-04}}</ref>
+|f=[[King Kamehameha (horse)|King Kamehameha]]<br />2001 b.
+|m=Madam Cherokee<br />2001 b.
+|ff=[[Kingmambo]]<br />1990 b.
+|fm=Manfath<br />1991 dk.b.
+|mf=[[Cherokee Run]]<br />1990 dk.b
+|mm=Unfoiled<br />1995 b.
+|fff=[[Mr. Prospector]]
+|ffm=[[Miesque]]
+|fmf=[[Last Tycoon]]
+|fmm=Pilot Bird
+|mff=Runaway Groom
+|mfm=Cherokee Dame
+|mmf=[[Unbridled]]
+|mmm=Bold Foil
+|ffff=[[Raise a Native]]
+|fffm=[[Gold Digger (horse)|Gold Digger]]
+|ffmf=[[Nureyev]]
+|ffmm=Pasadoble
+|fmff=*[[Try My Best]]
+|fmfm=Mill Princess
+|fmmf=[[Blakeney (horse)|Blakeney]]
+|fmmm=The Dancer
+|mfff=[[Blushing Groom]]
+|mffm=Yonnie Girl
+|mfmf=Silver Saber
+|mfmm=Dame Francesca
+|mmff=[[Fappiano]]
+|mmfm=Gana Facil
+|mmmf=[[Bold Forbes]]
+|mmmm=Perfect Foil
+}}
+
+== References ==
+{{Reflist}}
+
+{{Kawasaki Kinen winners}}
+{{Kashiwa Kinen winners}}
+{{Teio Sho winners}}
+{{Champions Cup winners}}
+{{JBC Classic winners}}
+{{Tokyo Daishōten winners}}
+
+[[Category:2009 racehorse births]]
+[[Category:Thoroughbred racehorses]]
+[[Category:Racehorses bred in Japan]]
+[[Category:Racehorses trained in Japan]]
+[[Category:Thoroughbred family 9-e]]
+[[Category:Tokyo Daishōten winners]]
+[[Category:Champions Cup winners]]
+[[Category:Kashiwa Kinen winners]]
+[[Category:Teio Sho winners]]

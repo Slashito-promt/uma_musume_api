@@ -1,0 +1,217 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getAnimeCatalog, getCharacters, getPartyDash, dateLabel } from '../../lib/data';
+
+export async function getStaticPaths() {
+  const characters = await getCharacters();
+  return characters.map((character) => ({
+    params: { slug: character.id },
+    props: { character }
+  }));
+}
+
+const { character } = Astro.props;
+const [anime, partyDash] = await Promise.all([getAnimeCatalog(), getPartyDash()]);
+const appearances = anime.entries.filter((entry) => entry.characterIds.includes(character.id));
+const characterStory = anime.characterProfiles.find((profile) => profile.characterId === character.id);
+const confirmedPartyDash = partyDash.personajes.find((entry) => entry.id === character.id);
+const possiblePartyDash = partyDash.posiblesEnElJuegoSinConfirmar.find((entry) => entry.id === character.id);
+const aptitudes = Object.entries(character.variants[0]?.aptitudes ?? {})
+  .filter(([key, value]) => ['turf', 'dirt', 'sprint', 'mile', 'medium', 'long'].includes(key) && value !== 'G')
+  .slice(0, 6);
+const sources = character.fuentes ?? [];
+---
+
+<Base
+  title={`${character.name} · Personajes Uma Musume`}
+  description={`Ficha de ${character.name}${character.nameJa ? ` (${character.nameJa})` : ''}: variantes, servidores, aptitudes y apariciones audiovisuales registradas.`}
+>
+  <nav aria-label="Migas de pan" class="mb-6 text-sm text-brand-muted">
+    <a href="/" class="hover:text-uma-pink-deep">Inicio</a>
+    <span aria-hidden="true" class="px-2">/</span>
+    <a href="/personajes/" class="hover:text-uma-pink-deep">Personajes</a>
+    <span aria-hidden="true" class="px-2">/</span>
+    <span aria-current="page" class="font-semibold text-brand-ink">{character.name}</span>
+  </nav>
+
+  <section class="grid gap-8 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] lg:items-start">
+    <div class="overflow-hidden rounded-[2rem] border border-brand-line bg-brand-white shadow-sm">
+      <div class="aspect-[4/5] bg-gradient-to-br from-uma-blue via-white to-uma-pink-soft">
+        {character.imagen ? (
+          <img
+            src={character.imagen}
+            alt={`Ilustración de ${character.name}`}
+            width="720"
+            height="900"
+            fetchpriority="high"
+            class="h-full w-full object-cover object-top"
+          />
+        ) : (
+          <div class="flex h-full flex-col items-center justify-center gap-3 p-8 text-center">
+            <span aria-hidden="true" class="text-6xl text-uma-pink">✦</span>
+            <p class="font-bold">Ilustración no disponible</p>
+            <p class="text-sm text-brand-muted">No se inventa ni se sustituye con arte de otra fuente.</p>
+          </div>
+        )}
+      </div>
+      <div class="flex flex-wrap gap-2 p-4">
+        {character.servers.global && <span class="rounded-full bg-uma-blue px-3 py-1 text-xs font-bold">Global</span>}
+        {character.servers.jp && <span class="rounded-full bg-uma-pink-soft px-3 py-1 text-xs font-bold text-uma-pink-deep">Japón</span>}
+        {!character.canonical && <span class="rounded-full border border-brand-line px-3 py-1 text-xs font-bold text-brand-muted">Fuente comunitaria · confianza media</span>}
+      </div>
+    </div>
+
+    <div>
+      <p class="text-xs font-black uppercase tracking-[0.18em] text-uma-pink-deep">Character profile</p>
+      <h1 class="mt-2 text-4xl font-black tracking-tight sm:text-5xl">{character.name}</h1>
+      {character.nameJa && <p lang="ja" class="mt-2 text-xl text-brand-muted">{character.nameJa}</p>}
+      <p class="mt-5 max-w-2xl leading-relaxed text-brand-muted">
+        Esta ficha separa los campos disponibles en los datos del juego de las relaciones encontradas en fuentes audiovisuales.
+        Los campos ausentes permanecen sin completar.
+      </p>
+
+      <dl class="mt-7 grid grid-cols-2 gap-3 sm:grid-cols-3">
+        <div class="rounded-2xl border border-brand-line bg-brand-white p-4">
+          <dt class="text-xs font-semibold text-brand-muted">Variantes</dt>
+          <dd class="mt-1 text-2xl font-black">{character.variantCount}</dd>
+        </div>
+        <div class="rounded-2xl border border-brand-line bg-brand-white p-4">
+          <dt class="text-xs font-semibold text-brand-muted">Altura</dt>
+          <dd class="mt-1 text-2xl font-black">{character.heightCm ? `${character.heightCm} cm` : '—'}</dd>
+        </div>
+        <div class="rounded-2xl border border-brand-line bg-brand-white p-4">
+          <dt class="text-xs font-semibold text-brand-muted">Cumpleaños</dt>
+          <dd class="mt-1 text-lg font-black">{character.birthday ?? '—'}</dd>
+        </div>
+        <div class="rounded-2xl border border-brand-line bg-brand-white p-4">
+          <dt class="text-xs font-semibold text-brand-muted">Seiyuu</dt>
+          <dd class="mt-1 text-sm font-bold">{character.cv ?? '—'}</dd>
+        </div>
+        <div class="rounded-2xl border border-brand-line bg-brand-white p-4">
+          <dt class="text-xs font-semibold text-brand-muted">Debut JP registrado</dt>
+          <dd class="mt-1 text-sm font-bold">{dateLabel(character.releaseDateJp)}</dd>
+        </div>
+        <div class="rounded-2xl border border-brand-line bg-brand-white p-4">
+          <dt class="text-xs font-semibold text-brand-muted">Debut Global registrado</dt>
+          <dd class="mt-1 text-sm font-bold">{dateLabel(character.releaseDateGlobal)}</dd>
+        </div>
+      </dl>
+
+      <section class="mt-8">
+        <h2 class="text-xl font-black">Especialidades de carrera</h2>
+        <p class="mt-1 text-sm text-brand-muted">Aptitudes registradas por variante; no son una predicción de rendimiento.</p>
+        {aptitudes.length ? (
+          <div class="mt-4 flex flex-wrap gap-2">
+            {aptitudes.map(([name, grade]) => (
+              <span class="rounded-xl border border-brand-line bg-brand-white px-3 py-2 text-sm">
+                <span class="text-brand-muted">{name}</span> <strong class="ml-1">{grade}</strong>
+              </span>
+            ))}
+          </div>
+        ) : (
+          <p class="mt-3 rounded-xl bg-brand-soft p-4 text-sm text-brand-muted">Sin aptitudes registradas en esta fuente.</p>
+        )}
+      </section>
+    </div>
+  </section>
+
+  <section class="mt-12 grid gap-6 lg:grid-cols-2">
+    <div class="rounded-3xl border border-brand-line bg-brand-white p-5 sm:p-7">
+      <div class="flex items-end justify-between gap-3">
+        <div>
+          <p class="text-xs font-black uppercase tracking-[0.15em] text-uma-pink-deep">Game data</p>
+          <h2 class="mt-1 text-2xl font-black">Variantes</h2>
+        </div>
+        <span class="text-sm text-brand-muted">{character.variants.length} fichas</span>
+      </div>
+      <ul class="mt-5 divide-y divide-brand-line">
+        {character.variants.map((variant) => (
+          <li class="grid gap-2 py-4 sm:grid-cols-[1fr_auto] sm:items-center">
+            <div>
+              <p class="font-bold">{variant.title ?? 'Vestimenta base'}</p>
+              {variant.titleJa && <p lang="ja" class="text-sm text-brand-muted">{variant.titleJa}</p>}
+              <p class="mt-1 text-xs text-brand-muted">Card ID {variant.cardId}{variant.rarity ? ` · ${variant.rarity}★` : ''}</p>
+            </div>
+            <div class="flex flex-wrap gap-1.5">
+              {variant.servers?.global && <span class="rounded-full bg-uma-blue px-2.5 py-1 text-xs font-bold">Global</span>}
+              {variant.servers?.jp && <span class="rounded-full bg-uma-pink-soft px-2.5 py-1 text-xs font-bold text-uma-pink-deep">JP</span>}
+            </div>
+          </li>
+        ))}
+      </ul>
+    </div>
+
+    <div class="space-y-6">
+      <section class="rounded-3xl border border-brand-line bg-brand-white p-5 sm:p-7">
+        <p class="text-xs font-black uppercase tracking-[0.15em] text-uma-pink-deep">Anime & audiovisual</p>
+        <h2 class="mt-1 text-2xl font-black">Apariciones indexadas</h2>
+        {appearances.length ? (
+          <ul class="mt-4 space-y-3">
+            {appearances.slice(0, 8).map((entry) => (
+              <li class="rounded-2xl bg-brand-soft p-4">
+                <p class="font-bold">{entry.title}</p>
+                <p class="mt-1 text-xs text-brand-muted">{entry.production}{entry.episode ? ` · episodio ${entry.episode}` : ''}{entry.date ? ` · ${entry.date}` : ''}</p>
+                {entry.summary && <p class="mt-2 text-sm leading-relaxed text-brand-muted">{entry.summary}</p>}
+              </li>
+            ))}
+          </ul>
+        ) : (
+          <p class="mt-4 rounded-2xl bg-brand-soft p-4 text-sm text-brand-muted">
+            No hay aparición vinculada en la fuente audiovisual actual. Esto no significa que el personaje no aparezca.
+          </p>
+        )}
+        <a href="/anime/" class="mt-4 inline-flex text-sm font-bold text-uma-pink-deep hover:underline">Explorar todo el anime →</a>
+      </section>
+
+      <section class="rounded-3xl border border-brand-line bg-brand-white p-5 sm:p-7">
+          <p class="text-xs font-black uppercase tracking-[0.15em] text-uma-gold-ink">Party game</p>
+        <h2 class="mt-1 text-2xl font-black">Uma Musume Party Dash</h2>
+        {confirmedPartyDash ? (
+          <p class="mt-3 rounded-2xl bg-brand-soft p-4 text-sm leading-relaxed">
+            {confirmedPartyDash.evidencia}
+            <a href={confirmedPartyDash.fuente.oldidUrl} class="ml-1 font-bold text-uma-pink-deep underline" rel="noreferrer">Fuente</a>
+          </p>
+        ) : possiblePartyDash ? (
+          <p class="mt-3 rounded-2xl bg-brand-soft p-4 text-sm text-brand-muted">
+            Figura en la sección general de personajes de videojuegos, pero la fuente no confirma su participación concreta en Party Dash.
+          </p>
+        ) : (
+          <p class="mt-3 rounded-2xl bg-brand-soft p-4 text-sm text-brand-muted">Sin aparición específica verificada en esta fuente.</p>
+        )}
+        <a href="/party-dash/" class="mt-4 inline-flex text-sm font-bold text-uma-pink-deep hover:underline">Ver el apartado Party Dash →</a>
+      </section>
+    </div>
+  </section>
+
+  <section class="mt-8 rounded-3xl border border-brand-line bg-brand-white p-5 sm:p-7">
+    <p class="text-xs font-black uppercase tracking-[0.15em] text-uma-pink-deep">Character story · fuente secundaria</p>
+    <h2 class="mt-1 text-2xl font-black">Sinopsis y trayectoria</h2>
+    {characterStory ? (
+      <>
+        <p class="mt-4 max-w-4xl leading-relaxed text-brand-muted">{characterStory.synopsis}</p>
+        {characterStory.appearances && (
+          <p class="mt-4 rounded-2xl bg-brand-soft p-4 text-sm leading-relaxed">
+            <strong>Apariciones descritas:</strong> {characterStory.appearances}
+          </p>
+        )}
+        <p class="mt-4 text-xs text-brand-muted">
+          Adaptación del artículo «{characterStory.sourceTitle}» · revisión {characterStory.sourceRevision} · {characterStory.license}.
+          <a href={characterStory.sourceUrl} class="ml-1 font-bold text-uma-pink-deep underline" rel="noreferrer">Ver fuente</a>
+        </p>
+      </>
+    ) : (
+      <p class="mt-4 text-sm text-brand-muted">No se encontró una sinopsis con fuente trazable para este personaje.</p>
+    )}
+  </section>
+
+  <details class="mt-8 rounded-2xl border border-brand-line bg-brand-white p-5">
+    <summary class="cursor-pointer font-bold">Procedencia y calidad del dato</summary>
+    <div class="mt-4 space-y-2 break-words text-sm text-brand-muted">
+      <p>Fuentes: {sources.join(', ') || 'sin fuente declarada'}.</p>
+      <p>Archivo: {character._meta?.file ?? 'varios'} · Confianza: {character._meta?.confidence ?? 'verificar'}</p>
+      {character._meta?.url && <p>URL anclada: <a class="underline" href={character._meta.url} rel="noreferrer">{character._meta.url}</a></p>}
+      {character._meta?.pinnedSha && <p>Commit SHA: <code class="break-all">{character._meta.pinnedSha}</code></p>}
+      <p>Roomie: no hay campo verificable en la fuente de datos disponible.</p>
+    </div>
+  </details>
+</Base>

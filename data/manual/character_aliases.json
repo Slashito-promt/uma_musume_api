@@ -1,0 +1,14 @@
+{
+  "$comment": "Alias y apodos de búsqueda. Clave = nombre canónico (EN) de la entidad; valores = alias por los que también debe encontrarse. Capa MANUAL y separada de los datos originales: nunca sustituye al dato, sólo amplía la búsqueda. Los alias en japonés se comparan sin conversión, tal cual se escriben.",
+  "source": "manual-curated",
+  "confidence": "medium",
+  "Special Week": ["スペシャルウィーク", "spe-chan", "spe"],
+  "Silence Suzuka": ["サイレンススズカ", "suzuka"],
+  "Tokai Teio": ["トウカイテイオー", "teio"],
+  "Mejiro McQueen": ["メジロマックイーン", "mcqueen"],
+  "Gold Ship": ["ゴールドシップ", "goldshi"],
+  "Haru Urara": ["ハルウララ", "urara"],
+  "Oguri Cap": ["オグリキャップ", "oguri"],
+  "Rice Shower": ["ライスシャワー", "rice"],
+  "Air Groove": ["エアグルーヴ", "groove"]
+}

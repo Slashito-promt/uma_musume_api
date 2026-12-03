@@ -1,0 +1,1020 @@
+{{Otheruses|[[競走馬]]|[[蒸留酒]]|ウオッカ }}
+
+{{馬齢新}}
+{{競走馬
+| 画 = [[ファイル:Vodka(horse)_20070527R1.jpg|250px]]
+| 説 = 2007年5月27日、[[第74回東京優駿|東京優駿（日本ダービー）]]入線後のウオッカ。鞍上は[[四位洋文]]。
+| 名 = ウオッカ
+| 英 = Vodka<ref name="JBIS"/>
+| 性 = [[牝馬|牝]]<ref name="JBIS">{{Cite web|和書|url=https://www.jbis.or.jp/horse/0000801136/|title=ウオッカ|publisher=[[社団法人|公益社団法人]][[日本軽種馬協会]]|website=JBIS-Search|accessdate=2018-12-18}}</ref><ref name="netkeiba">{{Cite web|和書|url=https://db.netkeiba.com/horse/2004104258/|title=ウオッカ|publisher=株式会社ネットドリーマーズ|website=netkeiba.com|accessdate=2018-12-18}}</ref>
+| 色 = [[鹿毛]]<ref name="JBIS"/><ref name="netkeiba"/>
+| 種 = [[サラブレッド]]<ref name="JBIS"/>
+| 生 = {{生年月日|p=0|2004|4|4}}<ref name="JBIS"/><ref name="netkeiba"/>
+| 死 = {{死亡年月日と没馬齢|p=0|2004|4|4|2019|4|1}}<ref>{{Cite web|和書|title=ウオッカが滞在先の英国で蹄葉炎のため死亡|url=https://race.sanspo.com/keiba/news/20190403/etc19040314250005-n1.html|website=サンスポZBAT！競馬|date=2019-04-03|accessdate=2021-09-02|language=ja-JP}}</ref>
+| 抹 = 2010年3月18日
+| 父 = [[タニノギムレット]]<ref name="JBIS"/><ref name="netkeiba"/>
+| 母 = タニノシスター<ref name="JBIS"/><ref name="netkeiba"/>
+| 母父 = [[ルション (競走馬)|ルション]]<ref name="JBIS"/><ref name="netkeiba"/>
+| 産 = [[カントリー牧場]]<ref name="JBIS"/><ref name="netkeiba"/>
+| 国 = {{JPN}}（[[北海道]][[静内町]]）<ref name="JBIS"/><ref name="netkeiba"/>
+| 主 = [[谷水雄三]]<ref name="JBIS"/><ref name="netkeiba"/>
+| 調 = [[角居勝彦]]（[[栗東トレーニングセンター|栗東]]）<ref name="JBIS"/><ref name="netkeiba"/>
+| 助 = 平間淳一（新馬 - 3歳宝塚記念）<ref name="優駿-2014-3-7885" /><br/>清山宏明（秋華賞 - ?）<ref name="優駿-2014-3-7885" /><br/>岸本教彦（? - 引退）<ref name="優駿-2014-3-7885" /><br/>[[村山明 (競馬)|村山明]]<ref>{{Cite web|和書|title=“ダービー３勝”村山助手が調教師に|url=https://www.nikkansports.com/race/p-rc-tp0-20080215-321557.html|website=www.nikkansports.com|accessdate=2021-09-10}}</ref>
+| 厩 = 中田陽之{{#tag:ref|調教助手だが、ウオッカの厩務を担当。|group="注釈"}}<ref>{{Cite web|和書|title=【平成の真実（３０）】平成２０年１１月２日「天皇賞・秋 世紀の大接戦」|url=https://race.sanspo.com/keiba/news/20190116/etc19011610000001-n1.html|website=サンスポZBAT！競馬|date=2019-01-16|accessdate=2021-09-13|language=ja-JP}}</ref>
+| 績 = 26戦10勝<ref name="JBIS"/><ref name="netkeiba"/><br />（[[中央競馬]]）22戦10勝<ref name="JBIS"/><br />（[[アラブ首長国連邦の競馬|ドバイ]]）4戦0勝<ref name="JBIS"/>
+| 金 = 13億3356万5800円<br />（中央競馬）13億487万6000円<ref name="JBIS"/><ref name="netkeiba"/><br />（ドバイ）2868万9800円
+| 冠 = [[JRA賞年度代表馬]]（2008年・2009年<ref name="JBIS"/>）<br />[[JRA賞最優秀2歳牝馬|最優秀2歳牝馬]]（2006年<ref name="JBIS"/>）<br />[[JRA賞特別賞]]（2007年<ref name="JBIS"/>）<br />[[JRA賞最優秀4歳以上牝馬|最優秀4歳以上牝馬]]（2008年・2009年<ref name="JBIS"/>）<br />[[JRA顕彰馬|顕彰馬]]（2011年選出<ref name="JBIS"/>）<br/>[[関西競馬記者クラブ賞]]（2007年・2009年<ref>{{Cite web|和書|title=武豊＆ウオッカに関西競馬記者クラブ賞|url=https://news.netkeiba.com/?pid=news_view&no=25344|website=netkeiba.com|accessdate=2021-09-08|language=ja}}</ref><ref>{{Cite web|和書|title=ウオッカに関西記者クラブ賞|url=https://www.sponichi.co.jp/gamble/news/2009/12/27/kiji/K20091227Z00000840.html|website=スポニチ Sponichi Annex|accessdate=2021-09-08|language=ja}}</ref>）
+| レ = [[ワールド・サラブレッド・レースホース・ランキング|WTRR]]<br />[[ワールド・サラブレッド・ランキング|WTR]]
+| レ値 = L117 / 2007年<ref name="IFHA 2007">{{Cite web |url=https://www.ifhaonline.org/resources/2007Rankings/2007_WorldRankings.asp |title=The 2007 World Thouroughbred Racehorse Rankings |publisher=[[国際競馬統括機関連盟|IFHA]] |accessdate=2021-07-25}}</ref><br />M120 / 2008年<ref name="IFHA 2008">{{Cite web |url=https://www.ifhaonline.org/resources/2008Rankings/2008_WorldRankings.asp |title=The 2008 World Thouroughbred Rankings |publisher=[[国際競馬統括機関連盟|IFHA]] |accessdate=2021-07-25}}</ref><br/>M120 / 2009年<ref name="IFHA 2009">{{Cite web |url=https://www.ifhaonline.org/resources/WTRRankings/2009_WorldRankings.asp |title=The 2009 World Thouroughbred Rankings |publisher=[[国際競馬統括機関連盟|IFHA]] |accessdate=2021-07-25}}</ref>
+| medaltemplates = {{MedalGI|[[阪神ジュベナイルフィリーズ|阪神JF]]|2006年}}
+{{MedalGI|[[安田記念]]|2008年・2009年}}
+{{MedalGI|[[天皇賞（秋）]]|[[第138回天皇賞|2008年]]}}
+{{MedalGI|[[ヴィクトリアマイル]]|2009年}}
+{{MedalGI|[[ジャパンカップ]]|2009年}}
+{{MedalJpnI|[[東京優駿]]|[[第74回東京優駿|2007年]]}}
+{{MedalJpnIII|[[チューリップ賞]]|2007年}}
+}}
+'''ウオッカ'''（欧字名:{{Lang|en|Vodka}}、[[2004年]][[4月4日]] - [[2019年]][[4月1日]]）は、[[日本]]の[[競走馬]]、[[繁殖牝馬]]。
+
+[[牝馬]]として史上3頭目、64年ぶりに[[東京優駿]]（日本ダービー）に勝利するなどGI通算7勝を挙げ、'''史上初めて東京競馬場芝コースで開催される古馬GIを全て制覇した'''<ref>{{Cite web|和書|title=【ＪＣ】ウオッカ　東京芝の古馬Ｇ１完全制覇|url=https://keiba.sponichi.co.jp/news/K20091129Z00000550|website=スポニチ競馬|date=2009-11-29|accessdate=2025-06-04|language=ja-JP}}</ref><ref group="注釈">[[ヴィクトリアマイル]]が牝馬限定のため、牡馬には達成不可能。</ref>。
+
+2008年、2009年の[[JRA賞年度代表馬]]。2011年選出の[[JRA顕彰馬|顕彰馬]]。
+<!-- 同名馬は日本（1993年生）だけでなくアメリカ、フランス、アイルランド、アルゼンチンにも存在するが本項では2004年の日本産馬について説明する。-->
+
+== デビューまで ==
+
+=== 誕生に至る経緯 ===
+[[File:TaninoSister-1996-4-7.jpg|thumb|母、タニノシスター]]
+ウオッカの母、タニノシスターは1993年に[[北海道]][[浦河町]]の吉田稔牧場で生産された。牝系は[[シラオキ]]に遡ることができ、父はルションである<ref name="JBIS-タニノシスター">{{Cite web|和書|title=タニノシスター|url=https://www.jbis.or.jp/horse/0000269880/|website=www.jbis.or.jp|accessdate=2021-09-03}}</ref>。牧場からセリに出されて、[[日本中央競馬会]]が購入、日本中央競馬会が自ら育成を行う[[抽せん馬]]となった<ref name="優駿-2013-2-8993" />。所有者を決める抽せん会では、出場40頭中20番台後半の順位で、[[カントリー牧場]]代表の[[谷水雄三]]に指名された<ref name="優駿-2013-2-8993" />。
+
+谷水は、厩舎開業直後である[[森秀行]]調教師の抽せん馬用の馬房を埋めるために抽せん会に参加しており、指名は森に一任していた<ref name="優駿-2013-2-8993" />。森は指名順が後半だったために、人気の牡馬を諦めて目標を牝馬に切り替える。そして、活躍馬を出していたシラオキ系の牝馬であることを理由に選択していた<ref name="優駿-2013-2-8993" />。谷水が所有し、冠名「タニノ」を用いた「タニノシスター」という競走馬名が与えられ、[[栗東トレーニングセンター]]森厩舎から競走馬としてデビュー。[[桜花賞]]出走など33戦5勝という成績を残した<ref name="JBIS-タニノシスター" /><ref name="優駿-2013-2-8993" />。
+
+引退後は、谷水が18頭までと制限していたカントリー牧場の[[繁殖牝馬]]の一員となった<ref name="優駿-2015-6-5457">『優駿』2015年6月号 54-57頁</ref>{{#tag:ref|カントリー牧場が解散した2012年以降は、北海道新ひだか町の岡田スタッドに移動。2013年7月9日老衰のために、20歳で死亡した。|group="注釈"}}<ref>{{Cite web|和書|title=ウオッカの母が急死|url=https://www.nikkansports.com/race/news/p-rc-tp0-20130713-1156524.html|website=nikkansports.com|accessdate=2021-09-11|language=ja}}</ref>。2000年の初仔（父:[[ラムタラ]]、後のタニノコロネション）など、2003年までの4年で3頭を生産<ref>{{Cite web|和書|title=繁殖牝馬情報：牝系情報｜タニノシスター|url=https://www.jbis.or.jp/horse/0000269880/broodmare/info/|website=www.jbis.or.jp|accessdate=2021-09-03}}</ref>。2003年の交配相手には、同じくカントリー牧場生産谷水所有、2002年の[[東京優駿]]（日本ダービー）を勝利した新種牡馬[[タニノギムレット]]が選ばれた<ref name="優駿-2015-6-5457" />。谷水は、[[種牡馬]]としてのタニノギムレットを応援するために、牧場の繁殖牝馬8頭のみを毎年決まって交配させており、タニノシスターは初年度の8頭に指名された<ref name="優駿-2015-6-5457" />。
+
+=== デビュー前 ===
+[[2004年]][[4月4日]]、[[北海道]][[静内町]]の[[カントリー牧場]]にて[[鹿毛]]の[[牝馬]]（後のウオッカ）が誕生。その仔は、同じくカントリー牧場で育成された<ref name="ふるさと-東京優駿">{{Cite web|和書|title=2007年5月27日 日本ダービー JpnI 重賞ウイナーレポート|url=https://uma-furusato.com/winner_info/37040.html|website=uma-furusato.com|accessdate=2021-09-03}}</ref>。牧場長の西山貴司によれば、牧場では牝馬が軽視される傾向にあったため、当初は注目される存在ではなかった<ref name="ふるさと-阪神JF">{{Cite web|和書|title=2006年12月3日 阪神ジュベナイルフィリーズ　GI 重賞ウイナーレポート|url=https://uma-furusato.com/winner_info/37053.html|website=uma-furusato.com|accessdate=2021-09-03}}</ref><ref name="優駿-2014-3-7885">『優駿』2014年3月号 78-85頁</ref>。しかし調教が進むにつれて動きが鋭くなり、騎乗担当の只松が操ることができなくなるほどになっていた<ref name="ふるさと-阪神JF" /><ref>{{Cite web|和書|title=2007年03月03日 チューリップ賞　JPNIII|url=https://uma-furusato.com/winner_info/37106.html|website=uma-furusato.com|accessdate=2021-09-03}}</ref>。2歳を過ぎてからは、その動きを活かすような首の使い方を、育成主任の藤井勝也が教え込んでいた<ref name="ふるさと-東京優駿" />。
+[[ファイル:Owner Tanimizu Yuzo.svg|サムネイル|[[谷水雄三]]の[[勝負服 (競馬)|勝負服]]]]
+仔は、オーナーブリーダーである谷水が所有した。谷水は、仔の競走馬名を、父タニノギムレットの「[[ギムレット]]」が[[ジン (蒸留酒)|ジン]]ベースであることから「'''ジン'''」を初めに考案したが<ref name=":0">『優駿』2007年4月号 153頁</ref>、「大胆でいい名前とも思ったのですが、これではいかにも語呂が悪い<ref name=":0" />」（谷水）として自ら却下。代わりにジンと同じくらいの度数である「[[ウォッカ]]」を採用した<ref name=":0" />。さらに谷水は、「ウォッカ」が「ギムレット」よりもアルコール度数が高いことに因み「タニノギムレットよりも強くなってほしい」という願いを付け加えた<ref name=":1" />。そのうえで「水で割らずにストレートの方が度数が高い」と説明して[[冠名]]「タニノ」を用いなかった。こうして仔の競走馬名は「'''ウオッカ'''」となる<ref name=":0" /><ref name=":1">{{Cite web|和書|title=馬名にまつわるエトセトラ～もっと競馬をおもしろく見るために|url=http://www.asahi.com/special/kotoba/|website=朝日新聞デジタル|accessdate=2021-09-03|language=ja|publisher=朝日新聞|author=森本類|archiveurl=https://web.archive.org/web/20170518062754/http://www.asahi.com/special/kotoba/archive2015/danwa/2013051700007.html|archivedate=2017-05-18}}</ref>。兄姉に倣い、栗東トレーニングセンターの[[角居勝彦]]調教師の管理馬となった<ref name="優駿-2013-2-8993">『優駿』2013年2月号 89-93頁</ref>。
+[[ファイル:Katsuhiko-Sumii20110116.jpg|サムネイル|[[角居勝彦]]]]
+2歳春、角居厩舎に入厩。厩舎スタッフの中では「[[シーザリオ]]級の牝馬が入ってくる<ref>{{Cite web|和書|url=http://keiba.yahoo.co.jp/story/saikyou/2004104258/story-2.html|title=激戦の記憶とともに競馬史を塗り替えた名馬（第2話）|accessdate=2021-09-02|publisher=Yahoo!!JAPAN スポーツ|archiveurl=https://web.archive.org/web/20110809084511/http://keiba.yahoo.co.jp/story/saikyou/2004104258/story-2.html|archivedate=2011-08-09|author=瀬戸慎一郎}}</ref>」と期待され、初めから年上の馬とともに調教が行われた。夏には、{{GI}}優勝馬の[[デルタブルース]]、[[ハットトリック (競走馬)|ハットトリック]]と併せ馬を消化するなど<ref>{{Cite web|和書|title=競馬コラム「角居勝彦元調教師 Thanks Horse」|url=https://p.nikkansports.com/goku-uma/guide/column/article.zpl?topic_id=10118&id=202005150000105&mode=past&year=2020&month=5&day=15|website=https://p.nikkansports.com/goku-uma/|accessdate=2021-09-03|language=ja|archiveurl=https://web.archive.org/web/20200527145908/https://p.nikkansports.com/goku-uma/guide/column/article.zpl?topic_id=10118&id=202005150000105&mode=past&year=2020&month=5&day=15|archivedate=2020-05-27}}</ref>、年上かつオープンクラスの能力を持つ馬でないとウオッカの相手をすることができなかった<ref name="優駿-2013-2-8993" />。主戦には[[四位洋文]]を起用し、デビュー前の調教にも騎乗している。夏の北海道開催でのデビューを目指して輸送したが、熱発したために放牧に出され、秋に厩舎に戻った<ref>{{Cite web|和書|title=追悼ウオッカ―いま明かされる名牝の素顔|url=https://news.netkeiba.com/?pid=column_view&cid=43140|website=netkeiba.com|accessdate=2021-09-03|language=ja|archiveurl=https://web.archive.org/web/20210428235104/https://news.netkeiba.com/?pid=column_view&cid=43140|archivedate=2021-04-28|authorlink=大恵陽子|author=大恵陽子}}</ref>。
+
+== 競走馬時代 ==
+=== 2歳（2006年） ===
+10月29日、[[京都競馬場]]の[[新馬|新馬戦]]（芝1600メートル）でデビュー。四位は、同日の第134回[[天皇賞（秋）]]に、[[オースミグラスワン]]とともに参戦したため、[[佐賀県競馬組合|佐賀競馬]]所属の[[鮫島克也]]が騎乗し、単勝2番人気に支持された。スタートから先頭となって差を広げ、直線では後方に3馬身半差をつけて初勝利<ref>{{Cite web|和書|title=【新馬戦】（京都6R）〜ウオッカ、ストレートで突き放す|url=https://www.radionikkei.jp/keiba_article/news/entry-138197.html|website=keiba.radionikkei.jp|accessdate=2021-09-03}}</ref>。2戦目は、11月12日の黄菊賞（500万円以下、芝1800メートル）に四位とともに出走<ref name="優駿-2014-3-7885" />。角居は、ウオッカを逃げ馬にすることを避けたかったため、四位に折り合いを教える騎乗を指示している<ref name="優駿-2014-3-7885" />。四位は、スタートから指示通りに中団に位置取り<ref name="優駿-2014-3-7885" />、直線で追い上げたが、逃げるマイネルソリストに1馬身半及ばず2着に敗れた<ref>{{Cite web|和書|title=【黄菊賞】（京都）〜マイネルソリスト　逃げ切る|url=https://www.radionikkei.jp/keiba_article/news/entry-138466.html|website=keiba.radionikkei.jp|accessdate=2021-09-03}}</ref>。
+
+[[File:Vodka-2006-12-3.jpg|thumb|阪神ジュベナイルフィリーズ表彰式]]
+続いて、12月3日の[[阪神ジュベナイルフィリーズ]]（{{GI}}）に出馬登録を行った。同じく登録した馬は、出走可能頭数18頭を超える24頭であり、賞金順で出走が確定した上位10頭を除いて、残り8頭は抽選<ref name="ラジオNIKKEI-阪神JF-登録">{{Cite web|和書|title=【阪神JF】（阪神、3日）〜イクスキューズら24頭が登録|url=http://keiba.radionikkei.jp/keiba/entry-138738.html|website=keiba.radionikkei.jp|accessdate=2021-09-03}}</ref><ref>{{Cite web|和書|title=阪神JF、アストンマーチャンなど24頭が登録|url=https://news.netkeiba.com/?pid=news_view&no=17206|website=netkeiba.com|accessdate=2021-09-03|language=ja}}</ref>。収得賞金400万円のウオッカは、賞金順11位タイであり、同賞金は14頭存在していた<ref name="ラジオNIKKEI-阪神JF-登録" />。14頭の内、複数頭の回避表明があったため、最終的な出走希望は9頭、9分の8が出走可能となる抽選を実施<ref name="報知-タニノミッション-阪神JF">{{Cite web|和書|title=【阪神JF】タニノミッション抽選突破!G1・7勝の母ウオッカに続く名牝ロード歩む|url=https://hochi.news/articles/20181206-OHT1T50168.html|website=スポーツ報知|date=2018-12-07|accessdate=2021-09-03|language=ja|archiveurl=https://web.archive.org/web/20210903112553/https://hochi.news/articles/20181206-OHT1T50168.html|archivedate=2021-09-03}}</ref>。ウオッカは当選し、出走が決定した<ref>{{Cite web|和書|title=【阪神JF】ミッション 母ウオッカ譲りの“強運”で抽選突破|url=https://www.sponichi.co.jp/gamble/news/2018/12/07/kiji/20181206s00004146450000c.html|website=スポニチ Sponichi Annex|accessdate=2021-09-03|language=ja}}</ref>。{{External media|width=300px|video1=[https://www.youtube.com/watch?v=VvFKg3bweII&ab_channel=JRA%E5%85%AC%E5%BC%8F%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB 2006年 阪神ジュベナイルフィリーズ<br />レース映像 JRA公式YouTubeチャンネルによる動画]}}単勝オッズ11.1倍の4番人気の支持で出走<ref>{{Cite web|和書|title=【思い出のGIレース＝２００６（平成１８）年「阪神ＪＦ」】“生まれた年が悪かった”最強牝馬世代の激戦 – 東京スポーツ新聞社|url=https://web.archive.org/web/20191204143147/https://www.tokyo-sports.co.jp/horse/jra/1645374/|website=東スポＷeb – 東京スポーツ新聞社|accessdate=2021-09-03|language=ja}}</ref>。1枠2番から発走し好位だったが、外枠の馬の台頭により中団に位置した<ref>{{Cite web|和書|title=ウオッカが主役、阪神JFの衝撃。伏兵から名牝への道を歩み始めた一戦（2）|url=https://sportiva.shueisha.co.jp/clm/keiba/keiba/2020/12/08/jf/index_2.php|website=集英社のスポーツ総合雑誌 スポルティーバ 公式サイト web Sportiva|accessdate=2021-09-03|language=ja|author=新山藍朗|archivedate=2021-09-03|archiveurl=https://web.archive.org/web/20210903142832/https://sportiva.shueisha.co.jp/clm/keiba/keiba/2020/12/08/jf/index_2.php|date=2020-12-08}}</ref><ref>{{Cite web|和書|title=ウオッカが主役、阪神JFの衝撃。伏兵から名牝への道を歩み始めた一戦（3）|url=https://sportiva.shueisha.co.jp/clm/keiba/keiba/2020/12/08/jf/index_3.php|website=集英社のスポーツ総合雑誌 スポルティーバ|accessdate=2021-09-03|language=ja|publisher=集英社|author=新山藍朗|archiveurl=https://web.archive.org/web/20210903141820/https://sportiva.shueisha.co.jp/clm/keiba/keiba/2020/12/08/jf/index_3.php|archivedate=2021-09-03}}</ref>。直線では、外に持ち出し追い上げを開始<ref name="ラジオNIKKEI-阪神JF-結果" />。1.6倍の1番人気[[アストンマーチャン]]が先行から抜け出しており、残り200メートル地点では約3馬身の差が存在した<ref name="優駿-2014-3-7885" />。しかし、末脚を見せてアストンマーチャンの外から迫り、クビの差差し切って入線<ref name="ラジオNIKKEI-阪神JF-結果">{{Cite web|和書|title=【阪神JF】（阪神）〜ウオッカがゴール前捉える|url=http://keiba.radionikkei.jp/keiba/entry-138844.html|website=keiba.radionikkei.jp|accessdate=2021-09-03}}</ref>。2勝目、重賞および{{GI}}級競走初勝利となった。走破タイム1分33秒1は、アサカホマレが1996年から保持していた2歳芝1600メートルの日本レコードを0.3秒更新した<ref>{{Cite web|和書|title=ウオッカ、直線グイグイ２歳レコード女王|url=https://p.nikkansports.com/goku-uma/news/article.zpl?topic_id=1&id=1748228&year=2016&month=12&day=09|website=p.nikkansports.com|accessdate=2021-09-03|language=ja|archiveurl=https://web.archive.org/web/20210903140742/https://p.nikkansports.com/goku-uma/news/article.zpl?topic_id=1&id=1748228&year=2016&month=12&day=09|archivedate=2021-09-03|date=2006-12-04}}</ref>。年末表彰では、289票中271票を集めて、[[JRA賞最優秀2歳牝馬]]を受賞した<ref>{{Cite web|和書|title=2006年度JRA賞決定　年度代表馬はディープインパクト|url=http://keiba.radionikkei.jp/keiba/entry-139341.html|website=keiba.radionikkei.jp|accessdate=2021-09-03|archiveurl=https://web.archive.org/web/20210114043141/http://keiba.radionikkei.jp/keiba/entry-139341.html|archivedate=2021-01-14|publisher=ラジオNIKKEI|date=2007-01-09}}</ref><ref>{{Cite web|和書|title=2006年度JRA賞　記者投票の集計結果|url=http://keiba.radionikkei.jp/keiba/entry-139342.html|website=keiba.radionikkei.jp|accessdate=2021-09-03|archiveurl=https://web.archive.org/web/20190412125148/http://keiba.radionikkei.jp/keiba/entry-139342.html|archivedate=2019-04-12|date=2007-01-09|publisher=ラジオNIKKEI}}</ref>。
+
+=== 3歳（2007年） ===
+
+==== 桜花賞 ====
+阪神ジュベナイルフィリーズ後は、厩舎に留まって調整され、2月3日の[[エルフィンステークス]]（OP）で始動<ref>{{Cite web|和書|title=２歳女王ウオッカ、エルフィンＳへ|url=https://p.keibabook.co.jp/news/detail/40933|website=競馬ブック|accessdate=2021-09-03}}</ref><ref>{{Cite web|和書|title=ウオッカ、エルフィンＳから始動(３日)|url=https://p.keibabook.co.jp/news/detail/40653|website=競馬ブック|accessdate=2021-09-03}}</ref><ref>{{Cite web|和書|title=ウオッカは自厩舎で調整(15日)|url=https://p.keibabook.co.jp/news/detail/40549|website=競馬ブック|accessdate=2021-09-03}}</ref>。重賞2着以内や[[オープン競走]]を制した相手がおらず、他より2キログラム重い56キログラムの負担重量で出走<ref>{{Cite web|和書|title=10R エルフィンＳ　オープン｜2007年2月3日（土）2回京都3日|url=https://www.jbis.or.jp/race/result/20070203/108/10/|website=www.jbis.or.jp|accessdate=2021-09-03}}</ref>。直線で先頭に立ち、四位が手綱を大きく動かすことはなかった。後方に3馬身差をつけて2連勝とした<ref>{{Cite web|和書|title=【エルフィンS】（京都）〜2歳女王ウオッカ　貫禄V|url=https://www.radionikkei.jp/keiba_article/news/entry-139683.html|website=keiba.radionikkei.jp|accessdate=2021-09-03}}</ref>。続いて3月3日、[[桜花賞]]の[[トライアル競走]]である[[チューリップ賞]]（{{JpnIII}}）に単勝1番人気で出走<ref>{{Cite web|和書|url=http://keiba.yahoo.co.jp/story/saikyou/2004104258/story-4.html|title=激戦の記憶とともに競馬史を塗り替えた名馬（第4話）|accessdate=2021-09-04|publisher=Yahoo!!JAPANスポーツ|archiveurl=https://web.archive.org/web/20110726150640/http://keiba.yahoo.co.jp/story/saikyou/2004104258/story-4.html|archivedate=2011-07-26|author=瀬戸慎一郎}}</ref>。好位から、直線で逃げる[[ダイワスカーレット]]に外から並んで競り合いとなり、3番手以下を突き放した。やがて外のウオッカが優勢となり、ダイワスカーレットにクビ差をつけて勝利、3連勝とした<ref>{{Cite web|和書|title=チューリップ賞、女王ウオッカ完勝|url=https://news.netkeiba.com/?pid=news_view&no=19044|website=netkeiba.com|accessdate=2021-09-03|language=ja}}</ref>。
+
+4月8日、[[桜花賞]]（{{JpnI}}）に出走、単勝オッズ1.4倍の1番人気に支持される<ref name="優駿-2014-3-7885" />。続く2、3番人気は、アストンマーチャン、ダイワスカーレットでオッズ5倍台であり、4番人気以下は30倍台に飛躍してあることから「三強」と呼ぶ声も存在した<ref>{{Cite web|和書|url=http://keiba.yahoo.co.jp/story/saikyou/2004104258/story-5.html|title=激戦の記憶とともに競馬史を塗り替えた名馬（第5話）|accessdate=2021-09-04|archiveurl=https://web.archive.org/web/20110728051740/http://keiba.yahoo.co.jp/story/saikyou/2004104258/story-5.html|archivedate=2011-07-28}}</ref><ref>{{Cite web|和書|title=ダイワスカーレット、逆転で桜の女王に=安藤勝は連覇&JRA通算700勝メモリアルV（1）|url=https://sports.yahoo.co.jp/column/detail/200811300021-spnavi|website=スポーツナビ|accessdate=2021-09-04|language=ja}}</ref>。スタートからダイワスカーレットが好位となり、その後方につけた<ref>{{Cite web|和書|title=ダイワスカーレット、ウオッカに雪辱１冠／Ｇ１復刻|url=https://p.nikkansports.com/goku-uma/news/article.zpl?topic_id=1&id=1801676&year=2017&month=04&day=08|website=p.nikkansports.com|accessdate=2021-09-04|language=ja}}</ref>。直線では、抜け出したダイワスカーレットの外から追い上げたが、並び立つことができずに突き放され、1馬身半遅れた2着。四位は、明確な敗因を述べることができなかった<ref>{{Cite web|和書|title=ダイワスカーレット、逆転で桜の女王に=安藤勝は連覇&JRA通算700勝メモリアルV（2）|url=https://sports.yahoo.co.jp/column/detail/200811300021-spnavi|website=スポーツナビ|accessdate=2021-09-04|language=ja}}</ref>。また角居は、出走1週間前のウオッカが発情していたことを明かしているが、本番は良い状態だったとしている<ref name="平松さとし-東京優駿">{{Cite web|和書|title=「オークスとダービー、どちらにしますか？」 桜花賞2着の牝馬ウオッカが“近代競馬史上初の偉業”を遂げるまで|url=https://number.bunshun.jp/articles/-/848227|website=Number Web|accessdate=2021-09-04|language=ja|author=平松さとし|authorlink=平松聡|date=2021-05-30|archivedate=2021-09-04|archiveurl=https://web.archive.org/web/20210904155258/https://number.bunshun.jp/articles/-/848227}}</ref>。
+
+==== 東京優駿（日本ダービー） ====
+
+===== 11年ぶりの牝馬出走 =====
+桜花賞敗退後は、牝馬クラシック二冠目の[[優駿牝馬|優駿牝馬（オークス）]]ではなく、[[東京優駿|東京優駿（日本ダービー）]]に進んだ。
+
+谷水は、カントリー牧場生産馬として東京優駿4勝目{{#tag:ref|1968年:タニノハローモア、1970年:タニノムーティエ、2002年:タニノギムレット|group="注釈"}}、並びにタニノギムレットの仔で東京優駿優勝を目指しており、ウオッカはそのどちらも叶える資格を有していた<ref name="優駿-2015-6-5457" /><ref name="優駿-2015-6-4853">『優駿』2015年6月号 48-53頁</ref>。さらに、デビュー前から古馬のオープンクラスと互角の併せ馬ができる能力を持ち合わせているという角居から報告があった<ref name="スポナビ瀬戸-第6話">{{Cite web|和書|url=http://keiba.yahoo.co.jp/story/saikyou/2004104258/story-6.html|title=激戦の記憶とともに競馬史を塗り替えた名馬（第6話）|accessdate=2021-09-04|publisher=スポーツナビ|author=瀬戸慎一郎|archiveurl=https://web.archive.org/web/20110728144103/http://keiba.yahoo.co.jp/story/saikyou/2004104258/story-6.html|archivedate=2011-07-07}}</ref>。そこで谷水は、2歳10月27日の[[クラシック (競馬)|クラシック]]（3歳馬5大特別競走）第1回登録を、牝馬限定の桜花賞、優駿牝馬のみならず、ほとんど牡馬が出走するはずの三冠競走（[[皐月賞]]、東京優駿、[[菊花賞]]）にも実施<ref name="優駿-2014-3-7885" /><ref name="スポナビ瀬戸-第6話" /><ref>{{Cite web|和書|title=ウオッカ、歴史的勝利! 64年ぶり牝馬ダービー制覇だ=競馬＝「歴史に残る馬」四位が殊勲のエスコート|url=https://sports.yahoo.co.jp/column/detail/200812020022-spnavi?p=2|website=スポーツナビ|accessdate=2021-09-04|language=ja}}</ref>。まもなく阪神ジュベナイルフィリーズをレコード優勝し、[[時計 (競馬)|時計]]の面で東京優駿優勝可能な水準に達したと判断。3歳1月の第2回登録も再び5競走に行った<ref name="平松さとし-東京優駿"/>。追って3連勝とした桜花賞直前には、桜花賞を制すれば、東京優駿に出走すると谷水が宣言するまでになっていた<ref name="優駿-2013-2-8993" /><ref name="優駿-2015-6-4853" />。
+
+ところが桜花賞は2着、直後に谷水は四位に対し「負けたんだからオークスで頑張ろ<ref name="優駿-2014-3-7885" />」と声をかけている。また、角居も「負けた以上はダービーという夢ではなく、ダイワスカーレットに借りを返そう」とダービー出走を断念し、あくまでオークスでのダイワスカーレットとの再戦に気持ちを向けていた<ref>[https://tospo-keiba.jp/vodka/1770 ウオッカの軌跡【２】桜花賞でダイワスカーレットに完敗　ダービー挑戦の夢は儚く散った] [[東京スポーツ|東スポ競馬]]（[[旭堂南鷹]]）、2021年9月23日、2022年6月28日閲覧</ref>。
+
+しかし、桜花賞後に次走の相談のため栗東トレセンで顔を合わせた谷水と角居は「東京優駿断念・優駿牝馬出走」の決断を下すことが出来なかった{{#tag:ref|この場に居合わせた四位は、ウオッカがいずれのレースに出走することになっても騎乗できるように身を空けておくと角居に明言した<ref>[https://tospo-keiba.jp/vodka/1771 ウオッカの軌跡【３】「打倒ダイワスカーレット」一度は固まった意思だったが] 東スポ競馬（旭堂南鷹）、2021年9月23日、2022年6月28日閲覧</ref>。|group="注釈"}}。電話で改めて次走について話し合い、最終的に谷水が判断を角居に一任<ref name="優駿-2014-3-7885" /><ref name="平松さとし-東京優駿" />、角居は「ウオッカは、すでにダービー仕様になっている」と東京優駿への出走を打診し、谷水もそれに賛同{{#tag:ref|角居にとって初の東京優駿（日本ダービー）挑戦であった。|group="注釈"}}<ref name="優駿-2014-3-7885" />。こうして1996年の[[ビワハイジ]]以来11年ぶりとなる、牝馬による東京優駿出走が実現した<ref>{{Cite web|和書|title=64年ぶり!!女帝ウオッカ誕生|url=http://www.daily.co.jp/horse/2007/05/27/0000355199.shtml|website=daily.co.jp|accessdate=2021-09-05|publisher=デイリースポーツ|archiveurl=https://web.archive.org/web/20070907223041/http://www.daily.co.jp:80/horse/2007/05/27/0000355199.shtml|archivedate=2007-09-07}}</ref><ref>{{Cite web|和書|title=ウオッカ、ダービー参戦が決定|url=https://news.netkeiba.com/?pid=news_view&no=20109|website=netkeiba.com|accessdate=2021-09-04|language=ja}}</ref>。この選択に「無謀<ref name="日刊-東京優駿">{{Cite web|和書|title=紅一点ウオッカV、64年ぶり牝馬優勝/GI復刻|url=https://p.nikkansports.com/goku-uma/news/article.zpl?topic_id=1&id=1825515&year=2017&month=05&day=27|website=p.nikkansports.com|accessdate=2021-09-04|language=ja}}</ref><ref name="スポニチ-東京優駿">{{Cite web|和書|title=天女ウオッカ強く、美しくダービー制覇|url=http://www.sponichi.co.jp/gamble/news/2007/05/28/01.html|website=www.sponichi.co.jp|date=2007-05-28|accessdate=2021-09-05|archiveurl=https://web.archive.org/web/20080125182758/http://www.sponichi.co.jp/gamble/news/2007/05/28/01.html|archivedate=2008-01-25|publisher=スポーツニッポン}}</ref>」といった声や、調教師OBによる新聞紙上での批判表明も存在した{{#tag:ref|中でも[[伊藤雄二]]は、ウオッカが優駿牝馬に進めば「楽勝」だと考えていたために、東京優駿出走に対する批判を展開した旨を2012年に明かしている<ref>『優駿』2012年9月号 50-55頁</ref>。|group="注釈"}}<ref name="スポナビ-瀬戸-東京優駿">{{Cite web|和書|title=激戦の記憶とともに競馬史を塗り替えた名馬（第7話）|url=http://keiba.yahoo.co.jp/story/saikyou/2004104258/story-7.html|website=keiba.yahoo.co.jp|date=|accessdate=2021-09-04|archivedate=2011-07-28|archiveurl=https://web.archive.org/web/20110728043539/http://keiba.yahoo.co.jp/story/saikyou/2004104258/story-7.html|author=瀬戸慎一郎}}</ref>。さらに、見送った優駿牝馬では桜花賞優勝馬のダイワスカーレットが[[感冒]]により出走が叶わなかった上、ウオッカは角居の独断で優駿牝馬への最終登録を行わなかったため<ref>{{Cite web|和書|title=ダイワスカーレット、オークス回避(17日)|url=https://p.keibabook.co.jp/news/detail/41912|website=競馬ブック|accessdate=2021-09-04}}</ref><ref>[https://tospo-keiba.jp/vodka/1772 ウオッカの軌跡【４】ダービー出走を決断も…待ち受けていた〝非難の嵐〟] 東スポ競馬（旭堂南鷹）、2021年9月23日、2022年6月28日閲覧</ref>、そちらを選べば勝てただろうと挑戦を歓迎しない声もあった<ref name="スポナビ-瀬戸-東京優駿" />。参戦を前に、[[装蹄師|装蹄]]を担当する[[西内荘]]は、ウオッカの馬体の成長を見極め、[[蹄鉄]]を脚への負担が大きい代わりに、大一番で使用されるスパイク蹄鉄{{#tag:ref|「トゥーシューズ」とも呼ばれる歯のついた蹄鉄。<ref name="報知-蹄鉄" />|group="注釈"}}に変更している<ref name="スポニチ-東京優駿" /><ref name="報知-蹄鉄">{{Cite web|和書|title=【スプリンターズＳ グランアレグリアゆけ（4）】ベテラン装蹄師が感じる一流馬のオーラ|url=https://hochi.news/articles/20201001-OHT1T50290.html|website=スポーツ報知|date=2020-10-02|accessdate=2021-09-05|language=ja}}</ref>。
+
+===== 64年ぶりの牝馬優勝 =====
+{{External media|width=300px|video1=[https://www.youtube.com/watch?v=oa3shCXk0ks&ab_channel=%E3%82%AB%E3%83%B3%E3%83%86%E3%83%AC%E7%AB%B6%E9%A6%AC%E3%80%90%E5%85%AC%E5%BC%8F%E3%80%91 2007年 東京優駿（日本ダービー）<br />レース映像 カンテレ競馬公式YouTubeチャンネルによる動画]}}5月27日、初の関東圏となる[[東京競馬場]]の[[東京優駿|東京優駿（日本ダービー）]]（{{JpnI}}）に出走。重賞3勝、皐月賞3着の[[フサイチホウオー]]が単勝1.6倍の1番人気、皐月賞優勝の[[ヴィクトリー (競走馬)|ヴィクトリー]]が2番人気で続き、ウオッカは10.5倍の3番人気に支持された。2枠3番から発走して馬場の内側、中団に位置<ref>{{Cite web|和書|title=【日本ダービー】（東京）〜女帝誕生！紅一点ウオッカが頂上決戦を制す|url=https://www.radionikkei.jp/keiba_article/news/entry-141199.html|website=keiba.radionikkei.jp|accessdate=2021-09-04|date=2007-5-27|publisher=ラジオNIKKEI}}</ref>。最終コーナーは8番手で通過し、直線では馬場の中央に持ち出した<ref name="優駿-2013-2-8993" />。馬群を抜き出でて、残り150メートルで逃げる[[アサクサキングス]]をかわし、アサクサキングスに3馬身差をつけて先頭で入線、東京優駿を優勝した<ref name="日刊-東京優駿" />。
+
+[[ファイル:Vodka(horse)_20070527R3.jpg|thumb|279x279px|台覧した[[徳仁|皇太子徳仁親王]]に最敬礼する四位]]
+グレード制導入前の[[1937年]]（[[昭和]]12年）の[[ヒサトモ]]、[[1943年]]（昭和18年）の[[クリフジ]]に続いて'''64年ぶり史上3頭目'''、優駿牝馬が春に移設されてから、かつグレード制導入後では初めて、'''戦後初めてとなる牝馬による東京優駿制覇'''を達成<ref name="競馬ブック-東京優駿-アラカルト">{{Cite web|和書|title=日本ダービーアラカルト(27日)|url=https://p.keibabook.co.jp/news/detail/41991|website=競馬ブック|accessdate=2021-09-04}}</ref>。加えて、'''史上初めて父娘同一{{GI}}級競走制覇'''{{Efn|父と息子（牡の仔）は競馬の性質上多数あるほか、[[ダイナカール]] - [[エアグルーヴ]]母娘による[[優駿牝馬]]制覇、[[トウメイ]] - [[テンメイ]]母息子による[[天皇賞（秋）]]制覇は存在していた。}}、当然史上初めての'''父娘東京優駿制覇'''を成し遂げた<ref name="競馬ブック-東京優駿-アラカルト" />。また四位、角居ともに初の東京優駿制覇となり、それぞれダービージョッキー、トレーナーとなった<ref name="競馬ブック-東京優駿-アラカルト" />。さらにカントリー牧場は、4頭の東京優駿優勝馬の生産牧場となり、[[下総御料牧場]]の6勝や[[小岩井農場]]の5勝、[[社台ファーム]]や[[ノーザンファーム]]の4勝に次ぐ記録となった<ref name="JRHA-東京優駿">{{Cite web|和書|title=【馬産地往来】ウオッカのダービー制覇の背景 根本的な牧場改革が生んだ快挙|url=https://www.jrha.or.jp/news/basanchi/2007/99|website=www.jrha.or.jp|accessdate=2021-09-04|date=2007-06-01|author=後藤正俊|archiveurl=https://web.archive.org/web/20210904180432/https://www.jrha.or.jp/news/basanchi/2007/99|archivedate=2021-09-04}}</ref>。下総と小岩井は共に戦前、[[宮内庁]]や[[財閥]]によって運営され、民間運営の牧場が未熟な時代に勝利を積み重ねていた<ref name="JRHA-東京優駿" />。それに、社台とノーザンは競走馬の大量生産で運営形態をとっていた<ref name="JRHA-東京優駿" />。そんな中にあってカントリー牧場の4勝、特に生産頭数を最大18頭までに制限した谷水雄三の代で2勝していることは「奇跡的な数字」（後藤正俊<ref name="JRHA-東京優駿" />）「奇跡」（江面弘也<ref name="優駿-2013-2-8993" />）と称された。
+
+当日は[[徳仁|皇太子徳仁親王]]が、場内の[[JRA競馬博物館]]の特別展示を見物するため、および東京優駿の観戦するために東京競馬場へ[[行啓]]<ref>{{Cite web|和書|title=皇太子殿下、東京競馬場へ行啓―ダービー観戦|url=https://p.keibabook.co.jp/news/detail/41961|website=競馬ブック|accessdate=2021-09-05}}</ref>、[[台覧試合|台覧競馬]]となっていた。また、[[安倍晋三]][[内閣総理大臣]]、[[安倍昭恵]][[内閣総理大臣夫人]]も来場していた<ref name="ラジオNIKKEI-東京優駿-安倍晋三" />。四位は、スタンド前のウイニングランを行い、皇太子、晋三の正面でウオッカを止め、[[敬礼|最敬礼]]を行っている<ref name="スポニチ-東京優駿" /><ref>{{Cite web|和書|title=【守屋貴光TM・思い出のダービー】2007年第74回『ウオッカの偉業に鳥肌が』|url=https://umakeiba.com/post/302/|website=競馬専門紙「優馬」|accessdate=2021-09-05|language=ja|author=守屋貴光}}</ref>。晋三は、表彰式にて谷水に内閣総理大臣賞を<ref name="ラジオNIKKEI-東京優駿-安倍晋三">{{Cite web|和書|title=安倍晋三内閣総理大臣、東京競馬場へ来場|url=http://www.radionikkei.jp/keiba/entry-141205.html|website=www.radionikkei.jp|accessdate=2021-09-05}}</ref><ref>{{Cite web|和書|title=安倍晋三首相が日本ダービーに来場|url=https://news.netkeiba.com/?pid=news_view&no=20632|website=netkeiba.com|accessdate=2021-09-05|language=ja}}</ref>、四位に優勝カップを授与<ref>{{Cite web|和書|title=織田裕二もウオッカ祝福 - 牝馬が64年ぶりに制した日本ダービー|url=https://news.mynavi.jp/article/20070528-a024/|website=マイナビニュース|date=2007-05-28|accessdate=2021-09-05|language=ja}}</ref>。（レースに関する詳細は、[[第74回東京優駿]]を参照。）
+
+==== 凱旋門賞断念、4連敗 ====
+その後は、フランスの[[ロンシャン競馬場]]で行われる[[凱旋門賞]]（{{G1}}）を目指した。東京優駿参戦前には第一次登録を済ませており<ref>{{Cite web|和書|title=凱旋門賞にメイショウサムソンら３頭が登録|url=https://p.keibabook.co.jp/news/detail/41934|website=競馬ブック|accessdate=2021-11-11}}</ref>、東京優駿3日後に凱旋門賞出走が決定した<ref name="優駿-2014-3-7885" />。
+
+目標に向け、古馬とのレース経験を積むために6月24日の[[宝塚記念]]（{{GI}}）に参戦<ref name="優駿-2014-3-7885" /><ref>{{Cite web|和書|title=ウオッカ、宝塚記念に参戦(10日)|url=https://p.keibabook.co.jp/news/detail/42107|website=競馬ブック|accessdate=2021-09-07}}</ref>。1996年のヒシナタリー以来11年ぶりとなる3歳牝馬出走であり、負担重量は51キログラム<ref>{{Cite web|和書|title=ウオッカ、宝塚記念に登録へ|url=https://news.netkeiba.com/?pid=news_view&no=20951|website=netkeiba.com|accessdate=2021-09-07|language=ja}}</ref>。ファン投票は、6位となる5万608票を集めた<ref name="netkeiba-2007-ファン投票">{{Cite web|和書|title=宝塚記念ファン投票最終結果、メイショウサムソンが1位 |url=https://news.netkeiba.com/?pid=news_view&no=20921|website=netkeiba.com|accessdate=2021-09-08|language=ja}}</ref>。初対決となる古馬を上回り、単勝オッズ3.5倍の1番人気に支持。良いスタートを切ったが折り合えず、最後の直線で伸びを欠いて8着に敗れた<ref>{{Cite web|和書|title=アドマイヤムーン、雨を切り裂く豪脚! 国内GI初制覇だ=宝塚記念 ダービー馬ウオッカ８着に沈む|url=https://sports.yahoo.co.jp/column/detail/200812020030-spnavi?p=2|website=スポーツナビ|accessdate=2021-09-07|language=ja}}</ref>。その後、フランス遠征について、8月下旬に現地へ輸送、同じ角居厩舎谷水所有のボストンクーラーが[[帯同馬]]を務め<ref>{{Cite web|和書|title=凱旋門賞出走のウオッカに帯同馬|url=https://news.netkeiba.com/?pid=news_view&no=21361|website=netkeiba.com|accessdate=2021-09-08|language=ja}}</ref>、[[ヴェルメイユ賞]]（{{G1}}）もしくは[[ニエル賞]]（{{G2}}）を前哨戦とする計画が決定した<ref>{{Cite web|和書|title=「ウオッカ優勝祝賀会」開催（新ひだか）|url=https://p.keibabook.co.jp/news/detail/42383|website=競馬ブック|accessdate=2021-09-08}}</ref>。しかし、栗東トレーニングセンターで調整中の8月2日、右後脚に蹄球炎を発症<ref name="netkeiba-凱旋門賞断念" />。蹄球炎自体は4日休んだことで癒えたものの、調教に遅れが生じたため<ref name="netkeiba-凱旋門賞断念" />、凱旋門賞を勝利しうる状態での出走ができなくなったと判断。8月8日に角居が遠征中止を発表した<ref name="netkeiba-凱旋門賞断念">{{Cite web|和書|title=ウオッカ、凱旋門賞を断念|url=https://news.netkeiba.com/?pid=news_view&no=22166|website=netkeiba.com|accessdate=2021-09-08|language=ja}}</ref>。
+
+秋は日本国内に専念することになりトライアル競走を使わず[[秋華賞]]（{{JpnI}}）へ直行<ref>{{Cite web|和書|title=ウオッカは秋華賞へ(１日)|url=https://p.keibabook.co.jp/news/detail/42634|website=競馬ブック|accessdate=2021-09-08}}</ref>。単勝1番人気で出走するも、ダイワスカーレットに敗れて3着（[[第12回秋華賞]]）<ref name="優駿-2014-11-7683">『優駿』2014年11月号 76-83頁</ref>。続く[[エリザベス女王杯]]（{{GI}}）では前日発売で単勝1番人気に支持されていたが、出走当日朝に右関節[[跛行]]のため出走取消（[[第32回エリザベス女王杯]]）<ref name="優駿-2015-6-4853" /><ref>{{Cite web|和書|title=アドマイヤムーン、引退花道を飾る有終Ｖ！=ジャパンカップ|url=https://sports.yahoo.co.jp/column/detail/200812060022-spnavi?p=2|website=スポーツナビ|accessdate=2021-09-08|language=ja}}</ref>。軽症だったため、2週間後の[[ジャパンカップ]]（{{GI}}）に単勝2番人気で出走、最後方待機から直線コースで外に持ち出して追い上げ、4着（[[第27回ジャパンカップ]]）<ref>{{Cite web|和書|title=アドマイヤムーン、引退花道を飾る有終Ｖ！=ジャパンカップ|url=https://sports.yahoo.co.jp/column/detail/200812060022-spnavi?p=1|website=スポーツナビ|accessdate=2021-09-08|language=ja}}</ref>。有馬記念のファン投票では10万5441票を集め<ref name="日刊-3歳有馬記念-ファン投票">{{Cite web|和書|title=ウオッカ１位３歳牝馬初／有馬記念|url=https://www.nikkansports.com/race/p-rc-tp0-20071207-292321.html|website=www.nikkansports.com|accessdate=2021-09-08}}</ref>、牝馬としては[[エアグルーヴ]]、[[ヒシアマゾン]]に続いて史上3頭目、3歳牝馬としては史上初めて1位となった<ref name="日刊-3歳有馬記念-ファン投票" />。単勝3番人気で出走、中団につけたが直線で伸びず11着、初めて二桁着順に敗れている（[[第52回有馬記念]]）<ref>{{Cite web|和書|title=蛯名も「ビックリ!」 大穴マツリダゴッホが激走Ｖ=有馬記念|url=https://sports.yahoo.co.jp/column/detail/200804240001-spnavi?p=2|website=スポーツナビ|accessdate=2021-09-08|language=ja}}</ref>。
+
+JRA賞表彰では、[[JRA賞最優秀3歳牝馬]]部門にて全289票中14票で次点<ref name="netkeiba-2007-JRA賞">{{Cite web|和書|title=JRA賞競走馬部門、記者投票集計結果 |url=https://news.netkeiba.com/?pid=news_view&no=25582|website=netkeiba.com|accessdate=2021-09-08|language=ja}}</ref>。残り275票を集めて受賞したのは、7戦4勝2着3回、牝馬二冠のダイワスカーレットであった<ref name="netkeiba-2007-JRA賞" /><ref name="ラジオNIKKEI-2007-JRA賞">{{Cite web|和書|title=ＪＲＡ賞受賞馬のプロフィール〜選考の経緯|url=https://www.radionikkei.jp/keiba_article/news/entry-143859.html|website=keiba.radionikkei.jp|accessdate=2021-09-08}}</ref>。しかし牝馬による東京優駿勝利が評価され、[[JRA賞特別賞]]を受賞した<ref name="ラジオNIKKEI-2007-JRA賞" />。
+
+=== 4歳（2008年） ===
+
+==== 連敗続ける、安田記念で1年ぶり勝利 ====
+2月23日、[[京都記念]]（{{GII}}）で始動<ref>{{Cite web|和書|title=昨年のダービー馬ウオッカが京都記念に登場|url=https://p.keibabook.co.jp/news/detail/44011|website=競馬ブック|accessdate=2021-09-08}}</ref>、後方待機から追い込んだが、6着敗退した<ref>{{Cite web|和書|title=Ａオーラ１年ぶり美酒／京都記念|url=https://www.sponichi.co.jp/gamble/news/2008/02/23/kiji/K20080223Z00000560.html?amp=1|website=スポニチ Sponichi Annex|accessdate=2021-09-08|language=ja|archiveurl=https://web.archive.org/web/20210913083907/https://www.sponichi.co.jp/gamble/news/2008/02/23/kiji/K20080223Z00000560.html?amp=1|archivedate=2021-09-13}}</ref>。続いてドバイ遠征を行い、3月中旬に出国<ref>{{Cite web|和書|title=ドバイ出走予定の日本馬4頭が出国 |url=https://news.netkeiba.com/?pid=news_view&no=26895|website=netkeiba.com|accessdate=2021-09-09|language=ja}}</ref>。[[ドバイデューティフリー|ドバイデューティーフリー]]（{{G1}}）に武豊に乗り替わって出走した。4,5番手で最終コーナーを回り、直線で1度抜け出す場面があったが、かわされ4着に敗れた<ref>{{Cite web|和書|title=ウオッカ４着「いいレース」／ドバイＤＦ|url=https://www.nikkansports.com/race/news/p-rc-tp0-20080330-341981.html|website=www.nikkansports.com|accessdate=2021-09-08}}</ref><ref>{{Cite web|和書|title=ウオッカは伸び欠き４着／ドバイＤＦ|url=https://www.nikkansports.com/race/news/f-rc-tp0-20080330-341921.html|website=www.nikkansports.com|accessdate=2021-09-08}}</ref><ref>{{Cite web|和書|title=あと一歩…ウオッカ４着／ドバイＤＦ|url=https://www.sponichi.co.jp/gamble/news/2008/03/30/kiji/K20080330Z00001710.html|website=スポニチ Sponichi Annex|accessdate=2021-09-08|language=ja}}</ref>。帰国後は、5月18日の[[ヴィクトリアマイル]]（{{JpnI}}）に単勝オッズ2.1倍の1番人気で出走。引き続き武が騎乗し、これ以降の主戦騎手を務めた。中団から直線で外に持ち出して追い上げたが、好位から抜け出したエイジアンウインズに4分の3馬身及ばず、2着<ref name="スポナビ-2008-ヴィクトリアマイル">{{Cite web|和書|title=ウオッカ敗れる……新女王エイジアンウインズ!=ヴィクトリアＭ|url=https://sports.yahoo.co.jp/column/detail/200805180002-spnavi?p=2|website=スポーツナビ|accessdate=2021-09-08|language=ja}}</ref><ref>{{Cite web|和書|title=エイジアンウインズが勝つ／ヴィクトリアＭ|url=https://www.sponichi.co.jp/gamble/news/2008/05/18/kiji/K20080518Z00000390.html|website=スポニチ Sponichi Annex|accessdate=2021-09-08|language=ja}}</ref>。東京優駿以降、丸一年勝利することができなかった<ref name="スポナビ-2008-ヴィクトリアマイル" />。[[ファイル:Vodka(horse) 20070608R1.jpg|thumb|263x263px|2008年[[安田記念]]]]続戦し、6月8日の[[安田記念]]（{{GI}}）に参戦。武は[[スズカフェニックス]]に騎乗する先約があったため、岩田康誠に乗り替わった<ref>{{Cite web|和書|title=武豊スズカを選択！ウオッカは岩田／安田記念|url=https://www.sponichi.co.jp/gamble/news/2008/05/26/kiji/K20080526Z00001580.html|website=スポニチ Sponichi Annex|accessdate=2021-09-08|language=ja}}</ref>。岩田が騎乗を知ったのは、新聞報道を見てであった<ref>{{Cite web|和書|title=ウオッカ弾けた! 完全復活! ダービー以来１年ぶり美酒=安田記念|url=https://sports.yahoo.co.jp/column/detail/200806080011-spnavi?p=2|website=スポーツナビ|accessdate=2021-09-08|language=ja}}</ref>。東京優駿優勝馬による安田記念出走は、1989年の[[サクラチヨノオー]]以来2度目のことであった<ref name="スポニチ-安田記念-ノースフライト以来">{{Cite web|和書|title=ノースフライト以来の牝馬Ｖ／安田記念|url=https://www.sponichi.co.jp/gamble/news/2008/06/09/kiji/K20080609Z00002550.html|website=スポニチ Sponichi Annex|accessdate=2021-09-08|language=ja}}</ref>。スーパーホーネットに次ぐ単勝2番人気に推されて出走した<ref name="netkeiba-2008-安田記念">{{Cite web|和書|title=安田記念、ダービー馬ウオッカが復権 |url=https://news.netkeiba.com/?pid=news_view&no=28946|website=netkeiba.com|accessdate=2021-09-08|language=ja}}</ref>。{{External media|width=300px|video1=[https://www.youtube.com/watch?v=DFBAggHFrOk&ab_channel=JRA%E5%85%AC%E5%BC%8F%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB 2008年 安田記念<br />レース映像 JRA公式YouTubeチャンネルによる動画]}}18頭立て3枠5番から発走、好スタートから先行し、直線では馬場の最も内側から抜け出した<ref name="netkeiba-2008-安田記念" />。残り300メートルで先頭となると、岩田の左ムチを10回受けながら後方との差を広げた<ref name="日刊-2008-安田記念">{{Cite web|和書|title=岩田で復活、強いウオッカ／安田記念|url=https://www.nikkansports.com/race/news/p-rc-tp0-20080609-369892.html|website=www.nikkansports.com|accessdate=2021-09-08}}</ref>。同じく先行していた香港調教馬[[アルマダ (競走馬)|アルマダ]]に3馬身半の差をつけ入線。1年ぶり、もとい378日ぶりの勝利、{{GI}}級競走3勝目となった<ref name="日刊-2008-安田記念" />。安田記念が{{GI}}に定められた1984年以降、牝馬の勝利は1991年[[ダイイチルビー]]、1994年[[ノースフライト]]に続いて3頭目であった<ref name="スポニチ-安田記念-ノースフライト以来" /><ref>{{Cite web|和書|title=安田記念アラカルト(８日)|url=https://p.keibabook.co.jp/news/detail/45036|website=競馬ブック|accessdate=2021-09-08}}</ref>。
+
+[[宝塚記念]]のファン投票では、1位となる7万5594票を集めたが回避<ref>{{Cite web|和書|title=宝塚記念ファン投票最終結果、ウオッカが1位 |url=https://news.netkeiba.com/?pid=news_view&no=29035|website=netkeiba.com|accessdate=2021-09-08|language=ja}}</ref>。放牧には出ず、栗東トレーニングセンターの厩舎で夏休みに入った<ref>{{Cite web|和書|title=宝塚記念ファン投票 最終結果―正式回避のウオッカ１位|url=https://p.keibabook.co.jp/news/detail/45082|website=競馬ブック|accessdate=2021-09-08}}</ref><ref name="競馬ブック-2008-秋ローテーション">{{Cite web|和書|title=ウオッカは毎日王冠から天皇賞へ|url=https://p.keibabook.co.jp/news/detail/45563|website=競馬ブック|accessdate=2021-09-08}}</ref>。
+
+==== 天皇賞（秋） ====
+秋は、10月12日の[[毎日王冠]]（{{GII}}）で始動<ref name="競馬ブック-2008-秋ローテーション" /><ref>{{Cite web|和書|title=ウオッカ、武豊騎手とのコンビで毎日王冠から始動|url=https://p.keibabook.co.jp/news/detail/45788|website=競馬ブック|accessdate=2021-09-08}}</ref>。初めて逃げに出て、最終コーナーを先頭で通過。残り100メートル地点では、後方から迫ったスーパーホーネットと競り合いとなった<ref name="スポナビ-2008-毎日王冠">{{Cite web|和書|title=武豊「勝った馬が強かった」 ウオッカまさかの秋初戦２着=毎日王冠|url=https://sports.yahoo.co.jp/column/detail/200810120004-spnavi|website=スポーツナビ|accessdate=2021-09-08|language=ja}}</ref>。2頭はしばらく並んでいたが、決勝線10メートル手前で先頭をスーパーホーネットに譲り、アタマ差の2着に敗れた<ref name="スポナビ-2008-毎日王冠" />。{{External media|width=300px|video1=[https://www.youtube.com/watch?v=UaZ_lj2MBdI&ab_channel=JRA%E5%85%AC%E5%BC%8F%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB 2008年 天皇賞（秋）<br />レース映像 JRA公式YouTubeチャンネルによる動画]}}11月2日、[[天皇賞（秋）]]（{{GI}}）に参戦。出走17頭すべてが重賞優勝馬である中、ウオッカは単勝オッズ2.7倍の1番人気に推された<ref name="netkeiba-2008-天皇賞（秋）">{{Cite web|和書|title=【天皇賞・秋】武豊ウオッカと安藤勝己ダイワスカーレットが2cm差の大接戦/平成天皇賞・秋 名勝負列伝 |url=https://news.netkeiba.com/?pid=news_view&no=145259|website=netkeiba.com|accessdate=2021-09-09|language=ja}}</ref>。以下、同期のダイワスカーレットが3.6倍の2番人気、1歳下の東京優駿優勝馬で、四位が騎乗するディープスカイが4.1倍の3番人気となり、オッズ一桁台の人気はこの3頭だけだった<ref name="netkeiba-2008-天皇賞（秋）" />。スタートからダイワスカーレットが逃げる中、ディープスカイと並んで中団に位置<ref name="スポナビ-2008-天皇賞（秋）" />。ハイペースの中、馬場の最も内側を逃げるダイワスカーレットが先頭のまま最後の直線に入り、ディープスカイとともに追い上げた<ref name="スポナビ-2008-天皇賞（秋）" />。残り200メートルにて、内で逃げるダイワスカーレット、外から迫るディープスカイ、ウオッカで3頭が横並び状態、次第に外2頭の末脚が勝り、一番外のウオッカが先頭に躍り出た<ref name="netkeiba-2008-天皇賞（秋）" />。しかし、残り100メートルから、ダイワスカーレットが盛り返してウオッカに迫り、2頭の並んだところで決勝線を通過した。どちらもウイニングランは行わずに、退場している<ref name="優駿-2014-3-7885" /><ref name="日刊-2008-天皇賞（秋）" />。検量室前の枠場では、先に退いたダイワスカーレットが1着馬用に収まったため、武は2着馬用で下馬した<ref name="日刊-2008-天皇賞（秋）" />。[[ファイル:2008 Tenno Sho.jpg|サムネイル|316x316ピクセル|
+2008年天皇賞（秋）入線後<br />橙帽:ウオッカ<br />白帽（白袖青二本輪）:ディープスカイ<br />青帽:ダイワスカーレット]]すんなり確定することはなく、1位2位には、写真判定が用いられた<ref name="報知-2008-天皇賞（秋）">{{Cite web|和書|title=【天皇賞・秋 ヤマタケが見た牝馬の盾】ウオッカ伝説V生んだダイワスカーレットの極限ラップ|url=https://hochi.news/articles/20201026-OHT1T50256.html|website=スポーツ報知|date=2020-10-27|accessdate=2021-09-09|language=ja}}</ref>。終決までは13分を要し、ウオッカのハナ差先着、2センチ先着が認められた<ref name="報知-2008-天皇賞（秋）" />。走破タイム1分57秒2は、[[スペシャルウィーク]]が1999年に樹立したレースレコードを0.8秒更新<ref name="スポナビ-2008-天皇賞（秋）">{{Cite web|和書|title=ウオッカ、２センチ差の激戦制す! 武豊「感謝の言葉しかない」=天皇賞・秋|url=https://sports.yahoo.co.jp/column/detail/200811020006-spnavi|website=スポーツナビ|accessdate=2021-09-09|language=ja}}</ref>。ウオッカは{{GI}}級競走4勝目、史上初めて牝馬による牡牝混合{{GI}}級競走3勝<ref name="競馬ブック-2008-天皇賞（秋）アラカルト">{{Cite web|和書|title=天皇賞(秋)アラカルト|url=https://p.keibabook.co.jp/news/detail/46276|website=競馬ブック|accessdate=2021-09-09}}</ref>。また、牝馬による天皇賞制覇は2005年の[[ヘヴンリーロマンス]]以来3年ぶりであり<ref name="競馬ブック-2008-天皇賞（秋）アラカルト" />、牝馬による天皇賞（秋）1着2着（ウオッカ、ダイワスカーレット）は、1958年（1着:[[セルローズ]]、2着:[[ミスオンワード]]）以来50年ぶりであった<ref name="日刊-2008-天皇賞（秋）">{{Cite web|和書|title=ウオッカ武豊２センチ差の戴冠／天皇賞|url=https://www.nikkansports.com/race/news/p-rc-tp0-20081103-425584.html|website=www.nikkansports.com|accessdate=2021-09-09}}</ref><ref name="競馬ブック-2008-天皇賞（秋）アラカルト" />。武は、[[メイショウサムソン]]で制した前年に続いて天皇賞（秋）連覇を達成、表彰式後にはスタンドのファンとともに[[万歳三唱]]を行った<ref name="報知-2008-天皇賞（秋）" />。（レースに関する詳細は、[[第138回天皇賞]]を参照。）
+
+それから11月30日のジャパンカップに出走。武がメイショウサムソンを選んだため{{#tag:ref|武はその後落馬負傷したため、結果的にメイショウサムソンには[[石橋守]]が騎乗した。|group="注釈"}}、再び岩田に乗り替わった<ref>{{Cite web|和書|title=ウオッカに岩田、サムソンは武豊 |url=https://news.netkeiba.com/?pid=news_view&no=32339|website=netkeiba.com|accessdate=2021-09-08|language=ja}}</ref>。安田記念と同じように先行したが、スローペースのために抜け出すほどの末脚を発揮することができず、3着<ref name="スポナビ-2008-ジャパンカップ">{{Cite web|和書|title=デムーロ殊勲！ 伏兵スクリーンヒーローが３強撃破!!=ジャパンカップ|url=https://sports.yahoo.co.jp/column/detail/200811300026-spnavi?p=2|website=スポーツナビ|accessdate=2021-09-08|language=ja}}</ref>。有馬記念のファン投票では13万6619票を獲得し2年連続で1位になったが、回避した（[[第53回有馬記念]]）<ref>{{Cite web|和書|title=有馬記念ファン投票 ウオッカが２年連続１位|url=https://www.sponichi.co.jp/gamble/news/2008/12/11/kiji/K20081211Z00000550.html|website=スポニチ Sponichi Annex|accessdate=2021-09-08|language=ja}}</ref><ref>{{Cite web|和書|title=ウオッカ＆スカイ有馬回避決定、年内休養|url=https://www.nikkansports.com/race/news/p-rc-tp0-20081204-436455.html|website=www.nikkansports.com|accessdate=2021-09-08}}</ref>。
+
+JRA賞表彰では、全300票中180票を集めて[[JRA賞年度代表馬]]{{#tag:ref|[[ダイワスカーレット]]:79票、[[ディープスカイ]]:37票、[[カネヒキリ]]:1票、 [[スリープレスナイト]]:1票、該当馬なし:2票。|group="注釈"}}、196票を集めて[[JRA賞最優秀4歳以上牝馬]]を受賞{{#tag:ref|ダイワスカーレット:104票。|group="注釈"}}{{#tag:ref|[[JRA賞最優秀短距離馬]]部門では、53票を集めて次点。|group="注釈"}}<ref>{{Cite web|和書|title=2008年度ＪＲＡ賞発表、年度代表馬はウオッカに決定|url=https://www.radionikkei.jp/keiba_article/news/entry-161428.html|website=keiba.radionikkei.jp|accessdate=2021-09-08}}</ref><ref>{{Cite web|和書|title=ＪＲＡ賞各賞の選考経過、投票結果|url=https://www.radionikkei.jp/keiba_article/news/entry-161429.html|website=keiba.radionikkei.jp|accessdate=2021-09-08}}</ref>。牝馬による年度代表馬受賞は、1997年の[[エアグルーヴ]]以来、11年ぶり史上2頭目であった<ref>{{Cite web|和書|title=ウオッカが年度代表馬、スカーレット無冠|url=https://www.nikkansports.com/race/news/f-rc-tp0-20090106-447423.html|website=www.nikkansports.com|accessdate=2021-09-08}}</ref>。
+
+=== 5-6歳（2009-10年） ===
+
+==== 東京マイル{{GI}}2連勝 ====
+5歳となった2009年は、前年に続いてドバイデューティーフリー出走を目標に遠征<ref name="日刊-2回目-ドバイ挑戦">{{Cite web|和書|title=ウオッカがドバイ再挑戦、前哨戦使いＤＦ|url=https://www.nikkansports.com/race/news/p-rc-tp0-20081225-443602.html|website=www.nikkansports.com|accessdate=2021-09-09}}</ref>。前年より1か月早い、2月中旬にドバイに渡り、長期間滞在を実行した<ref name="日刊-2回目-ドバイ挑戦" /><ref>{{Cite web|和書|title=ウオッカがドバイ再挑戦へ２月17日出発|url=https://www.nikkansports.com/race/news/p-rc-tp0-20090115-450190.html|website=www.nikkansports.com|accessdate=2021-09-09}}</ref>。3月5日には前哨戦の[[ジェベルハッタ]]（{{G2}}）に出走し5着<ref>{{Cite web|和書|title=ウオッカは５着―ジェベルハッタ|url=https://p.keibabook.co.jp/news/detail/47454|website=競馬ブック|accessdate=2021-09-09}}</ref>。そして3月28日のドバイデューティフリーは、イギリスの[[ブックメーカー]]に1番人気の評価を受けて出走。2番手で直線に入ったが、伸びずに失速し7着に敗れた<ref>{{Cite web|和書|title=ウオッカ積極策も…失速７着／ドバイＤＦ|url=https://www.nikkansports.com/race/news/p-rc-tp0-20090329-476634.html|website=www.nikkansports.com|accessdate=2021-09-09}}</ref>。{{External media|width=300px|video1=[https://www.youtube.com/watch?v=uboSQ1N6SdQ&ab_channel=JRA%E5%85%AC%E5%BC%8F%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB 2009年 ヴィクトリアマイル<br />レース映像 JRA公式YouTubeチャンネルによる動画]}}
+帰国後は、[[キングジョージ6世&クイーンエリザベスステークス]]の出走オファーもあったが断り、国内に専念した<ref name="優駿-2010-2-813">『優駿』2010年2月号 8-13頁</ref>。5月17日のヴィクトリアマイルに出走、単勝オッズ1.7倍の1番人気で支持率は48.2パーセントであった<ref name="競馬ブック-2009-ヴィクトリアマイル">{{Cite web|和書|title=ヴィクトリアマイルアラカルト|url=https://p.keibabook.co.jp/news/detail/48250|website=競馬ブック|accessdate=2021-09-10}}</ref>。スタートから好位につけ、直線では逃げるショウナンラノビア、同じ厩舎のブーケフレグランスの間から抜け出した<ref>{{Cite web|和書|title=【ヴィクトリアＭ】「追い越し車線の車」みたいだったウオッカ – 東京スポーツ新聞社|url=https://web.archive.org/web/20210514111005/https://www.tokyo-sports.co.jp/horse/jra/3154161/|website=東スポＷeb – 東京スポーツ新聞社|accessdate=2021-09-10|language=ja}}</ref><ref name="日刊-2009-ヴィクトリアマイル">{{Cite web|和書|title=ウオッカ７馬身差５度目Ｇ１Ｖ／Ｖマイル|url=https://www.nikkansports.com/race/news/f-rc-tp0-20090517-495643.html|website=www.nikkansports.com|accessdate=2021-09-10}}</ref><ref>『優駿』2009年7月号 56-59頁</ref>。強い向かい風に抗いながら差を広げ、迫ってくる馬もいないことから独走状態となり、後方に7馬身差をつけて入線<ref>{{Cite web|和書|title=女王圧巻の７馬身！ 武豊「やっぱりウオッカは強い」=ヴィクトリアマイル|url=https://sports.yahoo.co.jp/column/detail/200905170003-spnavi|website=スポーツナビ|accessdate=2021-09-10|language=ja}}</ref><ref name="日刊-2009-ヴィクトリアマイル-2">{{Cite web|和書|title=ウオッカ７馬身差Ｖ賞金女王だ／Ｖマイル|url=https://www.nikkansports.com/race/news/p-rc-tp0-20090518-495799.html|website=www.nikkansports.com|accessdate=2021-09-10}}</ref>。走破タイム1分32秒4は、[[コイウタ]]が2007年に樹立したレースレコードを0.1秒更新した<ref name="競馬ブック-2009-ヴィクトリアマイル" />。[[ファイル:The_4th_Victoria_Mile_20090517.jpg|thumb|303x303px|2009年ヴィクトリアマイル]]
+
+{{GI}}級競走5勝目となり、[[メジロドーベル]]が保持していた牝馬による{{GI}}級競走最多勝利記録に並んだ<ref name="競馬ブック-2009-ヴィクトリアマイル" />。さらには[[ホクトベガ]]や[[エアグルーヴ]]を上回り、牝馬最高獲得賞金記録を樹立した<ref name="競馬ブック-2009-ヴィクトリアマイル" /><ref name="日刊-2009-ヴィクトリアマイル" />。レース後、谷水から2009年を以て競走馬を引退するという計画が発表された<ref name="日刊-2009-ヴィクトリアマイル-2" />。{{External media|width=300px|video1=[https://www.youtube.com/watch?v=HJ2nzyfau-0&ab_channel=JRA%E5%85%AC%E5%BC%8F%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB 2009年 安田記念<br />レース映像 JRA公式YouTubeチャンネルによる動画]}}続いて、6月7日の安田記念に出走、単勝1.8倍の1番人気に支持された<ref name="スポナビ-2009-安田記念">{{Cite web|和書|title=ウオッカ六冠Ｖ！ 異次元豪脚に８万人が酔った=安田記念|url=https://sports.yahoo.co.jp/column/detail/200906070007-spnavi|website=スポーツナビ|accessdate=2021-09-10|language=ja}}</ref>。スタートから中団につけた。直線では、馬場の内側から抜け出しを図ったが、前方に先行馬が密集していたために、進路を失った<ref name="スポナビ-2009-安田記念" />。しばらく待つも隙間はできず、武が立ち上がるほど失速、残り400メートルまで追うことができなかった<ref name="スポナビ-2009-安田記念" /><ref name="優駿-2009-8-7477">『優駿』2009年8月号 74-77頁</ref>。残り200メートルで見切りをつけ、3,4頭分外側に移動<ref name="日刊-2009-安田記念">{{Cite web|和書|title=ウオッカ衝撃の連覇で最多６冠／安田記念|url=https://www.nikkansports.com/race/news/p-rc-tp0-20090608-504087.html|website=www.nikkansports.com|accessdate=2021-09-10}}</ref>。わずかに開いた隙間を左右の馬（[[サイトウィナー]]と[[スーパーホーネット]] ）に接触しながら突破した<ref name="優駿-2009-8-7477" />。突破した先は、4馬身前の先頭だったディープスカイの背後であったため、もう一段階外に移動<ref>{{Cite web|和書|title=【安田記念 マイル女傑伝＜４＞】０９年ウオッカ騎乗の武豊騎手「この馬に乗る時は、勝つことが義務」期待に応え連覇達成|url=https://hochi.news/articles/20190530-OHT1T50223.html|website=スポーツ報知|date=2019-05-31|accessdate=2021-09-10|language=ja}}</ref>。残り100メートル地点で追い上げを開始し、1馬身前にいたディープスカイを捉え、4分の3馬身差をつけて先頭で入線した<ref name="日刊-2009-安田記念" /><ref>{{Cite web|和書|title=ウオッカ六冠Ｖ！ 異次元豪脚に８万人が酔った=安田記念|url=https://sports.yahoo.co.jp/column/detail/200906070007-spnavi?p=2|website=スポーツナビ|accessdate=2021-09-10|language=ja}}</ref>。レース後、鞍上の武豊はインタビューで「いや、下手（な騎乗）でしたね。妙に安全策を取ろうとしたのが裏目に出た、馬に申し訳ない」と正直に零し、「それでも勝つんだから、強いですね、この馬は」と改めてウオッカを讃えた{{要出典|date=2024年11月}}。
+
+1993年の[[ヤマニンゼファー]]以来史上2頭目、牝馬初となる安田記念連覇{{#tag:ref|前身の[[安田賞]]を考慮すると、1952-53年を連覇した[[スウヰイスー]]を含めて、史上3頭目。|group="注釈"}}<ref>{{Cite web|和書|title=安田記念アラカルト|url=https://p.keibabook.co.jp/news/detail/48465|website=競馬ブック|accessdate=2021-09-10}}</ref><ref>{{Cite web|和書|title=【西島大和－券の達人！】日曜東京１１Ｒ - 予想王TV＠SANSPO.COM|url=http://race.sanspo.com/keiba/yoso/20150606/yos15060615420046-n1.html|website=race.sanspo.com|accessdate=2021-09-10}}</ref><ref>{{Cite web|和書|title=ウオッカ号の顕彰馬選出記念セレモニー |url=https://www.keibalab.jp/topics/8915/|website=www.keibalab.jp|accessdate=2021-09-13|language=ja}}</ref>。{{GI}}級競走6勝目となり、牝馬による{{GI}}級競走最多勝利記録を更新、総収得賞金は牝馬として史上初めて10億円に到達した<ref>{{Cite web|和書|title=ウオッカが連覇＝安田記念：時事ドットコム|url=https://www.jiji.com/jc/v2?id=20090610horse_race_14|website=時事ドットコム|accessdate=2021-09-10|language=ja}}</ref><ref>{{Cite web|和書|title=ウオッカ六冠Ｖ！ 異次元豪脚に８万人が酔った=安田記念|url=https://sports.yahoo.co.jp/column/detail/200906070007-spnavi|website=スポーツナビ|accessdate=2021-09-10|language=ja}}</ref>。
+
+宝塚記念のファン投票では、13万9507票を集めて1位となったが<ref name="ラジオNIKKEI-2009-宝塚記念-ファン投票">{{Cite web|和書|title=【宝塚記念】ファン投票最終結果～ウオッカ堂々１位|url=https://www.radionikkei.jp/keiba_article/news/entry-168812.html|website=keiba.radionikkei.jp|accessdate=2021-09-10}}</ref>、宝塚記念には出走せず放牧に出された<ref>{{Cite web|和書|title=【宝塚記念】～出走予定だったウオッカが回避|url=https://www.radionikkei.jp/keiba_article/news/entry-169232.html|website=keiba.radionikkei.jp|accessdate=2021-09-10}}</ref>。
+
+==== ジャパンカップ ====
+[[ファイル:The 140th Tenno Sho 20091101.jpg|thumb|282x282px|2009年天皇賞（秋）]]
+秋は、10月11日の毎日王冠から始動。単勝オッズ1.3倍の1番人気に推された。スタートから逃げ、残り100メートルでかわされ、1馬身差の2着<ref>{{Cite web|和書|title=ウオッカ逃げて２着「力んだ」／毎日王冠|url=https://www.nikkansports.com/race/news/p-rc-tp0-20091012-554613.html|website=www.nikkansports.com|accessdate=2021-09-10}}</ref>。続く11月1日の天皇賞（秋）でも1番人気に推された。折り合いをつけるために後方、中団につけて直線で追い上げるも、抜け出せず3着。どちらもカンパニーに敗れた<ref>{{Cite web|和書|title=ウオッカ追いつかず武豊「完敗」／天皇賞|url=https://www.nikkansports.com/race/news/p-rc-tp0-20091102-561949.html|website=www.nikkansports.com|accessdate=2021-09-11}}</ref><ref>{{Cite web|和書|title=【天皇賞・秋】３着ウオッカ|url=https://www.sponichi.co.jp/gamble/news/2009/11/02/kiji/K20091102Z00002710.html|website=スポニチ Sponichi Annex|accessdate=2021-09-11|language=ja}}</ref>。
+
+続いて11月29日のジャパンカップに参戦。折り合い重視の騎乗を行う武を降板させ、新たな鞍上として、ウオッカに対し「掛かるイメージ」<ref name="日刊-2009-ジャパンカップ">{{Cite web|和書|title=ウオッカ鼻差Ｖ！牝馬初７冠／ジャパンＣ|url=https://www.nikkansports.com/race/news/p-rc-tp0-20091130-570990.html|website=www.nikkansports.com|accessdate=2021-09-10}}</ref><ref name="スポナビ瀬戸-第12話">{{Cite web|和書|title=激戦の記憶とともに競馬史を塗り替えた名馬（第12話）|url=http://keiba.yahoo.co.jp/story/saikyou/2004104258/story-12.html|website=keiba.yahoo.co.jp|date=|accessdate=2021-09-10|publisher=スポーツナビ|archiveurl=https://web.archive.org/web/20110809161915/http://keiba.yahoo.co.jp/story/saikyou/2004104258/story-12.html|archivedate=2011-08-09|author=瀬戸慎一郎}}</ref>や「瞬発力を生かす・切れるウオッカ」<ref>[https://tospo-keiba.jp/vodka/1817 ウオッカの軌跡【３５】まさかの武豊交代劇　「ルメールしかいない」ジャパンカップＶへ禁断の一手] 東スポ競馬（旭堂南鷹）、2021年11月15日、2022年6月28日閲覧</ref>という先入観を持っていない[[テン乗り|初騎乗]]の騎手を手配したいという角居の意向により[[クリストフ・ルメール]]を迎えた<ref name="日刊-2009-ジャパンカップ" /><ref name="スポナビ瀬戸-第12話" />。
+
+{{External media|width=300px|video1=[https://www.youtube.com/watch?v=Z9TFg_42gKM&ab_channel=JRA%E5%85%AC%E5%BC%8F%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB 2009年 ジャパンカップ<br />レース映像 JRA公式YouTubeチャンネルによる動画]}}レース当日、ウオッカは単勝オッズ3.6倍の1番人気で出走した。角居はルメールに好位につけるよう指示し、その通りに位置についた<ref name="日刊-2009-ジャパンカップ" />。武騎乗のリーチザクラウンが速いペースで逃げる中、ウオッカは好位で折り合うことができた<ref name="日刊-2009-ジャパンカップ" /><ref>{{Cite web|和書|title=ウオッカ劇勝Ｖ７！ ルドルフ、ディープに並ぶ涙の戴冠=ジャパンＣ|url=https://sports.yahoo.co.jp/column/detail/200911300001-spnavi|website=スポーツナビ|accessdate=2021-09-11|language=ja}}</ref>。直線は5番手から進路を見出し、残り400メートルで抜け出し、300メートルでスパートして後方との差を広げた<ref name="日刊-2009-ジャパンカップ" /><ref>{{Cite web|和書|url=http://keiba.yahoo.co.jp/story/saikyou/2004104258/story-13.html|title=激戦の記憶とともに競馬史を塗り替えた名馬（第13話）|accessdate=2021-09-11|publisher=スポーツナビ|archiveurl=https://web.archive.org/web/20110727134220/http://keiba.yahoo.co.jp/story/saikyou/2004104258/story-13.html|archivedate=2011-07-27|author=瀬戸慎一郎}}</ref>。一時独走状態となったが、大外から[[オウケンブルースリ]]が追い上げて迫り、2頭並んだところが決勝線であった<ref name="スポニチ-2009-ジャパンカップ-結果">{{Cite web|和書|title=【ＪＣ】７冠牝馬！ウオッカが２センチ差Ｖ|url=https://umanity.jp/racedata/race_newsdet.php?nid=5594|website=競馬予想のウマニティ|accessdate=2021-09-11|language=ja}}</ref><ref>『優駿』2011年3月号 16-17頁</ref>。2頭の決着には写真判定が用いられ、7分を要してウオッカのハナ差先着、2センチ先着が認められた<ref name="日刊-2009-ジャパンカップ" /><ref name="スポニチ-2009-ジャパンカップ-結果" />。{{GI}}級競走7勝目は、[[シンボリルドルフ]]、[[テイエムオペラオー]]、[[ディープインパクト (競走馬)|ディープインパクト]]の持つ{{GI}}級競走最多勝利記録に並び、牝馬による{{GI}}級競走最多勝利、最高獲得賞金記録をさらに更新した<ref name="競馬ブック-2009-ジャパンカップ-アラカルト">{{Cite web|和書|title=ジャパンＣアラカルト|url=https://p.keibabook.co.jp/news/detail/50089|website=競馬ブック|accessdate=2021-09-11}}</ref><ref name="netkeiba-2009-ジャパンカップ-アラカルト">{{Cite web|和書|title=牝馬による制覇は20年ぶりの快挙/ジャパンCアラカルト |url=https://news.netkeiba.com/?pid=news_view&no=41982|website=netkeiba.com|accessdate=2021-09-11|language=ja}}</ref>。加えて、史上初めて日本調教馬の牝馬によるジャパンカップ優勝<ref name="競馬ブック-2009-ジャパンカップ-アラカルト" /><ref name="netkeiba-2009-ジャパンカップ-アラカルト" />。そのうえ、1981年[[メアジードーツ]]（[[第1回ジャパンカップ|第1回]]）、1983年[[スタネーラ]]（[[第3回ジャパンカップ|第3回]]）、1989年[[ホーリックス]]（[[第9回ジャパンカップ|第9回]]）に続いて20年ぶり4頭目の牝馬によるジャパンカップ優勝となった<ref name="スポニチ-2009-ジャパンカップ-結果" /><ref name="netkeiba-2009-ジャパンカップ-アラカルト" />。また、この時のウオッカの勝利によって、ジャパンカップにおける日本勢の勝利数が初めて海外勢を上回った<ref>2009年時点で日本勢15勝、海外勢14勝</ref>
+
+==== 引退 ====
+ジャパンカップ出走後は、競走中に鼻出血を発症していたことが判明した。[[日本中央競馬会]]競馬番組一般事項第2章のその11「痼疾馬の出走制限」の規定により、施行日から1ヶ月間出走停止処分が下された<ref name="JRA-一般事項">{{Cite web|和書|url=https://jra.jp/keiba/program/2021/pdf/bangumi_ippan.pdf|title=一般事項|accessdate=2021-09-10|publisher=JRA|archiveurl=https://web.archive.org/web/20210504105236/https://jra.jp/keiba/program/2021/pdf/bangumi_ippan.pdf|archivedate=2021-05-04}}</ref><ref name="スポニチ-2009-ジャパンカップ">{{Cite web|和書|title=【ＪＣ】ウオッカ血染めの７冠！これがラストか|url=https://www.sponichi.co.jp/gamble/news/2009/11/30/kiji/K20091130Z00001530.html|website=スポニチ Sponichi Annex|accessdate=2021-09-11|language=ja}}</ref>。有馬記念のファン投票では、10万5059票を集め、史上初めて3年連続1位となったが、有馬記念が停止期間内であり出走することができなかった<ref>{{Cite web|和書|title=ウオッカ３年連続有馬ファン投票１位は初|url=https://www.nikkansports.com/race/news/f-rc-tp0-20091210-574563.html|website=www.nikkansports.com|accessdate=2021-09-11}}</ref><ref name="日刊-2009-有馬記念-ファン投票">{{Cite web|和書|title=ウオッカ史上初の３年連続ファン投票１位|url=https://www.nikkansports.com/race/news/p-rc-tp0-20091211-574643.html|website=www.nikkansports.com|accessdate=2021-09-11}}</ref>。年内での引退を宣言していたために、ジャパンカップが引退レースとなる見方も存在したが<ref name="スポニチ-2009-ジャパンカップ" />、12月8日に年内引退を撤回。引退を、2010年3月末の[[ドバイワールドカップ]]（{{G1}}）出走後に改め、放牧に出された<ref>{{Cite web|和書|title=最多タイＧ１７勝のウオッカ 来年３月引退|url=https://www.sponichi.co.jp/gamble/news/2009/12/08/kiji/K20091208Z00000510.html|website=スポニチ Sponichi Annex|accessdate=2021-09-11|language=ja}}</ref><ref>{{Cite web|和書|title=ウオッカ引退…来年３月ドバイＷＣでラストラン|url=https://www.sponichi.co.jp/gamble/news/2009/12/09/kiji/K20091209Z00001760.html|website=スポニチ Sponichi Annex|accessdate=2021-09-11|language=ja}}</ref>。
+
+2009年度のJRA賞表彰では、全287票中246票を集めてJRA賞年度代表馬、満票でJRA賞最優秀4歳以上牝馬を受賞<ref>{{Cite web|和書|title=2009年度ＪＲＡ賞発表、年度代表馬はウオッカ|url=https://www.radionikkei.jp/keiba_article/news/entry-178345.html|website=keiba.radionikkei.jp|accessdate=2021-09-11}}</ref><ref>{{Cite web|和書|title=2009年ＪＲＡ賞各部門の選考経過、投票結果～カンパニーに特別賞|url=https://www.radionikkei.jp/keiba_article/news/entry-178347.html|website=keiba.radionikkei.jp|accessdate=2021-09-11}}</ref>。史上初めて牝馬による2年連続年度代表馬受賞となり、牡馬を含めれば、史上6頭目<ref group="注釈">[[シンザン]]、[[ホウヨウボーイ]]、[[シンボリルドルフ]]、[[シンボリクリスエス]]、[[ディープインパクト (競走馬)|ディープインパクト]]</ref>の2年連続年度代表馬受賞であった<ref>{{Cite web|和書|title=ウオッカ牝馬初連続年度代表馬／ＪＲＡ賞|url=https://www.nikkansports.com/race/news/p-rc-tp0-20100107-583268.html|website=www.nikkansports.com|accessdate=2021-09-11}}</ref>。さらに、4年連続JRA賞受賞は[[メジロドーベル]]に続いて史上2頭目であった<ref>{{Cite web|和書|title=ブエナ「最後のご褒美」妹ジョワドとＷ受賞|url=https://umanity.jp/racedata/race_newsdet.php?nid=19577|website=競馬予想のウマニティ|accessdate=2021-09-11|language=ja}}</ref>。
+
+前年と同様に2月中旬に出国した。3月4日の[[マクトゥームチャレンジラウンド3]]（{{G2}}）を前哨戦に選択、ルメールとともに出走し、8着敗退<ref>{{Cite web|和書|title=【マクトゥームチャレンジラウンド３】～レッドディザイア差し切り勝ち、ウオッカは８着|url=https://www.radionikkei.jp/keiba_article/news/entry-180997.html|website=keiba.radionikkei.jp|accessdate=2021-09-11}}</ref>。直後に競走中に2度目の鼻出血の再発{{#tag:ref|JRAの競走馬登録期間中に、2回目の鼻出血を発症した場合は、2か月の出走停止処分が下される。|group="注釈"}}<ref name="JRA-一般事項" />が判明したため、角居と谷水の合意の上でドバイワールドカップ出走を断念、前倒しして引退が決定した<ref name="スポニチ-引退-抹消">{{Cite web|和書|title=ウオッカ登録抹消…アイルランドで繁殖馬に|url=https://www.sponichi.co.jp/gamble/news/2010/03/18/kiji/K20100318Z00000730.html|website=スポニチ Sponichi Annex|accessdate=2021-09-11|language=ja}}</ref>。3月18日、日本中央競馬会の競走馬登録を抹消<ref name="スポニチ-引退-抹消" /><ref>{{Cite web|和書|title=ウオッカ、競走馬登録抹消|url=https://www.radionikkei.jp/keiba_article/news/entry-181708.html|website=keiba.radionikkei.jp|accessdate=2021-09-11}}</ref>。
+
+2011年[[5月9日]]、顕彰馬選定記者投票で186票中157票（得票率84.4%）を獲得<ref name="ラジオNIKKEI-顕彰馬">{{Cite web|和書|title=ウオッカ、顕彰馬に選出される|url=http://www.radionikkei.jp/keiba/entry-201798.html|website=www.radionikkei.jp|accessdate=2021-09-13}}</ref>。[[クリフジ]]、[[トキツカゼ]]、[[メジロラモーヌ]]に続いて牝馬4頭目となる[[顕彰馬]]となった<ref name="ラジオNIKKEI-顕彰馬" />。
+
+== 繁殖牝馬時代 ==
+競走馬登録抹消後は、遠征先のドバイからアイルランドのアガ・カーンスタッド・ギルタウンに移り、谷水所有のもと繁殖牝馬となった。谷水は、2009年の凱旋門賞を勝利した[[シーザスターズ]]を見て、ウオッカの初年度の交配相手をシーザスターズに決定した<ref name="優駿-2010-2-813" />。2011年5月に初仔となる牡馬が誕生<ref>{{Cite web|和書|title=ウオッカの初子“13冠ベビー”誕生!|url=http://headlines.yahoo.co.jp/hl?a=20110503-00000019-dal-horse|website=デイリースポーツ|date=2011-05-03|accessdate=2021-09-11|publisher=Yahoo!!JAPAN|archiveurl=https://web.archive.org/web/20110506141311/http://headlines.yahoo.co.jp/hl?a=20110503-00000019-dal-horse|archivedate=2011-05-06}}</ref>、それから3年連続でシーザスターズと交配した。そのほか、[[フランケル (競走馬)|フランケル]]、[[インヴィンシブルスピリット|インヴィンシブルスプリット]]と交配するなど7頭を生産<ref name="JBIS-ウオッカ-牝系">{{Cite web|和書|title=繁殖牝馬情報：牝系情報｜ウオッカ|url=https://www.jbis.or.jp/horse/0000801136/broodmare/info/|website=www.jbis.or.jp|accessdate=2021-09-11}}</ref>。5番仔までは日本で競走馬となり、6番仔以降はイギリスで競走馬となった<ref name="JBIS-ウオッカ-牝系" />。
+
+3番仔のタニノアーバンシー（父:シーザスターズ）は産駒初勝利を挙げ、2018年の[[愛知杯]]（{{GIII}}）で2番人気の支持されるなど19戦4勝<ref>{{Cite web|和書|title=ウオッカ産駒が初勝利！３番子タニノアーバンシー|url=https://web.archive.org/web/20160524035921/http://race.sanspo.com/keiba/news/20160522/pog16052205010001-n1.html|website=予想王TV＠SANSPO.COM|date=2016-05-22|accessdate=2021-09-11|language=ja-JP}}</ref><ref name="JBIS-タニノアーバンシー" />。4番仔のタニノフランケル（父:フランケル）は、2019年の[[小倉大賞典]]（{{GIII}}）2着、[[中山金杯]]（{{GIII}}）3着など26戦4勝<ref>{{Cite web|和書|title=【小倉大賞典】人気のタニノフランケルは２着 川田「落鉄の影響があったのかも…」|url=https://race.sanspo.com/keiba/news/20190217/ope19021719250012-n1.html|website=サンスポZBAT！競馬|date=2019-02-17|accessdate=2021-09-11|language=ja-JP}}</ref><ref>{{Cite web|和書|title=【中山金杯】３着タニノフランケル、しぶとさ見せて好走|url=https://www.sponichi.co.jp/gamble/news/2019/01/06/kiji/20190105s00004048426000c.html|website=スポニチ Sponichi Annex|accessdate=2021-09-11|language=ja}}</ref><ref name="JBIS-タニノフランケル" />。5番仔のタニノミッション（父:インヴィンシブルスピリット）は、産駒で初めて新馬戦勝利を果たした<ref>{{Cite web|和書|title=【東京新馬戦】初のウォッカ産駒新馬Ｖ！タニノミッション快勝|url=https://www.sponichi.co.jp/gamble/news/2018/10/21/kiji/20181021s00004146002000c.html|website=スポニチ Sponichi Annex|accessdate=2021-09-11|language=ja}}</ref>。さらに2018年の阪神ジュベナイルフィリーズ（{{GI}}）では、母同様に抽選を突破して産駒初{{GI}}出走を達成した<ref name="報知-タニノミッション-阪神JF"/>。また、タニノフランケルは、2022年より北海道新ひだか町のレックススタッドにて、種牡馬として供用されることとなった<ref>{{Cite web|和書|title=タニノフランケルがレックスＳで種牡馬入り、ウオッカの4番仔|url=https://p.keibabook.co.jp/news/detail/72842|website=競馬ブック|accessdate=2021-09-11}}</ref>。
+
+2019年2月23日、ウオッカは種牡馬との交配のためにイギリス・[[ニューマーケット (サフォーク州)|ニューマーケット]]近郊の牧場に移動したが、3月10日早朝に右後肢第3指骨粉砕骨折が判明。すぐに病院に移り、手術によって治療されたが、さらに両後肢に[[蹄葉炎]]を発症。4月1日午後に[[安楽死]]措置が取られた<ref>[http://www.jra.go.jp/news/201904/040301.html ウオッカ号が死亡] - JRAニュース（日本中央競馬会）2019年4月3日 </ref><ref>[https://www.daily.co.jp/horse/2019/04/03/0012207632.shtml 名牝ウオッカが蹄葉炎で死す 武豊「本当に残念」] - デイリースポーツ online 2019年4月3日</ref>。
+
+== 競走成績 ==
+以下の内容は、[[netkeiba]]<ref>{{Cite web|和書|title=ウオッカの競走成績|url=https://db.netkeiba.com/horse/2004104258/|website=netkeiba.com|accessdate=2021-09-05|language=ja}}</ref>およびJBISサーチ<ref>{{Cite web|和書|title=競走成績：全競走成績｜ウオッカ|url=https://www.jbis.or.jp/horse/0000801136/record/?sort=ymd&page=1&order=A|website=www.jbis.or.jp|accessdate=2021-09-05}}</ref>の情報に基づく。
+{| style="border-collapse: collapse; font-size: 90%; text-align: center; white-space: nowrap;"
+!競走日
+! nowrap="" |競馬場
+!競走名
+!格
+!距離<br/>（馬場）
+!頭<br/>数
+!枠<br/>番
+!馬<br/>番
+!オッズ<br/>（人気）
+!着順
+!タイム<br/>（上り3F）
+!着差
+!騎手
+!斤量<br/>[kg]
+!1着馬<br/>（2着馬）
+!馬体重<br/>[kg]
+|-
+|[[2006年|2006.]][[10月29日|10.29]]
+|[[京都競馬場|京都]]
+|[[新馬|2歳新馬]]
+|
+| nowrap="" |芝1600m（良）
+|13
+|4
+|4
+| nowrap="" |{{0}}3.3（2人）
+|{{0}}{{color|darkred|1着}}
+| nowrap="" |{{0|R}}1:35.0（34.5）
+| nowrap="" | -0.6
+|{{0}}[[鮫島克也]]
+|54
+|（レースドール）
+|494
+|-
+|{{0|0000.}}[[11月12日|11.12]]
+|京都
+|黄菊賞
+|5下
+|芝1800m（良）
+|8
+|7
+|7
+|{{0}}3.0（2人）
+|{{0}}{{color|darkblue|2着}}
+|{{0|R}}1:49.5（34.1）
+|{{0|-}}0.2
+|{{0}}[[四位洋文]]
+|54
+|マイネルソリスト
+|492
+|-
+|{{0|0000.}}[[12月3日|12.{{0}}3]]
+|[[阪神競馬場|阪神]]
+|[[阪神ジュベナイルフィリーズ|阪神JF]]
+|{{GI}}
+|芝1600m（良）
+|18
+|1
+|2
+|11.1（4人）
+|{{0}}{{color|darkred|1着}}
+|{{color|darkred|R1:33.1}}（34.2）
+|{{0|-}}0.0
+|{{0}}四位洋文
+|54
+|（[[アストンマーチャン]]）
+|482
+|-
+|[[2007年|2007]].[[2月3日|{{0}}2.{{0}}3]]
+|京都
+|[[エルフィンステークス|エルフィンS]]
+|OP
+|芝1600m（良）
+|9
+|8
+|9
+|{{0}}1.7（1人）
+|{{0}}{{color|darkred|1着}}
+|{{0|R}}1:33.7（34.0）
+| -0.5
+|{{0}}四位洋文
+|56
+|（ニシノマナムスメ）
+|490
+|-
+|{{0|0000.}}[[3月3日|{{0}}3.{{0}}3]]
+|阪神
+|[[チューリップ賞]]
+|JpnIII
+|芝1600m（良）
+|16
+|6
+|11
+|{{0}}1.4（1人）
+|{{0}}{{color|darkred|1着}}
+|{{0|R}}1:33.7（33.5）
+| -0.1
+|{{0}}四位洋文
+|54
+|（[[ダイワスカーレット]]）
+|488
+|-
+|{{0|0000.}}[[4月8日|{{0}}4.{{0}}8]]
+|阪神
+|[[桜花賞]]
+|JpnI
+|芝1600m（良）
+|18
+|7
+|14
+|{{0}}1.4（1人）
+|{{0}}{{color|darkblue|2着}}
+|{{0|R}}1:33.9（33.6）
+|{{0|-}}0.2
+|{{0}}四位洋文
+|55
+|ダイワスカーレット
+|486
+|-
+|{{0|0000.}}[[5月27日|{{0}}5.27]]
+|[[東京競馬場|東京]]
+|[[東京優駿]]
+|JpnI
+|芝2400m（良）
+|18
+|2
+|3
+|10.5（3人）
+|{{0}}{{color|darkred|1着}}
+|{{0|R}}2:24.5（33.0）
+| -0.5
+|{{0}}四位洋文
+|55
+|（[[アサクサキングス]]）
+|482
+|-
+|{{0|0000.}}[[6月24日|{{0}}6.24]]
+|阪神
+|[[宝塚記念]]
+|{{GI}}
+|芝2200m（稍）
+|18
+|1
+|2
+|{{0}}3.5（1人）
+|{{0}}8着
+|{{0|R}}2:14.0（38.0）
+|{{0|-}}1.6
+|{{0}}四位洋文
+|51
+|[[アドマイヤムーン]]
+|484
+|-
+|{{0|0000.}}[[10月14日|10.14]]
+|京都
+|[[秋華賞]]
+|JpnI
+|芝2000m（良）
+|18
+|8
+|16
+|{{0}}2.7（1人）
+|{{0}}{{color|darkgreen|3着}}
+|{{0|R}}1:59.3（33.2）
+|{{0|-}}0.2
+|{{0}}四位洋文
+|55
+|ダイワスカーレット
+|492
+|-
+|{{0|0000.}}[[11月11日|11.11]]
+|京都
+|[[エリザベス女王杯]]
+|{{GI}}
+|芝2200m（良）
+|13
+|3
+|3
+| colspan="4" |出走取消
+|{{0}}四位洋文
+|54
+|ダイワスカーレット
+|計不
+|-
+|{{0|0000.}}[[11月25日|11.25]]
+|東京
+|[[ジャパンカップ|ジャパンC]]
+|{{GI}}
+|芝2400m（良）
+|18
+|6
+|11
+|{{0}}6.1（2人）
+|{{0}}4着
+|{{0|R}}2:24.9（33.6）
+|{{0|-}}0.2
+|{{0}}四位洋文
+|53
+|アドマイヤムーン
+|488
+|-
+|{{0|0000.}}[[12月23日|12.23]]
+|[[中山競馬場|中山]]
+|[[有馬記念]]
+|{{GI}}
+|芝2500m（稍）
+|15
+|8
+|16
+|{{0}}6.9（3人）
+|11着
+|{{0|R}}2:35.7（37.9）
+|{{0|-}}2.1
+|{{0}}四位洋文
+|53
+|[[マツリダゴッホ]]
+|488
+|-
+|[[2008年|2008.]][[2月23日|{{0}}2.23]]
+|京都
+|[[京都記念]]
+|{{GII}}
+|芝2200m（良）
+|16
+|8
+|16
+|{{0}}3.4（2人）
+|{{0}}6着
+|{{0|R}}2:13.9（33.8）
+|{{0|-}}0.3
+|{{0}}四位洋文
+|56
+|[[アドマイヤオーラ]]
+|494
+|-
+|{{0|0000.}}[[3月29日|{{0}}3.29]]
+|{{Small|[[ナドアルシバ競馬場|ナドアルシバ]]}}
+|[[ドバイターフ|ドバイDF]]
+|{{G1}}
+|芝1777m（良）
+|16
+|12
+|12
+|発売なし
+|{{0}}4着
+|計測不能
+|
+|{{0}}[[武豊]]
+|55
+|[[ジェイペグ|Jay Peg]]
+|計不
+|-
+|{{0|0000.}}[[5月18日|{{0}}5.18]]
+|東京
+|[[ヴィクトリアマイル|ヴィクトリアM]]
+|JpnI
+|芝1600m（良）
+|18
+|5
+|9
+|{{0}}2.1（1人）
+|{{0}}{{color|darkblue|2着}}
+|{{0|R}}1:33.8（33.2）
+|{{0|-}}0.1
+|{{0}}武豊
+|55
+|[[エイジアンウインズ]]
+|478
+|-
+|{{0|0000.}}[[6月8日|{{0}}6.{{0}}8]]
+|東京
+|[[安田記念]]
+|{{GI}}
+|芝1600m（良）
+|18
+|3
+|5
+|{{0}}4.1（2人）
+|{{0}}{{color|darkred|1着}}
+|{{0|R}}1:32.7（34.0）
+| -0.6
+|{{0}}[[岩田康誠]]
+|56
+|（[[アルマダ (競走馬)|アルマダ]]）
+|486
+|-
+|{{0|0000.}}[[10月12日|10.12]]
+|東京
+|[[毎日王冠]]
+|{{GII}}
+|芝1800m（良）
+|16
+|2
+|3
+|{{0}}1.5（1人）
+|{{0}}{{color|darkblue|2着}}
+|{{0|R}}1:44.6（33.8）
+|{{0|-}}0.0
+|{{0}}武豊
+|57
+|[[スーパーホーネット]]
+|490
+|-
+|{{0|0000.}}[[11月2日|11.{{0}}2]]
+|東京
+|[[天皇賞（秋）]]
+|{{GI}}
+|芝2000m（良）
+|17
+|7
+|14
+|{{0}}2.7（1人）
+|{{0}}{{color|darkred|1着}}
+|{{color|darkred|R1:57.2}}（34.4）
+|{{0|-}}0.0
+|{{0}}武豊
+|56
+|（ダイワスカーレット）
+|490
+|-
+|{{0|0000.}}[[11月30日|11.30]]
+|東京
+|ジャパンC
+|{{GI}}
+|芝2400m（良）
+|17
+|2
+|4
+|{{0}}3.7（2人）
+|{{0}}{{color|darkgreen|3着}}
+|{{0|R}}2:25.7（34.3）
+|{{0|-}}0.2
+|{{0}}岩田康誠
+|55
+|[[スクリーンヒーロー]]
+|488
+|-
+|[[2009年|2009.]][[3月5日|{{0}}3.{{0}}5]]
+|{{Small|ナドアルシバ}}
+|[[ジェベルハッタ]]
+|{{G2}}
+|芝1777m（良）
+|16
+|7
+|7
+|発売なし
+|{{0}}5着
+|{{0|R}}1:49.18
+|0.34
+|{{0}}武豊
+|57.5
+|Balius
+|計不
+|-
+|{{0|0000.}}[[3月28日|{{0}}3.28]]
+|{{Small|ナドアルシバ}}
+|ドバイDF
+|{{G1}}
+|芝1777m（良）
+|16
+|3
+|3
+|発売なし
+|{{0}}7着
+|計測不能
+|
+|{{0}}武豊
+|55
+|[[グラディアトラス|Gladiatorus]]
+|計不
+|-
+|{{0|0000.}}[[5月17日|{{0}}5.17]]
+|東京
+|ヴィクトリアM
+|{{GI}}
+|芝1600m（良）
+|18
+|3
+|6
+|{{0}}1.7（1人）
+|{{0}}{{color|darkred|1着}}
+|{{0|R}}1:32.4（33.4）
+| -1.2
+|{{0}}武豊
+|55
+|（[[ブラボーデイジー]]）
+|494
+|-
+|{{0|0000.}}[[6月7日|{{0}}6.{{0}}7]]
+|東京
+|安田記念
+|{{GI}}
+|芝1600m（良）
+|18
+|2
+|3
+|{{0}}1.8（1人）
+|{{0}}{{color|darkred|1着}}
+|{{0|R}}1:33.5（35.7）
+| -0.1
+|{{0}}武豊
+|56
+|（[[ディープスカイ]]）
+|492
+|-
+|{{0|0000.}}[[10月11日|10.11]]
+|東京
+|毎日王冠
+|{{GII}}
+|芝1800m（良）
+|14
+|6
+|6
+|{{0}}1.3（1人）
+|{{0}}{{color|darkblue|2着}}
+|{{0|R}}1:45.5（33.8）
+|{{0|-}}0.2
+|{{0}}武豊
+|57
+|[[カンパニー (競走馬)|カンパニー]]
+|498
+|-
+|{{0|0000.}}[[11月1日|11.{{0}}1]]
+|東京
+|天皇賞（秋）
+|{{GI}}
+|芝2000m（良）
+|18
+|4
+|7
+|{{0}}2.1（1人）
+|{{0}}{{color|darkgreen|3着}}
+|{{0|R}}1.57.5（32.9）
+|{{0|-}}0.3
+|{{0}}武豊
+|56
+|カンパニー
+|498
+|-
+|{{0|0000.}}[[11月29日|11.29]]
+|東京
+|ジャパンC
+|{{GI}}
+|芝2400m（良）
+|18
+|3
+|5
+|{{0}}3.6（1人）
+|{{0}}{{color|darkred|1着}}
+|{{0|R}}2.22.4（34.8）
+|{{0|-}}0.0
+|{{0}}[[クリストフ・ルメール|C.ルメール]]
+|55
+|（[[オウケンブルースリ]]）
+|494
+|-
+|[[2010年|2010.]][[3月4日|{{0}}3.{{0}}4]]
+|[[メイダン競馬場|メイダン]]
+|[[マクトゥームチャレンジラウンド3|A.M.C.Rd.3]]
+|{{G2}}
+|[[オールウェザー (競馬)|オ]]2000m（良）
+|14
+|8
+|8
+|発売なし
+|{{0}}8着
+|計測不能
+|
+|{{0}}C.ルメール
+|56
+|[[レッドディザイア|Red Desire]]
+|計不
+|}
+* タイム欄の{{color|darkred|R}}はレコード勝ちを示す。
+
+== 繁殖成績 ==
+{| class="wikitable" style="font-size: 75%"
+|-
+! ||馬名||style="white-space: nowrap;"|誕生年||style="white-space: nowrap;"|毛色||父||性||厩舎||馬主||戦績
+!供用||出典
+|-
+|初仔||ボラーレ||style="white-space: nowrap;"|2011年||黒鹿毛||nowrap rowspan="3"|[[シーザスターズ]]||牡||nowrap rowspan="2"|角居勝彦（栗東）|| rowspan="3" nowrap="" |谷水雄三||2戦0勝
+|現役中死亡<ref>{{Cite web|和書|title=ウオッカの初子ボラーレが急死/デイリースポーツ online|url=https://www.daily.co.jp/newsflash/horse/2014/08/24/0007268212.shtml|website=デイリースポーツ online|accessdate=2021-09-10|language=ja}}</ref>|| <ref>{{Cite web|和書|title=ボラーレ(IRE)|url=https://www.jbis.or.jp/horse/0001163978/|website=www.jbis.or.jp|accessdate=2021-09-10}}</ref>
+|-
+|2番仔||ケースバイケース||style="white-space: nowrap;"|2012年||黒鹿毛||牝||6戦0勝
+|繁殖牝馬||<ref>{{Cite web|和書|title=ケースバイケース(IRE)|url=https://www.jbis.or.jp/horse/0001179447/|website=www.jbis.or.jp|accessdate=2021-09-10}}</ref>
+|-
+|3番仔
+|タニノアーバンシー||style="white-space: nowrap;"|2013年||黒鹿毛||牝||角居勝彦（栗東）<br>→[[中竹和也]]<ref name="日刊-角居-逮捕">{{Cite web|和書|title=角居師、逮捕で調教停止 管理馬は中竹厩舎に転厩|url=https://p.nikkansports.com/goku-uma/news/article.zpl?topic_id=1&id=201807070000147&year=2018&month=07&day=07|website=p.nikkansports.com|accessdate=2021-09-12|language=ja}}</ref>（栗東）||19戦4勝
+|繁殖牝馬||<ref name="JBIS-タニノアーバンシー">{{Cite web|和書|title=タニノアーバンシー(GB)|url=https://www.jbis.or.jp/horse/0001194551/|website=www.jbis.or.jp|accessdate=2021-09-10}}</ref>
+|-
+|
+|不受胎
+|2014年
+|
+| rowspan="2" |[[フランケル (競走馬)|フランケル]]
+|
+|
+|
+|
+|
+|<ref>『優駿』2014年11月号 28-31頁</ref><ref>{{Cite web|和書|title=ウオッカ今年は空胎 第４子は15年以降|url=https://www.nikkansports.com/race/news/p-rc-tp0-20130913-1188430.html|website=nikkansports.com|accessdate=2021-09-10|language=ja}}</ref>
+|-
+|4番仔||タニノフランケル|| style="white-space: nowrap;" |2015年||青鹿毛||牡||角居勝彦（栗東）<br>→中竹和也<ref name="日刊-角居-逮捕" />（栗東）<br>→角居勝彦<ref name="サンスポ-中竹-角居-転厩">{{Cite web|和書|title=中竹和也調教師の管理馬７６頭が角居勝彦厩舎に転厩|url=https://web.archive.org/web/20190109012728/http://race.sanspo.com/keiba/news/20190106/etc19010617010008-n1.html|website=サンスポZBAT！競馬|date=2019-01-06|accessdate=2021-09-12|language=ja-JP}}</ref>（栗東）
+| rowspan="2" |谷水雄三
+|26戦4勝
+|種牡馬<ref>{{Cite web|和書|title=タニノフランケルがレックスＳで種牡馬入り、ウオッカの４番仔|url=https://p.keibabook.co.jp/news/detail/72842|website=競馬ブック|accessdate=2021-08-20}}</ref>||<ref name="JBIS-タニノフランケル">{{Cite web|和書|title=タニノフランケル(IRE)|url=https://www.jbis.or.jp/horse/0001228783/|website=www.jbis.or.jp|accessdate=2021-09-10}}</ref>
+|-
+|5番仔||タニノミッション|| style="white-space: nowrap;" |2016年||鹿毛||[[インヴィンシブルスピリット]]||牝||中竹和也<ref name="日刊-角居-逮捕" />（栗東）<br>→角居勝彦<ref name="サンスポ-中竹-角居-転厩" />（栗東）||18戦1勝
+|繁殖牝馬||<ref>{{Cite web|和書|title=タニノミッション(IRE)|url=https://www.jbis.or.jp/horse/0001295873/|website=www.jbis.or.jp|accessdate=2021-09-10}}</ref>
+|-
+|6番仔||Seven Pockets|| style="white-space: nowrap;" |2017年||鹿毛|| nowrap="" |フランケル||牡||{{仮リンク|ロジャー・ヴァリアン|en|Roger Varian|label=R・ヴァリアン}}（英国）
+|谷水雄三
+→Mrs H Varian
+|10戦2勝
+|種牡馬<ref>{{Cite web |title='The most magnificent-looking horse' - blue-blooded pair Seven Pockets and Decorated Knight join Longford House Stud |url=https://www.racingpost.com/bloodstock/news/the-most-magnificent-looking-horse-blue-blooded-pair-seven-pockets-and-decorated-knight-join-longford-house-stud-ah8to9I4mqyi/ |website=www.racingpost.com |access-date=2024-05-08 |language=en |first=Kitty |last=Trice}}</ref>||<ref>{{Cite web|和書|title=Seven Pockets(IRE)|url=https://www.jbis.or.jp/horse/0001329512/|website=www.jbis.or.jp|accessdate=2021-09-10}}</ref>
+|-
+|7番仔||Frannka|| style="white-space: nowrap;" |2019年||
+|フランケル||牝||-||-||-
+| 不出走||
+|}
+
+* 2024年5月8日現在
+
+== 主なライバル ==
+
+=== ダイワスカーレット ===
+{| class="wikitable" style="float:right; font-size:smaller; text-align:center; marGIn:10px"
+!歳
+!ウオッカ
+!競走名
+!<small>{{Small|ダイワスカーレット}}</small>
+!差
+!出典
+|-
+! rowspan="5" |3歳
+|'''{{0}}{{color|darkred|1着}}'''
+|チューリップ賞
+|{{0}}{{color|darkblue|2着}}
+|クビ
+|<ref>{{Cite web|和書|title=11R チューリップ賞｜2007年3月3日（土）1回阪神3日|url=https://www.jbis.or.jp/race/result/20070303/109/11/|website=www.jbis.or.jp|accessdate=2021-09-13}}</ref>
+|-
+|{{0}}{{color|darkblue|2着}}
+|桜花賞
+|'''{{0}}{{color|darkred|1着}}'''
+|1馬身1/2
+|<ref>{{Cite web|和書|title=11R 桜花賞｜2007年4月8日（日）2回阪神6日|url=https://www.jbis.or.jp/race/result/20070408/109/11/|website=www.jbis.or.jp|accessdate=2021-09-13}}</ref>
+|-
+|{{0}}{{color|darkgreen|3着}}
+|[[第12回秋華賞]]
+|'''{{0}}{{color|darkred|1着}}'''
+|1馬身1/4以上
+|<ref>{{Cite web|和書|title=11R 秋華賞｜2007年10月14日（日）4回京都5日|url=https://www.jbis.or.jp/race/result/20071014/108/11/|website=www.jbis.or.jp|accessdate=2021-09-13}}</ref>
+|-
+|取消
+|[[第32回エリザベス女王杯]]
+|'''{{0}}{{color|darkred|1着}}'''
+| -
+|<ref>{{Cite web|和書|title=11R エリザベス女王杯｜2007年11月11日（日）5回京都4日|url=https://www.jbis.or.jp/race/result/20071111/108/11/|website=www.jbis.or.jp|accessdate=2021-09-13}}</ref>
+|-
+|11着
+|[[第52回有馬記念]]
+|{{0}}{{color|darkblue|2着}}
+|10馬身以上
+|<ref>{{Cite web|和書|title=9R 有馬記念｜2007年12月23日（日）5回中山8日|url=https://www.jbis.or.jp/race/result/20071223/106/09/|website=www.jbis.or.jp|accessdate=2021-09-13}}</ref>
+|-
+!4歳
+|'''{{0}}{{color|darkred|1着}}'''
+|[[第138回天皇賞|第138回天皇賞（秋）]]
+|{{0}}{{color|darkblue|2着}}
+|2センチ（ハナ）
+|<ref name="JBIS-2008-天皇賞（秋）">{{Cite web|和書|title=11R 天皇賞（秋）｜2008年11月2日（日）4回東京8日|url=https://www.jbis.or.jp/race/result/20081102/105/11/|website=www.jbis.or.jp|accessdate=2021-09-13}}</ref>
+|}
+[[ファイル:Daiwa-Scarlet 20081102tokyo11race.jpg|左|サムネイル|ダイワスカーレット|247x247ピクセル]]
+
+[[ダイワスカーレット]]は、同じ2004年生まれの牝馬である。調教師は、ウオッカの父タニノギムレットを管理した松田国英である<ref>{{Cite web|和書|title=ダイワスカーレット|url=https://www.jbis.or.jp/horse/0000798369/|website=www.jbis.or.jp|accessdate=2021-09-13}}</ref>。チューリップ賞、クラシックの桜花賞、三冠最終戦の秋華賞、有馬記念、天皇賞（秋）の計5戦で顔を合わせ、ウオッカが2勝、ダイワスカーレットが3勝を収めた<ref name="JBpress">{{Cite web|和書|url= https://jbpress.ismedia.jp/articles/-/87351?page=3|title= 【名馬伝説】着差2cmの歴史に残る名レース、希代の牝馬ウオッカとダイワスカーレット、同期の対決最後の勝敗は？|publisher=JBpress |date=2025-03-28 |accessdate=2025-07-19}}</ref>。
+
+同世代の牝馬かつ牡馬混合のGI競走を制した両馬の関係は「'''永遠のライバル'''<ref name="sportsnavi1">{{Cite web|和書|url= https://sports.yahoo.co.jp/column/detail/201709060004-spnavi|title= いまだ色褪せぬ女傑ライバル物語　ウオッカ対スカーレットどっちが最強？|publisher=Sports Navi |date=2017-09-07 |accessdate=2025-07-19}}</ref><ref name="ウマフリ">{{Cite web|和書|url= https://uma-furi.com/shuka2007/|title= 桜花賞馬vsダービー馬、永遠のライバル対決『第3章』2007年　秋華賞|publisher=ウマフリ |date=2020-10-18 |accessdate=2025-07-19}}</ref>」とされ、2頭の対決は「'''女傑対決'''<ref name="sportsnavi1"></ref><ref name="sportsnavi2">{{Cite web|和書|url= https://sports.yahoo.co.jp/column/detail/200811020006-spnavi|title= ウオッカ、２センチ差の激戦制す! 武豊「感謝の言葉しかない」=天皇賞・秋|publisher=Sports Navi |date=2008-11-02 |accessdate=2025-07-19}}</ref>」と称された。阿部珠樹は、2頭の関係性を少女漫画「[[ガラスの仮面]]」の登場人物、[[北島マヤ]]と[[姫川亜弓]]に形容<ref name="優駿-2009-3-3839">『優駿』2009年3月号 38-39頁</ref>。瀬戸慎一郎は「安定度ならダイワ（スカーレット）、マックスの能力ならウオッカ<ref>{{Cite web|和書|url=http://keiba.yahoo.co.jp/story/saikyou/2004104258/story-15.html|title=激戦の記憶とともに競馬史を塗り替えた名馬（第15話）|accessdate=2021-09-11|publisher=Yahoo!!JAPAN|archiveurl=https://web.archive.org/web/20110726041137/http://keiba.yahoo.co.jp/story/saikyou/2004104258/story-15.html|archivedate=2011-07-26}}</ref>」と評している。また阿部によれば、ウオッカに対する女性ファンの歓声が多いとしたうえで、ダイワスカーレットには男性ファンが多いとしている<ref name="優駿-2009-3-3839" />。また男性ファンは、ウオッカの評価が実体以上であると捉え、3着以下のない安定的な走りを見せるダイワスカーレットへの評価を重視する傾向にあるという<ref name="優駿-2009-3-3839" />。第138回天皇賞（秋）の判定中の検量室周辺では、阿部珠樹によれば[[トウショウボーイ]]、[[テンポイント]]が争った有馬記念（[[第21回有馬記念|第21回]]、[[第22回有馬記念|第22回]]）に匹敵するのではという話があったという<ref name="優駿-2015-6-4853" />。
+
+=== ディープスカイ ===
+{| class="wikitable" style="float:right; font-size:smaller; text-align:center; marGIn:10px"
+!ウオッカ
+!競走名
+!<small>{{Small|ディープスカイ}}</small>
+!差
+!出典
+|-
+|'''{{0}}{{color|darkred|1着}}'''
+|[[第138回天皇賞|第138回天皇賞（秋）]]
+|{{0}}{{color|darkgreen|3着}}
+|ハナ+クビ
+|<ref name="JBIS-2008-天皇賞（秋）" />
+|-
+|{{0}}{{color|darkgreen|3着}}
+|第28回ジャパンカップ
+|{{0}}{{color|darkblue|2着}}
+|3/4馬身
+|<ref>{{Cite web|和書|title=10R ジャパンＣ｜2008年11月30日（日）5回東京8日|url=https://www.jbis.or.jp/race/result/20081130/105/10/|website=www.jbis.or.jp|accessdate=2021-09-13}}</ref>
+|-
+|'''{{0}}{{color|darkred|1着}}'''
+|第59回安田記念
+|{{0}}{{color|darkblue|2着}}
+|3/4馬身
+|<ref>{{Cite web|和書|title=11R 安田記念｜2009年6月7日（日）3回東京6日|url=https://www.jbis.or.jp/race/result/20090607/105/11/|website=www.jbis.or.jp|accessdate=2021-09-13}}</ref>
+|}
+[[ファイル:Deep Sky 20080511P1.jpg|左|サムネイル|[[ディープスカイ]]]]
+ディープスカイは、2005年生まれの牡馬であり、ウオッカの一つ年下にあたる。ウオッカの東京優駿優勝から1年後、2008年の東京優駿を勝利した。ウオッカのかつての主戦である四位洋文が騎乗し、武豊（1998年:[[スペシャルウィーク]]、1999年:[[アドマイヤベガ]]）に続いて史上2人目となる東京優駿連覇を果たした<ref>{{Cite web|和書|title=連覇の四位「最高に幸せです」＝ダービー勝利騎手インタビュー|url=https://sports.yahoo.co.jp/column/detail/200806020008-spnavi|website=スポーツナビ|accessdate=2021-09-13|language=ja}}</ref>。以降も、四位が騎乗しウオッカとは3戦で顔を合わせ、ウオッカの2勝1分だった。
+
+ウオッカ4歳、ディープスカイ3歳となる2008年の第138回天皇賞（秋）では、ダイワスカーレットとの接戦のクビ差後方で入線。続く第28回ジャパンカップでは、ウオッカ、ディープスカイに加えて、ウオッカの前年の東京優駿優勝馬であるメイショウサムソンが出走。史上初めて3頭の東京優駿優勝馬による対決が、東京優駿と同じ舞台で実現した<ref name="スポナビ-2008-ジャパンカップ" />{{#tag:ref|なお[[2021年]]に行われた[[第41回ジャパンカップ]]では、これを上回る4頭の東京優駿優勝馬が出走した。（[[マカヒキ (競走馬)|マカヒキ]]、[[ワグネリアン (競走馬)|ワグネリアン]]、[[コントレイル (競走馬)|コントレイル]]、[[シャフリヤール (競走馬)|シャフリヤール]]）|group="注釈"}}。
+== 特徴 ==
+
+=== 東京巧者 ===
+[[ファイル:Vodka statue.jpg|thumb|東京競馬場のウオッカ像|271x271px]]東京競馬場では12戦6勝、{{GI}}6勝を挙げたことから<ref>{{Cite web|和書|title=競走成績：各種累計成績｜ウオッカ|url=https://www.jbis.or.jp/horse/0000801136/record/total/|website=www.jbis.or.jp|accessdate=2021-09-12}}</ref><ref>{{Cite web|和書|title=左回り巧者の名牝ウオッカ Ｇ１・７勝中６勝が東京コース|url=https://www.sponichi.co.jp/gamble/news/2014/04/22/kiji/K20140422008019370.html|website=スポニチ Sponichi Annex|accessdate=2021-09-12|language=ja}}</ref>、「東京（府中）巧者<ref>{{Cite web|和書|title=「こんなに疲れた1着は初めて」…名牝対決を制したウオッカ|url=http://uma-jin.net/sp/column/columnDetail.do?charaId=32&pcId=1108|website=uma-jin.net|accessdate=2021-09-12}}</ref>」「府中の申し子<ref name="日刊-銅像-除幕">{{Cite web|和書|title=府中に戻ってきた ウオッカ像除幕式|url=https://www.nikkansports.com/race/news/p-rc-tp0-20140424-1289903.html|website=nikkansports.com|accessdate=2021-09-12|language=ja}}</ref>」「ホームグラウンド<ref>『優駿』2009年12月号 19頁</ref>」とされた。中でも4歳2月の京都記念以降は、左回り、国内では東京競馬場に出走し続けた<ref name="優駿-2009-11-1015">『優駿』2009年11月号 10-15頁</ref>。古馬となってからの秋は、マイルチャンピオンシップや牝馬限定のエリザベス女王杯など適正距離の右回り競走ではなく、距離不安のあったジャパンカップを選択している<ref name="優駿-2012-9-14">『優駿』2012年9月号 14頁</ref>。河村清明は、マイルへの適性から、マイルチャンピオンシップに出走すれば優勝していただろうと考えており<ref name="優駿-2012-9-14" />、東京競馬場芝1600メートルはウオッカの「絶好の舞台<ref name="優駿-2012-9-14" />」であるとみなしている。
+
+角居は右回り時の走り方について、「（前略）右トモをひねりながら前に出していたんです。そこからエネルギーが逃げるので右回りだと力を出し切れず、またそれが蹄踵部の不安につながったのだと思います。<ref name="優駿-2009-11-1015" /><ref name="netkeiba-島田-手前">{{Cite web|和書|title=ウオッカとオグリとドゥラメンテの「手前」 - 島田明宏 |url=https://news.netkeiba.com/?pid=column_view&cid=43723|website=netkeiba.com|accessdate=2021-09-12|language=ja}}</ref>」と分析。また5歳秋時点ではそれを克服していたという<ref name="優駿-2009-11-1015" />。加えて、厩務担当の中田陽之によれば、「いつもレース後、東京競馬場から栗東（トレーニングセンター）に帰ろうとすると、なぜかウオッカが怒るんです。そのまま動かずにいる方が気分がいいんですかね。本当に東京競馬場が好きなのかもしれません<ref name="優駿-2009-11-1015" /><ref name="netkeiba-島田-手前" />」と証言している。
+
+東京競馬場内、正門から向かって左 (東方)に150 m程の位置にあるローズガーデンには、谷水が寄贈したウオッカの銅像が建立され、2014年4月23日に除幕式が執り行われた<ref name="日刊-銅像-除幕" />。
+=== 人気 ===
+{| class="wikitable" style="float:right; font-size:smaller; text-align:center; marGIn:10px"
+|+夏冬[[グランプリ (中央競馬)|グランプリ]]のファン投票と成績
+!年
+!競走名
+!順位
+!票数
+!成績
+!出典
+|-
+| rowspan="2" |3歳
+|宝塚記念
+|'''{{0}}'''6位
+|{{0}}5万{{0}}608票
+|{{0}}8着
+|<ref name="netkeiba-2007-ファン投票" />
+|-
+|有馬記念
+|'''{{0}}{{color|darkred|1位}}'''
+|10万5441票
+|11着
+|<ref name="日刊-3歳有馬記念-ファン投票" />
+|-
+| rowspan="2" |4歳
+|宝塚記念
+|'''{{0}}{{color|darkred|1位}}'''
+|{{0}}7万5594票
+|回避
+|<ref>{{Cite web|和書|title=【宝塚記念（２９日・阪神）】～ファン投票最終発表　１位はウオッカ、２位はメイショウサムソン|url=https://www.radionikkei.jp/keiba_article/news/entry-151056.html|website=keiba.radionikkei.jp|accessdate=2021-09-11}}</ref>
+|-
+|有馬記念
+|'''{{0}}{{color|darkred|1位}}'''
+|13万6619票
+|回避
+|<ref>{{Cite web|和書|title=有馬ファン投票、最終結果―ウオッカが２年連続１位|url=https://p.keibabook.co.jp/news/detail/46634|website=競馬ブック|accessdate=2021-09-11}}</ref>
+|-
+| rowspan="2" |5歳
+|宝塚記念
+|'''{{0}}{{color|darkred|1位}}'''
+|13万9507票
+|回避
+|<ref name="ラジオNIKKEI-2009-宝塚記念-ファン投票" />
+|-
+|有馬記念
+|'''{{0}}{{color|darkred|1位}}'''
+|10万5059票
+|回避
+|<ref>{{Cite web|和書|title=【有馬記念】（２７日・中山）～ファン投票最終１位はウオッカ|url=https://www.radionikkei.jp/keiba_article/news/entry-177147.html|website=keiba.radionikkei.jp|accessdate=2021-09-11}}</ref>
+|}
+夏冬の[[グランプリ (中央競馬)|グランプリ]]競走のファン投票では、対象となった3歳以降、3歳の宝塚記念を除いて最多得票であった。特に有馬記念では史上初めて3年連続最多得票を記録した<ref name="日刊-2009-有馬記念-ファン投票" />。また5歳となる2009年の宝塚記念では、1999年1位の[[スペシャルウィーク]]以来10年ぶりの「10万票超え」を記録<ref name="サンスポ-2009-宝塚記念-ファン投票" />、1990年1位のイナリワンを上回る歴代6位の票数を集めた<ref name="サンスポ-2009-宝塚記念-ファン投票">{{Cite web|和書|title=【宝塚記念】ウオッカ、ファン投票断トツ１位|url=https://umanity.jp/racedata/race_newsdet.php?nid=2579|website=競馬予想のウマニティ|accessdate=2021-09-13|language=ja}}</ref><ref>{{Cite web|和書|title=宝塚ファン投票１位ウオッカ「使う方向」|url=https://www.nikkansports.com/race/news/p-rc-tp0-20090612-505594.html|website=www.nikkansports.com|accessdate=2021-09-13}}</ref>。
+
+阿部珠樹によれば、ウオッカが出走する日の競馬場は、女性の割合が高かった<ref name="優駿-2011-3-2021">『優駿』2011年3月号 20-21頁</ref>。東京優駿時には女性単身、女性同士の二人組が多く見られ、ウオッカの優勝を見届けた際には泣く女性も存在した<ref name="優駿-2011-3-2021" />。河村清明によれば、安田記念優勝後のスタンドには、ウオッカの勝負服と同じデザインのTシャツ姿があり、若年層が多かったとしている<ref name="優駿-2009-8-7477" />。
+
+2010年には、[[JRAプレミアムレース]]の副題に馬名を附す催しが行われた<ref name="競馬ラボ-ウオッカメモリアル">{{Cite web|和書|title=目黒記念はウオッカメモリアルに|url=https://www.keibalab.jp/topics/4056/|website=www.keibalab.jp|accessdate=2021-09-12|language=ja}}</ref>。JRAホームページにて過去の東京優駿優勝馬を選ぶファン投票が行われ、ウオッカが選ばれた<ref name="競馬ラボ-ウオッカメモリアル" />。東京優駿と同じ5月30日に行われる[[目黒記念]]（{{GII}}）を「第124回[[農林水産省賞典]] 目黒記念（ウオッカメモリアル）」として開催された（優勝馬:コパノジングー）<ref>{{Cite web|和書|url=https://jra.jp/datafile/seiseki/report/2010/2010-3tokyo4.pdf#page=12|title=2010年第3回東京競馬第4日 第12競走 第124回農林水産省賞典 目黒記念（{{GII}}）（ウオッカメモリアル）|accessdate=2021-09-11|publisher=JRA}}</ref><ref>{{Cite web|和書|title=「目黒記念」を「ウオッカメモリアル」として開催|url=https://www.sponichi.co.jp/gamble/news/2010/05/11/kiji/K20100511Z00001290.html|website=スポニチ Sponichi Annex|accessdate=2021-09-12|language=ja}}</ref>。2014年、JRA10場の記念競走<ref group="注釈">[[札幌記念]]、[[函館記念]]など。</ref>の直前に行われる第10競走をJRA60周年記念競走とし、その競走名に馬名を冠する催しが行われた。ファンによる投票にてウオッカに決まり、東京競馬場の天皇賞（秋）当日の第10競走を「豪快な淑女 ウオッカカップ」（ダート1600メートル、3歳以上1600万円以下、優勝馬:フィールザスマート<ref>{{Cite web|和書|url=https://jra.jp/datafile/seiseki/report/2014/2014-4tokyo9.pdf#page=5|title=2014年第4回東京競馬第9日 第10競走 豪快な淑女 ウオッカカップ|accessdate=2021-09-11|publisher=JRA}}</ref>）として開催された<ref>{{Cite web|和書|title=JRA60周年記念競走、レース名が決定 記念投票券を発売 |url=https://news.netkeiba.com/?pid=news_view&no=85278|website=netkeiba.com|accessdate=2021-09-12|language=ja}}</ref><ref>{{Cite web|和書|title=ウオッカ第２子11・２デビュー／新馬戦|url=https://www.nikkansports.com/race/news/p-rc-tp0-20141017-1383057.html|website=nikkansports.com|accessdate=2021-09-12|language=ja}}</ref>。
+
+また、ウオッカ死亡直後の競馬開催日である2019年4月6日、中山競馬場、阪神競馬場、福島競馬場にて[[追悼競走]]を実施。それぞれのメイン競走である[[ニュージーランドトロフィー]]（{{GII}}）、[[阪神牝馬ステークス]]（{{GII}}）、吾妻小富士賞（1000万円以下）には「ウオッカ追悼競走」という副題を与えて開催された<ref name="サンスポ-追悼競走">{{Cite web|和書|title=GI7勝馬ウオッカ追悼|url=https://race.sanspo.com/keiba/news/20190407/etc19040705000001-n1.html|website=サンスポZBAT！競馬|date=2019-04-07|accessdate=2021-09-12|language=ja-JP}}</ref><ref>{{Cite web|和書|title=ウオッカ追悼行事を実施 |url=https://news.netkeiba.com/?pid=news_view&no=153202|website=netkeiba.com|accessdate=2021-09-12|language=ja}}</ref>。また同日から、福島競馬場、東京競馬場、中山競馬場、京都競馬場、阪神競馬場にて献花台が設けられ、初日には献花218件、記帳2313件が寄せられた<ref name="サンスポ-追悼競走" />。
+
+=== 投票による評価 ===
+
+* 『優駿』2010年8月号「未来に語り継ぎたい不滅の名馬たち 100」（読者、[[競馬評論家|評論家]]、ライター、編集者投票） - 2位<ref>2010年8月号 10頁</ref>
+*『優駿』2012年9月号 - 「距離別『最強馬』はこの馬だ!」（読者投票）<ref>『優駿』2012年9月号 5頁</ref>
+**芝1200メートル - 16位
+**芝1600メートル - 2位<ref name="優駿-2012-9-14" />
+**芝2000メートル - 2位<ref>『優駿』2012年9月号 20頁</ref>
+**芝2400メートル - 7位<ref>『優駿』2012年9月号 29頁</ref>
+*『優駿』2014年3月号 - 「永遠に語り継ぎたい名勝負 BEST60」（優駿執筆陣、編集スタッフ60人による投票） 
+**2位（ウオッカ vs ダイワスカーレット）2008年天皇賞（秋）<ref group="注釈">[[島田明宏]]、姫園淀仁（ライター）、村本浩平（馬産地ライター）、横手礼一（ライター）、[[吉沢譲治]]が1位に選出。</ref><ref>『優駿』2014年3月号 61頁</ref><ref>『優駿』2014年3月号 14-17頁</ref>
+*『優駿』2014年11月号 - 「珠玉の天皇賞（秋）10選」（優駿編集部投票）<ref>『優駿』2014年11月号 20-21頁</ref>
+**1位 - 2008年天皇賞（秋）、優勝馬:ウオッカ
+*『優駿』2015年12月号 - 「未来に語り継ぎたい名馬100頭のベストレース」（読者、インターネット投票）<ref>『優駿』2015年12月号 14-15頁</ref>
+** 【第4位 ウオッカのベストレース】
+*** 1位（52.6％）2007年東京優駿（[[第74回東京優駿]]）
+*** 2位（31.9％）2008年天皇賞（秋）（[[第138回天皇賞]]）
+*** 3位（{{0}}6.3％）2009年安田記念
+*** 4位（{{0}}5.8％）2009年ジャパンカップ
+*** 5位（{{0}}3.4％）その他
+
+=== レーティング ===
+[[ワールド・ベスト・レースホース・ランキング]]ではウオッカは2007年にレーティング117で世界79位<ref name="IFHA 2007"/>、2008年にレーティング120で世界41位<ref name="IFHA 2008"/>、2009年にレーティング120で世界43位だった<ref name="IFHA 2009"/>。
+
+== エピソード ==
+
+=== 谷水雄三 - 角居勝彦コンビ ===
+{| class="wikitable" style="float:right; font-size:smaller; text-align:center; marGIn:10px"
+!調教師
+!ウオッカ、谷水関連の主な出来事<ref name="優駿-2013-2-8993" />
+|-
+|[[戸山為夫]]
+|[[トウショウ牧場]]生産馬の管理、[[タニノハローモア]]東京優駿優勝
+|-
+|[[森秀行]]
+|戸山厩舎で厩務員、牝系トウショウ牧場のタニノシスターを見出す
+|-
+|[[松田国英]]
+|森厩舎で技術調教師、タニノギムレット東京優駿優勝
+|-
+|[[角居勝彦]]
+|松田厩舎で調教助手、ウオッカ東京優駿優勝
+|}
+{{Multiple image
+|footer=[[松田国英]]（左）[[森秀行]]（右）
+|total_width = 300
+|image1=Kunihide-Matsuda20100306.jpg
+|alt1=[[松田国英]]
+|image2=Hideyuki-Mori20100321.jpg
+|alt2=[[森秀行]]
+}}
+
+谷水雄三の父、信夫が所有した[[タニノハローモア]]は、戸山為夫厩舎の管理により、1968年の東京優駿を優勝している。戸山は、トウショウ牧場生産馬を多く管理し、ウオッカの母であるタニノシスターの祖母（ウオッカの4代母）は戸山厩舎に所属していた<ref name="優駿-2013-2-8993" />。タニノシスターを抽せん会で見出した森秀行は、かつて戸山厩舎で厩務員をしており、独立して調教師となっていた<ref name="優駿-2013-2-8993" />。また森厩舎では、松田国英が技術調教師として修業した。松田厩舎では、厩舎初出走および初勝利が雄三所有の競走馬であった<ref name="優駿-2014-11-7683" />。そのうえ雄三が所有したタニノギムレット（ウオッカの父）は、松田厩舎の管理により、2002年の東京優駿を優勝した<ref name="優駿-2013-2-8993" />。さらに松田厩舎にて調教助手を務めていたのが角居勝彦であった。そして角居が調教師に転じた際には、厩舎開業時のお祝いとして、谷水からタニノシスター産駒タニノコロネションが贈られ、角居とウオッカは出会った<ref name="優駿-2013-2-8993" />。
+
+ウオッカの進路は、谷水と角居の話し合いにより決められていた<ref name="優駿-2010-2-815">『優駿』2010年2月号 8-15頁</ref>。[[ローテーション (競馬)|ローテーション]]、東京優駿出走、ルメールへの乗り替わり、引退決定などの重大局面では、二人とも同時に同様なことを考えており、その関係性を谷水は「[[一卵性双生児]]」のようだと表している<ref name="優駿-2010-2-815" />。
+
+谷水は、ウオッカのような名馬に再び出会うことはないと考え、ウオッカにとって最適な選択を求め続けた<ref name="優駿-2010-2-815" />。中でも、引退時期の検討は、5歳春、2回目のドバイ遠征に本格化した<ref name="優駿-2010-2-815" />。長期滞在を行い、前哨戦を経てドバイデューティフリーに出走。前年はぶっつけで4着だったことから、谷水はそれ以上の成績を期待していたが7着敗退、谷水は帰国の空港内で倒れるほど気落ちした<ref name="優駿-2010-2-815" />。谷水は、[[サラブレッド]]の発情期間に重なっていたことから、敗因をウオッカ自身が「お母さんになりたがっているのかな<ref name="優駿-2010-2-815" />」と捉えていた。そして帰国初戦のヴィクトリアマイル優勝後には、年内引退を宣言。調教助手の岸本教彦からも「お母さんになりたがっている」という証言も得られた<ref name="優駿-2010-2-815" />。また谷水によれば、角居も同様に考えていたが、谷水への報告を躊躇していたという<ref name="優駿-2010-2-815" />。しかし安田記念優勝後には、武の「ウオッカはまだまだ進化する」との証言を受けて年内引退を撤回した<ref name="優駿-2010-2-815" />。
+
+3度目のドバイ遠征では、ドバイワールドカップ参戦に向けた前哨戦のマクトゥームチャレンジラウンド3出走後に、2度目の鼻出血を発症<ref name="スポニチ-引退-表明">{{Cite web|和書|title=ウオッカ引退…角居師が正式発表|url=https://www.sponichi.co.jp/gamble/news/2010/03/07/kiji/K20100307Z00000890.html|website=スポニチ Sponichi Annex|accessdate=2021-09-12|language=ja}}</ref>。阪神競馬場にて、谷水と角居が会談し合意の上で、ウオッカの引退が決定した<ref name="優駿-2010-2-813" />。2010年3月7日、角居厩舎所属の[[ヴィクトワールピサ]]が[[弥生賞]]（{{GII}}）勝利直後の[[中山競馬場]]にて、角居が記者会見を開き、引退を発表した<ref name="優駿-2010-2-813" /><ref>{{Cite web|和書|title=武豊ヴィクトワールピサ４連勝！ 皐月賞へ主役交代だ=弥生賞|url=https://sports.yahoo.co.jp/column/detail/201003080001-spnavi|website=スポーツナビ|accessdate=2021-09-12|language=ja}}</ref><ref name="スポニチ-引退-表明" />。ヴィクトワールピサは後に、ウオッカが出走できなかったドバイワールドカップを日本調教馬として優勝している<ref>{{Cite web|和書|title=日本馬初のドバイＷＣ制覇/ヴィクトワールピサ|url=https://p.nikkansports.com/goku-uma/news/article.zpl?topic_id=1&id=202002060000273&year=2020&month=02&day=06|website=p.nikkansports.com|accessdate=2021-09-12|language=ja}}</ref>。
+
+=== 中田陽之 ===
+中田陽之は、ウオッカの厩務員を担当した。中田の重賞初勝利は、ウオッカがもたらしていた<ref name=":2">『優駿』2010年12月号 78頁</ref>。中田は、高校卒業後に[[福島県]][[小野町]]のテンコートレーニングセンターに就職<ref name="ウオッカvsダイワスカーレット-1826">『ウオッカvsダイワスカーレット』（Kindle版 18-26％）</ref>。それから1999年にて梅田康雄厩舎を調教助手を経て、角居厩舎に身を置いていた<ref name="ウオッカvsダイワスカーレット-1826" />。しかし角居厩舎初年度に落馬してしまい、背骨圧迫骨折の負傷。これ以降は厩務を担当するようになっていた<ref name="ウオッカvsダイワスカーレット-1826" />。テンコートレーニングセンター時代にはウオッカの母で、デビュー前だったタニノシスターに接触しており、そのときの縁から産駒で、ウオッカの1歳上にあたるタニノベリーニを担当した<ref name="ウオッカvsダイワスカーレット-1826" />。そして翌年も同じように産駒の担当となり、ウオッカと出会っている<ref name="ウオッカvsダイワスカーレット-1826" />。
+
+ウオッカの頭絡の額革は、装飾からファンの間でティアラのようだと呼ばれていた<ref name=":2" />。その額革は、兄タニノベリーニのものを流用したものである。当初中田は、タニノベリーニのために「厩舎で（中略）デザインが被らないなかで一番いい<ref name=":2" />」額革を用意し、2006年秋から着用させようと考えていた<ref name=":2" />。しかしタニノベリーニは、2006年8月27日出走後の放牧から、帰ってくることはなく引退。残った額革がウオッカに継承されていた<ref name=":2" />。中田は、この額革が「"ウオッカを一番思い出させる"物<ref name=":2" />」だとしている。
+[[ファイル:Meisho SamSon 20060528R1.jpg|サムネイル|271x271ピクセル|[[メイショウサムソン]]]]
+父の[[中田征男]]は、栗東トレーニングセンター[[高橋成忠]]厩舎の厩務員である。ウオッカ現役時はメイショウサムソンの担当厩務員でもあった<ref name="ウオッカvsダイワスカーレット-1826" />。2007年には、ウオッカおよびメイショウサムソンはともに凱旋門賞出走の計画があり、凱旋門賞で親子対決と考えられた<ref name="ウオッカvsダイワスカーレット-1826" />。しかし、ウオッカは蹄球炎発症、メイショウサムソンは馬インフルエンザ感染をきっかけにどちらも出走することができなかった<ref name="netkeiba-凱旋門賞断念" /><ref>{{Cite web|和書|title=メイショウサムソンも馬インフルエンザに感染 |url=https://news.netkeiba.com/?pid=news_view&no=22354|website=netkeiba.com|accessdate=2021-09-11|language=ja}}</ref><ref>{{Cite web|和書|title=メイショウサムソン凱旋門賞断念 |url=https://news.netkeiba.com/?pid=news_view&no=22372|website=netkeiba.com|accessdate=2021-09-11|language=ja}}</ref>。
+
+また同じ年、ウオッカは64年ぶり史上3頭目となる牝馬による東京優駿優勝。一方のメイショウサムソンは、7年ぶり史上4頭目となる[[天皇賞|天皇賞春秋]]連覇を達成<ref>{{Cite web|和書|title=メイショウサムソンが天皇賞春秋連覇 |url=https://news.netkeiba.com/?pid=news_view&no=23955|website=netkeiba.com|accessdate=2021-09-11|language=ja}}</ref><ref>{{Cite web|和書|title=天皇賞･秋アラカルト(28日)|url=https://p.keibabook.co.jp/news/detail/43107|website=競馬ブック|accessdate=2021-09-11}}</ref>。各々の功績が評価されて、同時に[[JRA賞特別賞]]を受賞、親子そろって表彰式に出席した<ref name="ラジオNIKKEI-2007-JRA賞" /><ref name="ウオッカvsダイワスカーレット-1826" /><ref>{{Cite web|和書|title=メイショウサムソンとウオッカに特別賞|url=https://www.nikkansports.com/race/p-rc-tp0-20080109-304855.html|website=www.nikkansports.com|accessdate=2021-09-11}}</ref>。
+
+== 血統表 ==
+{{競走馬血統表
+|name = ウオッカ
+|ref1 = <ref name="JBIS-pedigree" />
+|mlin = [[ロベルト系]]
+|ref2 = <ref name="netkeiba-pedigree" />
+|flin = フロリースカツプ(GB)
+|FN = [[3号族|3-l]]
+|ref3 = <ref name="JBIS-pedigree" />
+|inbr = Graustark 4×5（父内）
+|ref4 = <ref name="JBIS-pedigree" />
+|f = [[タニノギムレット]]<br />1999 鹿毛
+|m = タニノシスター <br />1993 栗毛
+|ff = * [[ブライアンズタイム]]<br />Brian's Time<br />1985 黒鹿毛
+|fm = タニノクリスタル<br />1988 栗毛
+|mf = * [[ルション (競走馬)|ルション]]<br />Rousillon<br />1981 黒鹿毛
+|mm = エナジートウショウ <br />1987 鹿毛
+|fff = [[ロベルト (競走馬)|Roberto]]
+|ffm = Kelley's Day
+|fmf = * [[クリスタルパレス (競走馬)|クリスタルパレス]]<br />Crystal Palace
+|fmm = * タニノシーバード<br />Tanino Sea-Bird
+|mff = [[リヴァーマン|Riverman]]
+|mfm = Belle Dorine
+|mmf = [[トウショウボーイ]]
+|mmm = コーニストウショウ
+|ffff = [[ヘイルトゥリーズン|Hail to Reason]]
+|fffm = Bramalea
+|ffmf = [[グロースターク|'''Graustark''']]
+|ffmm = Golden Trail
+|fmff = [[カロ (競走馬)|Caro]]
+|fmfm = Hermieres
+|fmmf = [[シーバード|Sea-Bird]]
+|fmmm = Flaxen
+|mfff = [[ネヴァーベンド|Never Bend]]
+|mffm = River Lady
+|mfmf = Marshua's Dancer
+|mfmm = Palsy Walsy
+|mmff = * [[テスコボーイ]]
+|mmfm = * [[ソシアルバターフライ]]
+|mmmf = * [[ダンディルート]]
+|mmmm = ローズトウショウ
+}}
+*祖母エナジートウショウの産駒（本馬の叔父）に[[スリーアベニュー]]（2007年[[ガーネットステークス]]優勝）。三代母コーニストウショウの産駒に[[シスタートウショウ]]（[[1991年]]桜花賞優勝・エナジートウショウの全妹）と[[トウショウオリオン]]（1998年[[北九州記念]]優勝）、孫に[[シーイズトウショウ]]（2003年[[CBC賞]]ほか重賞5勝）。四代母ローズトウショウの孫に[[マチカネフクキタル]]（[[1997年]][[菊花賞]]優勝）。日本競馬史における大牝系の祖である[[シラオキ]]を六代母にもち、その[[ファミリーライン]]を辿ると[[スペシャルウィーク]]（1998年東京優駿ほかGI4勝）や[[レイパパレ]]（2021年[[大阪杯]]優勝）などの活躍馬がいる。さらに牝系を遡ると、[[小岩井農場の基礎輸入牝馬]]の1頭である[[フロリースカツプ]]にたどり着く。
+
+== 脚注 ==
+{{脚注ヘルプ}}
+
+=== 注釈 ===
+<references group="注釈" />
+=== 出典 ===
+{{Reflist|2|refs=
+<ref name="JBIS-pedigree">{{Cite web|和書|url=https://www.jbis.or.jp/horse/0000801136/pedigree/ |title=血統情報：5代血統表｜ウオッカ|work=JBISサーチ|publisher=公益社団法人日本軽種馬協会|accessdate=2017-08-09}}</ref>
+<ref name="netkeiba-pedigree">{{Cite web|和書|url=https://db.netkeiba.com/horse/ped/2004104258/ |title=ウオッカの血統表 <nowiki>|</nowiki> 競走馬データ|publisher=netkeiba.com|accessdate=2017-08-09}}</ref>
+}}
+
+== 参考文献 ==
+*[[河村清明]]『ウオッカ vs ダイワスカーレット ――天皇賞 運命の15分と二人の厩務員』（Kindle版、2014年8月23日、CLAP、2021年9月11日ダウンロード）
+*『[[優駿]]』（[[日本中央競馬会]]）
+**2007年4月号
+***[[谷水雄三]]「【優駿コラム 馬主】『その馬が走ったらいい名前に見えてくる』という真実」
+**2009年3月号
+***阿部珠樹「【至高のライバル対決 ウオッカ vs ダイワスカーレット】 古馬になって初めての、待ちに待った最強牝馬対決」
+**2009年7月号
+***江面弘也「【第4回ヴィクトリアマイル優勝馬】ウオッカ キャリアを重ねたが故のひとつの到達点」
+***奥岡幹浩「【Point of View】現役最強馬ウオッカにまた新たな"勲章"」
+**2009年8月号
+***河村清明「【第59回安田記念優勝馬】ウオッカ 勝利を劇的にデザインする力」
+**2010年12月号
+***永井富美子「【馬を愛する人たちの宝物】ティアラは着けるべき馬のもとへ ウオッカがレース時に着用していた頭絡の額革」
+**2011年3月号
+***江面弘也「【Best Race of 2009】第29回ジャパンカップ（{{GI}}）」
+***軍土門隼夫「【Best Race of 2008】第138回天皇賞（秋）（{{GI}}）」
+***阿部珠樹「【Best Race of 2007】第74回日本ダービー（{{GI}}）」
+**2012年4月号
+***河村清明「谷水雄三オーナーが語る カントリー牧場解散の真実」
+**2012年9月号
+***河村清明「【距離別『最強馬』はこの馬だ!】芝1600メートル 2位ウオッカ」
+***軍土門隼夫「【近代競馬150周年 特別対談】伊藤雄二 × 角居勝彦「強い馬作り」の潮流」
+**2013年2月号
+***江面弘也「【偉大なる顕彰馬の蹄跡 29】ウオッカ」
+**2014年3月号
+***河村清明「【優駿激闘譜】ウオッカ 究極の場面で輝きを放った名優」
+**2014年11月号
+***優駿編集部「ウオッカを訪ねて 2014」
+***三好達彦「【珠玉の天皇賞（秋）10選】1位 2008年ウオッカ」
+***軍土門隼夫「【不滅のライバル物語 7】ウオッカ vs ダイワスカーレット 稀代の名牝による奇跡的な戦い」
+**2015年6月号
+***江面弘也「【未来に語り継ぎたい名馬物語 4】ウオッカの記憶」
+***河村清明「【優駿たちのルーツを辿る 4】カントリー牧場 オーナーブリーダーの『底力』」
+**2020年2月号
+***優駿編集部「ウオッカ さよならだけど、さよならじゃない」
+
+== 外部リンク ==
+{{競走馬成績|netkeiba=2004104258|yahoo=2004104258|jbis=0000801136|racingpost=669277/vodka}}
+* {{競走馬のふるさと案内所|0000801136|ウオッカ}}
+* [https://www.jra.go.jp/gallery/dendo/horse29/ ウオッカ：競馬の殿堂 JRA]
+
+{{日本中央競馬会・顕彰馬}}
+{{Navboxes|title=表彰・GI,JpnI勝ち鞍
+|list1=
+</span>
+{{JRA賞年度代表馬}}
+{{JRA賞最優秀2歳牝馬}}
+{{JRA賞最優秀4歳以上牝馬}}
+{{JRA賞特別賞}}
+{{阪神ジュベナイルフィリーズ勝ち馬}}
+{{東京優駿勝ち馬}}
+{{安田記念勝ち馬}}
+{{天皇賞（秋）勝ち馬}}
+{{ヴィクトリアマイル勝ち馬}}
+{{ジャパンカップ勝ち馬}}
+}}
+
+{{DEFAULTSORT:うおつか}}
+[[Category:2004年生 (競走馬)|日うおつか]]
+[[Category:2019年没]]
+[[Category:サラブレッド]]
+[[Category:日本生産の競走馬]]
+[[Category:日本調教の競走馬]]
+[[Category:父内国産の競走馬]]
+[[Category:JRA顕彰馬]]
+[[Category:安楽死された競走馬]]

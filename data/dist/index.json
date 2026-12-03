@@ -1,0 +1,81 @@
+{
+  "generatedAt": "2026-11-23T21:18:17.806Z",
+  "tool": "tools/build.mjs",
+  "gameDataVersion": {
+    "declared": "2026-11-10T19:31:44Z",
+    "label": "Ines Fujin (Valentine) 2026-11-09",
+    "minAppVersion": "5.8.8"
+  },
+  "entities": [
+    {
+      "entity": "umamusume",
+      "count": 71,
+      "sourceFiles": [
+        "traineeCards.json",
+        "character_objectives.json",
+        "characterPresets.json",
+        "characters.json"
+      ]
+    },
+    {
+      "entity": "jpCharacters",
+      "count": 64,
+      "sourceFiles": [
+        "characters.json"
+      ]
+    },
+    {
+      "entity": "characters",
+      "count": 135,
+      "sourceFiles": [
+        "characters.json",
+        "traineeCards.json"
+      ]
+    },
+    {
+      "entity": "supportCards",
+      "count": 267,
+      "sourceFiles": [
+        "supportCards.json",
+        "supports.json"
+      ]
+    },
+    {
+      "entity": "skills",
+      "count": 697,
+      "sourceFiles": [
+        "skills.json"
+      ]
+    },
+    {
+      "entity": "races",
+      "count": 402,
+      "sourceFiles": [
+        "races.json"
+      ]
+    },
+    {
+      "entity": "epithets",
+      "count": 255,
+      "sourceFiles": [
+        "epithets.json"
+      ]
+    },
+    {
+      "entity": "scenarios",
+      "count": 4,
+      "sourceFiles": [
+        "scenarios.json"
+      ]
+    },
+    {
+      "entity": "horses",
+      "count": 70,
+      "sourceFiles": [
+        "wikipedia-en/*.json",
+        "wikipedia-ja/*.json"
+      ]
+    }
+  ],
+  "totalRecords": 1965
+}
